@@ -1,0 +1,11 @@
+{
+  "record_count": 144,
+  "categories": {
+    "attraction": 52,
+    "beach": 64,
+    "experience": 20,
+    "tourist_information_office": 8
+  },
+  "duplicate_ids": false,
+  "errors": []
+}

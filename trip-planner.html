@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Plan a Cyprus trip with curated attractions, beaches and experiences.">
+<title>Trip Planner | ESPERAR Cyprus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="trip-planner.css"></head><body>
+<header class="planner-header">
+<a class="planner-brand" href="index.html"><span class="planner-heart">♡</span><span><b>ESPERAR Cyprus</b><small>Discover Cyprus. Experience More.</small></span></a>
+<nav><a href="index.html" data-t="home">Home</a><a href="attractions.html" data-t="attractions">Attractions</a><a href="beaches.html" data-t="beaches">Beaches</a><a href="experiences.html" data-t="experiences">Experiences</a><a href="catalog.html" data-t="businesses">Businesses</a></nav>
+<select id="plannerLanguage" aria-label="Language"><option value="en">EN</option><option value="el">ΕΛ</option><option value="es">ES</option><option value="it">IT</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="tr">TR</option><option value="de">DE</option><option value="fr">FR</option><option value="pt">PT</option><option value="hi">हिन्दी</option><option value="fi">FI</option><option value="sv">SV</option><option value="da">DA</option><option value="pl">PL</option><option value="ro">RO</option><option value="bg">BG</option><option value="fil">FIL</option></select>
+</header>
+<main>
+<section class="planner-hero"><div class="planner-hero-inner"><span class="planner-eyebrow" data-t="eyebrow">YOUR ISLAND, YOUR WAY</span><h1 data-t="title">Build your Cyprus trip</h1><p data-t="subtitle">Create a practical starting itinerary from curated places, beaches and experiences across Cyprus.</p><div class="planner-trust"><span>✓ <span data-t="curated">Curated Cyprus content</span></span><span>✓ <span data-t="sources">Source links included</span></span><span>✓ <span data-t="honest">No invented travel times</span></span></div></div></section>
+<section class="planner-layout wrap"><aside class="planner-controls">
+<div class="panel-heading"><span class="planner-step">01</span><div><h2 data-t="preferences">Your preferences</h2><p data-t="choose">Choose the shape of your trip.</p></div></div>
+<label for="tripDays" data-t="days">Number of days</label><div class="days-control"><input id="tripDays" type="range" min="1" max="14" value="3"><output id="tripDaysValue">3</output></div>
+<label for="tripRegion" data-t="region">Region</label><select id="tripRegion" class="planner-select"><option value="all" data-t="all">All Cyprus</option><option value="Λευκωσία">Nicosia / Λευκωσία</option><option value="Λεμεσός">Limassol / Λεμεσός</option><option value="Λάρνακα">Larnaca / Λάρνακα</option><option value="Πάφος">Paphos / Πάφος</option><option value="Αμμόχωστος">Famagusta region / Αμμόχωστος</option></select>
+<fieldset class="theme-fieldset"><legend data-t="interests">What do you enjoy?</legend>
+<label><input type="checkbox" name="theme" value="culture" checked><span data-t="culture">History & culture</span></label>
+<label><input type="checkbox" name="theme" value="beach" checked><span data-t="beach">Beaches & sea</span></label>
+<label><input type="checkbox" name="theme" value="nature" checked><span data-t="nature">Nature & villages</span></label>
+<label><input type="checkbox" name="theme" value="food"><span data-t="food">Food & wine</span></label>
+<label><input type="checkbox" name="theme" value="adventure"><span data-t="adventure">Activities & adventure</span></label></fieldset>
+<label for="tripPace" data-t="pace">Daily pace</label><select id="tripPace" class="planner-select"><option value="relaxed" data-t="relaxed">Relaxed · 3 places/day</option><option value="balanced" selected data-t="balanced">Balanced · 4 places/day</option><option value="full" data-t="full">Full · 5 places/day</option></select>
+<button id="buildPlan" class="planner-primary" type="button" data-t="build">Create my itinerary</button><button id="resetPlan" class="planner-secondary" type="button" data-t="reset">Reset preferences</button>
+<p class="planner-small" data-t="selectionNote">Suggested grouping only; not live route optimisation. Check opening times, seasonal access and local conditions.</p></aside>
+<section class="planner-results" aria-live="polite"><div class="results-top"><div><span class="planner-eyebrow" data-t="yourPlan">YOUR TRIP</span><h2 data-t="itinerary">Your itinerary</h2><p id="resultSummary" data-t="defaultSummary">Choose your preferences and create a plan.</p></div><button id="printPlan" class="planner-print" type="button" disabled data-t="print">Print / Save PDF</button></div>
+<div id="plannerStatus" class="planner-status" role="status" data-t="loading">Loading Cyprus guide…</div><div id="itineraryOutput" class="itinerary-output"></div></section></section>
+<section class="map-section wrap"><div class="map-intro"><div><span class="planner-eyebrow" data-t="mapEyebrow">EXPLORE GEOGRAPHICALLY</span><h2 data-t="mapTitle">Cyprus map</h2><p data-t="mapText">Map pins appear only after their coordinates have been verified.</p></div><button id="loadMap" class="planner-secondary" type="button" data-t="loadMap">Load interactive map</button></div>
+<p class="map-privacy" data-t="mapPrivacy">Loading the map contacts OpenStreetMap tile servers and shares your IP address with that provider. The map is loaded only when you press the button.</p><div id="mapCanvas" class="map-canvas" hidden></div><div id="mapStatus" class="map-status" data-t="mapNotLoaded">The map has not been loaded.</div></section>
+<section class="planner-disclaimer wrap"><strong data-t="important">Important travel information</strong><p data-t="disclaimer">This planner uses the ESPERAR Cyprus registry and published CMS updates. A source link does not confirm opening hours, availability, accessibility or current operating status. Directions and travel times are not calculated by this planner.</p></section>
+</main><footer class="planner-footer"><a href="index.html">ESPERAR Cyprus</a> · <span data-t="footer">A better-informed way to discover Cyprus.</span></footer>
+<script src="trip-planner.js"></script></body></html>

@@ -1,0 +1,120 @@
+/* ESPERAR Cyprus – beach directory.
+   Blue Flag status is based on the 2026 awards announcement (12 June 2026).
+   Accessibility details are explicitly dated to the Deputy Ministry of Tourism 2025 guide.
+   Locality is the physical town/community/coastal area, not just the district.
+*/
+const BLUE_FLAG_2026 = 'Blue Flag 2026';
+const ACCESS_GUIDE = 'Deputy Ministry of Tourism – Accessible Cyprus, 2025';
+const beaches = [
+// Paphos district – 14 Blue Flag beaches
+['kafizis','Παραλία Καφίζη (Kafizis)','Πέγεια','Πάφος','Blue Flag 2026','Μερική','Παραλία στην περιοχή της Πέγειας. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Beach Pegeia Cyprus'],
+['laourou','Παραλία Λαούρου (Laourou)','Πέγεια – Κόλπος Κοραλλίων','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην περιοχή του Κόλπου Κοραλλίων. Οι εγκαταστάσεις και οι υπηρεσίες μπορεί να μεταβάλλονται ανά περίοδο.','Laourou Beach Pegeia Cyprus'],
+['coral-bay','Κόλπος Κοραλλίων (Coral Bay)','Πέγεια','Πάφος','Blue Flag 2026','Πλήρης','Δημοφιλής αμμώδης κόλπος στην Πέγεια. Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Coral Bay Pegeia Cyprus'],
+['kotsiatis','Παραλία Κοτσιάτη (Sandy Beach)','Πάφος – παράκτια περιοχή','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα βραβεύσεων 2026. Επιβεβαίωσε το ακριβές σημείο και τις υπηρεσίες στον τοπικό φορέα πριν την επίσκεψη.','Kotsiatis Sandy Beach Paphos Cyprus'],
+['palaiokastro','Παραλία Παλαιόκαστρο (Venus Beach)','Πάφος – παράκτια περιοχή','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία που περιλαμβάνεται στις βραβεύσεις Blue Flag 2026.','Palaiokastro Venus Beach Paphos Cyprus'],
+['faros-paphos','Παραλία Φάρος','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραλία κοντά στον φάρο της Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Faros Beach Paphos Cyprus'],
+['municipal-baths','Δημοτικά Μπάνια Πάφου','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραθαλάσσιο σημείο στο κέντρο της Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Paphos Municipal Baths Cyprus'],
+['alykes-paphos','Παραλία Αλυκές','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραλία στην τουριστική περιοχή της Κάτω Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Alykes Beach Paphos Cyprus'],
+['vrysoudi-b','Παραλία Βρυσούδια Β΄','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Μέρος της παράκτιας ζώνης Βρυσούδια.','Vrysoudia B Beach Paphos Cyprus'],
+['vrysoudi-a','Παραλία Βρυσούδια Α΄ (Sodap)','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραλία κοντά στο λιμανάκι και στην τουριστική ζώνη της Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Vrysoudia A Sodap Beach Paphos Cyprus'],
+['pachyammos-1','Παραλία Παχύαμμος 1','Πάφος – παραλιακή περιοχή','Πάφος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 καταγράφει την παραλία Παχύαμμος στην Πάφο με πλωτό αμαξίδιο· επιβεβαίωσε ποιο τμήμα αντιστοιχεί στην αρίθμηση 1.','Pachyammos 1 Beach Paphos Cyprus'],
+['pachyammos-2','Παραλία Παχύαμμος 2','Πάφος – παραλιακή περιοχή','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται ξεχωριστά στη λίστα Blue Flag 2026. Επιβεβαίωσε την ακριβή πρόσβαση και τις εγκαταστάσεις τοπικά.','Pachyammos 2 Beach Paphos Cyprus'],
+['polis-municipal','Δημοτική Παραλία Πόλης Χρυσοχούς','Πόλη Χρυσοχούς','Πάφος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Polis Chrysochous Municipal Beach Cyprus'],
+['geroskipou-public','Δημόσια Παραλία Γεροσκήπου','Γεροσκήπου','Πάφος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Geroskipou Public Beach Cyprus'],
+// Limassol district – 4 beaches; marina is listed separately
+['pissouri','Παραλία Πισσουρίου','Πισσούρι','Λεμεσός','Blue Flag 2026','Μερική','Μεγάλη παραλία στον κόλπο Πισσουρίου. Ο οδηγός προσβασιμότητας 2025 αναφέρει μερική προσβασιμότητα στη δημοτική παραλία.','Pissouri Beach Cyprus'],
+['kourion-beach','Παραλία Κουρίου','Επισκοπή','Λεμεσός','Blue Flag 2026','Πλήρης','Παραλία κάτω από τον αρχαιολογικό χώρο Κουρίου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Kourion Beach Episkopi Cyprus'],
+['parekklisia','Κοινοτική Παραλία Παρεκκλησιάς','Παρεκκλησιά','Λεμεσός','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 καταγράφει την κοινοτική παραλία και εγκατάσταση πλωτού αμαξιδίου στην περιοχή.','Parekklisia Community Beach Cyprus'],
+['governors','Παραλία Governor’s Beach','Πεντάκωμο','Λεμεσός','Blue Flag 2026','Πλήρης','Γνωστή για τους λευκούς βραχώδεις σχηματισμούς και τους μικρούς όρμους. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Governors Beach Pentakomo Cyprus'],
+// Larnaca – 4 Blue Flag beaches
+['mackenzie','Παραλία Μακένζι (Mackenzie)','Λάρνακα','Λάρνακα','Blue Flag 2026','Πλήρης','Παραλία κοντά στο αεροδρόμιο και στην παραλιακή ζώνη της Λάρνακας. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο.','Mackenzie Beach Larnaca Cyprus'],
+['kastella','Παραλία Καστέλλα','Λάρνακα – περιοχή Ψαρολίμανου','Λάρνακα','Blue Flag 2026','Πλήρης','Παραλία στην παράκτια ζώνη της Λάρνακας. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο.','Kastella Beach Larnaca Cyprus'],
+['finikoudes','Παραλία Φοινικούδων','Λάρνακα – κέντρο','Λάρνακα','Blue Flag 2026','Πλήρης','Κεντρική οργανωμένη παραλία της Λάρνακας. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο.','Finikoudes Beach Larnaca Cyprus'],
+['yiannades','Παραλία Γιαννάδες (Yiannades)','Ορόκλινη','Λάρνακα','Blue Flag 2026','Πλήρης','Παραλία στην τουριστική περιοχή της Ορόκλινης. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο σε δημοτική παραλία της περιοχής· επιβεβαίωσε την ακριβή θέση με τον δήμο.','Yiannades Beach Oroklini Cyprus'],
+// Ayia Napa – 16 Blue Flag beaches
+['agia-thekla','Παραλία Αγία Θέκλα','Αγία Θέκλα – Σωτήρα','Αμμόχωστος','Blue Flag 2026','Πλήρης','Παραλία δυτικά της Αγίας Νάπας. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Agia Thekla Beach Cyprus'],
+['louma-ayia','Παραλία Λούμα (Ayia Napa)','Αγία Νάπα – ανατολική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026. Μην τη συγχέεις με τη Λούμα/Golden Coast του Πρωταρά.','Louma Beach Ayia Napa Cyprus'],
+['ziatzi','Παραλία Ζιάτζι (Ziatzi)','Αγία Νάπα','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλία που περιλαμβάνεται στη λίστα Blue Flag 2026. Επιβεβαίωσε την ακριβή πρόσβαση με τον τοπικό φορέα.','Ziatzi Beach Ayia Napa Cyprus'],
+['makronissos','Παραλία Μακρόνησος (Makronissos)','Αγία Νάπα – Μακρόνησος','Αμμόχωστος','Blue Flag 2026','Πλήρης','Σύμπλεγμα αμμωδών όρμων. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο. Κοντά βρίσκονται οι Τάφοι Μακρονήσου.','Makronissos Beach Ayia Napa Cyprus'],
+['landa','Παραλία Λάντα (Landa)','Αγία Νάπα – δυτική ακτή','Αμμόχωστος','Blue Flag 2026','Πλήρης','Αμμώδης παραλία δυτικά του κέντρου της Αγίας Νάπας. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο.','Landa Beach Ayia Napa Cyprus'],
+['nissi-bay','Παραλία Nissi Bay','Αγία Νάπα – δυτική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Διακριτή καταχώριση στη λίστα βραβεύσεων 2026 από την παραλία Nissi. Έλεγξε την ακριβή σήμανση επί τόπου.','Nissi Bay Ayia Napa Cyprus'],
+['nissi','Παραλία Νησί (Nissi Beach)','Αγία Νάπα – δυτική ακτή','Αμμόχωστος','Blue Flag 2026','Μερική','Μία από τις πιο γνωστές παραλίες της Κύπρου. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη, χωρίς πρόσβαση μέχρι τη θάλασσα.','Nissi Beach Ayia Napa Cyprus'],
+['vathia-gonia','Παραλία Βαθιά Γωνιά','Αγία Νάπα','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει σύστημα Seatrac.','Vathia Gonia Beach Ayia Napa Cyprus'],
+['pernera-ayia','Παραλία Περνέρα (Ayia Napa)','Αγία Νάπα','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026. Διαφέρει από τις παραλίες Περνέρα του Πρωταρά.','Pernera Beach Ayia Napa Cyprus'],
+['katsarka','Παραλία Κατσαρκά','Αγία Νάπα – κέντρο','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλιακό σημείο στην περιοχή της Αγίας Νάπας.','Katsarka Beach Ayia Napa Cyprus'],
+['loukkos-manti','Παραλία Λούκκος του Μάντη','Αγία Νάπα','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026.','Loukkos tou Manti Beach Ayia Napa Cyprus'],
+['pantachou','Παραλία Πανταχού','Αγία Νάπα – λιμάνι','Αμμόχωστος','Blue Flag 2026','Μερική','Μεγάλη παραλία ανατολικά του λιμανιού. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Pantachou Beach Ayia Napa Cyprus'],
+['glyki-nero','Παραλία Γλυκύ Νερό','Αγία Νάπα – ανατολική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλιακή ζώνη ανατολικά του λιμανιού της Αγίας Νάπας.','Glyki Nero Beach Ayia Napa Cyprus'],
+['ammos-kambouri','Παραλία Άμμος του Καμπούρη','Αγία Νάπα – ανατολική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Μικρός όρμος κοντά σε θαλάσσιες σπηλιές, ανατολικά του κέντρου της Αγίας Νάπας.','Ammos tou Kambouri Beach Cyprus'],
+['limnara','Παραλία Λιμνάρα (Κερμία)','Αγία Νάπα – Κερμία','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην περιοχή Κερμίας, ανατολικά της Αγίας Νάπας.','Limnara Kermia Beach Ayia Napa Cyprus'],
+['konnos','Κόλπος Κόννος (Konnos Bay)','Μεταξύ Αγίας Νάπας και Πρωταρά','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Προστατευμένος κόλπος κοντά στο Κάβο Γκρέκο. Ο Δήμος Παραλιμνίου–Δερύνειας και ο τουριστικός οδηγός τον καταγράφουν ως σημαντική παραλία της περιοχής.','Konnos Bay Cyprus'],
+// Protaras / Paralimni-Deryneia – 18 Blue Flag beaches
+['nissia-gardens','Παραλία Nissia Gardens','Πρωταράς','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026. Έλεγξε την ακριβή πρόσβαση και ονομασία στις τοπικές πινακίδες.','Nissia Gardens Beach Protaras Cyprus'],
+['nisia','Παραλία Νησιά (Nisia)','Πρωταράς','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην παράκτια ζώνη Πρωταρά.','Nisia Beach Protaras Cyprus'],
+['vyzakia','Παραλία Βυζάκια (Vyzakia)','Πρωταράς – περιοχή Κάβο Μάρις','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο στην περιοχή Βυζάκια/Κάβο Μάρις.','Vyzakia Cavo Maris Beach Protaras Cyprus'],
+['lombardi','Παραλία Λομπάρδι (Lombardi)','Πρωταράς','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην τουριστική ζώνη Πρωταρά.','Lombardi Beach Protaras Cyprus'],
+['fig-tree','Παραλία Fig Tree Bay','Πρωταράς','Αμμόχωστος','Blue Flag 2026','Πλήρης','Γνωστή αμμώδης παραλία με ρηχά νερά. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Fig Tree Bay Protaras Cyprus'],
+['vrysi-a','Παραλία Βρυσί Α΄','Πρωταράς – κέντρο','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Vrysi A Beach Protaras Cyprus'],
+['vrysi-b','Παραλία Βρυσί Β΄','Πρωταράς – κέντρο','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Vrysi B Beach Protaras Cyprus'],
+['vrysi-c','Παραλία Βρυσί Γ΄','Πρωταράς – κέντρο','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Vrysi C Beach Protaras Cyprus'],
+['pernera-pro','Παραλία Περνέρα (Protaras)','Περνέρα – Πρωταράς','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Pernera Beach Protaras Cyprus'],
+['louma-pro','Παραλία Λούμα / Golden Coast','Περνέρα – Πρωταράς','Αμμόχωστος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Louma Golden Coast Beach Protaras Cyprus'],
+['mina','Παραλία Μίνα (Mina)','Πρωταράς – περιοχή Περνέρα','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026.','Mina Beach Protaras Cyprus'],
+['vrysoudi-pro','Παραλία Βρυσούδια','Πρωταράς – περιοχή Περνέρα','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Μην τη συγχέεις με τις παραλίες Βρυσούδια της Πάφου.','Vrysoudia Beach Protaras Cyprus'],
+['agia-triada','Παραλία Αγία Τριάδα','Παραλίμνι – Αγία Τριάδα','Αμμόχωστος','Blue Flag 2026','Πλήρης','Παραλία κοντά στο εκκλησάκι της Αγίας Τριάδας. Ο οδηγός 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Agia Triada Beach Paralimni Cyprus'],
+['skoutarospilioi','Παραλία Σκουταρόσπηλιοι','Παραλίμνι – περιοχή Πρωταρά','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026 και στον οδηγό προσβασιμότητας 2025 με ένδειξη προσβασιμότητας· χρειάζεται επιτόπια επιβεβαίωση του εξοπλισμού.','Skoutarospilioi Beach Cyprus'],
+['kapparis','Παραλία Καππαρής','Παραλίμνι – Καππαρής','Αμμόχωστος','Blue Flag 2026','Πλήρης','Παραλία στην περιοχή Καππαρή. Ο οδηγός 2025 αναφέρει πλωτό αμαξίδιο.','Kapparis Beach Paralimni Cyprus'],
+['armyropigado','Παραλία Αρμυροπήγαδο','Παραλίμνι – ανατολική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026.','Armyropigado Beach Paralimni Cyprus'],
+['glyki-nero-pro','Παραλία Γλυκύ Νερό (Πρωταράς)','Πρωταράς – ανατολική ακτή','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Διακριτή καταχώριση στη λίστα βραβεύσεων 2026.','Glyki Nero Beach Protaras Cyprus'],
+['potami','Παραλία Ποτάμι','Παραλίμνι – περιοχή Πρωταρά','Αμμόχωστος','Blue Flag 2026','Δεν αναφέρεται','Καταγράφεται στη λίστα Blue Flag 2026.','Potami Beach Paralimni Cyprus'],
+// Other notable beaches – not listed among 2026 Blue Flag awards in the cited announcement
+['ladys-mile','Παραλία Lady’s Mile','Ακρωτήρι – Λεμεσός','Λεμεσός','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Μεγάλη παράκτια ζώνη νότια της Λεμεσού με αμμώδη και ρηχά τμήματα. Δεν αποδίδεται Blue Flag 2026 με βάση την αναφερόμενη λίστα.','Ladies Mile Beach Limassol Cyprus'],
+['dasoudi','Παραλία Δασούδι','Γερμασόγεια – Λεμεσός','Λεμεσός','Δεν περιλαμβάνεται στη λίστα 2026','Πλήρης','Παραλία με παραθαλάσσιο άλσος. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο. Δεν αποδίδεται Blue Flag 2026 με βάση την αναφερόμενη λίστα.','Dasoudi Beach Germasogeia Cyprus'],
+['latchi','Παραλία Λατσιού','Λατσί – Πόλη Χρυσοχούς','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Πλήρης','Παραλία κοντά στο λιμανάκι Λατσιού. Ο οδηγός προσβασιμότητας 2025 καταγράφει τις παραλίες Λατσί Α΄, Β΄ και Γ΄ με διαφορετικές υποδομές.','Latchi Beach Polis Cyprus'],
+['lara','Παραλία Λάρας','Ακάμας – Ίνεια / Πέγεια','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Σημαντική περιοχή ωοτοκίας θαλάσσιων χελωνών. Ισχύουν εποχικοί κανόνες προστασίας και περιορισμοί πρόσβασης. Δεν είναι οργανωμένη παραλία με συνήθεις παροχές.','Lara Beach Akamas Cyprus'],
+['toxeftra','Παραλία Τοξεύτρας','Ακάμας – Πέγεια','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Προστατευόμενη παράκτια περιοχή χελωνών. Τήρησε τις απαγορεύσεις και τη σήμανση.','Toxeftra Beach Akamas Cyprus'],
+['paramali','Παραλία Παραμαλίου','Παραμάλι – περιοχή Ακρωτηρίου','Λεμεσός','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Παράκτια περιοχή που χρησιμοποιείται και για θαλάσσια αθλήματα όταν το επιτρέπουν οι συνθήκες. Έλεγξε τοπικούς περιορισμούς και πρόσβαση.','Paramali Beach Cyprus'],
+['white-river','Παραλία White River','Πέγεια – Ακάμας','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Φυσική παραλία στην περιοχή της Πέγειας. Η πρόσβαση μπορεί να είναι δύσκολη και οι υποδομές περιορισμένες.','White River Beach Pegeia Cyprus'],
+['polys-latchi-cove','Παραλία Χρυσόχους – ακτή Πόλης','Πόλη Χρυσοχούς','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Ευρύτερη παράκτια ζώνη της Πόλης Χρυσοχούς· έλεγξε το ακριβές σημείο πριν από τη διαδρομή.','Polis Chrysochous coast Cyprus']
+];
+const marinas = [
+ {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
+ {name:'Μαρίνα Λεμεσού',locality:'Λεμεσός',district:'Λεμεσός'}
+];
+const rows = beaches.map(([id,name,locality,district,award,accessibility,summary,map])=>({id,name,locality,district,award,accessibility,summary,map}));
+const $ = id => document.getElementById(id);
+const norm = s => String(s||'').toLocaleLowerCase('el').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading:'Φόρτωση…',noBeaches:'Δεν βρέθηκαν παραλίες. Καθάρισε τα φίλτρα ή δοκίμασε άλλη αναζήτηση.'}[key]||key);}
+function render(){
+ const q=norm($('search').value.trim()), district=$('district').value, locality=$('locality').value, award=$('award').value, access=$('access').value;
+ const found=rows.filter(b=>(!district||b.district===district)&&(!locality||b.locality===locality)&&(!award||b.award===award)&&(!access||b.accessibility===access)&&(!q||norm(`${b.name} ${b.locality} ${b.district} ${b.summary}`).includes(q)));
+ $('count').textContent=ui('beachCount',{n:found.length,total:rows.length});
+ $('cards').innerHTML=found.length?found.map(b=>`<article class="beach-card"><div class="beach-art"><span>☼</span><small>${b.district}</small></div><div class="beach-body"><div class="badges"><span class="badge ${b.award===BLUE_FLAG_2026?'blue':'neutral'}">${b.award===BLUE_FLAG_2026?ui('award'):ui('notAwarded')}</span><span class="badge neutral">${ui('access')}: ${b.accessibility==='Δεν αναφέρεται'?ui('notListed'):ui(b.accessibility==='Πλήρης'?'full':'partial')+' · 2025'}</span></div><h2>${b.name}</h2><div class="locality">⌖ ${b.locality}</div><p>${b.summary}</p><div class="card-actions"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.map+' Cyprus')}" target="_blank" rel="noopener">${ui('map')} ↗</a><a href="https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/" target="_blank" rel="noopener">${ui('official')} ↗</a></div></div></article>`).join(''):`<p class="empty">${ui('noBeaches')}</p>`;
+}
+$('totalCount').textContent=rows.length;
+$('blueCount').textContent=rows.filter(x=>x.award===BLUE_FLAG_2026).length;
+$('accessibleCount').textContent=rows.filter(x=>x.accessibility==='Πλήρης'||x.accessibility==='Μερική').length;
+const localityValues=[...new Set(rows.map(x=>x.locality))].sort((a,b)=>a.localeCompare(b,'el'));
+localityValues.forEach(x=>{const o=document.createElement('option');o.value=x;o.textContent=x;$('locality').appendChild(o);});
+['search','district','locality','award','access'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',render));
+$('reset').addEventListener('click',()=>{['search','district','locality','award','access'].forEach(id=>$(id).value='');render();});
+render();
+const cmsSafe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+async function applyPublishedBeaches(){
+ try{
+  const lang=localStorage.getItem('belovedCyprusLanguage')||document.documentElement.lang||'el';
+  const response=await fetch(`/api/public/content?category=beach&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}});
+  if(!response.ok)return;
+  const data=await response.json();
+  const hidden=new Set(data.hiddenIds||[]);for(let i=rows.length-1;i>=0;i--)if(hidden.has(rows[i].id))rows.splice(i,1);
+  for(const r of data.records||[]){
+   const mapped={id:r.id,name:cmsSafe(r.name),locality:cmsSafe(r.locality),district:cmsSafe(r.district),summary:cmsSafe(r.description),map:cmsSafe(r.map_search||r.name),award:cmsSafe(r.award||''),accessibility:cmsSafe(r.accessibility||'Δεν αναφέρεται')};
+   const i=rows.findIndex(x=>x.id===r.id); if(i>=0)rows[i]={...rows[i],...mapped}; else rows.push({...mapped});
+  }
+  const select=$('locality'),existing=new Set([...select.options].map(o=>o.value));
+  for(const value of [...new Set(rows.map(x=>x.locality))].filter(Boolean).sort((a,b)=>a.localeCompare(b,'el')))if(!existing.has(value)){const o=document.createElement('option');o.value=value;o.textContent=value;select.appendChild(o)}
+  $('totalCount').textContent=rows.length;$('blueCount').textContent=rows.filter(x=>x.award===BLUE_FLAG_2026).length;$('accessibleCount').textContent=rows.filter(x=>x.accessibility==='Πλήρης'||x.accessibility==='Μερική').length;render();
+ }catch(error){console.warn('Published beach content unavailable; using bundled directory.',error)}
+}
+applyPublishedBeaches();
+document.addEventListener('beloved:languagechange',applyPublishedBeaches);

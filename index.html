@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ESPERAR Cyprus — Discover Cyprus. Experience More.</title>
+<meta name="description" content="ESPERAR Cyprus travel guide: cities, beaches, villages, transport, taxi requests, history and consular information." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>\n</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home"><span class="heart">♡</span><span><b>ESPERAR Cyprus</b><small>Discover Cyprus. Experience More.</small></span></a>
+  <button class="menu-btn" aria-label="Open menu">☰</button>
+  <nav class="nav">
+    <a href="#home" data-i18n="navHome">Home</a>
+    <a href="#cities" data-i18n="navCities">Cities</a>
+    <a href="#villages" data-i18n="navVillages">Hidden Gems</a>
+    <a href="#transport" data-i18n="navTransport">Transport</a>
+    <a href="#taxi" data-i18n="navTaxi">Private Transfers & Tours</a>
+    <a href="#consular" data-i18n="navConsular">Embassies & Consulates</a>
+    <a href="#emergency" data-i18n="navEmergency">Emergency Help</a>
+    <a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a>
+    <a href="catalog.html">Business Directory</a>
+    <a href="attractions.html">Αξιοθέατα</a>
+    <a href="beaches.html">Beaches / Παραλίες</a>
+    <a href="experiences.html">Εμπειρίες & πληροφορίες</a>
+  </nav>
+  <select id="lang" aria-label="Language">
+    <option value="en">EN</option><option value="el">ΕΛ</option><option value="es">ES</option><option value="it">IT</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="tr">TR</option>
+    <option value="de">DE</option><option value="fr">FR</option><option value="pt">PT</option><option value="hi">हिन्दी</option><option value="fi">FI</option><option value="sv">SV</option><option value="da">DA</option><option value="pl">PL</option><option value="ro">RO</option><option value="bg">BG</option><option value="fil">FIL</option>
+  </select>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow" data-i18n="eyebrow">YOUR COMPLETE CYPRUS GUIDE</span>
+    <h1 data-i18n="heroTitle">Discover Cyprus. Experience More.</h1>
+    <p data-i18n="heroText">Cities, beaches, ancient history, traditional villages, nightlife and practical travel tools — all in one place.</p>
+    <div class="searchbar"><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Where do you want to go?"/><button id="searchBtn" data-i18n="search">Search</button></div>
+  </div>
+</section>
+
+<section class="feature-strip">
+  <a href="#cities">🗺️ <span><b data-i18n="fMap">Explore Cyprus</b><small data-i18n="fMapSub">Cities & regions</small></span></a>
+  <a href="#transport">🚌 <span><b data-i18n="fBus">Bus Routes</b><small data-i18n="fBusSub">Official transport links</small></span></a>
+  <a href="#taxi">🚕 <span><b data-i18n="fTaxi">Private Transfers</b><small data-i18n="fTaxiSub">Airport, city & tours</small></span></a>
+  <a href="#consular">🏛️ <span><b data-i18n="fEmb">Consular Help</b><small data-i18n="fEmbSub">Embassies & consulates</small></span></a>
+  <a href="#villages">💎 <span><b data-i18n="fHidden">Hidden Gems</b><small data-i18n="fHiddenSub">Traditional villages</small></span></a>
+  <a href="#emergency">🆘 <span><b data-i18n="fEmergency">Emergency Help</b><small data-i18n="fEmergencySub">Hospitals & useful numbers</small></span></a>
+  <a href="trip-planner.html">🧭 <span><b data-i18n="navPlanner">Trip Planner</b><small>Build a personal Cyprus itinerary</small></span></a>
+  <a href="catalog.html">🏨 <span><b>Discover Local Businesses</b><small>Accommodation, food, tours & more</small></span></a>
+  <a href="attractions.html">🏛️ <span><b>Αξιοθέατα & Εμπειρίες</b><small>Μνημεία, μουσεία, φύση & χωριά</small></span></a>
+  <a href="beaches.html">🏖️ <span><b>Παραλίες της Κύπρου</b><small>Ανά πόλη, Γαλάζια Σημαία & πρόσβαση</small></span></a>
+  <a href="experiences.html">🌿 <span><b>Εμπειρίες & χρήσιμες πληροφορίες</b><small>Μονοπάτια, οινικές διαδρομές, καταδύσεις, οικογένεια</small></span></a>
+</section>
+
+<section id="cities" class="section wrap">
+  <div class="section-head"><div><span class="eyebrow">EXPLORE</span><h2 data-i18n="citiesTitle">Cities & Resorts</h2></div><p data-i18n="citiesIntro">Open a destination to see its story, highlights, beaches, food and nightlife.</p></div>
+  <div id="cityGrid" class="card-grid"></div>
+</section>
+
+<section class="map-section wrap">
+  <div class="map-card">
+    <div><span class="eyebrow">INTERACTIVE GUIDE</span><h2 data-i18n="mapTitle">Explore Cyprus Map</h2><p data-i18n="mapText">Real island coastline, roads and city locations. Select a marker to open its city guide.</p></div>
+    <div id="belovedCyprusMap" class="beloved-real-map" role="application" aria-label="Real interactive map of Cyprus"></div>
+    <p class="map-attribution">Map data © OpenStreetMap contributors. City pins indicate approximate town-centre locations.</p>
+  </div>
+</section>
+
+<section id="villages" class="section alt">
+  <div class="wrap"><div class="section-head"><div><span class="eyebrow">AUTHENTIC CYPRUS</span><h2 data-i18n="villagesTitle">Hidden Gems of Cyprus</h2></div><p data-i18n="villagesIntro">Stone-built villages, mountain traditions and local crafts.</p></div>
+  <div id="villageGrid" class="mini-grid">
+    <article><div class="mini-photo lefkara"></div><h3>Lefkara</h3><p>Lace, silverwork and narrow stone streets.</p></article>
+    <article><div class="mini-photo omodos"></div><h3>Omodos</h3><p>Wine village, cobbled lanes and the Holy Cross Monastery.</p></article>
+    <article><div class="mini-photo kakopetria"></div><h3>Kakopetria</h3><p>Traditional mountain architecture beside the river.</p></article>
+    <article><div class="mini-photo platres"></div><h3>Platres</h3><p>Cool mountain air, waterfalls and forest trails.</p></article>
+  </div>
+  <p class="cms-map-note">Οι νέοι προορισμοί και τα χωριά εμφανίζονται εδώ μετά τη δημοσίευσή τους από το CMS. Στον χάρτη εμφανίζονται μόνο οι ήδη επιλεγμένες τοποθεσίες· νέες γεωγραφικές θέσεις θα προστεθούν όταν επαληθευτούν οι συντεταγμένες τους.</p></div>
+</section>
+
+<section id="transport" class="section wrap">
+  <div class="section-head"><div><span class="eyebrow">GET AROUND</span><h2 data-i18n="transportTitle">Transport in Cyprus</h2></div><p data-i18n="transportText">Use official operators for current timetables and live information.</p></div>
+  <div class="link-cards">
+    <a class="link-card" href="https://intercity-buses.com/en/routes/" target="_blank" rel="noopener"><span>🚌</span><div><b>InterCity Buses</b><small data-i18n="intercityDesc">Routes between Nicosia, Limassol, Larnaca, Paphos and Famagusta region.</small></div><strong>↗</strong></a>
+    <a class="link-card" href="https://www.publictransport.com.cy/" target="_blank" rel="noopener"><span>📍</span><div><b>Cyprus Public Transport / Pame</b><small data-i18n="pameDesc">Journey planning, urban routes and real-time passenger information.</small></div><strong>↗</strong></a>
+  </div>
+</section>
+
+<section id="taxi" class="section taxi-section">
+  <div class="wrap taxi-grid">
+    <div><span class="eyebrow">ESPERAR CYPRUS PRIVATE SERVICE</span><h2 data-i18n="taxiTitle">Private Transfers & Tours</h2><p data-i18n="taxiText">Request a private quote for airport transfers, city-to-city journeys and personalised tours anywhere in Cyprus.</p><div class="service-badges"><span>✈️ Airport Transfers</span><span>🚘 City-to-City</span><span>🗺️ Private Tours</span></div></div>
+    <div class="booking-notice" role="status" aria-live="polite">
+      <span class="booking-icon" aria-hidden="true">✦</span>
+      <h3 data-i18n="bookingSoonTitle">Online booking is being prepared</h3>
+      <p data-i18n="bookingSoonText">We are building a secure booking flow with verified local providers. No booking request or personal data is collected on this page yet.</p>
+      <span class="booking-status" data-i18n="bookingSoonStatus">Bookings not active yet</span>
+    </div>
+  </div>
+</section>
+
+<section id="consular" class="section wrap">
+  <div class="section-head"><div><span class="eyebrow">TRAVEL ASSISTANCE</span><h2 data-i18n="consularTitle">Embassies & Consulates</h2></div><p data-i18n="consularText">For authoritative contact details, use the Republic of Cyprus Ministry of Foreign Affairs diplomatic resources.</p></div>
+  <div class="consular-tools">
+    <div class="consular-filter">
+      <label for="consularCity" data-i18n="consularChooseCity">Choose the city you are visiting</label>
+      <select id="consularCity">
+        <option value="nicosia">Nicosia / Λευκωσία</option><option value="limassol">Limassol / Λεμεσός</option><option value="larnaca">Larnaca / Λάρνακα</option><option value="paphos">Paphos / Πάφος</option><option value="ayia-napa">Ayia Napa / Αγία Νάπα</option><option value="paralimni">Paralimni / Παραλίμνι</option><option value="protaras">Protaras / Πρωταράς</option><option value="troodos">Troodos / Τρόοδος</option>
+      </select>
+      <label for="consularSearch" data-i18n="consularSearchLabel">Search by country or embassy</label>
+      <input id="consularSearch" type="search" placeholder="e.g. Greece, Germany, UK…" data-i18n-placeholder="consularSearchPlaceholder">
+    </div>
+    <p id="consularCityNotice" class="consular-note" aria-live="polite"></p>
+    <div id="consularResults" class="consular-results" aria-live="polite"></div>
+    <div class="consular-source"><p data-i18n="consularSourceNote">Official source: Cyprus Ministry of Foreign Affairs diplomatic list. Always call or check the mission’s website before visiting; services and opening hours may change. Honorary consulates may offer limited services.</p><a class="primary" href="https://www.gov.cy/app/uploads/sites/19/2026/11/Diplomatic-List-November-2026.pdf" target="_blank" rel="noopener" data-i18n="openDiplomaticList">Open official Diplomatic List (November 2026) ↗</a></div>
+  </div>
+</section>
+
+<section id="emergency" class="section emergency-section">
+  <div class="wrap">
+    <div class="section-head"><div><span class="eyebrow">TRAVEL SAFETY</span><h2 data-i18n="emergencyTitle">Emergency Help in Cyprus</h2></div><p data-i18n="emergencyIntro">Important emergency numbers, public hospital A&E departments and a live directory of on-duty pharmacies.</p></div>
+    <div class="emergency-callout">
+      <div><span class="emergency-kicker" data-i18n="emergencyImmediate">IMMEDIATE DANGER OR SERIOUS EMERGENCY</span><strong>112 <span data-i18n="or">or</span> 199</strong><p data-i18n="emergencyCallText">Police · Ambulance · Fire Service — available across Cyprus. Call only when immediate help is needed.</p></div>
+      <a class="emergency-call-button" href="tel:112" data-i18n="call112">Call 112</a>
+    </div>
+    <div class="emergency-number-grid">
+      <article class="emergency-number-card"><span>🚑</span><div><b data-i18n="ambulance">Ambulance Control Centre</b><strong><a href="tel:+35722887171">+357 22887171</a></strong><small data-i18n="ambulanceNote">Direct line; for life-threatening emergencies call 112.</small></div></article>
+      <article class="emergency-number-card"><span>☠️</span><div><b data-i18n="poison">Cyprus Poison Centre</b><strong><a href="tel:1401">1401</a></strong><small data-i18n="poisonNote">Free emergency number for medical / poisoning incidents.</small></div></article>
+      <article class="emergency-number-card"><span>👮</span><div><b data-i18n="policeInfo">Police — non-emergency information</b><strong><a href="tel:1460">1460</a></strong><small data-i18n="policeNote">Do not use for incidents requiring immediate response.</small></div></article>
+    </div>
+    <div class="emergency-hospitals">
+      <div class="emergency-subhead"><div><h3 data-i18n="hospitalTitle">Public Hospital Emergency Departments (A&E)</h3><p data-i18n="hospitalIntro">Choose the area you are staying in to see the relevant public hospital emergency department.</p></div>
+        <label for="emergencyCity" data-i18n="emergencyChooseCity">Your area</label>
+        <select id="emergencyCity">
+          <option value="nicosia">Nicosia / Λευκωσία</option><option value="limassol">Limassol / Λεμεσός</option><option value="larnaca">Larnaca / Λάρνακα</option><option value="paphos">Paphos / Πάφος</option><option value="ayia-napa">Ayia Napa / Αγία Νάπα</option><option value="paralimni">Paralimni / Παραλίμνι</option><option value="protaras">Protaras / Πρωταράς</option><option value="troodos">Troodos / Τρόοδος</option>
+        </select>
+      </div>
+      <div id="emergencyHospitalResults" class="emergency-hospital-results" aria-live="polite"></div>
+    </div>
+    <div class="emergency-pharmacy">
+      <div><h3 data-i18n="pharmacyTitle">On-duty pharmacies</h3><p data-i18n="pharmacyText">Pharmacy duty rosters change daily. Open the live directory, select your district and call the pharmacy before travelling.</p></div>
+      <a href="https://pharmacyonline.cy/on-duty" target="_blank" rel="noopener" class="primary" data-i18n="pharmacyLink">Find an on-duty pharmacy ↗</a>
+    </div>
+    <p class="emergency-disclaimer" data-i18n="emergencyDisclaimer">This directory is for guidance and does not replace emergency services or medical advice. In a serious or life-threatening situation, call 112 / 199 and follow the operator’s instructions. Hospital A&E departments listed by SHSO operate 24/7; call before travelling if the situation is not an emergency.</p>
+    <div class="emergency-sources"><b data-i18n="emergencySources">Official information:</b> <a href="https://www.shso.org.cy/en/tmima-atychimatonkai-epeigonton-peristatikon-taep/" target="_blank" rel="noopener">SHSO A&E departments</a> · <a href="https://www.shso.org.cy/en/pos-na-mas-vreite/" target="_blank" rel="noopener">SHSO hospital addresses</a> · <a href="https://www.gov.cy/mlsi-dli/en/documents/clp/the-cyprus-appointed-body-poison-centre-notifications/" target="_blank" rel="noopener">Cyprus Poison Centre</a> · <a href="https://www.gov.cy/police/monades/limeniki-naytiki-astynomia-l-n-a/voitheia-pros-to-koino-epikoinonia/" target="_blank" rel="noopener">Cyprus Police emergency numbers</a></div>
+  </div>
+</section>
+<section id="destination" class="destination-panel" hidden>
+  <button class="close" id="closeDestination">×</button>
+  <div class="destination-hero" id="destHero"></div>
+  <div class="destination-body wrap">
+    <div><span class="eyebrow" id="destType"></span><h2 id="destName"></h2><p class="lead" id="destIntro"></p><a id="destSource" class="cms-source-link" hidden target="_blank" rel="noopener noreferrer">Official source ↗</a></div>
+    <div class="destination-columns">
+      <article><h3>📜 <span data-i18n="history">History</span></h3><p id="destHistory"></p></article>
+      <article><h3>⭐ <span data-i18n="highlights">Highlights</span></h3><ul id="destHighlights"></ul></article>
+      <article><h3>🏖️ <span data-i18n="beaches">Beaches / Nature</span></h3><ul id="destBeaches"></ul></article>
+      <article><h3>🍽️ <span data-i18n="foodNightlife">Food & Nightlife</span></h3><p id="destFood"></p></article>
+    </div>
+    <section class="city-directory-section" id="cityDirectorySection">
+      <div class="city-directory-head"><span class="eyebrow">DISCOVER THE CITY</span><h3>Explore places & local services</h3><p>Ανακάλυψε αξιοθέατα, παραλίες και χρήσιμες τοπικές υπηρεσίες στην περιοχή.</p></div>
+      <div class="city-directory-filters" id="cityDirectoryFilters" role="group" aria-label="Κατηγορίες πόλης"></div>
+      <div class="city-directory-results" id="cityDirectoryResults" aria-live="polite"></div>
+      <p class="city-directory-disclaimer">Οι καταχωρίσεις προέρχονται από το μητρώο περιεχομένου ή από δημοσιευμένες καταχωρίσεις συνεργατών. Η ύπαρξη πηγής δεν εγγυάται τρέχουσα λειτουργία, ωράριο ή διαθεσιμότητα. Επιβεβαίωσε απευθείας πριν από επίσκεψη.</p>
+    </section>
+    <div class="dest-actions"><a href="#transport" id="destTransport">🚌 Transport</a><a href="#taxi">🚘 Private transfer</a><a href="#consular">🏛️ Consular help</a></div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap footer-grid"><div><b>♡ ESPERAR Cyprus</b><p data-i18n="footerText">A modern visitor guide for discovering Cyprus.</p></div><div><a href="#cities">Cities</a><a href="#transport">Transport</a><a href="#taxi">Private Transfers</a><a href="#consular">Consular</a><a href="#emergency">Emergency Help</a><a href="experiences.html">Εμπειρίες & πληροφορίες</a><a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a></div><small>© 2026 ESPERAR Cyprus. Travel information should be verified with official providers before departure.</small></div></footer>
+
+<!-- ESPERAR AI: front-end preview only; live AI requires secure backend integration. -->
+<div class="beloved-ai" id="belovedAi">
+  <button class="ai-launcher" id="aiLauncher" type="button" aria-label="Open ESPERAR AI assistant" aria-expanded="false">
+    <span class="ai-launcher-icon">✦</span><span>ESPERAR AI</span><span class="ai-online-dot" aria-hidden="true"></span>
+  </button>
+  <section class="ai-panel" id="aiPanel" aria-label="ESPERAR AI chat" hidden>
+    <header class="ai-header"><div class="ai-avatar">✦</div><div><strong>ESPERAR AI</strong><small>Cyprus travel assistant · Preview</small></div><button id="aiClose" type="button" aria-label="Close chat">×</button></header>
+    <div class="ai-preview-note">Preview mode: answers are limited to information currently included on this website. Live AI is not connected yet.</div>
+    <div class="ai-messages" id="aiMessages" aria-live="polite"><div class="ai-message assistant">Hello! I’m ESPERAR AI. I can help you explore the information currently available on this Cyprus guide. What would you like to know?</div></div>
+    <div class="ai-suggestions"><button type="button" data-ai-question="How can I travel between cities?">Transport</button><button type="button" data-ai-question="What destinations are on this guide?">Destinations</button><button type="button" data-ai-question="Can I book a transfer?">Bookings</button></div>
+    <form class="ai-compose" id="aiForm"><label class="sr-only" for="aiInput">Write a message</label><input id="aiInput" maxlength="500" placeholder="Write your message…" autocomplete="off" required><button type="submit" aria-label="Send message">➤</button></form>
+    <p class="ai-disclosure">You are interacting with an assistant preview, not a live AI service. Please do not enter personal or payment information.</p>
+  </section>
+</div>
+<script src="app.js"></script>
+<a href="partner.html" class="partner-apply-link">Γίνε συνεργάτης</a>
+<a href="partner-portal.html" class="partner-portal-link">Πύλη συνεργατών</a>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script>
+document.addEventListener('DOMContentLoaded',function(){
+ const el=document.getElementById('belovedCyprusMap');if(!el)return;
+ if(!window.L){el.textContent='Ο χάρτης χρειάζεται σύνδεση στο διαδίκτυο.';return;}
+ const points=[
+  {id:'paphos',name:'Πάφος',lat:34.7754,lon:32.4218},{id:'limassol',name:'Λεμεσός',lat:34.6786,lon:33.0413},
+  {id:'larnaca',name:'Λάρνακα',lat:34.9229,lon:33.6233},{id:'nicosia',name:'Λευκωσία',lat:35.1856,lon:33.3823},
+  {id:'ayia-napa',name:'Αγία Νάπα',lat:34.9889,lon:33.9992},{id:'paralimni',name:'Παραλίμνι',lat:35.0394,lon:33.9818},
+  {id:'protaras',name:'Πρωταράς',lat:35.0125,lon:34.0580},{id:'troodos',name:'Τρόοδος',lat:34.9236,lon:32.8814}
+ ];
+ const map=L.map(el,{scrollWheelZoom:false}).setView([35.05,33.25],8);
+ L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
+ const bounds=[];
+ points.forEach(p=>{const m=L.circleMarker([p.lat,p.lon],{radius:7,color:'#fff',weight:2,fillColor:'#c68e48',fillOpacity:1}).addTo(map);m.bindPopup('<strong>'+p.name+'</strong><br><button type="button" class="map-city-open" data-city="'+p.id+'">Άνοιγμα οδηγού πόλης</button>');m.on('popupopen',()=>{const b=el.querySelector('.map-city-open');if(b)b.addEventListener('click',()=>{const card=document.querySelector('.city-card[data-city="'+p.id+'"]');if(card)card.click();});});bounds.push([p.lat,p.lon]);});
+ map.fitBounds(bounds,{padding:[25,25]});
+ window.addEventListener('resize',()=>map.invalidateSize());
+});
+</script>
+</body>
+</html>

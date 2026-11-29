@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="el">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Γίνε συνεργάτης | ESPERAR Cyprus</title>
+<link rel="stylesheet" href="partner.css">
+<style>.language-picker{display:inline-flex;float:right;margin:.4rem 0 1rem}.language-picker select{padding:.55rem .7rem;border:1px solid #ccd5d2;border-radius:10px;background:#fff;color:#173c35;font:inherit;max-width:10rem}</style></head>
+<body>
+<main class="wrap"><label class="language-picker" aria-label="Language"><span class="sr-only">Language</span><select id="pageLanguage" aria-label="Select language"><option value="en">English</option><option value="el">Ελληνικά</option><option value="es">Español</option><option value="it">Italiano</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="pt">Português</option><option value="hi">हिन्दी</option><option value="fi">Suomi</option><option value="sv">Svenska</option><option value="da">Dansk</option><option value="pl">Polski</option><option value="ro">Română</option><option value="bg">Български</option><option value="fil">Filipino</option></select></label><p><a href="partner-portal.html"><span data-i18n="already">Είσαι ήδη συνεργάτης; <span data-i18n="signIn">Σύνδεση</span> στην πύλη συνεργατών</span></a></p>
+  <a class="brand" href="index.html">♡ ESPERAR Cyprus</a>
+  <section class="intro">
+    <p class="eyebrow">ΣΥΝΕΡΓΑΣΙΑ ΜΕ ΤΗΝ ΠΛΑΤΦΟΡΜΑ</p>
+    <h1><span data-i18n="introTitle">Ας γνωρίσουμε την επιχείρησή σου.</span></h1>
+    <p><span data-i18n="introText">Συμπλήρωσε την online αίτηση συνεργασίας. Θα λάβουμε τα στοιχεία σου και θα τα ελέγξουμε πριν από οποιαδήποτε ενεργοποίηση.</span></p>
+  </section>
+  <p id="applicationGateNotice" class="notice" role="status" aria-live="polite">Οι αιτήσεις συνεργατών παραμένουν προσωρινά κλειστές μέχρι να ολοκληρωθεί η τελική ενημέρωση απορρήτου και οι όροι συνεργασίας.</p>
+  <form id="partnerForm" class="form">
+    <div class="grid">
+      <label><span data-i18n="business">Επωνυμία επιχείρησης *</span><input name="businessName" maxlength="120" required></label>
+      <label>Κατηγορία *
+        <select name="category" required>
+          <option value=""><span data-i18n="choose">Επίλεξε</span> κατηγορία</option>
+          <option value="accommodation"><span data-i18n="accommodation">Διαμονή</span></option>
+          <option value="restaurant"><span data-i18n="restaurant">Εστιατόριο / Καφέ</span></option>
+          <option value="transport"><span data-i18n="transport">Μεταφορές</span></option>
+          <option value="tours"><span data-i18n="tours">Εκδρομές / Δραστηριότητες</span></option>
+          <option value="other"><span data-i18n="other">Άλλο</span></option>
+        </select>
+      </label>
+      <label><span data-i18n="contactName">Ονοματεπώνυμο υπευθύνου *</span><input name="contactName" maxlength="100" required></label>
+      <label><span data-i18n="email">Email επικοινωνίας *</span><input name="email" type="email" maxlength="254" required></label>
+      <label><span data-i18n="cityArea">Πόλη / Περιοχή</span> στην Κύπρο *<input name="location" maxlength="120" required></label>
+      <label><span data-i18n="website">Ιστότοπος</span> (προαιρετικό)<input name="website" type="url" maxlength="300" placeholder="https://"></label>
+    </div>
+    <label><span data-i18n="services">Υπηρεσίες</span> που προσφέρεις *<input name="services" maxlength="500" placeholder="π.χ. διαμονή, πρωινό, μεταφορά από αεροδρόμιο" required></label>
+    <label><span data-i18n="businessDescription">Σύντομη περιγραφή επιχείρησης *</span><textarea name="description" rows="5" maxlength="1500" required></textarea></label>
+    <label class="consent"><input type="checkbox" name="privacyAccepted" required><span><span data-i18n="privacy">Έχω διαβάσει την ενημέρωση απορρήτου και συμφωνώ να χρησιμοποιηθούν τα στοιχεία επικοινωνίας μου για την αξιολόγηση αυτής της αίτησης. *</span></span></label>
+    <p class="hint"><span data-i18n="sensitive">Μην καταχωρείς αριθμούς ταυτότητας, τραπεζικά στοιχεία, στοιχεία κάρτας ή άλλα ευαίσθητα δεδομένα.</span></p>
+    <button type="submit" id="submitBtn" disabled><span data-i18n="submitApplication">Υποβολή αίτησης</span></button>
+    <p id="formStatus" role="status" aria-live="polite"></p>
+    <p class="fine"><span data-i18n="applicationDisclaimer">Η αίτηση δεν αποτελεί αποδοχή συνεργασίας ούτε εγγυάται προβολή ή κρατήσεις. Η ομάδα ESPERAR Cyprus θα την ελέγξει.</span></p>
+  </form>
+</main>
+<script src="language.js"></script><script src="language-ui.js"></script><script src="partner.js"></script>
+</body></html>

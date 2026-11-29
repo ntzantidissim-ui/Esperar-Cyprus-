@@ -1,0 +1,18 @@
+#!/usr/bin/env node
+const fs = require('node:fs');
+const data = JSON.parse(fs.readFileSync(require('node:path').join(__dirname, 'data-registry.json'), 'utf8'));
+const errors = [];
+const seen = new Set();
+for (const r of data.records) {
+  if (!r.id || seen.has(r.id)) errors.push(`Missing or duplicate id: ${r.id || '(empty)'}`);
+  seen.add(r.id);
+  for (const key of ['category','name','source_url','verification_status','last_checked']) if (!r[key]) errors.push(`${r.id}: missing ${key}`);
+  if (['attraction','beach','tourist_information_office'].includes(r.category) && !r.locality) errors.push(`${r.id}: missing physical locality`);
+  if (r.category === 'experience' && !r.coverage_scope) errors.push(`${r.id}: missing coverage_scope`);
+  if (r.coordinates !== null && (!r.coordinates || !Number.isFinite(r.coordinates.lat) || !Number.isFinite(r.coordinates.lon) || r.coordinates.lat < 34 || r.coordinates.lat > 36 || r.coordinates.lon < 31.5 || r.coordinates.lon > 35.5)) errors.push(`${r.id}: invalid coordinates`);
+  if (r.coordinate_status === 'verified' && (!r.coordinates || !/^https:\/\//i.test(r.coordinate_source_url || '') || !/^\d{4}-\d{2}-\d{2}$/.test(r.coordinate_verified_at || ''))) errors.push(`${r.id}: verified coordinates missing evidence`);
+  if (r.source_url && !/^https:\/\//.test(r.source_url)) errors.push(`${r.id}: source URL must use HTTPS`);
+}
+const report = {record_count:data.records.length, categories:Object.fromEntries([...new Set(data.records.map(x=>x.category))].map(k=>[k,data.records.filter(x=>x.category===k).length])), duplicate_ids:seen.size!==data.records.length, errors};
+console.log(JSON.stringify(report,null,2));
+if(errors.length) process.exit(1);
