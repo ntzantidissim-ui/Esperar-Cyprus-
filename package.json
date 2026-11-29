@@ -1,0 +1,29 @@
+{
+  "name": "esperar-cyprus-server",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check:env": "node scripts/check-production-env.js",
+    "backup": "node scripts/backup-db.js",
+    "restore": "node scripts/restore-db.js",
+    "validate:map": "node ../validate-geospatial-readiness.js",
+    "validate:security": "node ../validate-security-hardening.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.1.0",
+    "helmet": "^8.1.0",
+    "openai": "^6.9.0",
+    "multer": "^2.0.2",
+    "sharp": "^0.34.4"
+  }
+}
