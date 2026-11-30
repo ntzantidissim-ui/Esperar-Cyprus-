@@ -164,3 +164,5 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .city-image>img{transition:transform .45s ease}
 .city-card:hover .city-image>img{transform:scale(1.045)}
 @media(max-width:600px){.city-card{height:138px}.city-card .content h3{font-size:17px}}
+
+.city-card .content h3 .city-pin{display:inline-block;color:#e7bd72;font-family:Arial,sans-serif;font-size:23px;margin-right:4px;text-shadow:0 1px 5px rgba(0,0,0,.45);vertical-align:-1px}
