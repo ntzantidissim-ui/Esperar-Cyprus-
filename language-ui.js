@@ -27,5 +27,20 @@ let current=document.documentElement.lang||'en';
 const t=(key,vars={})=>{const row=D[current]||D.en;let value=row[key]||D.en[key]||key;return value.replace(/\{(\w+)\}/g,(_,k)=>String(vars[k]??''));};
 const api={get language(){return current;},t,pluralListings:n=>`${n} ${t(n===1?'listingOne':'listingMany')}`};
 window.BelovedCyprusI18n=api;
+// Consistent return-to-top control on every directory page that loads this shared file.
+function installBackToTop(){
+ if(document.getElementById('sharedBackToTop'))return;
+ const button=document.createElement('button');
+ button.id='sharedBackToTop';button.type='button';button.textContent='↑';
+ button.setAttribute('aria-label',({el:'Επιστροφή στην κορυφή',en:'Back to top',es:'Volver arriba',it:'Torna su',zh:'返回顶部',ja:'トップへ戻る',ar:'العودة إلى الأعلى',tr:'Yukarı dön',de:'Nach oben',fr:'Retour en haut',pt:'Voltar ao topo',hi:'ऊपर जाएँ',fi:'Takaisin ylös',sv:'Till toppen',da:'Til toppen',pl:'Wróć na górę',ro:'Înapoi sus',bg:'Обратно нагоре',fil:'Bumalik sa itaas'})[current]||'Back to top');
+ button.title=button.getAttribute('aria-label');
+ Object.assign(button.style,{position:'fixed',right:'20px',bottom:'22px',zIndex:'9999',width:'48px',height:'48px',border:'0',borderRadius:'50%',background:'#245f58',color:'#fff',fontSize:'26px',fontWeight:'700',boxShadow:'0 4px 16px rgba(0,0,0,.2)',cursor:'pointer',display:'none',alignItems:'center',justifyContent:'center'});
+ button.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+ document.body.appendChild(button);
+ const update=()=>{button.style.display=window.scrollY>260?'flex':'none'};
+ window.addEventListener('scroll',update,{passive:true});window.addEventListener('pageshow',update);update();
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installBackToTop,{once:true});else installBackToTop();
+
 document.addEventListener('beloved:languagechange',e=>{current=e.detail?.language||document.documentElement.lang||'en';});
 })();
