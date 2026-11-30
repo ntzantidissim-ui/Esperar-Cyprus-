@@ -83,3 +83,23 @@ async function applyPublishedAttractions(){
 }
 applyPublishedAttractions();
 document.addEventListener('beloved:languagechange',applyPublishedAttractions);
+
+
+function applyAttractionsLanguage(){
+ const en=document.documentElement.lang!=='el',set=(s,v)=>{const e=document.querySelector(s);if(e)e.textContent=v;};
+ set('.hero h1',en?'Attractions, history & nature — by town':'Αξιοθέατα, ιστορία & φύση — ανά πόλη');
+ set('.hero > p',en?'Explore each place by its actual town, community or geographic area, as well as its district. Sites spanning several villages are clearly identified.':'Κάθε σημείο εμφανίζεται στην πόλη, κοινότητα ή γεωγραφική περιοχή όπου βρίσκεται πραγματικά, μαζί με την επαρχία του. Για μνημεία και αξιοθέατα που εκτείνονται σε περισσότερα χωριά, αυτό αναφέρεται καθαρά.');
+ set('.stats div:nth-child(1) span',en?'selected places':'επιλεγμένα σημεία');set('.stats div:nth-child(2) b',en?'By town':'Ανά πόλη');set('.stats div:nth-child(2) span',en?'and community':'και κοινότητα');set('.stats div:nth-child(3) b',en?'Sources':'Πηγές');set('.stats div:nth-child(3) span',en?'for verification':'για διασταύρωση');
+ set('.akamas-callout h2',en?'Akamas: protected nature and responsible stays':'Ο Ακάμας: προστατευόμενη φύση και υπεύθυνη διαμονή');
+ set('.toolbar',en?'Filters':'Φίλτρα αξιοθέατων');
+ set('.resultbar > span',en?'Places are grouped by their actual location, not only by district.':'Οι τοποθεσίες ταξινομούνται ανά πραγματική θέση, όχι μόνο ανά επαρχία.');
+ set('.quality h2',en?'Information you can verify':'Πληροφορίες που μπορείς να ελέγξεις');
+ set('.quality p',en?'We do not present opening hours, tickets or availability as certain when they may change. Each place includes a source for further checking. Before setting out, check temporary closures, weather and access restrictions.':'Δεν εμφανίζουμε ως βέβαια ωράρια, εισιτήρια ή διαθεσιμότητα όταν μπορεί να αλλάξουν. Κάθε σημείο συνδέεται με πηγή για περαιτέρω έλεγχο. Πριν ξεκινήσεις, έλεγξε για προσωρινά κλεισίματα, καιρικές συνθήκες και περιορισμούς πρόσβασης.');
+ set('.quality a',en?'Official Cyprus tourism guide ↗':'Επίσημος τουριστικός οδηγός Κύπρου ↗');
+ set('.contribute h2',en?'Is an attraction missing?':'Λείπει κάποιο αξιοθέατο?');
+ set('.contribute p',en?'We want this guide to cover every town, village and area. Send us a suggestion so it can be checked before publication.':'Θέλουμε ο οδηγός να καλύπτει κάθε πόλη, χωριό και περιοχή. Στείλε μας πρόταση για σημείο ενδιαφέροντος ώστε να ελεγχθεί πριν δημοσιευτεί.');
+ set('.contribute a',en?'Suggest an attraction':'Πρότεινε ένα αξιοθέατο');
+ const footer=document.querySelector('footer');if(footer)footer.textContent=en?'♡ ESPERAR Cyprus · Information is provided as a guide. Always check the official source before visiting.':'♡ ESPERAR Cyprus · Οι πληροφορίες παρέχονται ενημερωτικά. Έλεγξε πάντα την επίσημη πηγή πριν από την επίσκεψη.';
+}
+document.addEventListener('beloved:languagechange',()=>{applyAttractionsLanguage();render();});
+applyAttractionsLanguage();
