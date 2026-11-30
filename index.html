@@ -191,6 +191,11 @@
   </section>
 </div>
 <script src="app.js"></script>
+<script>
+/* Independent, defensive setup so the return-to-top control works even if another script fails. */
+(()=>{const b=document.getElementById('backToTop');if(!b)return;const refresh=()=>{const visible=window.scrollY>250;b.classList.toggle('is-visible',visible);b.setAttribute('aria-hidden',String(!visible));};window.addEventListener('scroll',refresh,{passive:true});window.addEventListener('pageshow',refresh);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));refresh();})();
+</script>
+
 <a href="partner.html" class="partner-apply-link">Γίνε συνεργάτης</a>
 <a href="partner-portal.html" class="partner-portal-link">Πύλη συνεργατών</a>
 
