@@ -322,12 +322,27 @@ renderEmergencyHospital();
   document.querySelectorAll('[data-ai-question]').forEach(b=>b.addEventListener('click',()=>{open();send(b.dataset.aiQuestion);}));
 })();
 
-// Initialize the floating back-to-top button
+// Floating back-to-top button: support both the page and the scrollable destination window.
 (()=>{
  const button=document.getElementById('backToTop');
+ const destination=document.getElementById('destination');
  if(!button)return;
- const update=()=>button.classList.toggle('is-visible',window.scrollY>400);
+ const reduced=()=>window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ const behavior=()=>reduced()?'auto':'smooth';
+ const destinationOpen=()=>!!destination&&!destination.hidden;
+ const update=()=>{
+   const innerScroll=destinationOpen()&&destination.scrollTop>400;
+   const pageScroll=!destinationOpen()&&window.scrollY>400;
+   button.classList.toggle('is-visible',innerScroll||pageScroll);
+ };
  window.addEventListener('scroll',update,{passive:true});
- button.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+ destination?.addEventListener('scroll',update,{passive:true});
+ button.addEventListener('click',()=>{
+   if(destinationOpen())destination.scrollTo({top:0,behavior:behavior()});
+   else window.scrollTo({top:0,behavior:behavior()});
+   update();
+ });
+ const observer=destination?new MutationObserver(update):null;
+ observer?.observe(destination,{attributes:true,attributeFilter:['hidden']});
  update();
 })();
