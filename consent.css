@@ -1,0 +1,20 @@
+#esperar-consent-root{font-family:'DM Sans',Arial,sans-serif;color:#183447}
+#esperar-consent-root .ec-backdrop{position:fixed;inset:0;z-index:100000;background:rgba(8,24,36,.58);display:flex;align-items:flex-end;justify-content:center;padding:20px}
+#esperar-consent-root .ec-backdrop[hidden],#esperar-consent-root [hidden]{display:none!important}
+#esperar-consent-root .ec-dialog{position:relative;width:min(100%,560px);background:#fff;border:1px solid #e7edf0;border-radius:22px;padding:30px;box-shadow:0 22px 70px rgba(0,0,0,.24);max-height:90vh;overflow:auto}
+#esperar-consent-root .ec-x{position:absolute;right:18px;top:14px;border:0;background:transparent;font-size:28px;color:#647786;cursor:pointer}
+#esperar-consent-root .ec-mark{font-weight:700;color:#0b5ea8;letter-spacing:.02em;margin-bottom:14px}.ec-mark span{font-size:13px}
+#esperar-consent-root h2{font-family:'Playfair Display',Georgia,serif;font-size:27px;line-height:1.2;margin:0 32px 12px 0;color:#102a43}
+#esperar-consent-root p{font-size:14px;line-height:1.65;color:#536575;margin:0 0 18px}
+#esperar-consent-root .ec-policy{display:inline-block;color:#0b5ea8;text-decoration:underline;font-size:13px;margin:0 0 20px}
+#esperar-consent-root .ec-options{border-top:1px solid #e8edf0;border-bottom:1px solid #e8edf0;padding:14px 0;margin-bottom:16px}
+#esperar-consent-root .ec-options label{display:flex;gap:10px;align-items:flex-start;font-size:13px;margin:8px 0;color:#334e60}
+#esperar-consent-root input{accent-color:#0b5ea8;margin-top:3px}
+#esperar-consent-root .ec-actions{display:flex;flex-wrap:wrap;gap:9px}
+#esperar-consent-root .ec-actions button{border-radius:999px;padding:11px 15px;font:600 13px 'DM Sans',Arial,sans-serif;cursor:pointer}
+#esperar-consent-root .ec-primary{background:#0b5ea8;color:#fff;border:1px solid #0b5ea8}
+#esperar-consent-root .ec-secondary{background:#fff;color:#173c55;border:1px solid #cbd7df}
+#esperar-consent-root .ec-text{background:transparent;color:#0b5ea8;border:0;text-decoration:underline}
+#esperar-consent-root .ec-reopen{position:fixed;bottom:14px;left:14px;z-index:99998;border:1px solid #d7e1e7;border-radius:999px;background:#fff;color:#31536a;padding:8px 12px;font:600 11px 'DM Sans',Arial,sans-serif;box-shadow:0 3px 14px rgba(0,0,0,.12);cursor:pointer}
+@media(min-width:700px){#esperar-consent-root .ec-backdrop{align-items:center}}
+@media(max-width:480px){#esperar-consent-root .ec-dialog{padding:25px 20px;border-radius:20px}#esperar-consent-root h2{font-size:23px}#esperar-consent-root .ec-actions{display:grid;grid-template-columns:1fr}#esperar-consent-root .ec-actions button{width:100%}}
