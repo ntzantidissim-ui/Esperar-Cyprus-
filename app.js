@@ -143,7 +143,7 @@ function renderCityDirectory(id){
    const desc=r.description||r.kind||r.listing_type||'Τοπική καταχώριση';
    const mapQuery=r.map_search||[r.name,r.locality,r.district,'Cyprus'].filter(Boolean).join(' ');
    const category=cityDirectoryCategories.find(c=>c.id===r._category)?.label||r.kind||'Πληροφορία';
-   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?'Συνεργάτης':'Πηγή προς επιβεβαίωση'}</small></div><h4>${escapeHTML(r.name||r.title||'')}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links">${source?`<a href="${escapeHTML(source)}" target="_blank" rel="noopener noreferrer">Πηγή ↗</a>`:''}<a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">Χάρτης ↗</a></div></article>`;
+   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?'Συνεργάτης':'Πηγή προς επιβεβαίωση'}</small></div><h4>${escapeHTML(r.name||r.title||'')}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">Χάρτης ↗</a></div></article>`;
   }).join('');
  }
  draw();
@@ -154,13 +154,13 @@ function renderCities(){
  grid.innerHTML=cities.map(c=>{
   const credit=PHOTO_CREDITS[c.id];
   const image=c.img?'<img src="'+escapeHTML(c.img)+'" alt="'+escapeHTML(c.name)+'" loading="lazy" decoding="async" onerror="this.remove();this.parentElement.classList.add(\'image-fallback\')">':'';
-  const creditLink=credit?'<a class="photo-credit" href="'+credit.url+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(credit.label)+'</a>':'';
+  const creditLink=credit?'<span class="photo-credit">'+escapeHTML(credit.label)+'</span>':'';
   return '<article class="city-card" data-city="'+escapeHTML(c.id)+'"><div class="city-image" style="background:'+(c.bg||fallback('#4d8aa8','#d7bd78'))+'">'+image+creditLink+'</div><div class="content"><h3>'+escapeHTML(c.name)+'</h3><p>'+escapeHTML(c.type||'Destination')+'</p><span class="tag">Open destination guide →</span></div></article>';
  }).join('');
  grid.querySelectorAll('[data-city]').forEach(el=>el.addEventListener('click',()=>openCity(el.dataset.city)));
- grid.querySelectorAll('.photo-credit').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
+
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const credit=PHOTO_CREDITS[c.id];const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=!credit;if(credit){creditLink.href=credit.url;creditLink.textContent=credit.label;}}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const credit=PHOTO_CREDITS[c.id];const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=!credit;if(credit){creditLink.textContent=credit.label;}}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
@@ -173,7 +173,7 @@ function renderVillages(records){
   const slug=String(r.id||r.slug||r.name||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
   const photo=VILLAGE_PHOTOS[slug];
   const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
-  const credit=photo?'<a class="village-photo-credit" href="'+photo.url+'" target="_blank" rel="noopener noreferrer">'+photo.credit+'</a>':'';
+  const credit=photo?'<span class="village-photo-credit">'+photo.credit+'</span>':'';
   return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+' role="img" aria-label="'+escapeHTML(r.name)+' village photograph"></div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description||[r.locality,r.district].filter(Boolean).join(' · '))+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
  }).join('');
 }
