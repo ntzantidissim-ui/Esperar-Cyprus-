@@ -6,7 +6,7 @@ const IMG={
  paphos:commonsFile('Paphos Harbour Castle.jpg'),
  'ayia-napa':commonsFile('Sea Caves Agia Napa Cyprus (43674908992).jpg'),
  troodos:commonsFile('Troodos mountains Cyprus.jpg'),
- paralimni:commonsFile('Paralimni EN.jpg'),
+ paralimni:commonsFile('FamagustaDistrict 01-2017 img03 Paralimni StDemetrius Church.jpg'),
  protaras:commonsFile('Protaras Beach.jpg')
 };
 const PHOTO_CREDITS={
@@ -16,7 +16,7 @@ const PHOTO_CREDITS={
  paphos:{label:'Photo: Mriana Agbaria · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Paphos_Harbour_Castle.jpg'},
  'ayia-napa':{label:'Photo: dronepicr · CC BY 2.0',url:'https://commons.wikimedia.org/wiki/File:Sea_Caves_Agia_Napa_Cyprus_(43674908992).jpg'},
  troodos:{label:'Photo: Salwa Farwaneh Dameh · CC0',url:'https://commons.wikimedia.org/wiki/File:Troodos_mountains_Cyprus.jpg'},
- paralimni:{label:'Photo: Alexander-Michael Hadjilyra · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Paralimni_EN.jpg'},
+ paralimni:{label:'Photo: A.Savin · Free Art License',url:'https://commons.wikimedia.org/wiki/File:FamagustaDistrict_01-2017_img03_Paralimni_StDemetrius_Church.jpg'},
  protaras:{label:'Photo: kallerna · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Protaras_Beach.jpg'}
 };
 const fallback=(a,b)=>`linear-gradient(135deg,${a},${b})`;
@@ -160,7 +160,7 @@ function renderCities(){
  grid.querySelectorAll('[data-city]').forEach(el=>el.addEventListener('click',()=>openCity(el.dataset.city)));
  grid.querySelectorAll('.photo-credit').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');const credit=PHOTO_CREDITS[c.id];const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=!credit;if(credit){creditLink.href=credit.url;creditLink.textContent=credit.label;}}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.backgroundColor=c.bg?'transparent':'#477b78';hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');const credit=PHOTO_CREDITS[c.id];const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=!credit;if(credit){creditLink.href=credit.url;creditLink.textContent=credit.label;}}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
