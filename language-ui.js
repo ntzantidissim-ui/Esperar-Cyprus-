@@ -44,3 +44,20 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 
 document.addEventListener('beloved:languagechange',e=>{current=e.detail?.language||document.documentElement.lang||'en';});
 })();
+
+/* Shared menu and search controls for the unified inner-page header. */
+function installBelovedHeader(){
+ const nav=document.querySelector('header.top .nav');
+ const menu=document.querySelector('header.top .menu-btn');
+ if(nav&&menu&&!menu.dataset.ready){
+  menu.dataset.ready='1';
+  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+ }
+ const search=document.getElementById('sharedHeaderSearch');
+ if(search&&!search.dataset.ready){
+  search.dataset.ready='1';
+  search.addEventListener('click',()=>{const field=document.querySelector('#search,#q');if(field){field.scrollIntoView({behavior:'smooth',block:'center'});field.focus();}else location.href='index.html#home';});
+ }
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',installBelovedHeader,{once:true});else installBelovedHeader();
