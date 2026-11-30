@@ -1,12 +1,23 @@
+const commonsFile=name=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(name)+'?width=1400';
 const IMG={
- nicosia:'https://www.reisereporter.de/resizer/v2/UVHQM3KWKVAVXDXVUZ3IV4VPEA.jpg?auth=6b2b0657289ff4eabb821e9dd43824ef6f7f27d1622280cef6e28752aa2273ba&quality=70&width=1438',
- limassol:'https://data.travelchinaguide.com/tour/image/17265/limassol-street.jpg',
- larnaca:'https://i0.wp.com/mytravelation.com/wp-content/uploads/2023/08/Larnaca.jpeg',
- paphos:'https://www.paphoslife.com/images/blog/2024/cyprus-in-pictures-2410/cyprus-in-pictures-2410_15.jpg',
- 'ayia-napa':'https://ebaoxford.co.uk/wp-content/uploads/2018/09/ayia-napa.jpg',
- troodos:'https://cdn-prod.olyhols.com/media/49431/troodos-mountains.jpg?rmode=max&style=',
- paralimni:'https://www.themayor.eu/web/files/articles/3404/main_image/thumb_1200x630_Paralimni.jpg',
- protaras:'https://cyprus24.taxi/n70a4ffhis9of93ad1fq/image/%D0%B4%D0%BE%D1%81%D1%82%D0%BE%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D1%87%D0%B0%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8/%D0%B1%D1%83%D1%85%D1%82%D0%B0/2.jpg'
+ nicosia:commonsFile('Nikosia old town.jpg'),
+ limassol:commonsFile('Limassol Marina, Cyprus.jpg'),
+ larnaca:commonsFile('Finikoudes.jpg'),
+ paphos:commonsFile('Paphos Harbour Castle.jpg'),
+ 'ayia-napa':commonsFile('Sea Caves Agia Napa Cyprus (43674908992).jpg'),
+ troodos:commonsFile('Troodos mountains Cyprus.jpg'),
+ paralimni:commonsFile('Paralimni EN.jpg'),
+ protaras:commonsFile('Protaras Beach.jpg')
+};
+const PHOTO_CREDITS={
+ nicosia:{label:'Photo: Alehladutska · CC0',url:'https://commons.wikimedia.org/wiki/File:Nikosia_old_town.jpg'},
+ limassol:{label:'Photo: Salwa Farwaneh Dameh · CC0',url:'https://commons.wikimedia.org/wiki/File:Limassol_Marina,_Cyprus.jpg'},
+ larnaca:{label:'Photo: Tsiapinis · Public domain',url:'https://commons.wikimedia.org/wiki/File:Finikoudes.jpg'},
+ paphos:{label:'Photo: Mriana Agbaria · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Paphos_Harbour_Castle.jpg'},
+ 'ayia-napa':{label:'Photo: dronepicr · CC BY 2.0',url:'https://commons.wikimedia.org/wiki/File:Sea_Caves_Agia_Napa_Cyprus_(43674908992).jpg'},
+ troodos:{label:'Photo: Salwa Farwaneh Dameh · CC0',url:'https://commons.wikimedia.org/wiki/File:Troodos_mountains_Cyprus.jpg'},
+ paralimni:{label:'Photo: Alexander-Michael Hadjilyra · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Paralimni_EN.jpg'},
+ protaras:{label:'Photo: kallerna · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Protaras_Beach.jpg'}
 };
 const fallback=(a,b)=>`linear-gradient(135deg,${a},${b})`;
 const cities=[
@@ -138,9 +149,34 @@ function renderCityDirectory(id){
  draw();
 }
 
-function renderCities(){const grid=document.querySelector('#cityGrid');if(!grid)return;grid.innerHTML=cities.map(c=>`<article class="city-card" data-city="${escapeHTML(c.id)}"><div class="city-image" style="${c.img?`background-image:url('${escapeHTML(c.img)}')`:`background:${c.bg||fallback('#4d8aa8','#d7bd78')}`}"></div><div class="content"><h3>${escapeHTML(c.name)}</h3><p>${escapeHTML(c.type||'Destination')}</p><span class="tag">Open destination guide →</span></div></article>`).join('');grid.querySelectorAll('[data-city]').forEach(el=>el.addEventListener('click',()=>openCity(el.dataset.city)))}
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
-function renderVillages(records){const host=document.querySelector('#villageGrid');if(!host||!records.length)return;host.innerHTML=records.map(r=>{const slug=String(r.id||r.slug||r.name||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');const photo=['lefkara','omodos','kakopetria','platres'].includes(slug)?slug:'';return `<article class="cms-village-card"><div class="mini-photo cms-village-photo ${photo}" role="img" aria-label="${escapeHTML(r.name)} village photograph"></div><h3>${escapeHTML(r.name)}</h3><p>${escapeHTML(r.description||[r.locality,r.district].filter(Boolean).join(' · '))}</p>${r.source_url?`<a href="${escapeHTML(r.source_url)}" target="_blank" rel="noopener noreferrer">Official information ↗</a>`:''}</article>`}).join('')}
+function renderCities(){
+ const grid=document.querySelector('#cityGrid');if(!grid)return;
+ grid.innerHTML=cities.map(c=>{
+  const credit=PHOTO_CREDITS[c.id];
+  const image=c.img?'<img src="'+escapeHTML(c.img)+'" alt="'+escapeHTML(c.name)+'" loading="lazy" decoding="async" onerror="this.remove();this.parentElement.classList.add(\'image-fallback\')">':'';
+  const creditLink=credit?'<a class="photo-credit" href="'+credit.url+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(credit.label)+'</a>':'';
+  return '<article class="city-card" data-city="'+escapeHTML(c.id)+'"><div class="city-image" style="background:'+(c.bg||fallback('#4d8aa8','#d7bd78'))+'">'+image+creditLink+'</div><div class="content"><h3>'+escapeHTML(c.name)+'</h3><p>'+escapeHTML(c.type||'Destination')+'</p><span class="tag">Open destination guide →</span></div></article>';
+ }).join('');
+ grid.querySelectorAll('[data-city]').forEach(el=>el.addEventListener('click',()=>openCity(el.dataset.city)));
+ grid.querySelectorAll('.photo-credit').forEach(a=>a.addEventListener('click',e=>e.stopPropagation()));
+}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');const credit=PHOTO_CREDITS[c.id];const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=!credit;if(credit){creditLink.href=credit.url;creditLink.textContent=credit.label;}}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+const VILLAGE_PHOTOS={
+ lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
+ omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
+ kakopetria:{image:commonsFile('Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg'),credit:'Photo: Petros3 · CC BY-SA',url:'https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg'},
+ platres:{image:commonsFile('Platres village (Cyprus).JPG'),credit:'Photo: AlekosCY · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Platres_village_(Cyprus).JPG'}
+};
+function renderVillages(records){
+ const host=document.querySelector('#villageGrid');if(!host||!records.length)return;
+ host.innerHTML=records.map(r=>{
+  const slug=String(r.id||r.slug||r.name||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const photo=VILLAGE_PHOTOS[slug];
+  const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
+  const credit=photo?'<a class="village-photo-credit" href="'+photo.url+'" target="_blank" rel="noopener noreferrer">'+photo.credit+'</a>':'';
+  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+' role="img" aria-label="'+escapeHTML(r.name)+' village photograph"></div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description||[r.locality,r.district].filter(Boolean).join(' · '))+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
+ }).join('');
+}
 async function loadHomepageCMS(){const lang=document.documentElement.lang||'en';try{const [destRes,villageRes]=await Promise.all([fetch(`/api/public/content?category=destination&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}}),fetch(`/api/public/content?category=village&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}})]);if(!destRes.ok||!villageRes.ok)throw new Error('CMS feed unavailable');const [destData,villageData]=await Promise.all([destRes.json(),villageRes.json()]);const published=Array.isArray(destData.records)?destData.records:[];for(const record of published){const id=String(record.id||'');if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)||!record.name)continue;const existing=cities.find(c=>c.id===id);const next={id,name:record.name,type:record.kind||'Destination',intro:record.description||'',history:'',highlights:[],beaches:[],food:'',locality:record.locality||'',district:record.district||'',source_url:record.source_url||'',bg:fallback('#477b78','#b8d8ca'),cms:true};if(existing)Object.assign(existing,{name:next.name,type:next.type,intro:next.intro,locality:next.locality,district:next.district,source_url:next.source_url,cms:true});else cities.push(next);const pin=Array.from(document.querySelectorAll('.cyprus-map [data-city]')).find(el=>el.dataset.city===id);if(pin){pin.textContent=record.name;pin.setAttribute('aria-label',`Open ${record.name} destination guide`)}}renderCities();renderVillages(Array.isArray(villageData.records)?villageData.records:[])}catch(error){/* Bundled city and village content remains available when the CMS is offline. */}}
 function closeCity(){document.querySelector('#destination').hidden=true;document.body.style.overflow=''}
 function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};document.documentElement.lang=lang;document.body.dir=lang==='ar'?'rtl':'ltr';try{localStorage.setItem('belovedCyprusLanguage',lang)}catch(e){}document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k])el.textContent=t[k]});document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{const k=el.dataset.i18nPlaceholder;if(t[k])el.placeholder=t[k]})}
