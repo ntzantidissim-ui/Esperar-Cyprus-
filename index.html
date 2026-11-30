@@ -13,56 +13,56 @@
 </head>
 <body>
 <header class="site-header">
-  <a class="brand" href="#home"><span class="heart">♡</span><span><b>ESPERAR Cyprus</b><small>Discover Cyprus. Experience More.</small></span></a>
-  <button class="menu-btn" aria-label="Open menu">☰</button>
-  <nav class="nav">
-    <a href="#home" data-i18n="navHome">Home</a>
-    <a href="#cities" data-i18n="navCities">Cities</a>
-    <a href="#villages" data-i18n="navVillages">Hidden Gems</a>
-    <a href="#transport" data-i18n="navTransport">Transport</a>
-    <a href="#taxi" data-i18n="navTaxi">Private Transfers & Tours</a>
-    <a href="#consular" data-i18n="navConsular">Embassies & Consulates</a>
-    <a href="#emergency" data-i18n="navEmergency">Emergency Help</a>
-    <a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a>
-    <a href="catalog.html" data-i18n="navBusinessDirectory">Business Directory</a>
-    <a href="attractions.html" data-i18n="navAttractions">Attractions</a>
-    <a href="beaches.html" data-i18n="navBeaches">Beaches</a>
-    <a href="experiences.html" data-i18n="navExperiences">Experiences & information</a>
+  <a class="brand" href="#home" aria-label="Beloved Cyprus home"><span class="heart">♡</span><span><b>Beloved Cyprus</b><small>DISCOVER THE ISLAND OF LOVE</small></span></a>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#home" data-i18n="navHome">Αρχική</a>
+    <details class="nav-dropdown"><summary data-i18n="navCities">Προορισμοί</summary><div class="nav-menu"><a href="#cities">Πόλεις & περιοχές</a><a href="#villages">Παραδοσιακά χωριά</a><a href="#belovedCyprusMap">Χάρτης Κύπρου</a></div></details>
+    <details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html">Αξιοθέατα</a><a href="beaches.html">Παραλίες</a><a href="experiences.html">Δραστηριότητες</a></div></details>
+    <a href="catalog.html">Διαμονή</a><a href="catalog.html">Εστιατόρια</a><a href="#belovedCyprusMap">Χάρτης</a>
   </nav>
+  <button class="header-search" id="headerSearch" type="button" aria-label="Search">⌕</button>
   <select id="lang" aria-label="Language">
     <option value="en">EN</option><option value="el">ΕΛ</option><option value="es">ES</option><option value="it">IT</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="tr">TR</option>
     <option value="de">DE</option><option value="fr">FR</option><option value="pt">PT</option><option value="hi">हिन्दी</option><option value="fi">FI</option><option value="sv">SV</option><option value="da">DA</option><option value="pl">PL</option><option value="ro">RO</option><option value="bg">BG</option><option value="fil">FIL</option>
   </select>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
 </header>
 
 <main>
 <section id="home" class="hero">
   <div class="hero-overlay"></div>
   <div class="hero-content">
-    <span class="eyebrow" data-i18n="eyebrow">YOUR COMPLETE CYPRUS GUIDE</span>
-    <h1 data-i18n="heroTitle">Discover Cyprus. Experience More.</h1>
-    <p data-i18n="heroText">Cities, beaches, ancient history, traditional villages, nightlife and practical travel tools — all in one place.</p>
-    <div class="searchbar"><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Where do you want to go?"/><button id="searchBtn" data-i18n="search">Search</button></div>
+    <div class="hero-heart">♡</div>
+    <h1>Beloved Cyprus</h1>
+    <div class="hero-brandline"><span></span>DISCOVER THE ISLAND OF LOVE<span></span></div>
+    <p data-i18n="heroText">Ανακάλυψε την αυθεντική Κύπρο</p>
+    <div class="hero-subtitle">Παραλίες · Πολιτισμός · Φύση · Γεύσεις · Εμπειρίες</div>
+    <div class="searchbar"><span class="search-symbol">⌕</span><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Πού θα ήθελες να ταξιδέψεις στην Κύπρο;"/><button id="searchBtn" data-i18n="search">Ανακάλυψε <span>→</span></button></div>
   </div>
 </section>
 
-<section class="feature-strip">
-  <a href="#cities">🗺️ <span><b data-i18n="fMap">Explore Cyprus</b><small data-i18n="fMapSub">Cities & regions</small></span></a>
-  <a href="#transport">🚌 <span><b data-i18n="fBus">Bus Routes</b><small data-i18n="fBusSub">Official transport links</small></span></a>
-  <a href="#taxi">🚕 <span><b data-i18n="fTaxi">Private Transfers</b><small data-i18n="fTaxiSub">Airport, city & tours</small></span></a>
-  <a href="#consular">🏛️ <span><b data-i18n="fEmb">Consular Help</b><small data-i18n="fEmbSub">Embassies & consulates</small></span></a>
-  <a href="#villages">💎 <span><b data-i18n="fHidden">Hidden Gems</b><small data-i18n="fHiddenSub">Traditional villages</small></span></a>
-  <a href="#emergency">🆘 <span><b data-i18n="fEmergency">Emergency Help</b><small data-i18n="fEmergencySub">Hospitals & useful numbers</small></span></a>
-  <a href="trip-planner.html">🧭 <span><b data-i18n="navPlanner">Trip Planner</b><small>Build a personal Cyprus itinerary</small></span></a>
-  <a href="catalog.html">🏨 <span><b>Discover Local Businesses</b><small>Accommodation, food, tours & more</small></span></a>
-  <a href="attractions.html">🏛️ <span><b data-i18n="featureAttractions">Attractions & Experiences</b><small data-i18n="featureAttractionsSub">Monuments, museums, nature & villages</small></span></a>
-  <a href="beaches.html">🏖️ <span><b data-i18n="featureBeaches">Beaches of Cyprus</b><small data-i18n="featureBeachesSub">By area, Blue Flag & accessibility</small></span></a>
-  <a href="experiences.html">🌿 <span><b data-i18n="featureExperiences">Experiences & useful information</b><small data-i18n="featureExperiencesSub">Trails, wine routes, diving & family activities</small></span></a>
+<section class="feature-strip" aria-label="Explore Cyprus categories">
+  <a href="catalog.html"><span class="feature-icon">♧</span><b>Διαμονή</b></a>
+  <a href="catalog.html"><span class="feature-icon">♜</span><b>Εστιατόρια</b></a>
+  <a href="beaches.html"><span class="feature-icon">☂</span><b>Παραλίες</b></a>
+  <a href="experiences.html"><span class="feature-icon">♧</span><b>Φύση & Βουνά</b></a>
+  <a href="attractions.html"><span class="feature-icon">♙</span><b>Πολιτισμός</b></a>
+  <a href="experiences.html"><span class="feature-icon">☆</span><b>Εμπειρίες</b></a>
 </section>
 
 <section id="cities" class="section wrap">
   <div class="section-head"><div><span class="eyebrow">EXPLORE</span><h2 data-i18n="citiesTitle">Cities & Resorts</h2></div><p data-i18n="citiesIntro">Open a destination to see its story, highlights, beaches, food and nightlife.</p></div>
   <div id="cityGrid" class="card-grid"></div>
+</section>
+<section class="experience-showcase">
+  <div class="wrap"><h2>Ζήσε την Κύπρο με τον δικό σου τρόπο</h2>
+    <div class="experience-cards">
+      <a class="experience-card exp-beaches" href="beaches.html"><span>Παραλίες <b>→</b></span></a>
+      <a class="experience-card exp-sights" href="attractions.html"><span>Αξιοθέατα <b>→</b></span></a>
+      <a class="experience-card exp-food" href="catalog.html"><span>Γεύσεις <b>→</b></span></a>
+      <a class="experience-card exp-activities" href="experiences.html"><span>Δραστηριότητες <b>→</b></span></a>
+    </div>
+  </div>
 </section>
 
 <section class="map-section wrap">
