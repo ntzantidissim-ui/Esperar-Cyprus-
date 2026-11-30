@@ -119,3 +119,23 @@ async function applyPublishedBeaches(){
 }
 applyPublishedBeaches();
 document.addEventListener('beloved:languagechange',applyPublishedBeaches);
+
+
+function applyBeachesLanguage(){
+ const en=document.documentElement.lang!=='el',set=(s,v)=>{const e=document.querySelector(s);if(e)e.textContent=v;};
+ set('.hero h1',en?'Beaches of Cyprus':'Οι παραλίες της Κύπρου');
+ set('.hero > p',en?'Discover beaches by their actual town, community or coastal area — from Nissi and Makronissos to Paphos, Larnaca, Limassol and Akamas. Awards and accessibility information always show their reference year.':'Ανακάλυψε παραλίες ανά πραγματική πόλη, κοινότητα ή παράκτια περιοχή — από τη Νήσι και τον Μακρόνησο μέχρι την Πάφο, τη Λάρνακα, τη Λεμεσό και τον Ακάμα. Οι βραβεύσεις και οι πληροφορίες προσβασιμότητας εμφανίζουν πάντα το έτος αναφοράς τους.');
+ set('.stats div:nth-child(1) span',en?'beach listings':'καταχωρίσεις παραλιών');set('.stats div:nth-child(2) span',en?'Blue Flag 2026':'Blue Flag 2026');set('.stats div:nth-child(3) span',en?'2025 accessibility references':'αναφορές προσβασιμότητας 2025');
+ set('.note b',en?'How to read the information':'Πώς να διαβάζεις τα στοιχεία');
+ set('.note p',en?'The Blue Flag refers to the 2026 awards, announced on 12 June 2026. Accessibility information is based on the 2025 Deputy Ministry of Tourism guide and may have changed. “Not listed” does not mean a beach is inaccessible.':'Η Γαλάζια Σημαία αφορά τη βράβευση του 2026, όπως ανακοινώθηκε στις 12 Ιουνίου 2026. Οι ενδείξεις προσβασιμότητας βασίζονται στον οδηγό του Υφυπουργείου Τουρισμού του 2025 και μπορεί να έχουν αλλάξει. «Δεν αναφέρεται» δεν σημαίνει ότι μια παραλία είναι μη προσβάσιμη.');
+ const labels=[...document.querySelectorAll('.toolbar label')];if(en){if(labels[3])labels[3].childNodes[0].textContent='Blue Flag ';if(labels[4])labels[4].childNodes[0].textContent='Accessibility ';}
+ set('.resultbar > span',en?'Location is shown separately from the district.':'Η τοποθεσία αναφέρεται ξεχωριστά από την επαρχία.');
+ set('.marinas h2',en?'Marinas are not beaches':'Μαρίνες που δεν είναι παραλίες');
+ set('.marinas p',en?'The two marinas in the 2026 Blue Flag announcement are listed separately and are not included in the beach count.':'Οι δύο μαρίνες που αναφέρονται στην ανακοίνωση Blue Flag 2026 εμφανίζονται χωριστά, ώστε να μην προσμετρώνται στον αριθμό παραλιών.');
+ document.querySelectorAll('.marina-grid article a').forEach(a=>{if(en)a.textContent='Map ↗';});
+ set('.sources h2',en?'Official information and safety':'Επίσημες πληροφορίες και ασφάλεια');
+ set('.disclaimer',en?'Facilities, lifeguards, access, restrictions and water quality may change. Check official updates and beach signs on the day of your visit. Blue Flag does not guarantee that every service operates year-round.':'Οι εγκαταστάσεις, οι ναυαγοσώστες, η πρόσβαση, οι περιορισμοί και η ποιότητα νερού μπορεί να μεταβάλλονται. Έλεγξε την επίσημη ενημέρωση και τις πινακίδες στην παραλία την ημέρα της επίσκεψης. Η Γαλάζια Σημαία δεν εγγυάται ότι κάθε υπηρεσία λειτουργεί όλο το έτος.');
+ const footer=document.querySelector('footer');if(footer)footer.textContent=en?'♡ ESPERAR Cyprus · Beach guide with dated sources and clear location distinctions.':'♡ ESPERAR Cyprus · Οδηγός παραλιών με χρονολογημένες πηγές και σαφή διάκριση τοποθεσίας.';
+}
+document.addEventListener('beloved:languagechange',()=>{applyBeachesLanguage();render();});
+applyBeachesLanguage();
