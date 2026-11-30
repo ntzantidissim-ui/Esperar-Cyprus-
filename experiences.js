@@ -57,11 +57,34 @@ function render(){
  document.getElementById('count').textContent=englishMode()?found.length+' of '+items.length+' topics':found.length+' από '+items.length+' θεματικές ενότητες';
  cards.innerHTML=view.map(x=>'<article class="card"><span class="card-icon">'+x.icon+'</span><div class="meta"><span class="tag">'+x.cat+'</span><span class="scope">'+x.scope+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p>'+(x.details?'<ul>'+x.details.map(v=>'<li>'+v+'</li>').join('')+'</ul>':'')+'<a href="'+x.url+'" target="_blank" rel="noopener">'+(englishMode()?'Official information':'Επίσημες πληροφορίες')+' ↗</a></article>').join('')||(englishMode()?'<p>No results found.</p>':'<p>Δεν βρέθηκαν αποτελέσματα.</p>');
 }
+function applyStaticLanguage(){
+ const en=englishMode();
+ const set=(selector,value)=>{const el=document.querySelector(selector);if(el)el.textContent=value;};
+ set('.translation-note',en?'Interface labels are translated. Some place names and source descriptions are shown in their original language where no reviewed translation is available.':'Οι ετικέτες διεπαφής μεταφράζονται. Ορισμένα ονόματα και περιγραφές πηγών εμφανίζονται στην αρχική τους γλώσσα όταν δεν υπάρχει ελεγμένη μετάφραση.');
+ set('.hero .eyebrow',en?'OFFICIAL CYPRUS TOURISM SOURCES':'ΕΠΙΣΗΜΕΣ ΠΗΓΕΣ ΚΥΠΡΙΑΚΟΥ ΤΟΥΡΙΣΜΟΥ');
+ set('.hero h1',en?'Discover more experiences in Cyprus':'Ανακάλυψε περισσότερες εμπειρίες στην Κύπρο');
+ set('.hero > p',en?'Explore official tourism themes: nature trails, wine and cultural routes, religious tourism, diving, family activities, accessibility and practical information.':'Εξερεύνησε επίσημες θεματικές τουρισμού: μονοπάτια, οινικές και πολιτιστικές διαδρομές, θρησκευτικό τουρισμό, καταδύσεις, οικογενειακές δραστηριότητες, προσβασιμότητα και πρακτικές πληροφορίες.');
+ set('.hero-note b',en?'Accuracy policy':'Πολιτική ακρίβειας');
+ set('.hero-note span',en?'Information is organised from official sources. Confirm opening hours, prices, operation and availability directly before visiting.':'Οι πληροφορίες οργανώνονται από επίσημες πηγές. Επιβεβαίωσε ωράρια, τιμές, λειτουργία και διαθεσιμότητα πριν από την επίσκεψη.');
+ set('.section-head .eyebrow',en?'DISCOVER & PLAN':'ΑΝΑΚΑΛΥΨΕ & ΣΧΕΔΙΑΣΕ');
+ set('.section-head h2',en?'Experiences and themed routes':'Εμπειρίες και θεματικές διαδρομές');
+ set('.section-head > p',en?'Choose a category or search for an experience. Links lead to the relevant official pages.':'Επίλεξε κατηγορία ή αναζήτησε μια εμπειρία. Οι σύνδεσμοι οδηγούν στις αντίστοιχες επίσημες σελίδες.');
+ const labels=en?['All categories','Nature & hiking','Wine tourism','Culture & religion','Sport & sea','Family','Accessibility','Practical information','Events & quality']:['Όλες οι κατηγορίες','Φύση & πεζοπορία','Οινικός τουρισμός','Πολιτισμός & θρησκεία','Αθλητισμός & θάλασσα','Οικογένεια','Προσβασιμότητα','Πρακτικές πληροφορίες','Εκδηλώσεις & ποιότητα'];
+ [...category.options].forEach((o,i)=>{if(labels[i])o.textContent=labels[i];});
+ set('#offices .section-head h2',en?'Tourist information offices':'Γραφεία Τουριστικών Πληροφοριών');
+ set('#offices .section-head > p',en?'Details published by the Deputy Ministry of Tourism. Confirm before travelling, as locations and hours may change.':'Στοιχεία που δημοσιεύει το Υφυπουργείο Τουρισμού. Επιβεβαίωσε πριν μεταβείς, καθώς χώροι και ωράρια ενδέχεται να αλλάζουν.');
+ set('.office-alert',en?'Larnaca note: The official page lists a temporary office at Matei House, 3 Zenonos Kiteos Street, from 15 April 2026 until mid-December 2026 due to renovation. Call before visiting.':'Σημείωση για Λάρνακα: Η επίσημη σελίδα αναφέρει προσωρινή στέγαση του γραφείου στην Οικία Ματέι από 15/4/2026 έως τα μέσα Δεκεμβρίου 2026 λόγω ανακαίνισης. Τηλεφώνησε πριν την επίσκεψη.');
+ set('.source-line',en?'Source and updates: Official Tourist Information Offices page':'Πηγή και πιθανές ενημερώσεις: Επίσημη σελίδα Γραφείων Τουριστικών Πληροφοριών');
+ set('.quality .eyebrow',en?'TRUST & VERIFICATION':'ΑΞΙΟΠΙΣΤΙΑ & ΕΠΑΛΗΘΕΥΣΗ');
+ set('.quality h2',en?'How we use official information':'Πώς θα χρησιμοποιούμε τις επίσημες πληροφορίες');
+ set('.quality p',en?'Visit Cyprus is a reference for tourism themes and visitor information. Business details, licences, hours and services should also be checked with the relevant authority or provider. Inclusion in this guide does not itself mean certification or endorsement.':'Το Visit Cyprus είναι πηγή αναφοράς για θεματικές και τουριστικές πληροφορίες. Για στοιχεία επιχειρήσεων, άδειες, ωράρια και υπηρεσίες θα ελέγχουμε και την αρμόδια αρχή ή τον ίδιο τον πάροχο. Η παρουσία σε αυτόν τον οδηγό δεν ισοδυναμεί από μόνη της με πιστοποίηση ή έγκριση.');
+ const footer=document.querySelector('footer');if(footer)footer.innerHTML=en?'© 2026 ESPERAR Cyprus · Visitor guide · <a href="index.html">Home</a>':'© 2026 ESPERAR Cyprus · Οδηγός επισκεπτών · <a href="index.html">Αρχική</a>';
+}
 function renderOffices(){
  document.getElementById('officeGrid').innerHTML=offices.map(o=>'<article class="office"><h3>'+(englishMode()?(officeEnglish[o.name]||o.name):o.name)+'</h3><p>'+o.address+'</p>'+(o.phone?'<p><b>'+(englishMode()?'Phone:':'Τηλέφωνο:')+'</b> <a href="tel:'+o.phone.replaceAll(' ','')+'">'+o.phone+'</a></p>':'')+(o.note?'<p class="note">'+o.note+'</p>':'')+'<p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address+', Cyprus')+'">'+(englishMode()?'Map directions':'Οδηγίες χάρτη')+' ↗</a></p></article>').join('');
 }
 search.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('reset').addEventListener('click',()=>{search.value='';category.value='';render();});
-render();renderOffices();
+render();renderOffices();applyStaticLanguage();
 const cmsSafe=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 async function applyPublishedExperiences(){
  try{
@@ -73,7 +96,7 @@ async function applyPublishedExperiences(){
   if(expRes.ok){const data=await expRes.json();const hidden=new Set(data.hiddenIds||[]),hiddenNames=new Set(data.hiddenNames||[]);for(let i=items.length-1;i>=0;i--)if(hidden.has(items[i].id)||hiddenNames.has(items[i].title))items.splice(i,1);for(const r of data.records||[]){const item={id:r.id,icon:'📍',cat:cmsSafe(r.kind||'Πληροφορίες'),title:cmsSafe(r.name),scope:cmsSafe(r.coverage_scope||[r.locality,r.district].filter(Boolean).join(' · ')||'Κύπρος'),desc:cmsSafe(r.description),url:cmsSafe(r.source_url||official)};const i=items.findIndex(x=>x.id===r.id||x.title===r.base_name);if(i>=0)items[i]={...items[i],...item};else items.push({...item,details:[]})}}
   if(officeRes.ok){const data=await officeRes.json();const hidden=new Set(data.hiddenIds||[]),hiddenNames=new Set(data.hiddenNames||[]);for(let i=offices.length-1;i>=0;i--)if(hidden.has(offices[i].id)||hiddenNames.has(offices[i].name))offices.splice(i,1);for(const r of data.records||[]){const item={id:r.id,name:cmsSafe(r.name),address:cmsSafe(r.address||r.locality||''),phone:cmsSafe(r.phone||''),note:cmsSafe(r.description||'')};const i=offices.findIndex(x=>x.id===r.id||x.name===r.base_name);if(i>=0)offices[i]={...offices[i],...item};else offices.push(item)}}
   const categorySelect=document.getElementById('category'),known=new Set([...categorySelect.options].map(o=>o.value));for(const label of [...new Set(items.map(x=>x.cat))])if(label&&!known.has(label)){const o=document.createElement('option');o.value=label;o.textContent=label;categorySelect.appendChild(o)}
-  render();renderOffices();
+  render();renderOffices();applyStaticLanguage();
  }catch(error){console.warn('Published experience content unavailable; using bundled directory.',error)}
 }
-applyPublishedExperiences();document.addEventListener('beloved:languagechange',()=>{render();renderOffices();applyPublishedExperiences();});
+applyPublishedExperiences();document.addEventListener('beloved:languagechange',()=>{render();renderOffices();applyStaticLanguage();applyPublishedExperiences();});
