@@ -170,3 +170,55 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 
 /* Keep back-to-top reachable above every open destination overlay. */
 .back-to-top{z-index:1000!important}
+
+
+/* Homepage search: clean single-row control without a floating icon */
+.hero .searchbar{
+  display:flex;
+  flex-direction:row;
+  align-items:center;
+  gap:8px;
+  width:min(680px,100%);
+  max-width:680px;
+  margin:28px 0 0;
+  padding:7px;
+  background:#fff;
+  border-radius:16px;
+  box-shadow:0 12px 34px rgba(7,31,51,.2);
+}
+.hero .searchbar input{
+  min-width:0;
+  width:100%;
+  flex:1 1 auto;
+  padding:14px 16px;
+  border:0;
+  border-radius:11px;
+  color:var(--ink);
+  background:transparent;
+  font:inherit;
+}
+.hero .searchbar button{
+  flex:0 0 auto;
+  white-space:nowrap;
+  border-radius:11px;
+  padding:14px 20px;
+  background:var(--gold);
+  color:var(--ink);
+}
+@media(max-width:600px){
+  .hero .searchbar{
+    flex-direction:row;
+    width:100%;
+    gap:6px;
+    margin-top:24px;
+    padding:6px;
+  }
+  .hero .searchbar input{
+    font-size:14px;
+    padding:13px 9px;
+  }
+  .hero .searchbar button{
+    padding:13px 14px;
+    font-size:13px;
+  }
+}
