@@ -264,3 +264,13 @@ renderEmergencyHospital();
   form.addEventListener('submit',e=>{e.preventDefault();const q=input.value;input.value='';send(q);});
   document.querySelectorAll('[data-ai-question]').forEach(b=>b.addEventListener('click',()=>{open();send(b.dataset.aiQuestion);}));
 })();
+
+// Initialize the floating back-to-top button
+(()=>{
+ const button=document.getElementById('backToTop');
+ if(!button)return;
+ const update=()=>button.classList.toggle('is-visible',window.scrollY>400);
+ window.addEventListener('scroll',update,{passive:true});
+ button.addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+ update();
+})();
