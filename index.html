@@ -24,10 +24,10 @@
     <a href="#consular" data-i18n="navConsular">Embassies & Consulates</a>
     <a href="#emergency" data-i18n="navEmergency">Emergency Help</a>
     <a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a>
-    <a href="catalog.html">Business Directory</a>
-    <a href="attractions.html">Αξιοθέατα</a>
-    <a href="beaches.html">Beaches / Παραλίες</a>
-    <a href="experiences.html">Εμπειρίες & πληροφορίες</a>
+    <a href="catalog.html" data-i18n="navBusinessDirectory">Business Directory</a>
+    <a href="attractions.html" data-i18n="navAttractions">Attractions</a>
+    <a href="beaches.html" data-i18n="navBeaches">Beaches</a>
+    <a href="experiences.html" data-i18n="navExperiences">Experiences & information</a>
   </nav>
   <select id="lang" aria-label="Language">
     <option value="en">EN</option><option value="el">ΕΛ</option><option value="es">ES</option><option value="it">IT</option><option value="zh">中文</option><option value="ja">日本語</option><option value="ar">العربية</option><option value="tr">TR</option>
@@ -55,9 +55,9 @@
   <a href="#emergency">🆘 <span><b data-i18n="fEmergency">Emergency Help</b><small data-i18n="fEmergencySub">Hospitals & useful numbers</small></span></a>
   <a href="trip-planner.html">🧭 <span><b data-i18n="navPlanner">Trip Planner</b><small>Build a personal Cyprus itinerary</small></span></a>
   <a href="catalog.html">🏨 <span><b>Discover Local Businesses</b><small>Accommodation, food, tours & more</small></span></a>
-  <a href="attractions.html">🏛️ <span><b>Αξιοθέατα & Εμπειρίες</b><small>Μνημεία, μουσεία, φύση & χωριά</small></span></a>
-  <a href="beaches.html">🏖️ <span><b>Παραλίες της Κύπρου</b><small>Ανά πόλη, Γαλάζια Σημαία & πρόσβαση</small></span></a>
-  <a href="experiences.html">🌿 <span><b>Εμπειρίες & χρήσιμες πληροφορίες</b><small>Μονοπάτια, οινικές διαδρομές, καταδύσεις, οικογένεια</small></span></a>
+  <a href="attractions.html">🏛️ <span><b data-i18n="featureAttractions">Attractions & Experiences</b><small data-i18n="featureAttractionsSub">Monuments, museums, nature & villages</small></span></a>
+  <a href="beaches.html">🏖️ <span><b data-i18n="featureBeaches">Beaches of Cyprus</b><small data-i18n="featureBeachesSub">By area, Blue Flag & accessibility</small></span></a>
+  <a href="experiences.html">🌿 <span><b data-i18n="featureExperiences">Experiences & useful information</b><small data-i18n="featureExperiencesSub">Trails, wine routes, diving & family activities</small></span></a>
 </section>
 
 <section id="cities" class="section wrap">
@@ -81,7 +81,7 @@
     <article><div class="mini-photo kakopetria"></div><h3>Kakopetria</h3><p>Traditional mountain architecture beside the river.</p></article>
     <article><div class="mini-photo platres"></div><h3>Platres</h3><p>Cool mountain air, waterfalls and forest trails.</p></article>
   </div>
-  <p class="cms-map-note">Οι νέοι προορισμοί και τα χωριά εμφανίζονται εδώ μετά τη δημοσίευσή τους από το CMS. Στον χάρτη εμφανίζονται μόνο οι ήδη επιλεγμένες τοποθεσίες· νέες γεωγραφικές θέσεις θα προστεθούν όταν επαληθευτούν οι συντεταγμένες τους.</p></div>
+  <p class="cms-map-note" data-i18n="cmsMapNote">New destinations and villages appear here after publication in the content system. The map shows verified locations only; new locations will be added once their coordinates have been checked.</p></div>
 </section>
 
 <section id="transport" class="section wrap">
@@ -162,19 +162,19 @@
       <article><h3>🍽️ <span data-i18n="foodNightlife">Food & Nightlife</span></h3><p id="destFood"></p></article>
     </div>
     <section class="city-directory-section" id="cityDirectorySection">
-      <div class="city-directory-head"><span class="eyebrow">DISCOVER THE CITY</span><h3>Explore places & local services</h3><p>Ανακάλυψε αξιοθέατα, παραλίες και χρήσιμες τοπικές υπηρεσίες στην περιοχή.</p></div>
+      <div class="city-directory-head"><span class="eyebrow">DISCOVER THE CITY</span><h3 data-i18n="cityDirectoryTitle">Explore places & local services</h3><p data-i18n="cityDirectoryIntro">Discover attractions, beaches and useful local services in the area.</p></div>
       <div class="city-directory-filters" id="cityDirectoryFilters" role="group" aria-label="Κατηγορίες πόλης"></div>
       <div class="city-directory-results" id="cityDirectoryResults" aria-live="polite"></div>
-      <p class="city-directory-disclaimer">Οι καταχωρίσεις προέρχονται από το μητρώο περιεχομένου ή από δημοσιευμένες καταχωρίσεις συνεργατών. Η ύπαρξη πηγής δεν εγγυάται τρέχουσα λειτουργία, ωράριο ή διαθεσιμότητα. Επιβεβαίωσε απευθείας πριν από επίσκεψη.</p>
+      <p class="city-directory-disclaimer" data-i18n="cityDirectoryDisclaimer">Listings come from the content registry or published partner listings. A listed source does not guarantee current operation, opening hours or availability. Please confirm directly before visiting.</p>
     </section>
     <div class="dest-actions"><a href="#transport" id="destTransport">🚌 Transport</a><a href="#taxi">🚘 Private transfer</a><a href="#consular">🏛️ Consular help</a></div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap footer-grid"><div><b>♡ ESPERAR Cyprus</b><p data-i18n="footerText">A modern visitor guide for discovering Cyprus.</p></div><div><a href="#cities">Cities</a><a href="#transport">Transport</a><a href="#taxi">Private Transfers</a><a href="#consular">Consular</a><a href="#emergency">Emergency Help</a><a href="experiences.html">Εμπειρίες & πληροφορίες</a><a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a></div><small>© 2026 ESPERAR Cyprus. Travel information should be verified with official providers before departure.</small></div></footer>
+<footer><div class="wrap footer-grid"><div><b>♡ ESPERAR Cyprus</b><p data-i18n="footerText">A modern visitor guide for discovering Cyprus.</p></div><div><a href="#cities">Cities</a><a href="#transport">Transport</a><a href="#taxi">Private Transfers</a><a href="#consular">Consular</a><a href="#emergency">Emergency Help</a><a href="experiences.html" data-i18n="navExperiences">Experiences & information</a><a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a></div><small>© 2026 ESPERAR Cyprus. Travel information should be verified with official providers before departure.</small></div></footer>
 
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑ <span>Πάνω</span></button>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑ <span data-i18n="backToTop">Back to top</span></button>
 
 <!-- ESPERAR AI: front-end preview only; live AI requires secure backend integration. -->
 <div class="beloved-ai" id="belovedAi">
@@ -196,8 +196,8 @@
 (()=>{const b=document.getElementById('backToTop');if(!b)return;const refresh=()=>{const visible=window.scrollY>250;b.classList.toggle('is-visible',visible);b.setAttribute('aria-hidden',String(!visible));};window.addEventListener('scroll',refresh,{passive:true});window.addEventListener('pageshow',refresh);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));refresh();})();
 </script>
 
-<a href="partner.html" class="partner-apply-link">Γίνε συνεργάτης</a>
-<a href="partner-portal.html" class="partner-portal-link">Πύλη συνεργατών</a>
+<a href="partner.html" class="partner-apply-link" data-i18n="navPartner">Become a partner</a>
+<a href="partner-portal.html" class="partner-portal-link" data-i18n="partnerPortal">Partner portal</a>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
 <script>
