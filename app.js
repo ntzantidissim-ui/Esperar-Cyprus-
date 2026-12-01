@@ -113,10 +113,24 @@ function cityCategoryFor(record){
  if(c.includes('experience')||c==='tour'||c==='activity'||/μονοπάτι|κατάδυ|οινικ|δραστηρι/.test(k))return 'experience';
  return c;
 }
+function renderTouristInformation(id){
+ const section=document.querySelector('#touristInformationSection');
+ const results=document.querySelector('#touristInformationResults');
+ if(!section||!results)return;
+ const offices=belovedRegistryRecords.filter(r=>r.category==='tourist_information_office'&&cityRecordMatches(r,id));
+ section.hidden=offices.length===0;
+ if(!offices.length){results.replaceChildren();return;}
+ results.innerHTML=offices.map(r=>{
+  const address=r.address||[r.locality,r.district].filter(Boolean).join(' · ');
+  const phone=r.phone?'<a class="tourist-information-phone" href="tel:'+escapeHTML(String(r.phone).replace(/[^+0-9]/g,''))+'">☎ '+escapeHTML(r.phone)+'</a>':'';
+  const mapQuery=r.map_search||address||r.name||'';
+  return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>Πληροφορία</span><small>Πηγή προς επιβεβαίωση</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Χάρτης ↗</a>'+phone+'</div></article>';
+ }).join('');
+}
 function renderCityDirectory(id){
  const filters=document.querySelector('#cityDirectoryFilters'),results=document.querySelector('#cityDirectoryResults');
  if(!filters||!results)return;
- const records=belovedRegistryRecords.filter(r=>cityRecordMatches(r,id));
+ const records=belovedRegistryRecords.filter(r=>r.category!=='tourist_information_office'&&cityRecordMatches(r,id));
  const partners=belovedPartnerListings.filter(r=>cityRecordMatches(r,id));
  const all=[...records,...partners].map(r=>({...r,_category:cityCategoryFor(r)}));
  let active='all';
@@ -152,7 +166,7 @@ function renderCities(){
  grid.querySelectorAll('[data-city]').forEach(el=>{el.addEventListener('click',()=>openCity(el.dataset.city));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCity(el.dataset.city)}})});
 
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderTouristInformation(id);renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
