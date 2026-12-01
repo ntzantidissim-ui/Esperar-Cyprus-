@@ -1,14 +1,33 @@
 const $=id=>document.getElementById(id);
+const listingMessages={
+"Χρειάζεται σύνδεση συνεργάτη.":"Partner sign-in is required.",
+"Η σύνδεση έληξε. Συνδέσου ξανά.":"Your session has expired. Please sign in again.",
+"Δεν βρέθηκε η καταχώριση.":"The listing could not be found.",
+"Έλεγξε τα πεδία και τα όρια χαρακτήρων.":"Please check the fields and character limits.",
+"Δεν υπάρχουν αλλαγές.":"There are no changes to save.",
+"Μπορείς να ανεβάσεις έως 5 φωτογραφίες κάθε φορά.":"You can upload up to 5 photos at a time.",
+"Μπορείς να έχεις έως 10 φωτογραφίες ανά καταχώριση.":"You can have up to 10 photos per listing.",
+"Η καταχώριση υποβλήθηκε για έλεγχο. Δεν εμφανίζεται δημόσια πριν εγκριθεί.":"Your listing has been submitted for review. It will not be public until approved.",
+"Οι αλλαγές υποβλήθηκαν ξανά για έλεγχο.":"Your changes have been resubmitted for review.",
+"Οι φωτογραφίες προστέθηκαν. Η καταχώριση χρειάζεται ξανά έγκριση.":"Photos were added. The listing must be approved again."
+};
+const localizeListingMessage=message=>{
+ if(document.documentElement.lang==="el")return message;
+ const value=String(message||"");
+ return listingMessages[value]||(/[\u0370-\u03ff\u1f00-\u1fff]/.test(value)?"Something went wrong. Please try again or sign in again.":value);
+};
 const api=async(path,options={})=>{
  const headers={...(options.headers||{})};
  if(!(options.body instanceof FormData)) headers["Content-Type"]="application/json";
  const response=await fetch(path,{...options,headers,credentials:"same-origin"});
  const data=await response.json().catch(()=>({}));
- if(!response.ok) throw new Error(data.error||(document.documentElement.lang==="el"?"Παρουσιάστηκε σφάλμα.":"An error occurred."));
+ if(!response.ok) throw new Error(localizeListingMessage(data.error||(document.documentElement.lang==="el"?"Παρουσιάστηκε σφάλμα.":"An error occurred.")));
+ if(data.message)data.message=localizeListingMessage(data.message);
  return data;
 };
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const statusName=s=>{const en=document.documentElement.lang!=="el";return ({pending_review:en?"Under review":"Σε έλεγχο",published:en?"Published":"Δημοσιευμένη",rejected:en?"Changes required":"Χρειάζεται διόρθωση"}[s]||s)};
+const listingTypeName=type=>{const en=document.documentElement.lang!=="el";return ({accommodation:en?"Accommodation":"Διαμονή",restaurant:en?"Restaurant / Café":"Εστιατόριο / Καφέ",transport:en?"Transport":"Μεταφορές",tour:en?"Tour":"Εκδρομή",activity:en?"Activity":"Δραστηριότητα",other:en?"Other":"Άλλο"}[type]||type)};
 async function loadListings(){
  $("listingItems").innerHTML=`<p class="muted">${document.documentElement.lang==="el"?"Φόρτωση…":"Loading…"}</p>`;
  try{
@@ -16,7 +35,7 @@ async function loadListings(){
   if(!listings.length){$("listingItems").innerHTML=`<p class="muted">${document.documentElement.lang==="el"?"Δεν έχεις δημιουργήσει ακόμη καταχωρίσεις.":"You have not created any listings yet."}</p>`;return;}
   $("listingItems").innerHTML=listings.map(item=>{const en=item.translations?.en||{},english=document.documentElement.lang!=="el";const displayTitle=english?(en.title||item.title):item.title,displayArea=english?(en.area||item.area):item.area,displayDescription=english?(en.description||item.description):item.description,displayPrice=english?(en.price_note||item.price_note):item.price_note;return `
    <article class="listing" data-id="${esc(item.id)}">
-    <div class="listing-head"><div><h3>${esc(displayTitle)}</h3><p class="muted">${esc(displayArea)} · ${esc(item.listing_type)}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
+    <div class="listing-head"><div><h3>${esc(displayTitle)}</h3><p class="muted">${esc(displayArea)} · ${esc(listingTypeName(item.listing_type))}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
     <p>${esc(displayDescription)}</p><p class="muted">${esc(displayPrice)}</p>
     <div class="photos">${item.images.map(img=>`<figure><a href="${esc(img.originalUrl||img.largeUrl||img.url)}" target="_blank" rel="noopener" aria-label="${document.documentElement.lang==="el"?"Άνοιγμα πρωτότυπης φωτογραφίας":"Open original photo"}"><img src="${esc(img.thumbUrl||img.url)}" alt="${document.documentElement.lang==="el"?"Φωτογραφία καταχώρισης":"Listing photo"}" loading="lazy" decoding="async"></a><button type="button" data-delete-image="${esc(img.id)}" aria-label="${document.documentElement.lang==="el"?"Διαγραφή φωτογραφίας":"Delete photo"}">×</button></figure>`).join("")}</div>
     <div class="actions"><button type="button" data-edit="${esc(item.id)}">${document.documentElement.lang==="el"?"Επεξεργασία":"Edit"}</button><button type="button" class="secondary" data-add-images="${esc(item.id)}">${document.documentElement.lang==="el"?"Προσθήκη φωτογραφιών":"Add photos"}</button><button type="button" class="danger" data-delete="${esc(item.id)}">${document.documentElement.lang==="el"?"Διαγραφή":"Delete"}</button></div>
@@ -71,7 +90,7 @@ $("listingForm").addEventListener("submit",async e=>{
  if(files.length>5){$("createStatus").textContent=document.documentElement.lang==="el"?"Επίλεξε έως 5 φωτογραφίες κάθε φορά.":"Select up to 5 photos at a time.";return;}
  const fd=new FormData(form);
  $("submitListing").disabled=true;
- try{const result=await api("/api/partner/listings",{method:"POST",body:fd});$("createStatus").textContent=result.message;$("createStatus").style.color="#147b73";form.reset();$("fileNames").textContent=document.documentElement.lang==="el"?"Δεν έχουν επιλεγεί φωτογραφίες.":"No photos selected.";await loadListings();}
+ try{const result=await api("/api/partner/listings",{method:"POST",body:fd});$("createStatus").textContent=localizeListingMessage(result.message);$("createStatus").style.color="#147b73";form.reset();$("fileNames").textContent=document.documentElement.lang==="el"?"Δεν έχουν επιλεγεί φωτογραφίες.":"No photos selected.";await loadListings();}
  catch(err){$("createStatus").textContent=err.message;$("createStatus").style.color="#a33b32";}
  finally{$("submitListing").disabled=false;}
 });
