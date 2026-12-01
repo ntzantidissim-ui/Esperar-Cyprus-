@@ -54,6 +54,7 @@
 .city-directory-card-top{display:flex;justify-content:space-between;gap:8px;color:#987744;font-size:11px;font-weight:800}
 .city-directory-card-top small{color:#7a858a;font-weight:500}
 .city-record-location{font-size:12px!important}
+.city-record-details{font-size:12px!important;line-height:1.65;color:#52636b;white-space:normal;margin-top:8px}
 .city-record-links{display:flex;gap:15px;margin-top:10px}
 .city-record-links a{color:#087f83;text-decoration:none;font-size:13px;font-weight:800}
 .city-directory-disclaimer{font-size:11px;line-height:1.6;color:#77848a;margin-top:15px}
