@@ -419,7 +419,7 @@ app.patch("/api/admin/content/:id", requireAdmin, (req, res) => {
    const language = String(req.body.language || "");
    if (!CONTENT_LANGUAGES.has(language)) return res.status(400).json({ error: "Unsupported translation language." });
    const input = req.body.translation || {}, translated = {};
-   for (const [field, max] of Object.entries({ name: 180, locality: 120, kind: 120, description: 5000, address: 300 })) if (Object.hasOwn(input, field)) translated[field] = cleanContentText(input[field], max, `translation.${field}`);
+   for (const [field, max] of Object.entries({ name: 180, locality: 120, district: 120, kind: 120, description: 5000, address: 300 })) if (Object.hasOwn(input, field)) translated[field] = cleanContentText(input[field], max, `translation.${field}`);
    translations[language] = { ...(translations[language] || {}), ...translated, updated_at: new Date().toISOString() };
   }
   const status = req.body.status === undefined ? current.status : String(req.body.status);
@@ -492,7 +492,7 @@ app.get("/api/public/content", (req, res) => {
    base_name: data.name || "",
    translated_fields: Object.keys(translated),
    locality: translated.locality || data.locality || "",
-   district: data.district || "",
+   district: translated.district || data.district || "",
    kind: translated.kind || data.kind || "",
    description: translated.description || data.description || "",
    source_url: data.source_url || "", map_search: data.map_search || "",
