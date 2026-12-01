@@ -76,6 +76,13 @@ async function loadBelovedCityDirectory(){
   const unique=new Map();for(const item of responses.flat())unique.set(String(item.id),item);
   belovedPartnerListings=[...unique.values()];
  }catch(e){console.warn('City directory data unavailable; city pages remain usable.',e);}
+ // The destination panel can be opened before this asynchronous data load finishes.
+ // Refresh its information sections once the registry and partner listings are ready.
+ const openPanel=document.querySelector('#destination');
+ if(openPanel&&!openPanel.hidden&&openPanel.dataset.cityId){
+  renderTouristInformation(openPanel.dataset.cityId);
+  renderCityDirectory(openPanel.dataset.cityId);
+ }
 }
 function cityAliases(id){
  const map={
@@ -166,7 +173,7 @@ function renderCities(){
  grid.querySelectorAll('[data-city]').forEach(el=>{el.addEventListener('click',()=>openCity(el.dataset.city));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCity(el.dataset.city)}})});
 
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;renderTouristInformation(id);renderCityDirectory(id);const panel=document.querySelector('#destination');panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;const panel=document.querySelector('#destination');panel.dataset.cityId=id;renderTouristInformation(id);renderCityDirectory(id);panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
