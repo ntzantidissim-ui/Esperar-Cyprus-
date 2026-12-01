@@ -76,8 +76,9 @@ async function loadBelovedCityDirectory(){
   // Overlay editor-approved CMS translations without hiding the curated registry.
   const language=document.documentElement.lang||'en';
   if(language!=='el'){
-   // Use the reviewed English fields bundled with all 144 curated registry records.
-   for(const record of belovedRegistryRecords){const english=record.english||{};for(const field of ['name','locality','district','kind','description','address'])if(english[field])record[field]=english[field];}
+   // Apply the bundled English fallback only in English mode; other languages
+   // use their own reviewed CMS translations when available.
+   if(language==='en')for(const record of belovedRegistryRecords){const english=record.english||{};for(const field of ['name','locality','district','kind','description','address'])if(english[field])record[field]=english[field];}
    try{
     const url=new URL('/api/public/content',location.origin);url.searchParams.set('lang',language);
     const res=await fetch(url,{headers:{Accept:'application/json'}});
