@@ -1,12 +1,34 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import vm from 'node:vm';
 const root = path.dirname(fileURLToPath(import.meta.url));
 const languages = ['en','el','de','fr','es','it','ru','ar','pl','zh'];
 const requiredKeys = ['loading','attractionCount','beachCount','noAttractions','noBeaches','searching','listingOne','listingMany','noListings','serverError','map','source','official','access','full','partial','notListed','award','notAwarded','accommodation','restaurant','transport','tour','activity','other'];
 const ui = fs.readFileSync(path.join(root,'language-ui.js'),'utf8');
+const mainUi = fs.readFileSync(path.join(root,'language.js'),'utf8');
+const homepage = fs.readFileSync(path.join(root,'index.html'),'utf8');
 const server = fs.readFileSync(path.join(root,'server.js'),'utf8');
 const errors=[];
+const expectedCodes = languages;
+const mainCodesMatch = mainUi.match(/const langNames=\[([^\]]+)\];/);
+const mainCodes = mainCodesMatch ? [...mainCodesMatch[1].matchAll(/'([a-z]+)'/g)].map(m=>m[1]) : [];
+if (JSON.stringify(mainCodes) !== JSON.stringify(expectedCodes)) errors.push('Main language runtime allowlist does not exactly match the approved languages');
+const homeSelector = homepage.match(/<select id="lang"[^>]*>([\s\S]*?)<\/select>/);
+const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]) : [];
+if (JSON.stringify(homeCodes) !== JSON.stringify(expectedCodes)) errors.push('Homepage language menu does not exactly match the approved languages');
+try {
+  const runtimeContext = {
+    document: {documentElement:{},body:{},querySelectorAll:()=>[],getElementById:()=>null,dispatchEvent:()=>{}},
+    window: {},
+    localStorage: {getItem:()=> 'ru',setItem:()=>{}},
+    CustomEvent: class { constructor(type, options) { this.type=type; this.detail=options?.detail; } }
+  };
+  vm.runInNewContext(mainUi, runtimeContext, {timeout:1000});
+  if (runtimeContext.window.BelovedCyprusLanguage !== 'ru') errors.push('Main language runtime failed its Russian initialization smoke test');
+} catch (error) {
+  errors.push('Main language runtime smoke test failed: ' + error.message);
+}
 for (const code of languages) {
   const marker = new RegExp(`${code}:\\{`);
   if (!marker.test(ui)) errors.push(`Missing language block: ${code}`);
@@ -26,9 +48,9 @@ if (!server.includes('function classifyEscalation') || !server.includes('[\"priv
 for (const page of ['attractions.html','beaches.html','catalog.html','experiences.html','partner.html','partner-portal.html','partner-listings.html']) {
   const html=fs.readFileSync(path.join(root,page),'utf8');
   if (!html.includes('language-ui.js')) errors.push(`${page}: missing shared language runtime`);
-  const matches=[...html.matchAll(/<option value="([a-z]+)">/g)].map(m=>m[1]);
-  const found=languages.filter(code=>matches.includes(code));
-  if (found.length !== languages.length) errors.push(`${page}: expected ${languages.length} approved language options, found ${found.length}`);
+  const selector=html.match(/<select id="pageLanguage"[^>]*>([\s\S]*?)<\/select>/);
+  const matches=selector?[...selector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]):[];
+  if (JSON.stringify(matches) !== JSON.stringify(expectedCodes)) errors.push(\`${page}: language menu does not exactly match the approved languages\`);
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(JSON.stringify({languages:languages.length,requiredDynamicKeys:requiredKeys.length,pagesChecked:7,status:'PASS'},null,2));
