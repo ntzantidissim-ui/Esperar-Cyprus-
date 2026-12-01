@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 157,
+  "record_count": 161,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4023,6 +4023,102 @@
         "district": "Nicosia",
         "kind": "Rock pub, sports bar & grill",
         "description": "A well-known rock-style pub and bar & grill with burgers, a broad beer selection, live music and sports broadcasts. Its official website lists daily opening from 12:00 to 02:00; check its events page for live performances and match schedules."
+      }
+    },
+    {
+      "id": "lola-bar-nicosia",
+      "category": "nightlife",
+      "name": "Lola Bar",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Cocktail & wine bar",
+      "description": "An intimate retro-industrial cocktail and wine bar in central Nicosia, serving signature cocktails, wine, cheese and charcuterie platters, homemade pizza and occasional live music. Generally open Tuesday to Saturday; check current hours before visiting.",
+      "source_url": "https://cyprusbites.com/bar/lola-bar",
+      "source_type": "venue_listing_and_local_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Lola Bar, 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 15 Stasandrou Street, Nicosia 1060. Τηλέφωνο: +357 99 993864. Τα ωράρια και οι τιμές ενδέχεται να αλλάζουν· επιβεβαίωσε απευθείας πριν την επίσκεψη.",
+      "english": {
+        "name": "Lola Bar",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Cocktail & wine bar",
+        "description": "An intimate retro-industrial cocktail and wine bar in central Nicosia, serving signature cocktails, wine, cheese and charcuterie platters, homemade pizza and occasional live music. Generally open Tuesday to Saturday; check current hours before visiting."
+      }
+    },
+    {
+      "id": "new-division-nicosia",
+      "category": "nightlife",
+      "name": "New Division",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Pub & cocktail bar",
+      "description": "A long-running Nicosia pub with a relaxed courtyard, rock, blues and soul music, DJs, beers, spirits and cocktails. Published listings show evening opening throughout the week; confirm current hours and live-music programme.",
+      "source_url": "https://cyprusen.wiz-guide.com/places/new-division/409",
+      "source_type": "venue_listing_and_local_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "New Division, 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 2 Vasilissis Freiderikis Street, Nicosia 1066. Τηλέφωνο: +357 22 109557. Τα ωράρια και οι τιμές ενδέχεται να αλλάζουν· επιβεβαίωσε απευθείας πριν την επίσκεψη.",
+      "english": {
+        "name": "New Division",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Pub & cocktail bar",
+        "description": "A long-running Nicosia pub with a relaxed courtyard, rock, blues and soul music, DJs, beers, spirits and cocktails. Published listings show evening opening throughout the week; confirm current hours and live-music programme."
+      }
+    },
+    {
+      "id": "platos-bar-nicosia",
+      "category": "nightlife",
+      "name": "Plato’s Bar & Grill",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Pub, whisky bar & grill",
+      "description": "A classic pub and bar & grill in old Nicosia, known for its beer and whisky selection, grilled food and occasional live-music or jazz events. Some event nights may have a cover charge; confirm this when booking.",
+      "source_url": "https://www.facebook.com/PlatosBar/",
+      "source_type": "venue_listing_and_local_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Plato’s Bar & Grill, 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 8 Platonos Street, Old Nicosia 1011. Τηλέφωνο: +357 22 666552. Τα ωράρια και οι τιμές ενδέχεται να αλλάζουν· επιβεβαίωσε απευθείας πριν την επίσκεψη.",
+      "english": {
+        "name": "Plato’s Bar & Grill",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Pub, whisky bar & grill",
+        "description": "A classic pub and bar & grill in old Nicosia, known for its beer and whisky selection, grilled food and occasional live-music or jazz events. Some event nights may have a cover charge; confirm this when booking."
+      }
+    },
+    {
+      "id": "2033-wine-cocktail-bar-nicosia",
+      "category": "nightlife",
+      "name": "2033 Wine & Cocktail Bar",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Wine & cocktail bar",
+      "description": "Wine and cocktail bar near central Nicosia, listed at 2–4 Archbishop Makariou III Avenue. Recent directory information reports the venue as temporarily closed, so visitors should verify directly whether it has reopened before planning a visit.",
+      "source_url": "https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar",
+      "source_type": "venue_listing_and_local_directory",
+      "verification_status": "temporarily_closed_status_reported_not_reconfirmed",
+      "last_checked": "2026-12-01",
+      "map_search": "2033 Wine & Cocktail Bar, Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Archbishop Makariou III Avenue 2–4, Nicosia 1065. Τηλέφωνο: +357 96 214105. Τα ωράρια και οι τιμές ενδέχεται να αλλάζουν· επιβεβαίωσε απευθείας πριν την επίσκεψη. Υπάρχει πρόσφατη αναφορά ότι είναι προσωρινά κλειστό· απαιτείται επιβεβαίωση επαναλειτουργίας.",
+      "english": {
+        "name": "2033 Wine & Cocktail Bar",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Wine & cocktail bar",
+        "description": "Wine and cocktail bar near central Nicosia, listed at 2–4 Archbishop Makariou III Avenue. Recent directory information reports the venue as temporarily closed, so visitors should verify directly whether it has reopened before planning a visit."
       }
     }
   ]
