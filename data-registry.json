@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 186,
+  "record_count": 190,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4761,6 +4761,106 @@
         "kind": "Restaurant and tavern",
         "description": "A restaurant and tavern on Nissi Avenue in Ayia Napa.",
         "notes": "Address: 80 Nissi Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 722976. Name, address, phone and RESTAURANT category are cross-checked against the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference."
+      }
+    },
+    {
+      "id": "mandra-tavern-paphos",
+      "category": "restaurant",
+      "name": "Mandra Tavern",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "Κυπριακή ταβέρνα",
+      "description": "Παραδοσιακή ταβέρνα στην οδό Διονύσου, στην περιοχή της Κάτω Πάφου.",
+      "source_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/mandra-tavern-pafos/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Mandra Tavern, 4 Dionysou Street, Paphos 8041, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Διονύσου 4, Πάφος 8041. Τηλέφωνα: +357 26 934129 και +357 99 424743. Η επίσημη σελίδα Visit Cyprus αναφέρει επίσης τον ιστότοπο της επιχείρησης www.mandra-tavern.com και την κατηγορία RESTAURANT. Δεν προστίθενται ωράριο ή τιμές χωρίς επιβεβαίωση.",
+      "english": {
+        "name": "Mandra Tavern",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "Cypriot tavern",
+        "description": "A traditional tavern on Dionysou Street in the Kato Paphos area.",
+        "notes": "Address: 4 Dionysou Street, Paphos 8041, Cyprus. Phones: +357 26 934129 and +357 99 424743. The official Visit Cyprus page also lists the business website, www.mandra-tavern.com, and its RESTAURANT category. No opening hours or prices are added without confirmation."
+      }
+    },
+    {
+      "id": "pylion-tavern-pyla",
+      "category": "restaurant",
+      "name": "Pylion Tavern",
+      "locality": "Πύλα",
+      "district": "Λάρνακα",
+      "kind": "Παραδοσιακή ταβέρνα",
+      "description": "Ταβέρνα στην τουριστική περιοχή της Πύλας, στην επαρχία Λάρνακας.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/pylion-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Pylion Tavern, Pyliou Street, Pyla 7081, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Οδός Πυλίου, τουριστική περιοχή Πύλας, Πύλα 7081. Τηλέφωνο: +357 24 645533. Η επωνυμία, η διεύθυνση, το τηλέφωνο και η κατηγορία TAVERN αναφέρονται στην επίσημη σελίδα Visit Cyprus και στον επίσημο κατάλογο κέντρων εστίασης του 2026. Δεν προστίθενται ωράριο ή τιμές χωρίς επιβεβαίωση.",
+      "english": {
+        "name": "Pylion Tavern",
+        "locality": "Pyla",
+        "district": "Larnaca",
+        "kind": "Traditional tavern",
+        "description": "A tavern in the tourist area of Pyla, in Larnaca District.",
+        "notes": "Address: Pyliou Street, tourist area of Pyla, Pyla 7081, Cyprus. Phone: +357 24 645533. The name, address, phone and TAVERN category are listed on the official Visit Cyprus page and in the 2026 official catering directory. No opening hours or prices are added without confirmation."
+      }
+    },
+    {
+      "id": "salamis-tavern-larnaca",
+      "category": "restaurant",
+      "name": "Salamis Tavern",
+      "locality": "Λάρνακα",
+      "district": "Λάρνακα",
+      "kind": "Κυπριακή ταβέρνα",
+      "description": "Ταβέρνα στη Λάρνακα, στην οδό Φεντερίκο Γκαρθία Λόρκα.",
+      "source_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/salamis-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Salamis Tavern, Frederick Garcia Lorca Street, Larnaca 6028, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Οδός Φεντερίκο Γκαρθία Λόρκα, Λάρνακα 6028. Τηλέφωνα: +357 24 623761 και +357 99 585377. Η επίσημη σελίδα Visit Cyprus κατατάσσει την επιχείρηση ως TAVERN. Η διεύθυνση και το βασικό τηλέφωνο εμφανίζονται επίσης στον επίσημο κατάλογο κέντρων εστίασης του 2026. Δεν προστίθενται ωράριο ή τιμές χωρίς επιβεβαίωση.",
+      "english": {
+        "name": "Salamis Tavern",
+        "locality": "Larnaca",
+        "district": "Larnaca",
+        "kind": "Cypriot tavern",
+        "description": "A tavern in Larnaca on Frederick Garcia Lorca Street.",
+        "notes": "Address: Frederick Garcia Lorca Street, Larnaca 6028, Cyprus. Phones: +357 24 623761 and +357 99 585377. The official Visit Cyprus page classifies the business as a TAVERN. The address and main phone also appear in the 2026 official catering directory. No opening hours or prices are added without confirmation."
+      }
+    },
+    {
+      "id": "omodos-tavern-omodos",
+      "category": "restaurant",
+      "name": "Omodos Tavern",
+      "locality": "Όμοδος",
+      "district": "Λεμεσός",
+      "kind": "Παραδοσιακή ταβέρνα",
+      "description": "Ταβέρνα στο χωριό Όμοδος, στην ορεινή περιοχή της επαρχίας Λεμεσού.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/omodos-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Omodos Tavern, Omodos 4760, Limassol District, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τοποθεσία: Όμοδος 4760, επαρχία Λεμεσού. Τηλέφωνο: +357 25 421493. Η επιχείρηση περιλαμβάνεται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus της 11/03/2026 στην κατηγορία TAVERN. Η ειδική σελίδα Visit Cyprus χρησιμοποιείται ως σύνδεσμος αναφοράς. Δεν προστίθενται συγκεκριμένη οδός, ωράριο ή τιμές χωρίς επιβεβαίωση.",
+      "english": {
+        "name": "Omodos Tavern",
+        "locality": "Omodos",
+        "district": "Limassol",
+        "kind": "Traditional tavern",
+        "description": "A tavern in the village of Omodos, in the mountainous part of Limassol District.",
+        "notes": "Location: Omodos 4760, Limassol District, Cyprus. Phone: +357 25 421493. The business appears in the official Visit Cyprus catering directory dated 11 March 2026 under TAVERN. The dedicated Visit Cyprus page is used as the reference link. No street address, opening hours or prices are added without confirmation."
       }
     }
   ]
