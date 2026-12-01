@@ -1,6 +1,7 @@
 /* Shared translations for dynamically rendered interface text.
-   Place names and editorial descriptions remain in their verified source language
-   until reviewed human translations are added to the content registry. */
+   Curated city-directory records include reviewed English display fallbacks. Other languages use
+   published CMS translations where available. Partner-submitted text stays in its source language
+   unless the partner supplies an English version. */
 (()=>{
 const D={
 en:{loading:'Loading…',attractionCount:'{n} of {total} places of interest',beachCount:'{n} beaches of {total} listings',noAttractions:'No results found. Try another search or clear the filters.',noBeaches:'No beaches found. Clear the filters or try another search.',searching:'Searching…',listingOne:'listing found',listingMany:'listings found',noListings:'No approved listings match these criteria. Try a different search.',serverError:'Search is unavailable right now. Check that the server is running.',map:'Map',source:'Source / information',official:'Official information',access:'Accessibility',full:'Full',partial:'Partial',notListed:'Not listed in the 2025 guide',award:'Initial 2026 award',notAwarded:'Not in the initial 2026 award list',accommodation:'Accommodation',restaurant:'Restaurant / Café',transport:'Transport',tour:'Tour',activity:'Activity',other:'Other',partnerLanguageNote:'Partner-provided details may appear in the language supplied by the business unless an English version has been added.'},
