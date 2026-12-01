@@ -40,6 +40,11 @@ if (!homepage.includes('<script src="app.js"></script>')) errors.push('Homepage 
 if (!app.includes('const i18n={') || !app.includes('function translate(lang)') || !app.includes("document.querySelector('#lang').onchange")) errors.push('Homepage is missing its native language selection runtime');
 const homepageI18n = app.slice(app.indexOf('const i18n={'), app.indexOf('function translate(lang)'));
 for (const code of expectedCodes) if (!new RegExp(`\\n${code}:\\{`).test(homepageI18n)) errors.push(`Homepage translations are missing the approved language: ${code}`);
+const homepageCoreKeys = ['navHome','navCities','navVillages','navTransport','navTaxi','navConsular','navEmergency','fEmergency','fEmergencySub','emergencyTitle','eyebrow','heroTitle','heroText','searchPlaceholder','search','fMap','fMapSub','fBus','fBusSub','fTaxi','fTaxiSub','fEmb','fEmbSub','fHidden','fHiddenSub','citiesTitle','citiesIntro','mapTitle','mapText','villagesTitle','villagesIntro','transportTitle','transportText','taxiTitle','consularTitle','history','highlights','beaches','foodNightlife','footerText','navPlanner'];
+for (const code of expectedCodes) {
+  const line = homepageI18n.split('\\n').find(value => value.startsWith(`${code}:{`)) || '';
+  for (const key of homepageCoreKeys) if (!new RegExp(`(?:^|[,\\{])${key}:`).test(line)) errors.push(`Homepage ${code} translation is missing ${key}`);
+}
 if (JSON.stringify(homeCodes) !== JSON.stringify(expectedCodes)) errors.push('Homepage language menu does not exactly match the approved languages');
 for (const test of [{code:'ru',dir:'ltr'},{code:'ar',dir:'rtl'}]) {
   try {
