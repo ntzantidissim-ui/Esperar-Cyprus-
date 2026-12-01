@@ -198,11 +198,11 @@ function renderCityDirectory(id){
    const hasGreek=value=>/[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
    // Curated registry records carry reviewed English fields. Read those fields
    // directly at render time so a CMS/base-language value cannot replace them.
-   const reviewed=r.english||{};
-   const rawName=(lang!=='el'&&hasGreek(r.name||r.title)&&reviewed.name)||((english&&reviewed.name)||r.name||r.title||'');
-   const rawDescription=(lang!=='el'&&hasGreek(r.description||r.kind||r.listing_type)&&reviewed.description)||((english&&reviewed.description)||r.description||r.kind||r.listing_type||'');
-   const locality=(lang!=='el'&&hasGreek(r.locality)&&reviewed.locality)?reviewed.locality:((english&&reviewed.locality)||r.locality);
-   const district=(lang!=='el'&&hasGreek(r.district)&&reviewed.district)?reviewed.district:((english&&reviewed.district)||r.district);
+   const reviewed=r.english||{};const localized=r.translations?.[lang]||{};
+   const rawName=localized.name||((lang!=='el'&&hasGreek(r.name||r.title)&&reviewed.name)||((english&&reviewed.name)||r.name||r.title||''));
+   const rawDescription=localized.description||((lang!=='el'&&hasGreek(r.description||r.kind||r.listing_type)&&reviewed.description)||((english&&reviewed.description)||r.description||r.kind||r.listing_type||''));
+   const locality=localized.locality||((lang!=='el'&&hasGreek(r.locality)&&reviewed.locality)?reviewed.locality:((english&&reviewed.locality)||r.locality));
+   const district=localized.district||((lang!=='el'&&hasGreek(r.district)&&reviewed.district)?reviewed.district:((english&&reviewed.district)||r.district));
    const rawLocation=[locality,r.area,district].filter(Boolean).join(' · ');
    // Only use a neutral fallback for partner entries that genuinely lack
    // an English version; curated attractions and places use reviewed copy above.
@@ -210,7 +210,7 @@ function renderCityDirectory(id){
    const desc=english&&hasGreek(rawDescription)?'English description coming soon. Please contact the provider for details.':(rawDescription||(lang!=='el'?'Local listing':'Τοπική καταχώριση'));
    const loc=lang!=='el'&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
    const mapQuery=r.map_search||[rawName,locality,district,'Cyprus'].filter(Boolean).join(' ');
-   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[lang]||cityDirectoryCategories.find(c=>c.id===r._category)?.en||((english&&reviewed.kind)||r.kind)||(lang!=='el'?'Information':'Πληροφορία');const words=lang==='fr'?{partner:'Partenaire',source:'Source à vérifier',map:'Carte'}:{partner:'Partner',source:'Source to verify',map:'Map'};
+   const category=localized.kind||cityDirectoryCategories.find(c=>c.id===r._category)?.[lang]||cityDirectoryCategories.find(c=>c.id===r._category)?.en||((english&&reviewed.kind)||r.kind)||(lang!=='el'?'Information':'Πληροφορία');const words=lang==='fr'?{partner:'Partenaire',source:'Source à vérifier',map:'Carte'}:{partner:'Partner',source:'Source to verify',map:'Map'};
    return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(lang==='el'?'Συνεργάτης':words.partner):(lang==='el'?'Πηγή προς επιβεβαίωση':words.source)}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${lang==='el'?'Χάρτης':words.map} ↗</a></div></article>`;
   }).join('');
  }
