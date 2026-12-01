@@ -23,7 +23,7 @@
 <nav class="nav" aria-label="Main navigation">
 <a href="index.html" data-i18n="navHome">Αρχική</a>
 <details class="nav-dropdown"><summary data-i18n="navCities">Προορισμοί</summary><div class="nav-menu"><a href="index.html#cities">Πόλεις & περιοχές</a><a href="index.html#villages">Παραδοσιακά χωριά</a><a href="index.html#belovedCyprusMap">Χάρτης Κύπρου</a></div></details>
-<details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html" data-i18n="navAttractions">Αξιοθέατα</a><a href="beaches.html" data-i18n="navBeaches">Παραλίες</a><a href="experiences.html">Δραστηριότητες</a></div></details>
+<details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html" data-i18n="navAttractions">Αξιοθέατα</a><a href="beaches.html" data-i18n="navBeaches">Παραλίες</a><a href="experiences.html" data-i18n="activities">Activities</a></div></details>
 <a href="catalog.html">Διαμονή</a><a href="catalog.html">Εστιατόρια</a><a href="index.html#belovedCyprusMap">Χάρτης</a>
 </nav>
 <button class="header-search" type="button" aria-label="Search" id="sharedHeaderSearch">⌕</button>
@@ -33,8 +33,8 @@
 <main class="wrap">
 <section class="intro"><p class="eyebrow">DISCOVER CYPRUS</p><h1><span data-i18n="catalogTitle">Ανακάλυψε επιχειρήσεις στην Κύπρο</span></h1><p><span data-i18n="catalogIntro">Βρες καταλύματα, γεύσεις, μεταφορές, εκδρομές και δραστηριότητες από εγκεκριμένους συνεργάτες του ESPERAR Cyprus.</span></p></section>
 <section class="filters" aria-label="Φίλτρα αναζήτησης">
-<label class="search"><span data-i18n="search">Αναζήτηση</span><input id="q" type="search" placeholder="Όνομα, περιγραφή ή περιοχή"></label>
-<label><span data-i18n="category">Κατηγορία</span><select id="type"><option value="" data-i18n="allCategories">Όλες οι κατηγορίες</option><option value="accommodation">Διαμονή</option><option value="restaurant">Εστιατόρια / Καφέ</option><option value="transport">Μεταφορές</option><option value="tour">Εκδρομές</option><option value="activity">Δραστηριότητες</option><option value="other">Άλλο</option></select></label>
+<label class="search"><span data-i18n="search">Αναζήτηση</span><input id="q" type="search" placeholder="Name, description or area" data-i18n-placeholder="searchPlaceholder"></label>
+<label><span data-i18n="category">Κατηγορία</span><select id="type"><option value="" data-i18n="allCategories">Όλες οι κατηγορίες</option><option value="accommodation" data-i18n="accommodation">Accommodation</option><option value="restaurant" data-i18n="restaurant">Restaurants / Cafés</option><option value="transport" data-i18n="transport">Transport</option><option value="tour" data-i18n="tours">Tours</option><option value="activity" data-i18n="activities">Activities</option><option value="other" data-i18n="other">Other</option></select></label>
 <label><span data-i18n="area">Περιοχή</span><select id="area"><option value="" data-i18n="allCyprus">Όλη η Κύπρος</option><option>Λευκωσία</option><option>Λεμεσός</option><option>Λάρνακα</option><option>Πάφος</option><option>Αγία Νάπα</option><option>Παραλίμνι</option><option>Πρωταράς</option><option>Τρόοδος</option></select></label>
 <button id="clear" class="clear" type="button" data-i18n="clear">Καθαρισμός</button>
 </section>
