@@ -11,6 +11,15 @@ const IMG={
  kyrenia:''
 };
 const fallback=(a,b)=>`linear-gradient(135deg,${a},${b})`;
+const cityEnglishNames={nicosia:'Nicosia',limassol:'Limassol',larnaca:'Larnaca',paphos:'Paphos','ayia-napa':'Ayia Napa',kyrenia:'Kyrenia',troodos:'Troodos',paralimni:'Paralimni',protaras:'Protaras'};
+const cityEnglishCopy={kyrenia:{type:'Harbour • History • Culture',intro:'Kyrenia is in the northern part of Cyprus, an area under Turkish control since 1974. It is not in the areas administered by the Republic of Cyprus.',history:'Kyrenia has been under Turkish control since 1974. Its historic harbour and castle are among the best-known landmarks of the town.',highlights:['Kyrenia Harbour','Kyrenia Castle','Historic Old Town'],beaches:['Coastal areas around the wider region'],food:'Tavernas, cafés and restaurants around the old harbour.'}};
+function cityText(city,key,lang=document.documentElement.lang||'en'){
+ if(lang==='el')return city[key]||'';
+ const translated=cityEnglishCopy[city.id]?.[key];
+ if(translated)return translated;
+ if(key==='name')return cityEnglishNames[city.id]||city.name;
+ return city[key]||'';
+}
 const cities=[
 {id:'nicosia',name:'Λευκωσία',type:'Capital • History • Culture',intro:'Cyprus’ capital blends Venetian walls, museums, cafés and a layered old-city story.',history:'Nicosia has been a major centre of the island for centuries. Its old city is enclosed by distinctive Venetian fortifications, while its streets reflect Byzantine, Lusignan, Venetian, Ottoman and modern influences.',highlights:['Venetian Walls & Famagusta Gate','Leventis Municipal Museum','Ledra Street and the old city','Cyprus Museum'],beaches:['A landlocked city — ideal as a base for culture and day trips','Easy access toward Troodos and coastal cities'],food:'Traditional tavernas, modern Cypriot cuisine, coffee culture and a lively evening scene around the old city and central neighbourhoods.',img:IMG.nicosia,bg:fallback('#8a735f','#d6b58a')},
 {id:'limassol',name:'Λεμεσός',type:'Seafront • Wine • Nightlife',intro:'A cosmopolitan seaside city with a long promenade, marina, dining and easy access to ancient sites.',history:'Limassol grew around an important southern harbour and today combines a modern seafront with historic quarters. Nearby archaeological landscapes connect the area with the ancient kingdoms and medieval history of Cyprus.',highlights:['Limassol Marina','Old Town & Castle area','Kourion archaeological site','Seafront promenade'],beaches:['Lady’s Mile','Governor’s Beach region','Dasoudi area'],food:'Strong restaurant scene, seafood, wine bars and energetic nightlife, with wine villages in the surrounding region.',img:IMG.limassol,bg:fallback('#267c8d','#83c5be')},
@@ -47,16 +56,16 @@ fil:{navHome:'Home',navCities:'Mga Lungsod',navVillages:'Mga Nakatagong Hiyas',n
 const escapeHTML=value=>String(value??'').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));
 
 const cityDirectoryCategories=[
- {id:'all',label:'Όλα',icon:'✦'},
- {id:'attraction',label:'Αξιοθέατα',icon:'🏛️'},
- {id:'beach',label:'Παραλίες',icon:'🏖️'},
- {id:'restaurant',label:'Εστιατόρια',icon:'🍽️'},
- {id:'cafe',label:'Καφετέριες',icon:'☕'},
- {id:'bar',label:'Μπαρ',icon:'🍸'},
- {id:'shop',label:'Καταστήματα',icon:'🛍️'},
- {id:'accommodation',label:'Διαμονή',icon:'🏨'},
- {id:'transport',label:'Μεταφορές',icon:'🚕'},
- {id:'experience',label:'Εμπειρίες',icon:'🌿'}
+ {id:'all',label:'Όλα',en:'All',icon:'✦'},
+ {id:'attraction',label:'Αξιοθέατα',en:'Attractions',icon:'🏛️'},
+ {id:'beach',label:'Παραλίες',en:'Beaches',icon:'🏖️'},
+ {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',icon:'🍽️'},
+ {id:'cafe',label:'Καφετέριες',en:'Cafés',icon:'☕'},
+ {id:'bar',label:'Μπαρ',en:'Bars',icon:'🍸'},
+ {id:'shop',label:'Καταστήματα',en:'Shops',icon:'🛍️'},
+ {id:'accommodation',label:'Διαμονή',en:'Accommodation',icon:'🏨'},
+ {id:'transport',label:'Μεταφορές',en:'Transport',icon:'🚕'},
+ {id:'experience',label:'Εμπειρίες',en:'Experiences',icon:'🌿'}
 ];
 let belovedRegistryRecords=[];
 let belovedPartnerListings=[];
@@ -131,7 +140,7 @@ function renderTouristInformation(id){
   const address=r.address||[r.locality,r.district].filter(Boolean).join(' · ');
   const phone=r.phone?'<a class="tourist-information-phone" href="tel:'+escapeHTML(String(r.phone).replace(/[^+0-9]/g,''))+'">☎ '+escapeHTML(r.phone)+'</a>':'';
   const mapQuery=r.map_search||address||r.name||'';
-  return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>Πληροφορία</span><small>Πηγή προς επιβεβαίωση</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Χάρτης ↗</a>'+phone+'</div></article>';
+  const english=document.documentElement.lang!=='el';return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>'+(english?'Information':'Πληροφορία')+'</span><small>'+(english?'Source to verify':'Πηγή προς επιβεβαίωση')+'</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">'+(english?'Map ↗':'Χάρτης ↗')+'</a>'+phone+'</div></article>';
  }).join('');
 }
 function renderCityDirectory(id){
@@ -142,21 +151,21 @@ function renderCityDirectory(id){
  const all=[...records,...partners].map(r=>({...r,_category:cityCategoryFor(r)}));
  let active='all';
  function draw(){
-  filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${c.label}</button>`).join('');
+  const english=document.documentElement.lang!=='el';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${english?c.en:c.label}</button>`).join('');
   filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.category;draw()}));
   const visible=all.filter(r=>active==='all'||r._category===active);
   if(!visible.length){
-   results.innerHTML=`<div class="city-directory-empty"><strong>Η κατηγορία εμπλουτίζεται</strong><p>Δεν υπάρχουν ακόμη δημοσιευμένες καταχωρίσεις αυτής της κατηγορίας για την περιοχή. Μπορείς να δεις τον χάρτη ή να επιστρέψεις αργότερα.</p></div>`;
+   results.innerHTML=english?`<div class="city-directory-empty"><strong>More listings are on the way</strong><p>There are no published listings in this category for this area yet. Explore the map or check back later.</p></div>`:`<div class="city-directory-empty"><strong>Η κατηγορία εμπλουτίζεται</strong><p>Δεν υπάρχουν ακόμη δημοσιευμένες καταχωρίσεις αυτής της κατηγορίας για την περιοχή. Μπορείς να δεις τον χάρτη ή να επιστρέψεις αργότερα.</p></div>`;
    return;
   }
   results.innerHTML=visible.map(r=>{
    const status=r.status||r.verification_status||'pending_verification';
    const source=r.source_url||r.website||'';
    const loc=[r.locality,r.area,r.district].filter(Boolean).join(' · ');
-   const desc=r.description||r.kind||r.listing_type||'Τοπική καταχώριση';
+   const desc=r.description||r.kind||r.listing_type||(english?'Local listing':'Τοπική καταχώριση');
    const mapQuery=r.map_search||[r.name,r.locality,r.district,'Cyprus'].filter(Boolean).join(' ');
-   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.label||r.kind||'Πληροφορία';
-   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?'Συνεργάτης':'Πηγή προς επιβεβαίωση'}</small></div><h4>${escapeHTML(r.name||r.title||'')}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">Χάρτης ↗</a></div></article>`;
+   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[english?'en':'label']||r.kind||(english?'Information':'Πληροφορία');
+   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(english?'Partner':'Συνεργάτης'):(english?'Source to verify':'Πηγή προς επιβεβαίωση')}</small></div><h4>${escapeHTML(r.name||r.title||'')}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${english?'Map ↗':'Χάρτης ↗'}</a></div></article>`;
   }).join('');
  }
  draw();
@@ -168,12 +177,12 @@ function renderCities(){
  const orderedCities=[...order.map(id=>cities.find(c=>c.id===id)).filter(Boolean),...cities.filter(c=>!order.includes(c.id))];
  grid.innerHTML=orderedCities.map(c=>{
   const image=c.img?'<img src="'+escapeHTML(c.img)+'" alt="'+escapeHTML(c.name)+'" loading="lazy" decoding="async" onerror="this.remove();this.parentElement.classList.add(\'image-fallback\')">':'';
-  return '<article class="city-card" data-city="'+escapeHTML(c.id)+'" tabindex="0" role="button" aria-label="Open '+escapeHTML(c.name)+' destination guide"><div class="city-image" style="background:'+(c.bg||fallback('#4d8aa8','#d7bd78'))+'">'+image+'</div><div class="content"><h3>📍 '+escapeHTML(c.name)+'</h3><p>'+escapeHTML(c.type||'Destination')+'</p><span class="tag">Open destination guide →</span></div></article>';
+  return '<article class="city-card" data-city="'+escapeHTML(c.id)+'" tabindex="0" role="button" aria-label="Open '+escapeHTML(cityText(c,'name'))+' destination guide"><div class="city-image" style="background:'+(c.bg||fallback('#4d8aa8','#d7bd78'))+'">'+image+'</div><div class="content"><h3>📍 '+escapeHTML(cityText(c,'name'))+'</h3><p>'+escapeHTML(cityText(c,'type')||'Destination')+'</p><span class="tag">Open destination guide →</span></div></article>';
  }).join('');
  grid.querySelectorAll('[data-city]').forEach(el=>{el.addEventListener('click',()=>openCity(el.dataset.city));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCity(el.dataset.city)}})});
 
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;const panel=document.querySelector('#destination');panel.dataset.cityId=id;renderTouristInformation(id);renderCityDirectory(id);panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=c.type||'Destination';document.querySelector('#destName').textContent=c.name;document.querySelector('#destIntro').textContent=c.intro||'';const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=c.history||'';document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=c.food||''}
+function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;const panel=document.querySelector('#destination');panel.dataset.cityId=id;renderTouristInformation(id);renderCityDirectory(id);panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=cityText(c,'type')||'Destination';document.querySelector('#destName').textContent=cityText(c,'name');document.querySelector('#destIntro').textContent=cityText(c,'intro');const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=cityText(c,'history');document.querySelector('#destHighlights').replaceChildren(...(c.highlights||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(c.beaches||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=cityText(c,'food')}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (2).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(2).jpg'},
