@@ -24,11 +24,11 @@ async function loadListings(){
      <label>${document.documentElement.lang==="el"?"Τίτλος":"Title"}<input name="title" maxlength="120" value="${esc(item.title)}" required></label>
      <label>${document.documentElement.lang==="el"?"Περιοχή":"Area"}<input name="area" maxlength="120" value="${esc(item.area)}" required></label>
      <label>${document.documentElement.lang==="el"?"Περιγραφή":"Description"}<textarea name="description" maxlength="2000" rows="4" required>${esc(item.description)}</textarea></label>
-     <div class="translation-editor"><h4>English version (optional)</h4>
-      <label>English title<input name="title_en" maxlength="120" value="${esc(en.title||"")}"></label>
-      <label>English area<input name="area_en" maxlength="120" value="${esc(en.area||"")}"></label>
-      <label>English description<textarea name="description_en" maxlength="2000" rows="4">${esc(en.description||"")}</textarea></label>
-      <label>English price / note<input name="price_note_en" maxlength="160" value="${esc(en.price_note||"")}"></label>
+     <div class="translation-editor"><h4>English version (optional) / Αγγλική έκδοση (προαιρετικά)</h4>
+      <label>English title / Τίτλος στα Αγγλικά<input name="title_en" maxlength="120" value="${esc(en.title||"")}"></label>
+      <label>English area / Περιοχή στα Αγγλικά<input name="area_en" maxlength="120" value="${esc(en.area||"")}"></label>
+      <label>English description / Περιγραφή στα Αγγλικά<textarea name="description_en" maxlength="2000" rows="4">${esc(en.description||"")}</textarea></label>
+      <label>English price / note / Τιμή ή σημείωση στα Αγγλικά<input name="price_note_en" maxlength="160" value="${esc(en.price_note||"")}"></label>
      </div>
      <label>${document.documentElement.lang==="el"?"Τιμή / σημείωση":"Price / note"}<input name="price_note" maxlength="160" value="${esc(item.price_note)}"></label>
      <div class="actions"><button>${document.documentElement.lang==="el"?"Αποθήκευση αλλαγών":"Save changes"}</button><button type="button" class="secondary" data-cancel="${esc(item.id)}">${document.documentElement.lang==="el"?"Άκυρο":"Cancel"}</button></div>
