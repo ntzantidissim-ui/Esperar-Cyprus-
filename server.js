@@ -670,12 +670,14 @@ app.get("/api/public/listings", (req,res) => {
  const allowed=["accommodation","restaurant","transport","tour","activity","other"];
  const type=allowed.includes(String(req.query.type||""))?String(req.query.type):"";
  const area=String(req.query.area||"").trim().slice(0,80);
+ const areaEn=String(req.query.area_en||"").trim().slice(0,80);
  const search=String(req.query.q||"").trim().slice(0,100);
  const language=normalizeLanguage(req.query.lang);
  const limit=Math.min(60,Math.max(1,Number.parseInt(req.query.limit,10)||48));
  const where=["l.status='published'"]; const params=[];
  if(type){where.push("l.listing_type=?");params.push(type);}
- if(area){where.push("(l.area LIKE ? OR l.translations_json LIKE ?)");params.push(`%${area}%`,`%${area}%`);}
+ const areaTerms=[...new Set([area,areaEn].filter(Boolean))];
+ if(areaTerms.length){const clauses=areaTerms.flatMap(()=>["l.area LIKE ?","l.translations_json LIKE ?"]);where.push("("+clauses.join(" OR ")+")");for(const term of areaTerms)params.push(`%${term}%`,`%${term}%`);}
  if(search){where.push("(l.title LIKE ? OR l.description LIKE ? OR l.area LIKE ? OR l.translations_json LIKE ?)");const q=`%${search}%`;params.push(q,q,q,q);}
  const rows=db.prepare(`SELECT l.id,l.title,l.listing_type,l.area,l.description,l.price_note,l.translations_json,l.updated_at
   FROM partner_listings l WHERE ${where.join(" AND ")} ORDER BY l.updated_at DESC LIMIT ?`).all(...params,limit);
