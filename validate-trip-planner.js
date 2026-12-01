@@ -2,7 +2,7 @@ import fs from "node:fs";
 import assert from "node:assert/strict";
 const html=fs.readFileSync(new URL("./trip-planner.html",import.meta.url),"utf8");
 const js=fs.readFileSync(new URL("./trip-planner.js",import.meta.url),"utf8");
-const server=fs.readFileSync(new URL("./server/src/server.js",import.meta.url),"utf8");
+const server=fs.readFileSync(new URL("./server.js",import.meta.url),"utf8");
 const registry=JSON.parse(fs.readFileSync(new URL("./data-registry.json",import.meta.url),"utf8"));
 const start=js.indexOf("const LANGS=")+12;
 const end=js.indexOf(", $=id=>document.getElementById",start);
@@ -26,4 +26,4 @@ assert.ok(server.includes("coordinate_verified_at: data.coordinate_verified_at")
 assert.ok(Array.isArray(registry.records));
 assert.equal(registry.records.length,registry.record_count);
 assert.ok(registry.records.length>=144);
-console.log("Trip planner validation PASS: 10 approved complete interface dictionaries, 144 registry records, published CMS feed, verified-coordinate route gate and safe registry/CMS coordinate merge.");
+console.log("Trip planner validation PASS: 10 approved complete interface dictionaries, registry count consistent, published CMS feed, verified-coordinate route gate and safe registry/CMS coordinate merge.");
