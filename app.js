@@ -160,7 +160,7 @@ function cityCategoryFor(record){
  if(c.includes('beach')||/παραλία|beach/.test(k))return 'beach';
  if(c.includes('restaurant'))return 'restaurant';
  if(c.includes('cafe'))return 'cafe';
- if(c.includes('bar'))return 'bar';
+ if(c.includes('bar')||c==='nightlife')return 'bar';
  if(c.includes('shop'))return 'shop';
  if(c.includes('accommodation'))return 'accommodation';
  if(c.includes('transport'))return 'transport';
