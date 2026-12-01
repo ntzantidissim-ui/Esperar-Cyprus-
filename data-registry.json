@@ -3736,6 +3736,80 @@
         "kind": "Rooftop bar & restaurant",
         "description": "A rooftop bar-restaurant on the 7th floor of the Hatzisavvas Building, at the corner of Evagorou Avenue and Omirou Street, overlooking Eleftheria Square and old Nicosia. It combines cocktails, food, music and open-air city views. It operates seasonally: the 2026 season ended on 3 October, and the venue is expected to announce its next reopening. It may remain closed during winter because of rain and weather; check its official social pages or call before visiting.",
         "notes": "Hatzisavvas Building, 2 Evagorou Avenue, 7th floor, Nicosia. Phone: +357 22 253232. Seasonal rooftop venue; winter opening depends on weather and rain. Check Instagram or Facebook before visiting. No verified current average spend per person."
+      },
+      "translations": {
+        "el": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Rooftop bar & restaurant",
+          "description": "Rooftop bar-restaurant στον 7ο όροφο του Μεγάρου Χατζησάββα, στη γωνία Λεωφόρου Ευαγόρου και Ομήρου, με θέα προς την Πλατεία Ελευθερίας και την παλιά Λευκωσία. Συνδυάζει cocktails, φαγητό, μουσική και υπαίθρια θέα στην πόλη. Λειτουργεί εποχικά: η σεζόν του 2026 ολοκληρώθηκε στις 3 Οκτωβρίου και το κατάστημα αναμένεται να ανακοινώσει την επόμενη επαναλειτουργία του. Τον χειμώνα μπορεί να παραμένει κλειστό λόγω βροχών και καιρού· έλεγξε τα επίσημα κοινωνικά δίκτυα ή τηλεφώνησε πριν από την επίσκεψη.",
+          "notes": "Διεύθυνση: Μέγαρο Χατζησάββα, Λεωφόρος Ευαγόρου 2, 7ος όροφος, Λευκωσία. Τηλέφωνο: +357 22 253232. Η λειτουργία είναι εποχική και εξαρτάται από τον καιρό· επιβεβαίωσε πριν πας. Instagram: https://www.instagram.com/balzanicosia/ · Facebook: https://www.facebook.com/balzacyprus. Δεν καταχωρείται σταθερή τιμή ανά άτομο, επειδή δεν επαληθεύτηκε τρέχων τιμοκατάλογος."
+        },
+        "de": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Rooftop-Bar und Restaurant",
+          "description": "Eine Rooftop-Bar und Restaurant in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 2 Evagorou Avenue, Nicosia, Cyprus · Telefon: +357 22 253232 · Quelle: https://www.instagram.com/balzanicosia/"
+        },
+        "fr": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar-restaurant sur toit-terrasse",
+          "description": "Un bar-restaurant sur toit-terrasse à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 2 Evagorou Avenue, Nicosia, Cyprus · Téléphone: +357 22 253232 · Source: https://www.instagram.com/balzanicosia/"
+        },
+        "es": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar-restaurante en azotea",
+          "description": "Un bar-restaurante en azotea en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 2 Evagorou Avenue, Nicosia, Cyprus · Teléfono: +357 22 253232 · Fuente: https://www.instagram.com/balzanicosia/"
+        },
+        "it": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "bar-ristorante panoramico",
+          "description": "Un bar-ristorante panoramico a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 2 Evagorou Avenue, Nicosia, Cyprus · Telefono: +357 22 253232 · Fonte: https://www.instagram.com/balzanicosia/"
+        },
+        "ru": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "бар-ресторан на крыше",
+          "description": "бар-ресторан на крыше в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 2 Evagorou Avenue, Nicosia, Cyprus · Телефон: +357 22 253232 · Источник: https://www.instagram.com/balzanicosia/"
+        },
+        "ar": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار ومطعم على السطح",
+          "description": "بار ومطعم على السطح في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 2 Evagorou Avenue, Nicosia, Cyprus · الهاتف: +357 22 253232 · المصدر: https://www.instagram.com/balzanicosia/"
+        },
+        "pl": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar-restauracja na dachu",
+          "description": "bar-restauracja na dachu w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 2 Evagorou Avenue, Nicosia, Cyprus · Telefon: +357 22 253232 · Źródło: https://www.instagram.com/balzanicosia/"
+        },
+        "zh": {
+          "name": "Balza Rooftop Bar & Restaurant",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "屋顶酒吧餐厅",
+          "description": "位于尼科西亚的屋顶酒吧餐厅。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 2 Evagorou Avenue, Nicosia, Cyprus · 电话: +357 22 253232 · 来源: https://www.instagram.com/balzanicosia/"
+        }
       }
     },
     {
@@ -3761,6 +3835,80 @@
         "kind": "Cocktail bar",
         "description": "A well-known cocktail bar near Nicosia’s old town, known for creative signature cocktails, craft beer, local wine, snacks and a lively patio. Opening hours vary by day; check the venue’s current channels before visiting.",
         "notes": "38 Lord Byron Street, 1096 Nicosia. Listed hours: Mon–Thu 18:00–00:30, Fri 18:00–01:30, Sat 19:00–01:30, Sun 19:00–00:00. Indicative spend: approximately €10–€25 per person based on a third-party listing; check the current menu. Details: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Cocktail bar",
+          "description": "A well-known cocktail bar near Nicosia’s old town, known for creative signature cocktails, craft beer, local wine, snacks and a lively patio. Opening hours vary by day; check the venue’s current channels before visiting.",
+          "notes": "Διεύθυνση: 38 Lord Byron Street, 1096 Λευκωσία. Ωράριο που δημοσιεύεται: Δευτέρα–Πέμπτη 18:00–00:30, Παρασκευή 18:00–01:30, Σάββατο 19:00–01:30, Κυριακή 19:00–00:00. Ενδεικτική δαπάνη: περίπου €10–€25/άτομο σύμφωνα με πρόσφατη καταχώριση τρίτου· επιβεβαίωσε τον τρέχοντα κατάλογο. Επίσημη/ενημερωτική σελίδα: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/ ."
+        },
+        "de": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Quelle: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "fr": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Source: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "es": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Fuente: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "it": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Fonte: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "ru": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Источник: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "ar": {
+          "name": "Lost + Found Drinkery",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · المصدر: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "pl": {
+          "name": "Lost + Found Drinkery",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · Źródło: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        },
+        "zh": {
+          "name": "Lost + Found Drinkery",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 38 Lord Byron Street, 1096 Nicosia, Nicosia, Cyprus · 来源: https://www.exodos.com.cy/en-gb/food-drinks-music/drinks/bars/nicosia/lost-and-found-drinkery/"
+        }
       }
     },
     {
@@ -3786,6 +3934,80 @@
         "kind": "Listening bar & Japanese-inspired small plates",
         "description": "A Japanese-inspired listening bar built around curated vinyl and high-fidelity sound, serving cocktails, highballs, skewers and small plates. The kitchen opens later than the bar; check current hours and reserve ahead at busy times.",
         "notes": "11 Vasilissis Freiderikis Street, 1066 Nicosia. Listed hours: Tue–Sun 17:30–01:00; kitchen opens later, around 19:00. Phone: +357 94 056670. Japanese-inspired listening bar with hi-fi vinyl, cocktails, highballs and small plates/skewers. No average spend is listed without a verified current menu. Website: https://www.ukiyolisteningbar.com/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Listening bar & Japanese-inspired small plates",
+          "description": "A Japanese-inspired listening bar built around curated vinyl and high-fidelity sound, serving cocktails, highballs, skewers and small plates. The kitchen opens later than the bar; check current hours and reserve ahead at busy times.",
+          "notes": "Διεύθυνση: Vasilissis Freiderikis 11, 1066 Λευκωσία. Ωράριο που δημοσιεύεται: Τρίτη–Κυριακή 17:30–01:00 (η κουζίνα ανοίγει αργότερα, περίπου στις 19:00). Τηλέφωνο: +357 94 056670. Ιαπωνικού ύφους listening bar με hi-fi βινύλια, cocktails, highballs και μικρά πιάτα/σουβλάκια. Οι τιμές δεν καταχωρούνται χωρίς επιβεβαιωμένο τρέχον μενού. Επίσημη σελίδα: https://www.ukiyolisteningbar.com/ ."
+        },
+        "de": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Listening-Bar",
+          "description": "Eine Listening-Bar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 94 056670 · Quelle: https://www.ukiyolisteningbar.com/"
+        },
+        "fr": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar d'écoute musicale",
+          "description": "Un bar d'écoute musicale à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Téléphone: +357 94 056670 · Source: https://www.ukiyolisteningbar.com/"
+        },
+        "es": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de escucha musical",
+          "description": "Un bar de escucha musical en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Teléfono: +357 94 056670 · Fuente: https://www.ukiyolisteningbar.com/"
+        },
+        "it": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "listening bar",
+          "description": "Un listening bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Telefono: +357 94 056670 · Fonte: https://www.ukiyolisteningbar.com/"
+        },
+        "ru": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "бар с винилом и музыкой",
+          "description": "бар с винилом и музыкой в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Телефон: +357 94 056670 · Источник: https://www.ukiyolisteningbar.com/"
+        },
+        "ar": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار للاستماع إلى الموسيقى",
+          "description": "بار للاستماع إلى الموسيقى في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · الهاتف: +357 94 056670 · المصدر: https://www.ukiyolisteningbar.com/"
+        },
+        "pl": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar muzyczny",
+          "description": "bar muzyczny w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 94 056670 · Źródło: https://www.ukiyolisteningbar.com/"
+        },
+        "zh": {
+          "name": "Ukiyo Listening Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "音乐欣赏酒吧",
+          "description": "位于尼科西亚的音乐欣赏酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Vasilissis Freiderikis 11, 1066 Nicosia, Nicosia, Cyprus · 电话: +357 94 056670 · 来源: https://www.ukiyolisteningbar.com/"
+        }
       }
     },
     {
@@ -3811,6 +4033,80 @@
         "kind": "Cocktail bar",
         "description": "A central cocktail and wine bar known for carefully prepared drinks and sharing bites. Published listings show it is generally closed on Mondays and Sundays, with evening opening from Tuesday to Saturday; confirm current hours before visiting.",
         "notes": "19 Afroditis Street, 1060 Nicosia. Listed hours: Tue–Thu 17:30–00:30, Fri–Sat 17:30–01:30; closed Sun and Mon. Phone: +357 22 210306. Indicative price category: €€; no reliable fixed average spend per person is published. Confirm before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Mix & Malt",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Cocktail bar",
+          "description": "A central cocktail and wine bar known for carefully prepared drinks and sharing bites. Published listings show it is generally closed on Mondays and Sundays, with evening opening from Tuesday to Saturday; confirm current hours before visiting.",
+          "notes": "Διεύθυνση: Afroditis 19, 1060 Λευκωσία. Ωράριο καταχώρισης: Τρίτη–Πέμπτη 17:30–00:30, Παρασκευή–Σάββατο 17:30–01:30, κλειστά Κυριακή και Δευτέρα. Τηλέφωνο: +357 22 210306. Ενδεικτική κατηγορία τιμών €€· δεν δημοσιεύεται αξιόπιστη σταθερή μέση δαπάνη ανά άτομο. Επιβεβαίωσε πριν την επίσκεψη."
+        },
+        "de": {
+          "name": "Mix & Malt",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Telefon: +357 22 210306 · Quelle: https://goni.house/en/nicosia/mix-malt"
+        },
+        "fr": {
+          "name": "Mix & Malt",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Téléphone: +357 22 210306 · Source: https://goni.house/en/nicosia/mix-malt"
+        },
+        "es": {
+          "name": "Mix & Malt",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Teléfono: +357 22 210306 · Fuente: https://goni.house/en/nicosia/mix-malt"
+        },
+        "it": {
+          "name": "Mix & Malt",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Telefono: +357 22 210306 · Fonte: https://goni.house/en/nicosia/mix-malt"
+        },
+        "ru": {
+          "name": "Mix & Malt",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Телефон: +357 22 210306 · Источник: https://goni.house/en/nicosia/mix-malt"
+        },
+        "ar": {
+          "name": "Mix & Malt",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · الهاتف: +357 22 210306 · المصدر: https://goni.house/en/nicosia/mix-malt"
+        },
+        "pl": {
+          "name": "Mix & Malt",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · Telefon: +357 22 210306 · Źródło: https://goni.house/en/nicosia/mix-malt"
+        },
+        "zh": {
+          "name": "Mix & Malt",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Afroditis 19, 1060 Nicosia, Nicosia, Cyprus · 电话: +357 22 210306 · 来源: https://goni.house/en/nicosia/mix-malt"
+        }
       }
     },
     {
@@ -3836,6 +4132,80 @@
         "kind": "Cocktail & chill bar",
         "description": "A relaxed cocktail and chill bar offering creative drinks, food bites and music at a sociable volume. Check the venue’s current social pages for opening hours and events.",
         "notes": "Tempon, 1016 Nicosia. Phone: +357 70 087300. Listed hours: daily 18:00–01:00. Cocktail and chill bar serving food and creative cocktails with relaxed music. The atmosphere is more lounge than nightclub. No verified current average spend per person is available; check the menu before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Cocktail & chill bar",
+          "description": "A relaxed cocktail and chill bar offering creative drinks, food bites and music at a sociable volume. Check the venue’s current social pages for opening hours and events.",
+          "notes": "Διεύθυνση: Tempon, 1016 Λευκωσία. Τηλέφωνο: +357 70 087300. Δημοσιευμένο ωράριο: καθημερινά 18:00–01:00. Cocktail & chill bar με φαγητό, δημιουργικά cocktails και χαλαρή μουσική. Η ατμόσφαιρα είναι περισσότερο lounge παρά nightclub. Δεν υπάρχει επιβεβαιωμένος τρέχων μέσος λογαριασμός ανά άτομο· έλεγξε τον κατάλογο πριν την επίσκεψη."
+        },
+        "de": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Tempon, 1016 Nicosia, Nicosia, Cyprus · Telefon: +357 70 087300 · Quelle: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "fr": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Tempon, 1016 Nicosia, Nicosia, Cyprus · Téléphone: +357 70 087300 · Source: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "es": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Tempon, 1016 Nicosia, Nicosia, Cyprus · Teléfono: +357 70 087300 · Fuente: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "it": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Tempon, 1016 Nicosia, Nicosia, Cyprus · Telefono: +357 70 087300 · Fonte: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "ru": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Tempon, 1016 Nicosia, Nicosia, Cyprus · Телефон: +357 70 087300 · Источник: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "ar": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Tempon, 1016 Nicosia, Nicosia, Cyprus · الهاتف: +357 70 087300 · المصدر: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "pl": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Tempon, 1016 Nicosia, Nicosia, Cyprus · Telefon: +357 70 087300 · Źródło: https://www.facebook.com/theoldpowerhousechillbar/"
+        },
+        "zh": {
+          "name": "The Old Powerhouse Chill Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Tempon, 1016 Nicosia, Nicosia, Cyprus · 电话: +357 70 087300 · 来源: https://www.facebook.com/theoldpowerhousechillbar/"
+        }
       }
     },
     {
@@ -3861,6 +4231,80 @@
         "kind": "Lounge bar & shisha lounge",
         "description": "A relaxed lounge bar with shisha, cocktails and an extensive food and non-alcoholic drinks menu. Published menus show shisha options at different price tiers; check the current menu and booking availability before visiting.",
         "notes": "6 Georgiou Griva Digeni Avenue, 1066 Nicosia. Listed hours: Mon–Thu and Sun 12:00–01:00; Fri–Sat 12:00–02:00. Phone: +357 22 312560. Indicative published menu prices: shisha €18 / €25 / €65 depending on selection; food approximately €7–€19, with many mains around €12–€19. Prices may change; check the current menu. https://www.santailounge.com/"
+      },
+      "translations": {
+        "el": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Lounge bar & shisha lounge",
+          "description": "A relaxed lounge bar with shisha, cocktails and an extensive food and non-alcoholic drinks menu. Published menus show shisha options at different price tiers; check the current menu and booking availability before visiting.",
+          "notes": "Διεύθυνση: Georgiou Griva Digeni 6, 1066 Λευκωσία. Ωράριο καταχώρισης: Δευτέρα–Πέμπτη και Κυριακή 12:00–01:00, Παρασκευή–Σάββατο 12:00–02:00. Τηλέφωνο: +357 22 312560. Ενδεικτικές τιμές από δημοσιευμένο μενού: shisha €18 / €25 / €65 ανάλογα με την επιλογή, φαγητό περίπου €7–€19 και αρκετά κυρίως πιάτα €12–€19. Οι τιμές μπορεί να αλλάξουν· έλεγξε το τρέχον μενού. https://www.santailounge.com/"
+        },
+        "de": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Loungebar",
+          "description": "Eine Loungebar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 22 312560 · Quelle: https://www.santailounge.com/"
+        },
+        "fr": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar lounge",
+          "description": "Un bar lounge à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Téléphone: +357 22 312560 · Source: https://www.santailounge.com/"
+        },
+        "es": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar lounge",
+          "description": "Un bar lounge en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Teléfono: +357 22 312560 · Fuente: https://www.santailounge.com/"
+        },
+        "it": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "lounge bar",
+          "description": "Un lounge bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Telefono: +357 22 312560 · Fonte: https://www.santailounge.com/"
+        },
+        "ru": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "лаунж-бар",
+          "description": "лаунж-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Телефон: +357 22 312560 · Источник: https://www.santailounge.com/"
+        },
+        "ar": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار لاونج",
+          "description": "بار لاونج في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · الهاتف: +357 22 312560 · المصدر: https://www.santailounge.com/"
+        },
+        "pl": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "lounge bar",
+          "description": "lounge bar w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 22 312560 · Źródło: https://www.santailounge.com/"
+        },
+        "zh": {
+          "name": "Santai Lounge Nicosia",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "休闲酒廊酒吧",
+          "description": "位于尼科西亚的休闲酒廊酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Georgiou Griva Digeni 6, 1066 Nicosia, Nicosia, Cyprus · 电话: +357 22 312560 · 来源: https://www.santailounge.com/"
+        }
       }
     },
     {
@@ -3886,6 +4330,80 @@
         "kind": "Lounge bar & shisha lounge",
         "description": "A central lounge and shisha bar on Themistokli Dervi Street, suited to relaxed drinks and socialising. Opening hours and shisha prices can change; confirm directly with the venue.",
         "notes": "27K Themistokli Dervi Street, 1066 Nicosia. Listings show opening from 16:00 daily, usually until 00:00 Sun–Thu, 02:00 Fri and 01:00 Sat. Phone listed: +357 96 208186. Indicative shisha price around €17 from customer reports, not a verified current menu price. Confirm directly."
+      },
+      "translations": {
+        "el": {
+          "name": "Lux Lounge",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Lounge bar & shisha lounge",
+          "description": "A central lounge and shisha bar on Themistokli Dervi Street, suited to relaxed drinks and socialising. Opening hours and shisha prices can change; confirm directly with the venue.",
+          "notes": "Διεύθυνση: Themistokli Dervi 27K, 1066 Λευκωσία. Ωράριο καταχώρισης: καθημερινά από 16:00, συνήθως έως 00:00 Κυριακή–Πέμπτη, Παρασκευή έως 02:00 και Σάββατο έως 01:00. Τηλέφωνο που εμφανίζεται σε καταχωρίσεις: +357 96 208186. Ενδεικτική τιμή shisha περίπου €17 σύμφωνα με αναφορές πελατών, όχι επίσημο τρέχον τιμοκατάλογο. Επιβεβαίωσε ωράριο και τιμές απευθείας."
+        },
+        "de": {
+          "name": "Lux Lounge",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Loungebar",
+          "description": "Eine Loungebar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 96 208186 · Quelle: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "fr": {
+          "name": "Lux Lounge",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar lounge",
+          "description": "Un bar lounge à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Téléphone: +357 96 208186 · Source: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "es": {
+          "name": "Lux Lounge",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar lounge",
+          "description": "Un bar lounge en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Teléfono: +357 96 208186 · Fuente: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "it": {
+          "name": "Lux Lounge",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "lounge bar",
+          "description": "Un lounge bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Telefono: +357 96 208186 · Fonte: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "ru": {
+          "name": "Lux Lounge",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "лаунж-бар",
+          "description": "лаунж-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Телефон: +357 96 208186 · Источник: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "ar": {
+          "name": "Lux Lounge",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار لاونج",
+          "description": "بار لاونج في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · الهاتف: +357 96 208186 · المصدر: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "pl": {
+          "name": "Lux Lounge",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "lounge bar",
+          "description": "lounge bar w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · Telefon: +357 96 208186 · Źródło: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        },
+        "zh": {
+          "name": "Lux Lounge",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "休闲酒廊酒吧",
+          "description": "位于尼科西亚的休闲酒廊酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · 电话: +357 96 208186 · 来源: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
+        }
       }
     },
     {
@@ -3911,6 +4429,80 @@
         "kind": "Cocktail & tapas bar",
         "description": "A lively cocktail and tapas bar in Nicosia’s old town, known for colourful drinks, sharing plates and DJ-led nights. Event schedules and opening hours may vary, so check before visiting.",
         "notes": "55 Megalou Alexandrou Street, 1010 Nicosia. Phone: +357 22 664488 · Email: info@patiococktailbar.com. Official 2026 spirits menu lists many pours at approximately €9–€13; an updated third-party guide reports a €25 per-person minimum spend, redeemable against food and drinks. Listed hours: Fri–Sat 20:30–03:00, closed other days (confirm before visiting). Official website/menu: https://patiococktailbar.com/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Cocktail & tapas bar",
+          "description": "A lively cocktail and tapas bar in Nicosia’s old town, known for colourful drinks, sharing plates and DJ-led nights. Event schedules and opening hours may vary, so check before visiting.",
+          "notes": "Διεύθυνση: Μεγάλου Αλεξάνδρου 55, 1010 Λευκωσία. Τηλέφωνο: +357 22 664488 · Email: info@patiococktailbar.com. Επίσημο μενού 2026: πολλά spirits ανά ποτήρι περίπου €9–€13· τρίτη ενημερωμένη καταχώριση αναφέρει ελάχιστη κατανάλωση €25/άτομο, η οποία συμψηφίζεται με φαγητό και ποτά. Δημοσιευμένο ωράριο: Παρασκευή–Σάββατο 20:30–03:00, κλειστά τις άλλες ημέρες (επιβεβαίωσε πριν πας). Επίσημη ιστοσελίδα/μενού: https://patiococktailbar.com/ ."
+        },
+        "de": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktail- und Tapasbar",
+          "description": "Eine Cocktail- und Tapasbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Telefon: +357 22 664488 · Quelle: https://patiococktailbar.com/"
+        },
+        "fr": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails et tapas",
+          "description": "Un bar à cocktails et tapas à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Téléphone: +357 22 664488 · Source: https://patiococktailbar.com/"
+        },
+        "es": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles y tapas",
+          "description": "Un bar de cócteles y tapas en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Teléfono: +357 22 664488 · Fuente: https://patiococktailbar.com/"
+        },
+        "it": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar con tapas",
+          "description": "Un cocktail bar con tapas a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Telefono: +357 22 664488 · Fonte: https://patiococktailbar.com/"
+        },
+        "ru": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар с тапас",
+          "description": "коктейль-бар с тапас в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Телефон: +357 22 664488 · Источник: https://patiococktailbar.com/"
+        },
+        "ar": {
+          "name": "Patio Cocktail Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل وتاباس",
+          "description": "بار كوكتيل وتاباس في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · الهاتف: +357 22 664488 · المصدر: https://patiococktailbar.com/"
+        },
+        "pl": {
+          "name": "Patio Cocktail Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy z tapas",
+          "description": "bar koktajlowy z tapas w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · Telefon: +357 22 664488 · Źródło: https://patiococktailbar.com/"
+        },
+        "zh": {
+          "name": "Patio Cocktail Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒与小食酒吧",
+          "description": "位于尼科西亚的鸡尾酒与小食酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Alexander the Great 55, 1010 Nicosia, Nicosia, Cyprus · 电话: +357 22 664488 · 来源: https://patiococktailbar.com/"
+        }
       }
     },
     {
@@ -3936,6 +4528,80 @@
         "kind": "Live music bar & restaurant",
         "description": "A weekend live-music venue combining Greek-style live entertainment, food and drinks. It is generally listed for Friday and Saturday nights; confirm the programme, reservations and any package prices directly before going.",
         "notes": "89 Makedonitisis Avenue, Strovolos, Nicosia. Phone: +357 97 810303. Listed hours: Friday 21:00–03:30 and Saturday 21:00–04:00. Greek live music and club nights with food. Indicative price mentioned in customer reviews: a package around €25 including meze and Cypriot drinks; this is not a verified current menu price. Confirm the programme, entry and reservations on Instagram."
+      },
+      "translations": {
+        "el": {
+          "name": "Barel Live Clubbing",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Live music bar & restaurant",
+          "description": "A weekend live-music venue combining Greek-style live entertainment, food and drinks. It is generally listed for Friday and Saturday nights; confirm the programme, reservations and any package prices directly before going.",
+          "notes": "Διεύθυνση: Μακεδονιτίσσης 89, Στρόβολος, Λευκωσία. Τηλέφωνο: +357 97 810303. Δημοσιευμένο ωράριο: Παρασκευή 21:00–03:30 και Σάββατο 21:00–04:00. Live ελληνική μουσική και βραδιές clubbing με φαγητό. Ενδεικτική τιμή που αναφέρεται σε κριτικές: πακέτο περίπου €25 με μεζέ και κυπριακά ποτά· δεν αποτελεί επιβεβαιωμένο τρέχον τιμοκατάλογο. Επιβεβαίωσε το πρόγραμμα, την είσοδο και τις κρατήσεις στο Instagram."
+        },
+        "de": {
+          "name": "Barel Live Clubbing",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Bar mit Livemusik",
+          "description": "Eine Bar mit Livemusik in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Telefon: +357 97 810303 · Quelle: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "fr": {
+          "name": "Barel Live Clubbing",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar avec musique live",
+          "description": "Un bar avec musique live à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Téléphone: +357 97 810303 · Source: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "es": {
+          "name": "Barel Live Clubbing",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar con música en directo",
+          "description": "Un bar con música en directo en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Teléfono: +357 97 810303 · Fuente: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "it": {
+          "name": "Barel Live Clubbing",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "bar con musica dal vivo",
+          "description": "Un bar con musica dal vivo a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Telefono: +357 97 810303 · Fonte: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "ru": {
+          "name": "Barel Live Clubbing",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "бар с живой музыкой",
+          "description": "бар с живой музыкой в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Телефон: +357 97 810303 · Источник: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "ar": {
+          "name": "Barel Live Clubbing",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار للموسيقى الحية",
+          "description": "بار للموسيقى الحية في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · الهاتف: +357 97 810303 · المصدر: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "pl": {
+          "name": "Barel Live Clubbing",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar z muzyką na żywo",
+          "description": "bar z muzyką na żywo w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · Telefon: +357 97 810303 · Źródło: https://www.instagram.com/barel_liveclubbing/"
+        },
+        "zh": {
+          "name": "Barel Live Clubbing",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "现场音乐酒吧",
+          "description": "位于尼科西亚的现场音乐酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Makedonitisis 89, Strovolos, Nicosia, Nicosia, Cyprus · 电话: +357 97 810303 · 来源: https://www.instagram.com/barel_liveclubbing/"
+        }
       }
     },
     {
@@ -3961,6 +4627,80 @@
         "kind": "Craft beer bar",
         "description": "A specialist craft beer bar in old Nicosia, with rotating draught taps and a changing selection of bottled and canned beers. The venue publishes daily opening hours; check its website for the current selection and details.",
         "notes": "7 Pigmalionos Street, Old Nicosia 1010. Published hours: daily 18:00–01:00. Phone: +357 22 264007. Craft beer bar with rotating taps and a wide selection of bottled and canned beers. No average spend is listed without a verified current menu. Website: https://www.brewfellas.com/bar/"
+      },
+      "translations": {
+        "el": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Craft beer bar",
+          "description": "A specialist craft beer bar in old Nicosia, with rotating draught taps and a changing selection of bottled and canned beers. The venue publishes daily opening hours; check its website for the current selection and details.",
+          "notes": "Διεύθυνση: Pigmalionos 7, Παλιά Λευκωσία 1010. Επίσημο ωράριο: καθημερινά 18:00–01:00. Τηλέφωνο: +357 22 264007. Craft beer bar με 12 εναλλασσόμενες βαρελίσιες κάνουλες και μεγάλη επιλογή εμφιαλωμένων/κουτιών. Δεν καταχωρείται εκτίμηση ανά άτομο χωρίς επαληθευμένο τρέχον μενού. Επίσημη σελίδα: https://www.brewfellas.com/bar/"
+        },
+        "de": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Craft-Beer-Bar",
+          "description": "Eine Craft-Beer-Bar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Telefon: +357 22 264007 · Quelle: https://www.brewfellas.com/bar/"
+        },
+        "fr": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à bières artisanales",
+          "description": "Un bar à bières artisanales à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Téléphone: +357 22 264007 · Source: https://www.brewfellas.com/bar/"
+        },
+        "es": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cerveza artesanal",
+          "description": "Un bar de cerveza artesanal en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Teléfono: +357 22 264007 · Fuente: https://www.brewfellas.com/bar/"
+        },
+        "it": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "bar di birre artigianali",
+          "description": "Un bar di birre artigianali a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Telefono: +357 22 264007 · Fonte: https://www.brewfellas.com/bar/"
+        },
+        "ru": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "бар крафтового пива",
+          "description": "бар крафтового пива в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Телефон: +357 22 264007 · Источник: https://www.brewfellas.com/bar/"
+        },
+        "ar": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار للبيرة الحرفية",
+          "description": "بار للبيرة الحرفية في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · الهاتف: +357 22 264007 · المصدر: https://www.brewfellas.com/bar/"
+        },
+        "pl": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar z piwem rzemieślniczym",
+          "description": "bar z piwem rzemieślniczym w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · Telefon: +357 22 264007 · Źródło: https://www.brewfellas.com/bar/"
+        },
+        "zh": {
+          "name": "Brewfellas Beer Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "精酿啤酒吧",
+          "description": "位于尼科西亚的精酿啤酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Pigmalionos 7, 1010 Nicosia, Nicosia, Cyprus · 电话: +357 22 264007 · 来源: https://www.brewfellas.com/bar/"
+        }
       }
     },
     {
@@ -3986,6 +4726,80 @@
         "kind": "Rock bar & pub",
         "description": "A rock-themed bar and pub in Strovolos, known for its music-led atmosphere and drinks. The venue is listed in the Cyprus government’s entertainment-establishment register; check its website for current hours and events.",
         "notes": "2B–C Michalaki Paridi Street, Strovolos 2064, Nicosia. Phone: +357 22 666138. Listed hours: Sun–Thu 16:30–02:00, Fri–Sat 16:30–03:00. Indicative spend from a third-party listing: approximately €5–€10 per person; some individual reviews report higher spend when food is included. Long-running rock bar established in 1988, serving beer and food. Official website: https://recklessbar.com/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Reckless Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Rock bar & pub",
+          "description": "A rock-themed bar and pub in Strovolos, known for its music-led atmosphere and drinks. The venue is listed in the Cyprus government’s entertainment-establishment register; check its website for current hours and events.",
+          "notes": "Διεύθυνση: Michalaki Paridi 2B-C, Στρόβολος 2064, Λευκωσία. Τηλέφωνο: +357 22 666138. Δημοσιευμένο ωράριο: Κυριακή–Πέμπτη 16:30–02:00, Παρασκευή–Σάββατο 16:30–03:00. Ενδεικτική δαπάνη από καταχώριση τρίτου: περίπου €5–€10/άτομο, με μεμονωμένες κριτικές να αναφέρουν υψηλότερο ποσό όταν περιλαμβάνεται φαγητό. Ιστορικό rock bar που λειτουργεί από το 1988, με μπίρες και φαγητό. Επίσημη ιστοσελίδα: https://recklessbar.com/ ."
+        },
+        "de": {
+          "name": "Reckless Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Rock-Pub",
+          "description": "Eine Rock-Pub in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Telefon: +357 22 666138 · Quelle: https://recklessbar.com/"
+        },
+        "fr": {
+          "name": "Reckless Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "pub rock",
+          "description": "Un pub rock à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Téléphone: +357 22 666138 · Source: https://recklessbar.com/"
+        },
+        "es": {
+          "name": "Reckless Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "pub de rock",
+          "description": "Un pub de rock en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Teléfono: +357 22 666138 · Fuente: https://recklessbar.com/"
+        },
+        "it": {
+          "name": "Reckless Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "pub rock",
+          "description": "Un pub rock a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Telefono: +357 22 666138 · Fonte: https://recklessbar.com/"
+        },
+        "ru": {
+          "name": "Reckless Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "рок-паб",
+          "description": "рок-паб в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Телефон: +357 22 666138 · Источник: https://recklessbar.com/"
+        },
+        "ar": {
+          "name": "Reckless Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "حانة روك",
+          "description": "حانة روك في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · الهاتف: +357 22 666138 · المصدر: https://recklessbar.com/"
+        },
+        "pl": {
+          "name": "Reckless Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "rockowy pub",
+          "description": "rockowy pub w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · Telefon: +357 22 666138 · Źródło: https://recklessbar.com/"
+        },
+        "zh": {
+          "name": "Reckless Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "摇滚酒吧",
+          "description": "位于尼科西亚的摇滚酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Michalaki Paridi 2B-C, Strovolos 2064, Nicosia, Nicosia, Cyprus · 电话: +357 22 666138 · 来源: https://recklessbar.com/"
+        }
       }
     },
     {
@@ -4011,6 +4825,80 @@
         "kind": "Sports bar & grill",
         "description": "A sports bar and grill in Egkomi serving food and drinks in a casual setting. The Cyprus government’s January 2026 register lists the venue at this address and phone number; check its social page for current hours and sports screenings.",
         "notes": "13 28th October Street, Egkomi 2414, Nicosia. Phone: +357 22 750700. Listed hours: Mon–Fri 16:00–01:00, Sat–Sun 12:00–01:00. Indicative spend from directory listings: approximately €15–€20 per person, depending on food and drinks. Sports bar & grill with burgers, steaks, pizza, beer and sports screenings. Reservations are recommended on match nights. Facebook: https://m.facebook.com/findersbar/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Finders Bar & Grill",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Sports bar & grill",
+          "description": "A sports bar and grill in Egkomi serving food and drinks in a casual setting. The Cyprus government’s January 2026 register lists the venue at this address and phone number; check its social page for current hours and sports screenings.",
+          "notes": "Διεύθυνση: 28th October 13, Έγκωμη 2414, Λευκωσία. Τηλέφωνο: +357 22 750700. Δημοσιευμένο ωράριο: Δευτέρα–Παρασκευή 16:00–01:00, Σάββατο–Κυριακή 12:00–01:00. Ενδεικτική δαπάνη από καταχωρίσεις: περίπου €15–€20/άτομο, ανάλογα με φαγητό και ποτά. Sports bar & grill με burgers, steaks, pizza, μπίρες και αθλητικές μεταδόσεις. Κρατήσεις προτείνονται σε βραδιές αγώνων. Facebook: https://m.facebook.com/findersbar/ ."
+        },
+        "de": {
+          "name": "Finders Bar & Grill",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Sportbar",
+          "description": "Eine Sportbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Telefon: +357 22 750700 · Quelle: https://m.facebook.com/findersbar/"
+        },
+        "fr": {
+          "name": "Finders Bar & Grill",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar sportif",
+          "description": "Un bar sportif à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Téléphone: +357 22 750700 · Source: https://m.facebook.com/findersbar/"
+        },
+        "es": {
+          "name": "Finders Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar deportivo",
+          "description": "Un bar deportivo en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Teléfono: +357 22 750700 · Fuente: https://m.facebook.com/findersbar/"
+        },
+        "it": {
+          "name": "Finders Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "sports bar",
+          "description": "Un sports bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Telefono: +357 22 750700 · Fonte: https://m.facebook.com/findersbar/"
+        },
+        "ru": {
+          "name": "Finders Bar & Grill",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "спорт-бар",
+          "description": "спорт-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Телефон: +357 22 750700 · Источник: https://m.facebook.com/findersbar/"
+        },
+        "ar": {
+          "name": "Finders Bar & Grill",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار رياضي",
+          "description": "بار رياضي في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · الهاتف: +357 22 750700 · المصدر: https://m.facebook.com/findersbar/"
+        },
+        "pl": {
+          "name": "Finders Bar & Grill",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar sportowy",
+          "description": "bar sportowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · Telefon: +357 22 750700 · Źródło: https://m.facebook.com/findersbar/"
+        },
+        "zh": {
+          "name": "Finders Bar & Grill",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "体育酒吧",
+          "description": "位于尼科西亚的体育酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 28th October 13, Egkomi 2414, Nicosia, Nicosia, Cyprus · 电话: +357 22 750700 · 来源: https://m.facebook.com/findersbar/"
+        }
       }
     },
     {
@@ -4036,6 +4924,80 @@
         "kind": "Rock pub, sports bar & grill",
         "description": "A well-known rock-style pub and bar & grill with burgers, a broad beer selection, live music and sports broadcasts. Its official website lists daily opening from 12:00 to 02:00; check its events page for live performances and match schedules.",
         "notes": "7 Mykinon Street, 1065 Nicosia. Published hours: daily 12:00–02:00. Phone: +357 70 006300. Rock pub and bar & grill with burgers, food, a wide beer selection, live music and sports broadcasts. Spend depends on food and drinks; check the current menu. Website: https://moondogs.com.cy/"
+      },
+      "translations": {
+        "el": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Rock pub, sports bar & grill",
+          "description": "A well-known rock-style pub and bar & grill with burgers, a broad beer selection, live music and sports broadcasts. Its official website lists daily opening from 12:00 to 02:00; check its events page for live performances and match schedules.",
+          "notes": "Διεύθυνση: Mykinon 7, 1065 Λευκωσία. Επίσημο ωράριο: καθημερινά 12:00–02:00. Τηλέφωνο: +357 70 006300. Rock pub και bar & grill με burgers, φαγητό, μεγάλη ποικιλία μπίρας, ζωντανή μουσική και αθλητικές μεταδόσεις. Η τιμή ανά άτομο εξαρτάται από φαγητό και ποτά· έλεγξε το τρέχον μενού. Επίσημη σελίδα: https://moondogs.com.cy/"
+        },
+        "de": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Sportbar",
+          "description": "Eine Sportbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Telefon: +357 70 006300 · Quelle: https://moondogs.com.cy/"
+        },
+        "fr": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar sportif",
+          "description": "Un bar sportif à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Téléphone: +357 70 006300 · Source: https://moondogs.com.cy/"
+        },
+        "es": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar deportivo",
+          "description": "Un bar deportivo en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Teléfono: +357 70 006300 · Fuente: https://moondogs.com.cy/"
+        },
+        "it": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "sports bar",
+          "description": "Un sports bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Telefono: +357 70 006300 · Fonte: https://moondogs.com.cy/"
+        },
+        "ru": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "спорт-бар",
+          "description": "спорт-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Телефон: +357 70 006300 · Источник: https://moondogs.com.cy/"
+        },
+        "ar": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار رياضي",
+          "description": "بار رياضي في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · الهاتف: +357 70 006300 · المصدر: https://moondogs.com.cy/"
+        },
+        "pl": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar sportowy",
+          "description": "bar sportowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · Telefon: +357 70 006300 · Źródło: https://moondogs.com.cy/"
+        },
+        "zh": {
+          "name": "Moondog’s Bar & Grill",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "体育酒吧",
+          "description": "位于尼科西亚的体育酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Mykinon 7, 1065 Nicosia, Nicosia, Cyprus · 电话: +357 70 006300 · 来源: https://moondogs.com.cy/"
+        }
       }
     },
     {
@@ -4061,6 +5023,80 @@
         "kind": "Cocktail & wine bar",
         "description": "An intimate retro-industrial cocktail and wine bar in central Nicosia, serving signature cocktails, wine, cheese and charcuterie platters, homemade pizza and occasional live music. Generally open Tuesday to Saturday; check current hours before visiting.",
         "notes": "15 Stasandrou Street, corner of 10A Iras Street, 1060 Nicosia. Phones: +357 99 993864 / +357 22 422412. Hours: Tue–Fri 17:30–01:30, Sat 18:00–02:00; closed Sun and Mon. Indicative spend from recent reviews: approximately €10–€25 per person; one third-party listing typically shows €10–€15. Cocktails, wine, cheese and charcuterie platters, homemade pizza and music nights. Instagram: https://www.instagram.com/lolabar.nic/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Lola Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Cocktail & wine bar",
+          "description": "An intimate retro-industrial cocktail and wine bar in central Nicosia, serving signature cocktails, wine, cheese and charcuterie platters, homemade pizza and occasional live music. Generally open Tuesday to Saturday; check current hours before visiting.",
+          "notes": "Διεύθυνση: Stasandrou 15, γωνία με Iras 10A, 1060 Λευκωσία. Τηλέφωνα: +357 99 993864 / +357 22 422412. Ωράριο: Τρίτη–Παρασκευή 17:30–01:30, Σάββατο 18:00–02:00, κλειστά Κυριακή και Δευτέρα. Ενδεικτική δαπάνη από πρόσφατες κριτικές: περίπου €10–€25 ανά άτομο· καταχώριση τρίτου δίνει συνήθως €10–€15. Cocktails, κρασί, platters τυριών/αλλαντικών, σπιτική πίτσα και μουσικές βραδιές. Instagram: https://www.instagram.com/lolabar.nic/ ."
+        },
+        "de": {
+          "name": "Lola Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Telefon: +357 99 993864 / / +357 22 422412 · Quelle: https://cyprusbites.com/bar/lola-bar"
+        },
+        "fr": {
+          "name": "Lola Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Téléphone: +357 99 993864 / / +357 22 422412 · Source: https://cyprusbites.com/bar/lola-bar"
+        },
+        "es": {
+          "name": "Lola Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Teléfono: +357 99 993864 / / +357 22 422412 · Fuente: https://cyprusbites.com/bar/lola-bar"
+        },
+        "it": {
+          "name": "Lola Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Telefono: +357 99 993864 / / +357 22 422412 · Fonte: https://cyprusbites.com/bar/lola-bar"
+        },
+        "ru": {
+          "name": "Lola Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Телефон: +357 99 993864 / / +357 22 422412 · Источник: https://cyprusbites.com/bar/lola-bar"
+        },
+        "ar": {
+          "name": "Lola Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · الهاتف: +357 99 993864 / / +357 22 422412 · المصدر: https://cyprusbites.com/bar/lola-bar"
+        },
+        "pl": {
+          "name": "Lola Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · Telefon: +357 99 993864 / / +357 22 422412 · Źródło: https://cyprusbites.com/bar/lola-bar"
+        },
+        "zh": {
+          "name": "Lola Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 15 Stasandrou Street, Nicosia 1060, Nicosia, Cyprus · 电话: +357 99 993864 / / +357 22 422412 · 来源: https://cyprusbites.com/bar/lola-bar"
+        }
       }
     },
     {
@@ -4086,6 +5122,80 @@
         "kind": "Pub & cocktail bar",
         "description": "A long-running Nicosia pub with a relaxed courtyard, rock, blues and soul music, DJs, beers, spirits and cocktails. Published listings show evening opening throughout the week; confirm current hours and live-music programme.",
         "notes": "2 Vasilissis Freiderikis Street, 1066 Nicosia. Phone: +357 96 452026 (as listed in the Cyprus government entertainment-venue register). Local guides list opening around 19:30–02:30 daily, until 02:45 on Fridays and Saturdays. Indicative spend: cocktails around €7–€8.50, or approximately €5–€15 per person overall according to third-party listings. Pub with a courtyard, beers, cocktails, whisky, music and a pool table. Instagram: https://www.instagram.com/newdivisionpub/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "New Division",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Pub & cocktail bar",
+          "description": "A long-running Nicosia pub with a relaxed courtyard, rock, blues and soul music, DJs, beers, spirits and cocktails. Published listings show evening opening throughout the week; confirm current hours and live-music programme.",
+          "notes": "Διεύθυνση: Vasilissis Freiderikis 2, 1066 Λευκωσία. Τηλέφωνο: +357 96 452026 (όπως αναγράφεται στον επίσημο κατάλογο κέντρων αναψυχής του gov.cy). Δημοσιευμένο ωράριο από τοπικούς οδηγούς: καθημερινά περίπου 19:30–02:30, Παρασκευή–Σάββατο έως 02:45. Ενδεικτική δαπάνη: περίπου €7–€8,50 για cocktails ή €5–€15/άτομο συνολικά σύμφωνα με καταχωρίσεις τρίτων. Pub με αυλή, μπίρες, cocktails, whisky, μουσική και τραπέζι μπιλιάρδου. Instagram: https://www.instagram.com/newdivisionpub/ ."
+        },
+        "de": {
+          "name": "New Division",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Telefon: +357 96 452026 ( · Quelle: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "fr": {
+          "name": "New Division",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Téléphone: +357 96 452026 ( · Source: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "es": {
+          "name": "New Division",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Teléfono: +357 96 452026 ( · Fuente: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "it": {
+          "name": "New Division",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Telefono: +357 96 452026 ( · Fonte: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "ru": {
+          "name": "New Division",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Телефон: +357 96 452026 ( · Источник: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "ar": {
+          "name": "New Division",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · الهاتف: +357 96 452026 ( · المصدر: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "pl": {
+          "name": "New Division",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · Telefon: +357 96 452026 ( · Źródło: https://cyprusen.wiz-guide.com/places/new-division/409"
+        },
+        "zh": {
+          "name": "New Division",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 2 Vasilissis Freiderikis Street, Nicosia 1066, Nicosia, Cyprus · 电话: +357 96 452026 ( · 来源: https://cyprusen.wiz-guide.com/places/new-division/409"
+        }
       }
     },
     {
@@ -4111,6 +5221,80 @@
         "kind": "Pub, whisky bar & grill",
         "description": "A classic pub and bar & grill in old Nicosia, known for its beer and whisky selection, grilled food and occasional live-music or jazz events. Some event nights may have a cover charge; confirm this when booking.",
         "notes": "8 Platonos Street, Old Nicosia 1011. Phone: +357 22 666552. Listed hours: Mon–Thu 19:00–01:00, Fri–Sat 19:00–02:00, Sun 19:00–00:30. Pub with a broad beer and whisky selection, burgers and comfort food, plus selected music/jazz nights. Spend depends on food and drinks; no specific amount is listed without a current menu. Facebook: https://www.facebook.com/PlatosBar/ ."
+      },
+      "translations": {
+        "el": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Pub, whisky bar & grill",
+          "description": "A classic pub and bar & grill in old Nicosia, known for its beer and whisky selection, grilled food and occasional live-music or jazz events. Some event nights may have a cover charge; confirm this when booking.",
+          "notes": "Διεύθυνση: Platonos 8, παλιά Λευκωσία 1011. Τηλέφωνο: +357 22 666552. Δημοσιευμένο ωράριο: Δευτέρα–Πέμπτη 19:00–01:00, Παρασκευή–Σάββατο 19:00–02:00, Κυριακή 19:00–00:30. Pub με μεγάλη επιλογή μπίρας και whisky, burgers και comfort food, καθώς και επιλεγμένες βραδιές μουσικής/jazz. Οι τιμές ανά άτομο διαφέρουν ανάλογα με φαγητό και ποτά· δεν καταχωρείται συγκεκριμένο ποσό χωρίς τρέχον μενού. Facebook: https://www.facebook.com/PlatosBar/ ."
+        },
+        "de": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Pub",
+          "description": "Eine Pub in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Telefon: +357 22 666552 · Quelle: https://www.facebook.com/PlatosBar/"
+        },
+        "fr": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "pub",
+          "description": "Un pub à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Téléphone: +357 22 666552 · Source: https://www.facebook.com/PlatosBar/"
+        },
+        "es": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "pub",
+          "description": "Un pub en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Teléfono: +357 22 666552 · Fuente: https://www.facebook.com/PlatosBar/"
+        },
+        "it": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "pub",
+          "description": "Un pub a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Telefono: +357 22 666552 · Fonte: https://www.facebook.com/PlatosBar/"
+        },
+        "ru": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "паб",
+          "description": "паб в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Телефон: +357 22 666552 · Источник: https://www.facebook.com/PlatosBar/"
+        },
+        "ar": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "حانة",
+          "description": "حانة في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · الهاتف: +357 22 666552 · المصدر: https://www.facebook.com/PlatosBar/"
+        },
+        "pl": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "pub",
+          "description": "pub w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · Telefon: +357 22 666552 · Źródło: https://www.facebook.com/PlatosBar/"
+        },
+        "zh": {
+          "name": "Plato’s Bar & Grill",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "酒馆",
+          "description": "位于尼科西亚的酒馆。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: 8 Platonos Street, Old Nicosia 1011, Nicosia, Cyprus · 电话: +357 22 666552 · 来源: https://www.facebook.com/PlatosBar/"
+        }
       }
     },
     {
@@ -4136,6 +5320,80 @@
         "kind": "Wine & cocktail bar",
         "description": "Wine and cocktail bar near central Nicosia, listed at 2–4 Archbishop Makariou III Avenue. Recent directory information reports the venue as temporarily closed, so visitors should verify directly whether it has reopened before planning a visit.",
         "notes": "2–4 Archbishop Makariou III Avenue, Nicosia 1065. Phone: +357 96 214105. Recent directory information reports the venue as temporarily closed. Verify reopening directly before visiting. Older listings indicate an indicative spend of approximately €9–€22 per person, which may no longer be current."
+      },
+      "translations": {
+        "el": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Wine & cocktail bar",
+          "description": "Wine and cocktail bar near central Nicosia, listed at 2–4 Archbishop Makariou III Avenue. Recent directory information reports the venue as temporarily closed, so visitors should verify directly whether it has reopened before planning a visit.",
+          "notes": "Διεύθυνση: Archbishop Makariou III Avenue 2–4, Nicosia 1065. Τηλέφωνο: +357 96 214105. Τα ωράρια και οι τιμές ενδέχεται να αλλάζουν· επιβεβαίωσε απευθείας πριν την επίσκεψη. Υπάρχει πρόσφατη αναφορά ότι είναι προσωρινά κλειστό· απαιτείται επιβεβαίωση επαναλειτουργίας."
+        },
+        "de": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Cocktailbar",
+          "description": "Eine Cocktailbar in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Telefon: +357 96 214105 · Quelle: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "fr": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "bar à cocktails",
+          "description": "Un bar à cocktails à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Téléphone: +357 96 214105 · Source: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "es": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "bar de cócteles",
+          "description": "Un bar de cócteles en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Teléfono: +357 96 214105 · Fuente: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "it": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "cocktail bar",
+          "description": "Un cocktail bar a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Telefono: +357 96 214105 · Fonte: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "ru": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "коктейль-бар",
+          "description": "коктейль-бар в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Телефон: +357 96 214105 · Источник: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "ar": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار كوكتيل",
+          "description": "بار كوكتيل في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · الهاتف: +357 96 214105 · المصدر: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "pl": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "bar koktajlowy",
+          "description": "bar koktajlowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · Telefon: +357 96 214105 · Źródło: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        },
+        "zh": {
+          "name": "2033 Wine & Cocktail Bar",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "鸡尾酒吧",
+          "description": "位于尼科西亚的鸡尾酒吧。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Archbishop Makariou III Avenue 2–4, Nicosia 1065, Nicosia, Cyprus · 电话: +357 96 214105 · 来源: https://www.waze.com/live-map/directions/cy/lefkosia/nicosia/2033-wine-and-cocktail-bar"
+        }
       }
     },
     {
@@ -4161,6 +5419,80 @@
         "kind": "Jazz, blues & live music club",
         "description": "A live-music club in the heart of old Nicosia, opposite the Cyprus Coin Museum, presenting jazz, blues, soul, Latin and world music. The official venue website publishes its event calendar and ticket information; check the programme and reserve ahead.",
         "notes": "63 Faneromenis Street, 1011 Nicosia, opposite the Cyprus Coin Museum. Reservations: +357 95 147711. Official website: https://sarahsjazzclub.com/ . The programme is event-based; some nights are free while others require advance tickets. Check the official events calendar for each show's time and ticket price."
+      },
+      "translations": {
+        "el": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Λευκωσία",
+          "district": "Λευκωσία",
+          "kind": "Jazz, blues & live music club",
+          "description": "A live-music club in the heart of old Nicosia, opposite the Cyprus Coin Museum, presenting jazz, blues, soul, Latin and world music. The official venue website publishes its event calendar and ticket information; check the programme and reserve ahead.",
+          "notes": "Διεύθυνση: Faneromenis 63, 1011 Λευκωσία, απέναντι από το Cyprus Coin Museum. Κρατήσεις: +357 95 147711. Επίσημη ιστοσελίδα: https://sarahsjazzclub.com/ . Το πρόγραμμα ενημερώνεται ανά εκδήλωση· υπάρχουν βραδιές με ελεύθερη είσοδο και άλλες με προπώληση εισιτηρίων. Έλεγξε το ημερολόγιο εκδηλώσεων για την τιμή και την ώρα κάθε βραδιάς."
+        },
+        "de": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Nikosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Jazz- und Bluesclub",
+          "description": "Eine Jazz- und Bluesclub in Nikosia. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Programm und Verfügbarkeit können sich ändern. Bitte vor dem Besuch die offiziellen Kanäle prüfen. · Adresse: Faneromenis 63, Nicosia 1011, Cyprus · Telefon: +357 95 147711 · Quelle: https://sarahsjazzclub.com/"
+        },
+        "fr": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Nicosie",
+          "district": "district de Nicosie",
+          "kind": "club de jazz et de blues",
+          "description": "Un club de jazz et de blues à Nicosie. Consultez le site officiel ou les réseaux sociaux pour les horaires, les événements et les changements saisonniers.",
+          "notes": "Les horaires, le programme et la disponibilité peuvent changer. Vérifiez les canaux officiels avant votre visite. · Adresse: Faneromenis 63, Nicosia 1011, Cyprus · Téléphone: +357 95 147711 · Source: https://sarahsjazzclub.com/"
+        },
+        "es": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Nicosia",
+          "district": "distrito de Nicosia",
+          "kind": "club de jazz y blues",
+          "description": "Un club de jazz y blues en Nicosia. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y cambios de temporada.",
+          "notes": "Los horarios, el programa y la disponibilidad pueden cambiar. Consulte los canales oficiales antes de su visita. · Dirección: Faneromenis 63, Nicosia 1011, Cyprus · Teléfono: +357 95 147711 · Fuente: https://sarahsjazzclub.com/"
+        },
+        "it": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "club jazz e blues",
+          "description": "Un club jazz e blues a Nicosia. Consulta il sito ufficiale o i canali social per orari, eventi e variazioni stagionali.",
+          "notes": "Orari, programma e disponibilità possono cambiare. Verifica i canali ufficiali prima della visita. · Indirizzo: Faneromenis 63, Nicosia 1011, Cyprus · Telefono: +357 95 147711 · Fonte: https://sarahsjazzclub.com/"
+        },
+        "ru": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Никосия",
+          "district": "район Никосия",
+          "kind": "джаз- и блюз-клуб",
+          "description": "джаз- и блюз-клуб в городе Никосия. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, программа и доступность могут меняться. Перед посещением проверьте официальные каналы. · Адрес: Faneromenis 63, Nicosia 1011, Cyprus · Телефон: +357 95 147711 · Источник: https://sarahsjazzclub.com/"
+        },
+        "ar": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "نيقوسيا",
+          "district": "منطقة نيقوسيا",
+          "kind": "نادي جاز وبلوز",
+          "description": "نادي جاز وبلوز في نيقوسيا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات والتغييرات الموسمية.",
+          "notes": "قد تتغير ساعات العمل والبرنامج والتوافر. يُرجى التحقق من القنوات الرسمية قبل الزيارة. · العنوان: Faneromenis 63, Nicosia 1011, Cyprus · الهاتف: +357 95 147711 · المصدر: https://sarahsjazzclub.com/"
+        },
+        "pl": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "Nikozja",
+          "district": "dystrykt Nikozja",
+          "kind": "klub jazzowo-bluesowy",
+          "description": "klub jazzowo-bluesowy w mieście Nikozja. Aktualne godziny, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, program i dostępność mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały. · Adres: Faneromenis 63, Nicosia 1011, Cyprus · Telefon: +357 95 147711 · Źródło: https://sarahsjazzclub.com/"
+        },
+        "zh": {
+          "name": "Sarah’s Jazz & Blues Club",
+          "locality": "尼科西亚",
+          "district": "尼科西亚区",
+          "kind": "爵士与蓝调俱乐部",
+          "description": "位于尼科西亚的爵士与蓝调俱乐部。请查看官方网站或社交媒体，了解营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Faneromenis 63, Nicosia 1011, Cyprus · 电话: +357 95 147711 · 来源: https://sarahsjazzclub.com/"
+        }
       }
     },
     {
