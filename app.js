@@ -156,7 +156,7 @@ function cityRecordMatches(record,id){
  const district=String(record.district||'').toLocaleLowerCase();
  const name=String(record.name||record.title||'').toLocaleLowerCase();
  const matches=(value)=>aliases.some(a=>value===a||value.includes(a));
- if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|όμοδ|omodos|λόφου|lofou|αγρός|agros|πέδουλ|pedoul/.test([locality,area,district,name].join(' '));
+ if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|όμοδ|omodos|λόφου|lofou|καλοπαναγιώτ|kalopanag|kalopanay|αγρός|agros|πέδουλ|pedoul/.test([locality,area,district,name].join(' '));
  // Prefer the actual locality/partner area. District fallback is limited to
  // the major city itself; never spread all Famagusta-district records across
  // Ayia Napa, Paralimni and Protaras.
