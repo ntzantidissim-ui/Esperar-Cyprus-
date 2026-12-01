@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 185,
+  "record_count": 186,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4696,8 +4696,8 @@
       "district": "Αμμόχωστος",
       "kind": "Παραδοσιακή ταβέρνα και ψαροταβέρνα",
       "description": "Ταβέρνα στην περιοχή Καππαρής του Παραλιμνίου, με έμφαση σε ψάρι και θαλασσινά.",
-      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/karas-village-tavern/",
-      "source_type": "official_tourism_directory",
+      "source_url": "https://www.kapparistasteavenue.com/fish-tavern/",
+      "source_type": "official_website",
       "verification_status": "source_linked_not_operationally_verified",
       "last_checked": "2026-12-01",
       "map_search": "Karas Village Tavern, 55 Kapparis Avenue, Paralimni 5290, Cyprus",
@@ -4736,6 +4736,31 @@
         "kind": "Meze restaurant and tavern",
         "description": "A meze restaurant in the Pernera area of Paralimni serving Cypriot and Mediterranean cuisine.",
         "notes": "Address: 4 Perneras Avenue, Paralimni 5296, Cyprus. Phone: +357 23 832954. Name, address and phone appear in the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No opening hours or prices are added without confirmation from an official source."
+      }
+    },
+    {
+      "id": "mangas-restaurant-tavern-ayia-napa",
+      "category": "restaurant",
+      "name": "Mangas Restaurant (Tavern)",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Εστιατόριο και ταβέρνα",
+      "description": "Εστιατόριο και ταβέρνα στη λεωφόρο Νησί της Αγίας Νάπας.",
+      "source_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/mangas-restaurant-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Mangas Restaurant Tavern, 80 Nissi Avenue, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Λεωφόρος Νησί 80, Αγία Νάπα 5330. Τηλέφωνο: +357 23 722976. Η επωνυμία, η διεύθυνση, το τηλέφωνο και η κατηγορία RESTAURANT διασταυρώνονται με τον επίσημο τουριστικό κατάλογο Visit Cyprus και τον επίσημο κατάλογο κέντρων εστίασης της 11/03/2026. Δεν βρέθηκε επιβεβαιωμένη επίσημη ιστοσελίδα της επιχείρησης· παραπέμπουμε στον επίσημο τουριστικό κατάλογο.",
+      "english": {
+        "name": "Mangas Restaurant (Tavern)",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Restaurant and tavern",
+        "description": "A restaurant and tavern on Nissi Avenue in Ayia Napa.",
+        "notes": "Address: 80 Nissi Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 722976. Name, address, phone and RESTAURANT category are cross-checked against the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference."
       }
     }
   ]
