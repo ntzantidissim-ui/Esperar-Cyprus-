@@ -26,7 +26,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://whc.unesco.org/en/list/79/maps",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "UNESCO World Heritage Centre: official geographic point for Paphos (Kato Pafos)."
+      "coordinate_verification_note": "UNESCO World Heritage Centre: official geographic point for Paphos (Kato Pafos).",
+      "english": {
+        "name": "Kato Paphos Archaeological Park",
+        "locality": "Kato Paphos",
+        "district": "Paphos",
+        "kind": "Archaeology",
+        "description": "A major archaeological site featuring monuments from the Hellenistic period through the Middle Ages, including renowned Roman mosaics. It forms part of the UNESCO World Heritage listing for Paphos."
+      }
     },
     {
       "id": "tombs-kings",
@@ -50,7 +57,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://whc.unesco.org/en/list/79/maps",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "UNESCO World Heritage Centre: official geographic point for Kato Pafos necropolis (Tombs of the Kings)."
+      "coordinate_verification_note": "UNESCO World Heritage Centre: official geographic point for Kato Pafos necropolis (Tombs of the Kings).",
+      "english": {
+        "name": "Tombs of the Kings",
+        "locality": "Kato Paphos",
+        "district": "Paphos",
+        "kind": "Archaeology",
+        "description": "Monumental underground tombs carved into natural rock and dating from the Hellenistic and Roman periods. Despite the name, they were used for high-ranking officials and aristocrats rather than kings."
+      }
     },
     {
       "id": "petra-tou-romiou",
@@ -67,7 +81,14 @@
       "map_search": "Petra tou Romiou Kouklia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Petra tou Romiou (Aphrodite’s Rock)",
+        "locality": "Kouklia",
+        "district": "Paphos",
+        "kind": "Nature",
+        "description": "A striking coastal rock formation near Kouklia, associated with the myth of Aphrodite’s birth. It is one of the best-known landscapes in western Cyprus."
+      }
     },
     {
       "id": "cyprus-museum",
@@ -84,7 +105,14 @@
       "map_search": "Cyprus Museum Nicosia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Cyprus Museum",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Museum",
+        "description": "The island’s largest archaeological museum, with collections tracing Cypriot culture from the Neolithic period to the Early Byzantine era."
+      }
     },
     {
       "id": "leventis-museum",
@@ -101,7 +129,14 @@
       "map_search": "Leventis Municipal Museum Nicosia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Leventis Municipal Museum of Nicosia",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Museum",
+        "description": "Explore the history of Nicosia from prehistory to the present through collections, maps, documents, artworks and costumes."
+      }
     },
     {
       "id": "nicosia-walls",
@@ -118,7 +153,14 @@
       "map_search": "Famagusta Gate Nicosia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Venetian Walls & Famagusta Gate",
+        "locality": "Within the walled city of Nicosia",
+        "district": "Nicosia",
+        "kind": "Monument",
+        "description": "The historic fortifications and one of the old city’s important gates are key landmarks for discovering historic Nicosia."
+      }
     },
     {
       "id": "nicosia-old-town",
@@ -135,7 +177,14 @@
       "map_search": "Ledra Street Old Nicosia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Nicosia Old Town & Ledra Street",
+        "locality": "Nicosia Old Town",
+        "district": "Nicosia",
+        "kind": "Historic area",
+        "description": "Discover pedestrian streets, historic buildings, shopping streets and cultural landmarks in and around the walled city."
+      }
     },
     {
       "id": "kourion",
@@ -152,7 +201,14 @@
       "map_search": "Kourion Archaeological Site Episkopi",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Kourion Archaeological Site",
+        "locality": "Episkopi",
+        "district": "Limassol",
+        "kind": "Archaeology",
+        "description": "An ancient city with a Greco-Roman theatre, houses, mosaics and public buildings in a spectacular coastal setting near Episkopi."
+      }
     },
     {
       "id": "kolossi-castle",
@@ -169,7 +225,14 @@
       "map_search": "Kolossi Castle Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Kolossi Medieval Castle",
+        "locality": "Kolossi",
+        "district": "Limassol",
+        "kind": "Monument",
+        "description": "A fortified monument first built in the 13th century and reconstructed in its present form in the 15th century. It is associated with the Knights Hospitaller and the history of Commandaria wine."
+      }
     },
     {
       "id": "amathus",
@@ -186,7 +249,14 @@
       "map_search": "Amathus Archaeological Site Agios Tychonas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Amathus Archaeological Site",
+        "locality": "Agios Tychonas",
+        "district": "Limassol",
+        "kind": "Archaeology",
+        "description": "One of the ancient city-kingdoms of Cyprus, located on the eastern coast of Limassol near Agios Tychonas."
+      }
     },
     {
       "id": "st-lazarus",
@@ -203,7 +273,14 @@
       "map_search": "Church of Saint Lazarus Larnaca",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Church of Saint Lazarus",
+        "locality": "Larnaca city centre",
+        "district": "Larnaca",
+        "kind": "Religious site",
+        "description": "An important historic church in central Larnaca, dedicated to Saint Lazarus and closely connected with the city’s religious history."
+      }
     },
     {
       "id": "hala-sultan",
@@ -227,7 +304,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the monument."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the monument.",
+      "english": {
+        "name": "Hala Sultan Tekke",
+        "locality": "Dromolaxia – Larnaca Salt Lake",
+        "district": "Larnaca",
+        "kind": "Religious site",
+        "description": "An Islamic monument on the western shore of Larnaca Salt Lake, associated with Umm Haram. It remains an active place of religious significance."
+      }
     },
     {
       "id": "larnaca-salt-lake",
@@ -244,7 +328,14 @@
       "map_search": "Larnaca Salt Lake",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Larnaca Salt Lake",
+        "locality": "Larnaca – Dromolaxia",
+        "district": "Larnaca",
+        "kind": "Nature",
+        "description": "A complex of salt lakes and an important natural landscape. Flamingos and other waterbirds may be seen during the winter months."
+      }
     },
     {
       "id": "choirokoitia",
@@ -268,7 +359,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/choirokoitia-archaeological-site-neolithic-settlement-2/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the archaeological site."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the archaeological site.",
+      "english": {
+        "name": "Choirokoitia Neolithic Settlement",
+        "locality": "Choirokoitia",
+        "district": "Larnaca",
+        "kind": "Archaeology",
+        "description": "One of the best-preserved prehistoric settlements in the eastern Mediterranean and a UNESCO World Heritage Site."
+      }
     },
     {
       "id": "lefkara",
@@ -285,7 +383,14 @@
       "map_search": "Pano Lefkara village",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Lefkara – Historic Centre",
+        "locality": "Pano Lefkara",
+        "district": "Larnaca",
+        "kind": "Village & tradition",
+        "description": "A traditional village renowned for Lefkaritika lace and silversmithing, with narrow lanes and distinctive local architecture."
+      }
     },
     {
       "id": "cape-greco",
@@ -302,7 +407,14 @@
       "map_search": "Cape Greco National Forest Park",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Cape Greco National Forest Park",
+        "locality": "Between Ayia Napa and Protaras",
+        "district": "Famagusta",
+        "kind": "Nature",
+        "description": "A National Forest Park with sea caves, coves, walking trails and views across the Mediterranean. This entry refers to the protected area, not to a single beach."
+      }
     },
     {
       "id": "ayia-napa-monastery",
@@ -319,7 +431,14 @@
       "map_search": "Ayia Napa Monastery",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Ayia Napa Medieval Monastery",
+        "locality": "Ayia Napa – town centre",
+        "district": "Famagusta",
+        "kind": "Religious site",
+        "description": "A historic monastic complex in Ayia Napa’s central square and one of the town’s best-known landmarks."
+      }
     },
     {
       "id": "thalassa-museum",
@@ -336,7 +455,14 @@
       "map_search": "Thalassa Museum Ayia Napa",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Thalassa Municipal Museum",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Museum",
+        "description": "A museum dedicated to maritime history and Cyprus’s relationship with the sea, located in Ayia Napa."
+      }
     },
     {
       "id": "fig-tree-bay",
@@ -360,7 +486,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the beach."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the beach.",
+      "english": {
+        "name": "Protaras Beach (Fig Tree Bay)",
+        "locality": "Protaras – Paralimni-Deryneia Municipality",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A popular beach with golden sand and clear water in the Protaras resort area. The official source also lists services and accessibility provisions."
+      }
     },
     {
       "id": "paralimni-museum",
@@ -377,7 +510,14 @@
       "map_search": "Paralimni Municipal National History Museum",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Paralimni Municipal Museum of National History",
+        "locality": "Paralimni",
+        "district": "Famagusta",
+        "kind": "Museum",
+        "description": "A museum with historical exhibits from Greece and Cyprus covering 1821–1974, alongside medieval exhibits. Check the official source for current opening hours and admission."
+      }
     },
     {
       "id": "paralimni-village",
@@ -394,7 +534,14 @@
       "map_search": "Paralimni historic centre",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Paralimni – Historic Centre & Traditional House",
+        "locality": "Paralimni",
+        "district": "Famagusta",
+        "kind": "Village & tradition",
+        "description": "Explore the historic centre, traditional landmarks, windmills and the Folklore Museum / Traditional House."
+      }
     },
     {
       "id": "troodos-painted-churches",
@@ -411,7 +558,14 @@
       "map_search": "Painted Churches Troodos Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Painted Churches of the Troodos Region (UNESCO)",
+        "locality": "Various Troodos villages – see individual churches",
+        "district": "Multiple districts",
+        "kind": "Religious heritage",
+        "description": "A UNESCO World Heritage group listing. The churches are located in different mountain villages; this entry does not represent a single site or churches within Troodos town."
+      }
     },
     {
       "id": "kykkos-monastery",
@@ -428,7 +582,14 @@
       "map_search": "Kykkos Monastery Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Kykkos Monastery",
+        "locality": "Kykkos – Marathasa mountain area",
+        "district": "Nicosia",
+        "kind": "Religious site",
+        "description": "A historic mountain monastery renowned for its religious heritage and icon collection. Check current visitor access rules before travelling."
+      }
     },
     {
       "id": "omodos",
@@ -445,7 +606,14 @@
       "map_search": "Omodos village Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Omodos – Traditional Village Centre",
+        "locality": "Omodos",
+        "district": "Limassol",
+        "kind": "Village & tradition",
+        "description": "A traditional wine-growing village with cobbled lanes, a distinctive local character and a historic monastery complex."
+      }
     },
     {
       "id": "kakopetria",
@@ -462,7 +630,14 @@
       "map_search": "Kakopetria old village",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Kakopetria – Old Quarter",
+        "locality": "Kakopetria",
+        "district": "Nicosia",
+        "kind": "Village & tradition",
+        "description": "A mountain village with a traditional quarter, stone houses and scenery shaped by the surrounding forests and rivers."
+      }
     },
     {
       "id": "platres",
@@ -479,7 +654,14 @@
       "map_search": "Pano Platres Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Pano Platres – Mountain Resort & Trails",
+        "locality": "Pano Platres",
+        "district": "Limassol",
+        "kind": "Nature",
+        "description": "A mountain destination surrounded by forest, with walking trails and access to natural attractions in the area."
+      }
     },
     {
       "id": "akamas-park",
@@ -496,7 +678,14 @@
       "map_search": "Akamas National Forest Park Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Προστασία: Εθνικό Δασικό Πάρκο & Natura 2000. Δεν είναι χαρακτηρισμός UNESCO."
+      "notes": "Προστασία: Εθνικό Δασικό Πάρκο & Natura 2000. Δεν είναι χαρακτηρισμός UNESCO.",
+      "english": {
+        "name": "Akamas National Forest Park",
+        "locality": "Akamas Peninsula – Neo Chorio / Polis Chrysochous area",
+        "district": "Paphos",
+        "kind": "National Forest Park",
+        "description": "A protected natural area in north-western Cyprus, known for biodiversity, coastline and trails. It is a National Forest Park within the Natura 2000 network; it is not listed as a UNESCO World Heritage Site and is not confirmed as a UNESCO Biosphere Reserve."
+      }
     },
     {
       "id": "aphrodite-eco-camping",
@@ -513,7 +702,14 @@
       "map_search": "Aphrodite Family Eco Camping Neo Chorio",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Η διανυκτέρευση αφορά τον οργανωμένο χώρο, όχι ελεύθερη κατασκήνωση μέσα στο δάσος."
+      "notes": "Η διανυκτέρευση αφορά τον οργανωμένο χώρο, όχι ελεύθερη κατασκήνωση μέσα στο δάσος.",
+      "english": {
+        "name": "Aphrodite Family Eco Camping",
+        "locality": "Baths of Aphrodite, Neo Chorio",
+        "district": "Paphos",
+        "kind": "Campsite",
+        "description": "An organised, licensed campsite beside Akamas National Forest Park and within the Natura 2000 area. It offers tent and caravan pitches as well as wooden accommodation. Reservations and confirmation of current operation and availability are required."
+      }
     },
     {
       "id": "akamas-smigies",
@@ -530,7 +726,14 @@
       "map_search": "Smigies picnic site Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Ημερήσια χρήση· όχι κατασκήνωση."
+      "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
+      "english": {
+        "name": "Smigies Picnic Site",
+        "locality": "Neo Chorio – Akamas",
+        "district": "Paphos",
+        "kind": "Picnic site",
+        "description": "A Department of Forests picnic site within Akamas Forest, with basic facilities for day visits and access to walking trails. It is not an overnight or camping area."
+      }
     },
     {
       "id": "akamas-pikni",
@@ -547,7 +750,14 @@
       "map_search": "Pykni picnic site Pegeia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Ημερήσια χρήση· όχι κατασκήνωση."
+      "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
+      "english": {
+        "name": "Pikni Picnic Site",
+        "locality": "Pegeia – Pegeia Forest",
+        "district": "Paphos",
+        "kind": "Picnic site",
+        "description": "A picnic site serving the wider Akamas and Pegeia area. It is intended for day visits, not overnight stays."
+      }
     },
     {
       "id": "baths-aphrodite",
@@ -571,7 +781,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the visitor site."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the visitor site.",
+      "english": {
+        "name": "Baths of Aphrodite",
+        "locality": "Neo Chorio – Akamas",
+        "district": "Paphos",
+        "kind": "Nature & mythology",
+        "description": "A natural grotto and spring in a shaded setting, associated with the myth of Aphrodite and Adonis. It is a starting point for the Aphrodite and Adonis nature trails. It is not presented as a spa or an authorised swimming area; follow posted signs and Department of Forests guidance."
+      }
     },
     {
       "id": "akamas-blue-lagoon",
@@ -588,7 +805,14 @@
       "map_search": "Blue Lagoon Akamas Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Blue Lagoon (Akamas)",
+        "locality": "Akamas – north-west coast",
+        "district": "Paphos",
+        "kind": "Nature & beach",
+        "description": "A well-known sea inlet with clear water on the Akamas Peninsula. Visitors usually reach it by boat from Latchi, on an organised trip or by hiking; dirt tracks are not suitable for every vehicle."
+      }
     },
     {
       "id": "lara-toxeftra",
@@ -605,7 +829,14 @@
       "map_search": "Lara Toxeftra turtle beaches Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Προστατευόμενη περιοχή χελωνών. Έλεγξε τις τρέχουσες απαγορεύσεις πριν την επίσκεψη."
+      "notes": "Προστατευόμενη περιοχή χελωνών. Έλεγξε τις τρέχουσες απαγορεύσεις πριν την επίσκεψη.",
+      "english": {
+        "name": "Lara & Toxeftra Beaches",
+        "locality": "Akamas – Ineia / Pegeia area",
+        "district": "Paphos",
+        "kind": "Protected beach",
+        "description": "Important nesting beaches for green turtles and loggerhead turtles (Caretta caretta). Seasonal restrictions apply to protect nesting turtles. Overnight stays and camping on the beach are not permitted."
+      }
     },
     {
       "id": "avakas-gorge",
@@ -629,7 +860,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus coordinates for the Avakas Gorge trailhead, not a centroid for the entire gorge."
+      "coordinate_verification_note": "Visit Cyprus coordinates for the Avakas Gorge trailhead, not a centroid for the entire gorge.",
+      "english": {
+        "name": "Avakas Gorge",
+        "locality": "Pegeia – Pegeia Forest",
+        "district": "Paphos",
+        "kind": "Nature & hiking",
+        "description": "A dramatic narrow gorge in the western part of Paphos district. Check trail conditions and any temporary closures with the Department of Forests before each visit."
+      }
     },
     {
       "id": "akamas-smigies-trail",
@@ -646,7 +884,14 @@
       "map_search": "Smigies Nature Trail Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Smigies Nature Trail",
+        "locality": "Neo Chorio – Akamas",
+        "district": "Paphos",
+        "kind": "Nature trail",
+        "description": "A nature trail in the Akamas Forest area, near Smigies Picnic Site. Follow the marked route and Department of Forests guidance."
+      }
     },
     {
       "id": "akamas-aphrodite-trail",
@@ -663,7 +908,14 @@
       "map_search": "Aphrodite Nature Trail Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Aphrodite Nature Trail",
+        "locality": "Baths of Aphrodite – Akamas",
+        "district": "Paphos",
+        "kind": "Nature trail",
+        "description": "A nature trail in the Baths of Aphrodite area, offering views across the peninsula. Check weather conditions and official guidance before hiking."
+      }
     },
     {
       "id": "nissi-beach",
@@ -687,7 +939,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the beach."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the beach.",
+      "english": {
+        "name": "Nissi Beach",
+        "locality": "Ayia Napa – west coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "One of Cyprus’s best-known beaches, about 3.3 km west of Ayia Napa centre. The official tourism source describes an approximately 600 m stretch of golden sand, shallow relatively calm water, organised facilities and water sports. A small islet offshore is connected to the beach by a sandbar when conditions allow."
+      }
     },
     {
       "id": "makronissos-beach",
@@ -704,7 +963,14 @@
       "map_search": "Makronissos Beach Ayia Napa",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Σε τμήμα της περιοχής ισχύει προστασία Natura 2000. Ακολούθησε τη σήμανση και τις οδηγίες προστασίας."
+      "notes": "Σε τμήμα της περιοχής ισχύει προστασία Natura 2000. Ακολούθησε τη σήμανση και τις οδηγίες προστασίας.",
+      "english": {
+        "name": "Makronissos Beach",
+        "locality": "Ayia Napa – Makronissos",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A coastal area about 5 km from Ayia Napa centre, with three small sandy coves and clear water. The south-western side lies within a Natura 2000 protected area. The Makronissos Tombs archaeological site is nearby."
+      }
     },
     {
       "id": "makronissos-tombs",
@@ -721,7 +987,14 @@
       "map_search": "Makronissos Tombs Ayia Napa",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Makronissos Tombs Archaeological Site",
+        "locality": "Ayia Napa – Makronissos",
+        "district": "Famagusta",
+        "kind": "Archaeology",
+        "description": "A Hellenistic and Roman-period necropolis beside Makronissos Beach, comprising 19 rock-cut underground tombs. This is an archaeological site, not part of the beach."
+      }
     },
     {
       "id": "hamam-omeriye",
@@ -738,7 +1011,14 @@
       "map_search": "Hamam Omeriye Nicosia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Λειτουργικό χαμάμ. Επιβεβαίωσε απευθείας ωράριο, διαθέσιμες συνεδρίες και κράτηση."
+      "notes": "Λειτουργικό χαμάμ. Επιβεβαίωσε απευθείας ωράριο, διαθέσιμες συνεδρίες και κράτηση.",
+      "english": {
+        "name": "Hamam Omerye",
+        "locality": "Nicosia Old Town",
+        "district": "Nicosia",
+        "kind": "Historic hammam",
+        "description": "A historic 16th-century Ottoman bath at 8 Tillirias Square. Restored and operating as a hammam offering steam baths and treatments. Session arrangements, opening hours and services may change; check before visiting."
+      }
     },
     {
       "id": "paphos-ottoman-hamam",
@@ -755,7 +1035,14 @@
       "map_search": "Loutra Ottoman Hamam Paphos",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Ιστορικό μνημείο· μην το συγχέεις με λειτουργικό spa ή χαμάμ. Έλεγξε αν είναι ανοικτό για επίσκεψη."
+      "notes": "Ιστορικό μνημείο· μην το συγχέεις με λειτουργικό spa ή χαμάμ. Έλεγξε αν είναι ανοικτό για επίσκεψη.",
+      "english": {
+        "name": "Paphos Ottoman Baths (Hamam)",
+        "locality": "Paphos – old market area",
+        "district": "Paphos",
+        "kind": "Historic bath",
+        "description": "A stone, domed building near Paphos old market, with a reception area and main bathing chambers. Used until the 1950s and restored in 2015. It is now presented as a monument and cultural site, not an operating public hammam."
+      }
     },
     {
       "id": "adonis-baths",
@@ -772,7 +1059,14 @@
       "map_search": "Adonis Baths Waterfalls Koili Paphos",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Ιδιωτικός χώρος με εισιτήριο. Επιβεβαίωσε λειτουργία, τιμές, κατάσταση δρόμου και ασφάλεια κολύμβησης πριν πας."
+      "notes": "Ιδιωτικός χώρος με εισιτήριο. Επιβεβαίωσε λειτουργία, τιμές, κατάσταση δρόμου και ασφάλεια κολύμβησης πριν πας.",
+      "english": {
+        "name": "Adonis Baths – Waterfall & Natural Pools",
+        "locality": "Koili – Paphos area",
+        "district": "Paphos",
+        "kind": "Waterfall & natural pool",
+        "description": "A privately managed visitor attraction near Koili village, featuring a waterfall and natural pools. The venue’s official website states that swimming is permitted in the natural pools and admission is charged. Take care on the access route and follow the venue’s instructions."
+      }
     },
     {
       "id": "amathus-public-baths",
@@ -789,7 +1083,14 @@
       "map_search": "Amathus Public Baths Agios Tychonas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Amathus Ancient Public Baths",
+        "locality": "Agios Tychonas – Amathus",
+        "district": "Limassol",
+        "kind": "Ancient baths",
+        "description": "Archaeological remains of a public bath complex in the lower city of ancient Amathus, south of the Agora. The complex includes a circular enclosed room and ancillary spaces and dates to the Hellenistic period. These are archaeological remains, not bathing facilities."
+      }
     },
     {
       "id": "kourion-baths",
@@ -806,7 +1107,14 @@
       "map_search": "Kourion Roman Baths House of Eustolios Episkopi",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Kourion Roman Baths – House of Eustolios & Agora",
+        "locality": "Episkopi – Kourion Archaeological Site",
+        "district": "Limassol",
+        "kind": "Ancient baths",
+        "description": "Remains of bathing facilities at Kourion. The House of Eustolios contains cold, warm and hot bathing areas, while public baths and a nymphaeum are recorded near the Roman Agora. These are monuments to visit, not swimming facilities."
+      }
     },
     {
       "id": "apollon-hylates-baths",
@@ -823,7 +1131,14 @@
       "map_search": "Sanctuary of Apollo Hylates Baths Episkopi",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Bath Complex at the Sanctuary of Apollo Hylates",
+        "locality": "Episkopi – Sanctuary of Apollo Hylates",
+        "district": "Limassol",
+        "kind": "Ancient baths",
+        "description": "The ancient sanctuary included, among other features, a palaestra and a bath complex. It lies about 3 km west of Kourion Archaeological Site. The baths are archaeological remains, not facilities for modern use."
+      }
     },
     {
       "id": "caledonia-waterfall",
@@ -840,7 +1155,14 @@
       "map_search": "Caledonia Waterfall Pano Platres",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Τα βράχια και το μονοπάτι μπορεί να είναι ολισθηρά. Έλεγξε τις καιρικές συνθήκες."
+      "notes": "Τα βράχια και το μονοπάτι μπορεί να είναι ολισθηρά. Έλεγξε τις καιρικές συνθήκες.",
+      "english": {
+        "name": "Caledonia Waterfall",
+        "locality": "Pano Platres – Troodos",
+        "district": "Limassol",
+        "kind": "Waterfall",
+        "description": "A waterfall about 13 metres high, reached via the Caledonia nature trail. It is a hiking attraction; do not assume that swimming in its pool is permitted or safe."
+      }
     },
     {
       "id": "millomeris-waterfall",
@@ -857,7 +1179,14 @@
       "map_search": "Millomeris Waterfall Pano Platres",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Έλεγξε τη ροή του νερού και την κατάσταση του μονοπατιού ανά εποχή."
+      "notes": "Έλεγξε τη ροή του νερού και την κατάσταση του μονοπατιού ανά εποχή.",
+      "english": {
+        "name": "Millomeris Waterfall",
+        "locality": "Pano Platres",
+        "district": "Limassol",
+        "kind": "Waterfall",
+        "description": "A waterfall about 15 metres high near Pano Platres village and the Kryos Potamos stream. It can be reached on foot or by a forest road. It is not presented as an organised swimming area."
+      }
     },
     {
       "id": "chantara-waterfall",
@@ -874,7 +1203,14 @@
       "map_search": "Chantara Waterfall Foini",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Προσοχή σε ολισθηρές πέτρες και μεταβαλλόμενη στάθμη νερού."
+      "notes": "Προσοχή σε ολισθηρές πέτρες και μεταβαλλόμενη στάθμη νερού.",
+      "english": {
+        "name": "Chantara Waterfall",
+        "locality": "Foini",
+        "district": "Limassol",
+        "kind": "Waterfall",
+        "description": "A natural waterfall near Foini village in a lush setting. The natural pool should not automatically be considered a safe or approved swimming area."
+      }
     },
     {
       "id": "mesa-potamos-waterfall",
@@ -891,7 +1227,14 @@
       "map_search": "Mesa Potamos Waterfall Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Η πρόσβαση και η ροή εξαρτώνται από την εποχή και τις καιρικές συνθήκες."
+      "notes": "Η πρόσβαση και η ροή εξαρτώνται από την εποχή και τις καιρικές συνθήκες.",
+      "english": {
+        "name": "Mesa Potamos Waterfall",
+        "locality": "Near Timios Prodromos Monastery – north-west of Moniatis",
+        "district": "Limassol",
+        "kind": "Waterfall",
+        "description": "A waterfall on the Arkolachania River, north-west of Saittas and near Mesa Potamos Timios Prodromos Monastery. It is a natural visitor attraction, not an organised bathing facility."
+      }
     },
     {
       "id": "kafizis",
@@ -908,7 +1251,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Kafizis Beach Pegeia Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Kafizis Beach",
+        "locality": "Pegeia",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach in the Pegeia area. The 2025 accessibility guide classifies it as partially accessible."
+      }
     },
     {
       "id": "laourou",
@@ -925,7 +1275,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Laourou Beach Pegeia Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Laourou Beach",
+        "locality": "Pegeia – Coral Bay",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach in the Coral Bay area. Facilities and services may vary by season."
+      }
     },
     {
       "id": "coral-bay",
@@ -942,7 +1299,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Coral Bay Pegeia Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Coral Bay",
+        "locality": "Pegeia",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A popular sandy bay in Pegeia. The 2025 accessibility guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "kotsiatis",
@@ -959,7 +1323,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Kotsiatis Sandy Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Kotsiatis Beach (Sandy Beach)",
+        "locality": "Paphos – coastal area",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "Listed among the 2026 award recipients. Confirm the exact location and available services with the local authority before visiting."
+      }
     },
     {
       "id": "palaiokastro",
@@ -976,7 +1347,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Palaiokastro Venus Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Palaiokastro Beach (Venus Beach)",
+        "locality": "Paphos – coastal area",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach included in the 2026 Blue Flag awards."
+      }
     },
     {
       "id": "faros-paphos",
@@ -993,7 +1371,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Faros Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Faros Beach",
+        "locality": "Paphos – Kato Paphos",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach near the Paphos lighthouse. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "municipal-baths",
@@ -1010,7 +1395,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Paphos Municipal Baths Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Paphos Municipal Baths",
+        "locality": "Paphos – Kato Paphos",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A seaside swimming area in central Paphos. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "alykes-paphos",
@@ -1027,7 +1419,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Alykes Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Alykes Beach",
+        "locality": "Paphos – Kato Paphos",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach in the Kato Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "vrysoudi-b",
@@ -1044,7 +1443,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysoudia B Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysoudia B Beach",
+        "locality": "Paphos – Kato Paphos",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "Part of the Vrysoudia coastal area."
+      }
     },
     {
       "id": "vrysoudi-a",
@@ -1061,7 +1467,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysoudia A Sodap Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysoudia A Beach (Sodap)",
+        "locality": "Paphos – Kato Paphos",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach near the small harbour and Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "pachyammos-1",
@@ -1078,7 +1491,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pachyammos 1 Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pachyammos 1 Beach",
+        "locality": "Paphos – coastal area",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide classifies Pachyammos as partially accessible, without access all the way to the sea. It does not specify whether this refers to section 1 or 2."
+      }
     },
     {
       "id": "pachyammos-2",
@@ -1095,7 +1515,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pachyammos 2 Beach Paphos Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pachyammos 2 Beach",
+        "locality": "Paphos – coastal area",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Pachyammos as partially accessible but does not distinguish sections 1 and 2. Confirm the exact location locally."
+      }
     },
     {
       "id": "polis-municipal",
@@ -1112,7 +1539,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Polis Chrysochous Municipal Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Polis Chrysochous Municipal Beach",
+        "locality": "Polis Chrysochous",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "geroskipou-public",
@@ -1129,7 +1563,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Geroskipou Public Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Geroskipou Public Beach",
+        "locality": "Geroskipou",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "pissouri",
@@ -1146,7 +1587,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pissouri Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pissouri Beach",
+        "locality": "Pissouri",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "A long beach in Pissouri Bay. The 2025 accessibility guide lists partial accessibility at the municipal beach."
+      }
     },
     {
       "id": "kourion-beach",
@@ -1170,7 +1618,14 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/kourion-beach-blue-flag/",
       "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for Kourion Beach, not the Kourion archaeological site."
+      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for Kourion Beach, not the Kourion archaeological site.",
+      "english": {
+        "name": "Kourion Beach",
+        "locality": "Episkopi",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "A beach below the Kourion archaeological site. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "parekklisia",
@@ -1187,7 +1642,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Parekklisia Community Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Parekklisia Community Beach",
+        "locality": "Parekklisia",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists the community beach and a floating-wheelchair facility in the area."
+      }
     },
     {
       "id": "governors",
@@ -1204,7 +1666,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Governors Beach Pentakomo Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Governor’s Beach",
+        "locality": "Pentakomo",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "Known for its white rock formations and small coves. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "mackenzie",
@@ -1221,7 +1690,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Mackenzie Beach Larnaca Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Mackenzie Beach",
+        "locality": "Larnaca",
+        "district": "Larnaca",
+        "kind": "Beach",
+        "description": "A beach near the airport and Larnaca’s seafront. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "kastella",
@@ -1238,7 +1714,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Kastella Beach Larnaca Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Kastella Beach",
+        "locality": "Larnaca – Psarolimano area",
+        "district": "Larnaca",
+        "kind": "Beach",
+        "description": "A beach along the Larnaca coast. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "finikoudes",
@@ -1255,7 +1738,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Finikoudes Beach Larnaca Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Finikoudes Beach",
+        "locality": "Larnaca – city centre",
+        "district": "Larnaca",
+        "kind": "Beach",
+        "description": "Larnaca’s central organised beach. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "yiannades",
@@ -1272,7 +1762,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Yiannades Beach Oroklini Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Yiannades Beach",
+        "locality": "Oroklini",
+        "district": "Larnaca",
+        "kind": "Beach",
+        "description": "A beach in the Oroklini resort area. The 2025 guide lists a floating wheelchair at a municipal beach in the area; confirm the exact location with the municipality."
+      }
     },
     {
       "id": "agia-thekla",
@@ -1289,7 +1786,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Agia Thekla Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Agia Thekla Beach",
+        "locality": "Agia Thekla – Sotira",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach west of Ayia Napa. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "louma-ayia",
@@ -1306,7 +1810,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Louma Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Louma Beach (Ayia Napa)",
+        "locality": "Ayia Napa – east coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards. Do not confuse it with Louma / Golden Coast in Protaras."
+      }
     },
     {
       "id": "ziatzi",
@@ -1323,7 +1834,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Ziatzi Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Ziatzi Beach",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach included in the 2026 Blue Flag awards. Confirm the exact access point with the local authority."
+      }
     },
     {
       "id": "makronissos",
@@ -1340,7 +1858,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Makronissos Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Makronissos Beach",
+        "locality": "Ayia Napa – Makronissos",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A group of sandy coves. The 2025 accessibility guide lists a floating wheelchair. The Makronissos Tombs are nearby."
+      }
     },
     {
       "id": "landa",
@@ -1357,7 +1882,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Landa Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Landa Beach",
+        "locality": "Ayia Napa – west coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A sandy beach west of Ayia Napa town centre. The 2025 guide lists a floating wheelchair."
+      }
     },
     {
       "id": "nissi-bay",
@@ -1374,7 +1906,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Nissi Bay Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Nissi Bay Beach",
+        "locality": "Ayia Napa – west coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A separate entry in the 2026 awards list from Nissi Beach. Check the on-site signage to confirm the exact section."
+      }
     },
     {
       "id": "nissi",
@@ -1391,7 +1930,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Nissi Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Nissi Beach",
+        "locality": "Ayia Napa – west coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "One of Cyprus’s best-known beaches. The 2025 accessibility guide classifies it as partially accessible, without access all the way to the sea."
+      }
     },
     {
       "id": "vathia-gonia",
@@ -1408,7 +1954,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vathia Gonia Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vathia Gonia Beach",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists a Seatrac system."
+      }
     },
     {
       "id": "pernera-ayia",
@@ -1425,7 +1978,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pernera Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pernera Beach (Ayia Napa)",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards. This is different from the Pernera beaches in Protaras."
+      }
     },
     {
       "id": "katsarka",
@@ -1442,7 +2002,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Katsarka Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Katsarka Beach",
+        "locality": "Ayia Napa – town centre",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A coastal spot in the Ayia Napa area."
+      }
     },
     {
       "id": "loukkos-manti",
@@ -1459,7 +2026,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Loukkos tou Manti Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Loukkos tou Manti Beach",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards."
+      }
     },
     {
       "id": "pantachou",
@@ -1476,7 +2050,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pantachou Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pantachou Beach",
+        "locality": "Ayia Napa – harbour",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A long beach east of the harbour. The 2025 accessibility guide classifies it as partially accessible."
+      }
     },
     {
       "id": "glyki-nero",
@@ -1493,7 +2074,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Glyki Nero Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Glyki Nero Beach",
+        "locality": "Ayia Napa – east coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A coastal stretch east of Ayia Napa harbour."
+      }
     },
     {
       "id": "ammos-kambouri",
@@ -1510,7 +2098,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Ammos tou Kambouri Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Ammos tou Kambouri Beach",
+        "locality": "Ayia Napa – east coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A small cove near sea caves, east of Ayia Napa town centre."
+      }
     },
     {
       "id": "limnara",
@@ -1527,7 +2122,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Limnara Kermia Beach Ayia Napa Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Limnara Beach (Kermia)",
+        "locality": "Ayia Napa – Kermia",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach in the Kermia area, east of Ayia Napa."
+      }
     },
     {
       "id": "konnos",
@@ -1544,7 +2146,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Konnos Bay Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Konnos Bay",
+        "locality": "Between Ayia Napa and Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A sheltered bay near Cape Greco. The Paralimni-Deryneia Municipality and the tourism guide identify it as a notable beach in the area."
+      }
     },
     {
       "id": "nissia-gardens",
@@ -1561,7 +2170,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Nissia Gardens Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Nissia Gardens Beach",
+        "locality": "Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards. Check the local signs to confirm the exact access point and name."
+      }
     },
     {
       "id": "nisia",
@@ -1578,7 +2194,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Nisia Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Nisia Beach",
+        "locality": "Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach along the Protaras coastline."
+      }
     },
     {
       "id": "vyzakia",
@@ -1595,7 +2218,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vyzakia Cavo Maris Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vyzakia Beach",
+        "locality": "Protaras – Cavo Maris area",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair in the Vyzakia / Cavo Maris area."
+      }
     },
     {
       "id": "lombardi",
@@ -1612,7 +2242,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Lombardi Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Lombardi Beach",
+        "locality": "Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach in the Protaras resort area."
+      }
     },
     {
       "id": "fig-tree",
@@ -1629,7 +2266,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Fig Tree Bay Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Fig Tree Bay Beach",
+        "locality": "Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A well-known sandy beach with shallow water. The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "vrysi-a",
@@ -1646,7 +2290,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysi A Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysi A Beach",
+        "locality": "Protaras – town centre",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "vrysi-b",
@@ -1663,7 +2314,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysi B Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysi B Beach",
+        "locality": "Protaras – town centre",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "vrysi-c",
@@ -1680,7 +2338,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysi C Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysi C Beach",
+        "locality": "Protaras – town centre",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "pernera-pro",
@@ -1697,7 +2362,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Pernera Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Pernera Beach (Protaras)",
+        "locality": "Pernera – Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists a floating wheelchair."
+      }
     },
     {
       "id": "louma-pro",
@@ -1714,7 +2386,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Louma Golden Coast Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Louma Beach / Golden Coast",
+        "locality": "Pernera – Protaras",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "mina",
@@ -1731,7 +2410,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Mina Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Mina Beach",
+        "locality": "Protaras – Pernera area",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards."
+      }
     },
     {
       "id": "vrysoudi-pro",
@@ -1748,7 +2434,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Vrysoudia Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Vrysoudia Beach",
+        "locality": "Protaras – Pernera area",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "The 2025 accessibility guide lists a Vrysoudia beach in Paralimni as partially accessible. Confirm that this applies to this specific section of Pernera."
+      }
     },
     {
       "id": "agia-triada",
@@ -1765,7 +2458,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Agia Triada Beach Paralimni Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Agia Triada Beach",
+        "locality": "Paralimni – Agia Triada",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach near the small church of Agia Triada. The 2025 guide lists Seatrac and a floating wheelchair."
+      }
     },
     {
       "id": "skoutarospilioi",
@@ -1782,7 +2482,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Skoutarospilioi Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Skoutarospilioi Beach",
+        "locality": "Paralimni – Protaras area",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Included in the original 2026 Blue Flag list. No separate accessibility entry was identified in the 2025 guide."
+      }
     },
     {
       "id": "kapparis",
@@ -1799,7 +2506,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Kapparis Beach Paralimni Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Kapparis Beach",
+        "locality": "Paralimni – Kapparis",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A beach in the Kapparis area. The 2025 guide lists a floating wheelchair."
+      }
     },
     {
       "id": "armyropigado",
@@ -1816,7 +2530,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Armyropigado Beach Paralimni Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Armyropigado Beach",
+        "locality": "Paralimni – east coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards."
+      }
     },
     {
       "id": "glyki-nero-pro",
@@ -1833,7 +2554,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Glyki Nero Beach Protaras Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Glyki Nero Beach (Protaras)",
+        "locality": "Protaras – east coast",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "A separate entry in the 2026 Blue Flag awards list."
+      }
     },
     {
       "id": "potami",
@@ -1850,7 +2578,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Potami Beach Paralimni Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Potami Beach",
+        "locality": "Paralimni – Protaras area",
+        "district": "Famagusta",
+        "kind": "Beach",
+        "description": "Listed among the 2026 Blue Flag awards."
+      }
     },
     {
       "id": "ladys-mile",
@@ -1867,7 +2602,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Ladies Mile Beach Limassol Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Lady’s Mile Beach",
+        "locality": "Akrotiri – Limassol",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "A long coastal stretch south of Limassol, with sandy and shallow sections. It is not listed as a 2026 Blue Flag beach in the referenced awards list."
+      }
     },
     {
       "id": "dasoudi",
@@ -1884,7 +2626,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Dasoudi Beach Germasogeia Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Dasoudi Beach",
+        "locality": "Germasogeia – Limassol",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "A beach with a coastal woodland park. The 2025 accessibility guide lists a floating wheelchair. It is not listed as a 2026 Blue Flag beach in the referenced awards list."
+      }
     },
     {
       "id": "latchi",
@@ -1901,7 +2650,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Latchi Beach Polis Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Latchi Beach",
+        "locality": "Latchi – Polis Chrysochous",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A beach near Latchi harbour. The 2025 accessibility guide lists Latchi A, B and C beaches with different facilities."
+      }
     },
     {
       "id": "lara",
@@ -1918,7 +2674,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Lara Beach Akamas Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Lara Beach",
+        "locality": "Akamas – Ineia / Pegeia",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "An important sea turtle nesting area. Seasonal protection rules and access restrictions apply. It is not an organised beach with standard facilities."
+      }
     },
     {
       "id": "toxeftra",
@@ -1935,7 +2698,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Toxeftra Beach Akamas Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Toxeftra Beach",
+        "locality": "Akamas – Pegeia",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A protected coastal turtle area. Follow all restrictions and posted signs."
+      }
     },
     {
       "id": "paramali",
@@ -1952,7 +2722,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Paramali Beach Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Paramali Beach",
+        "locality": "Paramali – Akrotiri area",
+        "district": "Limassol",
+        "kind": "Beach",
+        "description": "A coastal area also used for water sports when conditions permit. Check local access rules and restrictions."
+      }
     },
     {
       "id": "white-river",
@@ -1969,7 +2746,14 @@
       "last_checked": "2026-11-29",
       "map_search": "White River Beach Pegeia Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "White River Beach",
+        "locality": "Pegeia – Akamas",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "A natural beach in the Pegeia area. Access may be difficult and facilities are limited."
+      }
     },
     {
       "id": "polys-latchi-cove",
@@ -1986,7 +2770,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Polis Chrysochous coast Cyprus",
       "coordinates": null,
-      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication."
+      "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
+      "english": {
+        "name": "Polis Chrysochous Coastline",
+        "locality": "Polis Chrysochous",
+        "district": "Paphos",
+        "kind": "Beach",
+        "description": "The wider coastal area of Polis Chrysochous. Confirm the exact location before setting out."
+      }
     },
     {
       "id": "experience-01",
@@ -2003,7 +2794,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "52 marked nature trails",
+        "kind": "Nature & hiking",
+        "coverage_scope": "Across Cyprus",
+        "description": "The Deputy Ministry of Tourism lists 52 marked trails. Before hiking, check distance, difficulty, trail conditions and weather using the official source."
+      }
     },
     {
       "id": "experience-02",
@@ -2020,7 +2817,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": "Βουνί Παναγιάς – Αμπελίτης · Κοιλάδα Διαρίζου · Κουμανταρία · Κρασοχώρια Λεμεσού · Λαόνα – Ακάμας · Ορεινή Λάρνακα – Λευκωσία · Πιτσιλιά"
+      "notes": "Βουνί Παναγιάς – Αμπελίτης · Κοιλάδα Διαρίζου · Κουμανταρία · Κρασοχώρια Λεμεσού · Λαόνα – Ακάμας · Ορεινή Λάρνακα – Λευκωσία · Πιτσιλιά",
+      "english": {
+        "name": "Seven official wine routes",
+        "kind": "Wine tourism",
+        "coverage_scope": "Limassol · Paphos · Larnaca · Nicosia · Troodos",
+        "description": "The routes connect wine-growing regions, villages, wineries and wine museums. Confirm opening hours and reservations with each winery."
+      }
     },
     {
       "id": "experience-03",
@@ -2037,7 +2840,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Religious routes",
+        "kind": "Culture & religion",
+        "coverage_scope": "Across Cyprus",
+        "description": "Explore religious monuments, monasteries, churches and sites connected with the history of Christianity and other faith communities on the island."
+      }
     },
     {
       "id": "experience-04",
@@ -2054,7 +2863,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Cultural routes and guided tours",
+        "kind": "Culture & religion",
+        "coverage_scope": "By district and theme",
+        "description": "Discover routes covering antiquity, Byzantine heritage, western and eastern Cyprus, and city walks."
+      }
     },
     {
       "id": "experience-05",
@@ -2071,7 +2886,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Dive sites and shipwrecks",
+        "kind": "Sport & sea",
+        "coverage_scope": "Protaras · Larnaca · Limassol · Paphos · Akamas",
+        "description": "The official guide provides coordinates, maximum depth, visibility, access and minimum certification for each site. Diving requires suitable certification and a check of sea conditions."
+      }
     },
     {
       "id": "experience-06",
@@ -2088,7 +2909,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Safe diving and certified operators",
+        "kind": "Sport & sea",
+        "coverage_scope": "Across Cyprus",
+        "description": "Before booking, check safety guidance and the official list of certified diving operators. Do not rely on an advertisement alone."
+      }
     },
     {
       "id": "experience-07",
@@ -2105,7 +2932,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Cycling routes and outdoor sports",
+        "kind": "Sport & sea",
+        "coverage_scope": "Across Cyprus",
+        "description": "Find cycling, water sports, sailing, golf, running and other outdoor activities. Check routes and services for seasonal restrictions."
+      }
     },
     {
       "id": "experience-08",
@@ -2122,7 +2955,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Family activities",
+        "kind": "Family",
+        "coverage_scope": "By town and area",
+        "description": "Explore parks, playgrounds, water parks, zoos, adventure activities and places for children. Older listings may change, so confirm operation and opening hours."
+      }
     },
     {
       "id": "experience-09",
@@ -2139,7 +2978,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Accessible places and facilities",
+        "kind": "Accessibility",
+        "coverage_scope": "By district",
+        "description": "The official search covers accessible parking, signage, ramps, lifts, accessible toilets, communication systems and tactile or Braille information."
+      }
     },
     {
       "id": "experience-10",
@@ -2156,7 +3001,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Official accommodation directory",
+        "kind": "Practical information",
+        "coverage_scope": "By district",
+        "description": "Use the official directory as a starting point when searching for accommodation. Check each property’s current licence and details before booking."
+      }
     },
     {
       "id": "experience-11",
@@ -2173,7 +3024,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Licensed tourist guides",
+        "kind": "Practical information",
+        "coverage_scope": "By district and language",
+        "description": "Search the official guide directory by district and language. Confirm the guide’s professional status and contact details directly."
+      }
     },
     {
       "id": "experience-12",
@@ -2190,7 +3047,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Travel agencies and tour operators",
+        "kind": "Practical information",
+        "coverage_scope": "Cyprus and abroad",
+        "description": "Use official lists and search tools for travel agencies and tour operators. Check licences and terms before making any payment."
+      }
     },
     {
       "id": "experience-13",
@@ -2207,7 +3070,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Events calendar",
+        "kind": "Events & quality",
+        "coverage_scope": "Across Cyprus · by date",
+        "description": "The official calendar covers cultural, music, sports and community events. Check that the event date is in the future and that the official listing is still active."
+      }
     },
     {
       "id": "experience-14",
@@ -2224,7 +3093,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Quality labels and themed experiences",
+        "kind": "Events & quality",
+        "coverage_scope": "Across Cyprus",
+        "description": "Explore Blue Flag beaches, nature trails, Troodos Geopark, Heartland of Legends, Colourful Villages, Cypriot Breakfast, Taste Cyprus, Commandaria, wine routes and seasonal villages."
+      }
     },
     {
       "id": "experience-15",
@@ -2241,7 +3116,13 @@
       "last_checked": "2026-11-29",
       "map_search": null,
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Tourist information offices",
+        "kind": "Practical information",
+        "coverage_scope": "Nicosia · Limassol · Platres · Larnaca · Paphos · Polis · Ayia Napa · Protaras",
+        "description": "Visitor information offices operated by the Deputy Ministry of Tourism. Addresses and phone numbers are listed below."
+      }
     },
     {
       "id": "tourist-office-01",
@@ -2258,7 +3139,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Αριστοκύπρου 11, Λαϊκή Γειτονιά, 1011 Λευκωσία",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Nicosia",
+        "locality": "Nicosia",
+        "district": "Cyprus",
+        "address": "11 Aristokyprou Street, Laiki Geitonia, 1011 Nicosia",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-02",
@@ -2275,7 +3163,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Πλατεία Μιχάλη Κακογιάννη – Παλιό Λιμάνι, 3047 Λεμεσός",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Limassol",
+        "locality": "Limassol",
+        "district": "Cyprus",
+        "address": "Michali Kakogianni Square – Old Port, 3047 Limassol",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-03",
@@ -2292,7 +3187,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Ολύμπου 4Γ, 4820 Πάνω Πλάτρες",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Pano Platres",
+        "locality": "Pano Platres",
+        "district": "Cyprus",
+        "address": "4G Olympus Street, 4820 Pano Platres",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-04",
@@ -2309,7 +3211,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Οικία Ματέι, Οδός Ζήνωνος Κιτέως 3, 6023 Λάρνακα",
       "coordinates": null,
-      "notes": "Προσωρινή στέγαση λόγω ανακαίνισης· η δημοσιευμένη περίοδος φτάνει έως τα μέσα Δεκεμβρίου 2026. Επιβεβαίωσε τηλεφωνικά."
+      "notes": "Προσωρινή στέγαση λόγω ανακαίνισης· η δημοσιευμένη περίοδος φτάνει έως τα μέσα Δεκεμβρίου 2026. Επιβεβαίωσε τηλεφωνικά.",
+      "english": {
+        "name": "Larnaca – temporary location",
+        "locality": "Larnaca",
+        "district": "Cyprus",
+        "address": "Matei House, 3 Zenonos Kiteos Street, 6023 Larnaca",
+        "description": "Official tourist information office at a temporary location. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-05",
@@ -2326,7 +3235,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Γωνία Δημητράκη Παπαμιλτιάδους 31 και Κωστάκη Καρνάβαλου 27, 8010 Πάφος",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Paphos",
+        "locality": "Paphos",
+        "district": "Cyprus",
+        "address": "Corner of 31 Dimitraki Papamiltiadous Street and 27 Kostaki Karnavalou Street, 8010 Paphos",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-06",
@@ -2343,7 +3259,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Βασιλέως Στασιοίκου Α΄ 2, 8020 Πόλις Χρυσοχούς",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Polis Chrysochous",
+        "locality": "Polis Chrysochous",
+        "district": "Cyprus",
+        "address": "2 Vasileos Stasioikou I Street, 8020 Polis Chrysochous",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-07",
@@ -2360,7 +3283,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Λεωφόρος Κρυού Νερού 12, 5330 Αγία Νάπα",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Ayia Napa",
+        "locality": "Ayia Napa",
+        "district": "Cyprus",
+        "address": "12 Kryou Nerou Avenue, 5330 Ayia Napa",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "tourist-office-08",
@@ -2377,7 +3307,14 @@
       "last_checked": "2026-11-29",
       "map_search": "Πρωταρά 14, 5296 Πρωταράς – Παραλίμνι",
       "coordinates": null,
-      "notes": ""
+      "notes": "",
+      "english": {
+        "name": "Protaras – Paralimni",
+        "locality": "Protaras – Paralimni",
+        "district": "Cyprus",
+        "address": "14 Protaras Avenue, 5296 Protaras – Paralimni",
+        "description": "Official tourist information office. Call ahead before visiting."
+      }
     },
     {
       "id": "musan-underwater-museum",
@@ -2394,7 +3331,14 @@
       "map_search": "MUSAN Museum of Underwater Sculpture Ayia Napa Pernera",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Η απόσταση, οι τρόποι επίσκεψης και οι κανόνες βασίζονται στις επίσημες πληροφορίες MUSAN. Δεν καταχωρίζονται τιμές ή ωράρια καταδυτικών σχολών."
+      "notes": "Η απόσταση, οι τρόποι επίσκεψης και οι κανόνες βασίζονται στις επίσημες πληροφορίες MUSAN. Δεν καταχωρίζονται τιμές ή ωράρια καταδυτικών σχολών.",
+      "english": {
+        "name": "MUSAN – Ayia Napa Underwater Sculpture Museum",
+        "locality": "Ayia Napa – Pernera",
+        "district": "Famagusta",
+        "kind": "Museum & underwater art",
+        "description": "An underwater sculpture museum off the coast of Ayia Napa, designed as an artificial reef and accessible to divers and snorkellers subject to sea conditions and suitable experience."
+      }
     },
     {
       "id": "cape-greco-sea-caves",
@@ -2411,7 +3355,14 @@
       "map_search": "Cape Greco Sea Caves Ayia Napa Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Η δημοτική τουριστική πηγή περιγράφει σπηλιές στους παράκτιους γκρεμούς. Δεν προωθείται cliff jumping."
+      "notes": "Η δημοτική τουριστική πηγή περιγράφει σπηλιές στους παράκτιους γκρεμούς. Δεν προωθείται cliff jumping.",
+      "english": {
+        "name": "Cape Greco Sea Caves",
+        "locality": "Cape Greco – Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Nature",
+        "description": "Coastal caves and rock formations along the Cape Greco shoreline. Access and sea conditions vary; do not jump or enter the water where signs or conditions make it unsafe."
+      }
     },
     {
       "id": "akrotiri-salt-lake",
@@ -2428,7 +3379,14 @@
       "map_search": "Akrotiri Salt Lake Limassol Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Εποχικότητα και φυσιολατρική σημασία σύμφωνα με Visit Cyprus. Δεν εγγυάται παρατήρηση φλαμίνγκο σε συγκεκριμένη ημερομηνία."
+      "notes": "Εποχικότητα και φυσιολατρική σημασία σύμφωνα με Visit Cyprus. Δεν εγγυάται παρατήρηση φλαμίνγκο σε συγκεκριμένη ημερομηνία.",
+      "english": {
+        "name": "Akrotiri Salt Lake",
+        "locality": "Akrotiri Peninsula – Limassol",
+        "district": "Limassol",
+        "kind": "Nature & birdwatching",
+        "description": "A major wetland on the Akrotiri Peninsula and an important habitat for migratory birds, including flamingos in season. Observe wildlife from designated areas and follow access restrictions."
+      }
     },
     {
       "id": "cyprus-snorkelling-freediving",
@@ -2446,7 +3404,15 @@
       "map_search": "Snorkelling Cyprus MUSAN Green Bay",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Συμπληρωματική πηγή: https://www.visitcyprus.com/wp-content/uploads/2026/03/Diving-Map.pdf. Δεν παρέχονται εγγυήσεις για ορατότητα ή συναντήσεις με χελώνες."
+      "notes": "Συμπληρωματική πηγή: https://www.visitcyprus.com/wp-content/uploads/2026/03/Diving-Map.pdf. Δεν παρέχονται εγγυήσεις για ορατότητα ή συναντήσεις με χελώνες.",
+      "english": {
+        "name": "Snorkelling and Freediving",
+        "locality": "",
+        "district": "Across Cyprus",
+        "kind": "Sea & outdoor activities",
+        "description": "Explore shallow coastal waters with a mask and snorkel or freedive. MUSAN in Ayia Napa offers an underwater sculpture museum experience, while the official diving map lists sites and artificial reefs. Check waves, visibility, currents and local restrictions before entering the sea. Do not touch sculptures or marine life; wildlife sightings are not guaranteed.",
+        "coverage_scope": "Ayia Napa · Protaras · Larnaca · selected coastal sites"
+      }
     },
     {
       "id": "akamas-blue-lagoon-boat-trips",
@@ -2464,7 +3430,15 @@
       "map_search": "Latchi Harbour boat trips Akamas Blue Lagoon Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Πηγή περιφερειακού τουριστικού οδηγού Visit Polis. Δεν αναπαράγονται σταθερές τιμές ή ωράρια."
+      "notes": "Πηγή περιφερειακού τουριστικού οδηγού Visit Polis. Δεν αναπαράγονται σταθερές τιμές ή ωράρια.",
+      "english": {
+        "name": "Akamas Blue Lagoon Boat Trips from Latchi",
+        "locality": "Latchi – Polis Chrysochous",
+        "district": "Paphos",
+        "kind": "Boat trips",
+        "description": "Boat trips depart from Latchi harbour for the Blue Lagoon on the Akamas Peninsula and nearby coves. Operators offer different options, including group cruises and private boats. Routes, stops, prices and availability vary by season and provider; confirm directly before booking. Do not confuse this with the Blue Lagoon at Cape Greco.",
+        "coverage_scope": "Latchi Harbour · Akamas Blue Lagoon · north-west coast"
+      }
     },
     {
       "id": "cypriot-meze-gastronomy",
@@ -2482,7 +3456,15 @@
       "map_search": "Cypriot meze traditional tavern Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Η επίσημη πηγή περιγράφει το μεζέ ως κοινωνικό γεύμα με ποικιλία πιάτων. Δεν προτείνονται συγκεκριμένα εστιατόρια χωρίς έλεγχο."
+      "notes": "Η επίσημη πηγή περιγράφει το μεζέ ως κοινωνικό γεύμα με ποικιλία πιάτων. Δεν προτείνονται συγκεκριμένα εστιατόρια χωρίς έλεγχο.",
+      "english": {
+        "name": "Cypriot Meze and Gastronomy",
+        "locality": "",
+        "district": "Across Cyprus",
+        "kind": "Food & local cuisine",
+        "description": "A dining experience featuring many small dishes shared at the table. The selection varies by restaurant, season and whether you choose meat meze, fish meze or a mixed meze. Search the partner directory and confirm the menu, allergens, price and availability directly with the restaurant.",
+        "coverage_scope": "Traditional tavernas and restaurants across Cyprus"
+      }
     },
     {
       "id": "troodos-winter-skiing",
@@ -2500,7 +3482,15 @@
       "map_search": "Troodos Ski Centre Mount Olympus Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Πηγή: Cyprus Ski Federation & Club. Δεν εμφανίζονται σταθερές ημερομηνίες ή ώρες λειτουργίας."
+      "notes": "Πηγή: Cyprus Ski Federation & Club. Δεν εμφανίζονται σταθερές ημερομηνίες ή ώρες λειτουργίας.",
+      "english": {
+        "name": "Winter Skiing in Troodos",
+        "locality": "Mount Olympus – Troodos Mountains",
+        "district": "Limassol · Nicosia",
+        "kind": "Winter sports",
+        "description": "A seasonal activity on the slopes of Mount Olympus when snowfall and operating conditions allow. The season and operation of lifts and runs are not guaranteed and may change daily. Before travelling, check official updates on slopes, weather and road access.",
+        "coverage_scope": "Troodos Ski Centre – Mount Olympus"
+      }
     },
     {
       "id": "cyprus-birdwatching-wetlands",
@@ -2518,7 +3508,15 @@
       "map_search": "Birdwatching Larnaca Akrotiri Salt Lakes Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Συμπληρωματική πηγή: Visit Cyprus – Larnaca Salt Lake και Akrotiri Salt Lake. Δεν εγγυάται παρατήρηση συγκεκριμένων ειδών."
+      "notes": "Συμπληρωματική πηγή: Visit Cyprus – Larnaca Salt Lake και Akrotiri Salt Lake. Δεν εγγυάται παρατήρηση συγκεκριμένων ειδών.",
+      "english": {
+        "name": "Birdwatching in Cyprus Wetlands",
+        "locality": "",
+        "district": "Larnaca · Limassol · Across Cyprus",
+        "kind": "Nature & wildlife watching",
+        "description": "Cyprus lies on an important migratory route and offers birdwatching opportunities, especially at wetlands such as Larnaca and Akrotiri Salt Lakes. Species and numbers vary by season and conditions. Observe from permitted areas, keep your distance and do not feed or disturb birds.",
+        "coverage_scope": "Larnaca Salt Lake · Akrotiri Salt Lake · wetlands and protected areas"
+      }
     }
   ]
 }
