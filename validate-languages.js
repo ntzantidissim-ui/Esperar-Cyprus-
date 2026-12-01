@@ -13,7 +13,7 @@ const app = fs.readFileSync(path.join(root,'app.js'),'utf8');
 const registry = JSON.parse(fs.readFileSync(path.join(root,'data-registry.json'),'utf8'));
 const errors=[];
 const expectedCodes = languages;
-const hasGreek = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value || ''));
+const hasGreek = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value || ''));
 const registryRecords = Array.isArray(registry.records) ? registry.records : [];
 if (!registryRecords.length) errors.push('City directory registry is missing or empty');
 for (const record of registryRecords) {
