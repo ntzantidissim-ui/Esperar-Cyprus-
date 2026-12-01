@@ -38,6 +38,8 @@ const homeSelector = homepage.match(/<select id="lang"[^>]*>([\s\S]*?)<\/select>
 const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]) : [];
 if (!homepage.includes('<script src="app.js"></script>')) errors.push('Homepage is missing its application runtime');
 if (!app.includes('const i18n={') || !app.includes('function translate(lang)') || !app.includes("document.querySelector('#lang').onchange")) errors.push('Homepage is missing its native language selection runtime');
+const homepageI18n = app.slice(app.indexOf('const i18n={'), app.indexOf('function translate(lang)'));
+for (const code of expectedCodes) if (!new RegExp(`\\n${code}:\\{`).test(homepageI18n)) errors.push(`Homepage translations are missing the approved language: ${code}`);
 if (JSON.stringify(homeCodes) !== JSON.stringify(expectedCodes)) errors.push('Homepage language menu does not exactly match the approved languages');
 for (const test of [{code:'ru',dir:'ltr'},{code:'ar',dir:'rtl'}]) {
   try {
