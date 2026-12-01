@@ -147,6 +147,11 @@ function applyBeachesLanguage(){
  const labels=[...document.querySelectorAll('.toolbar label')];if(labels[3])labels[3].childNodes[0].textContent=en?'Initial 2026 award ':'Αρχική απονομή ';if(labels[4])labels[4].childNodes[0].textContent=en?'Accessibility ':'Προσβασιμότητα ';
  set('.resultbar > span',en?'Location is shown separately from the district.':'Η τοποθεσία αναφέρεται ξεχωριστά από την επαρχία.');
  set('.marinas h2',en?'Marinas are not beaches':'Μαρίνες που δεν είναι παραλίες');
+ set('.marina-grid article:nth-child(1) b',en?'Ayia Napa Marina':'Μαρίνα Αγίας Νάπας');set('.marina-grid article:nth-child(1) span',en?'Ayia Napa · Famagusta':'Αγία Νάπα · Αμμόχωστος');
+ set('.marina-grid article:nth-child(2) b',en?'Limassol Marina':'Μαρίνα Λεμεσού');set('.marina-grid article:nth-child(2) span',en?'Limassol · Limassol':'Λεμεσός · Λεμεσός');
+ set('.sources .source-grid a:nth-child(1) b',en?'Visit Cyprus – Beaches':'Visit Cyprus – Παραλίες');set('.sources .source-grid a:nth-child(1) span',en?'Official beach directory and facility filters ↗':'Επίσημος τουριστικός κατάλογος και φίλτρα παροχών ↗');
+ set('.sources .source-grid a:nth-child(3) b',en?'Department of Environment':'Τμήμα Περιβάλλοντος');set('.sources .source-grid a:nth-child(3) span',en?'Bathing water quality monitoring ↗':'Παρακολούθηση ποιότητας νερών κολύμβησης ↗');
+ set('.sources .source-grid a:nth-child(4) b',en?'Paralimni–Deryneia Municipality':'Δήμος Παραλιμνίου–Δερύνειας');set('.sources .source-grid a:nth-child(4) span',en?'Local guide to Protaras and Paralimni beaches ↗':'Τοπικός οδηγός παραλιών Πρωταρά και Παραλιμνίου ↗');
  set('.marinas p',en?'The two marinas in the 2026 Blue Flag announcement are listed separately and are not included in the beach count.':'Οι δύο μαρίνες που αναφέρονται στην ανακοίνωση Blue Flag 2026 εμφανίζονται χωριστά, ώστε να μην προσμετρώνται στον αριθμό παραλιών.');
  document.querySelectorAll('.marina-grid article a').forEach(a=>{if(en)a.textContent='Map ↗';});
  set('.sources h2',en?'Official information and safety':'Επίσημες πληροφορίες και ασφάλεια');
