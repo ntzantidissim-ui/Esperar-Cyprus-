@@ -97,14 +97,17 @@ async function loadBelovedCityDirectory(){
     }
    }catch(e){console.warn('CMS translations unavailable; showing original directory text.',e);}
   }
-  // Fill any remaining Greek source fields with the curated English fallback.
-  // Editor-approved CMS translations take precedence when they are available.
-  if(language==='en'){
+  // Localize registry fields without exposing Greek source text in non-Greek modes.
+  // Priority: published CMS translation, reviewed registry translation, then curated English.
+  if(language!=='el'){
    const hasGreek=value=>/[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
    for(const record of belovedRegistryRecords){
+    const localized=record.translations?.[language]||{};
     const english=record.english||{};
     for(const field of ['name','locality','district','kind','description','address','coverage_scope']){
-     if(hasGreek(record[field])&&english[field])record[field]=english[field];
+     if(!hasGreek(record[field]))continue;
+     if(localized[field])record[field]=localized[field];
+     else if(english[field])record[field]=english[field];
     }
    }
   }
