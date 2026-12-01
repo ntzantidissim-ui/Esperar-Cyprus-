@@ -350,7 +350,7 @@ app.get("/api/admin/overview", requireAdmin, (_req, res) => {
  });
 });
 const CONTENT_LANGUAGES = new Set(Object.keys(SUPPORTED_LANGUAGES));
-const CONTENT_CATEGORIES = new Set(["attraction", "beach", "experience", "nightlife", "tourist_information_office", "destination", "village", "other"]);
+const CONTENT_CATEGORIES = new Set(["attraction", "beach", "experience", "nightlife", "restaurant", "tourist_information_office", "destination", "village", "other"]);
 function contentRow(row) {
  return { ...JSON.parse(row.data_json), translations: JSON.parse(row.translations_json || "{}"), editorial_status: row.status, created_at: row.created_at, updated_at: row.updated_at };
 }
