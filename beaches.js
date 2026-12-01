@@ -198,7 +198,7 @@ async function applyPublishedBeaches(){
   for(const r of data.records||[]){
    const fields=new Set(r.translated_fields||[]);
    const use=(field,value)=>lang==='el'||fields.has(field)?cmsSafe(value):undefined;
-   const mapped={id:r.id,name:use('name',r.name),locality:use('locality',r.locality),district:cmsSafe(r.district),summary:use('description',r.description),map:cmsSafe(r.map_search||r.name),award:cmsSafe(r.award||''),accessibility:cmsSafe(r.accessibility||'Δεν αναφέρεται')};
+   const mapped={id:r.id,name:use('name',r.name),locality:use('locality',r.locality),district:use('district',r.district),summary:use('description',r.description),map:cmsSafe(r.map_search||r.name),award:cmsSafe(r.award||''),accessibility:cmsSafe(r.accessibility||'Δεν αναφέρεται')};
    Object.keys(mapped).forEach(key=>{if(mapped[key]===undefined)delete mapped[key]});
    const i=rows.findIndex(x=>x.id===r.id); if(i>=0)rows[i]={...rows[i],...mapped}; else rows.push({...mapped});
   }
