@@ -34,3 +34,7 @@
 
 - Added five more Paphos tavern listings from the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026: Mesogi Arms Tavern, Neromylos Watermill Steni, Ollie's Tavern (Tremithousa), Out of Africa Tavern and Phinikas Tavern (Drousia).
 - Retained explicit source-linked / not operationally verified status and did not add unconfirmed opening hours, prices, coordinates or accessibility claims.
+
+
+- Added six more restaurant/tavern records from official Visit Cyprus business listings: Aigaion Tavern, Aes Giorkis Family Tavern (Kakopetria) and The Novel Yard Events (Agia Varvara) in Nicosia district; Vavatsinia Tavern, Apostolos Andreas Tavern and Stou Roushia Tavern in Larnaca district.
+- Added only source-listed addresses and available phone numbers; did not infer hours, prices, coordinates or accessibility. All six remain source-linked and not operationally verified.
