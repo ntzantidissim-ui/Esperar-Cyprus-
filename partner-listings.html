@@ -9,11 +9,11 @@
 <label>Category *<select name="listingType" required><option value="">Choose</option><option value="accommodation">Accommodation</option><option value="restaurant">Restaurant / Café</option><option value="transport">Transport</option><option value="tour">Organised tour</option><option value="activity">Activity</option><option value="other">Other</option></select></label>
 <label><span data-i18n="area">Περιοχή *</span><input name="area" maxlength="120" required placeholder="e.g. Paphos"></label>
 <label><span data-i18n="description">Περιγραφή</span> *<textarea name="description" maxlength="2000" rows="5" required></textarea></label>
-<div class="translation-editor"><h3>English version (optional) / Αγγλική έκδοση (προαιρετικά)</h3><p class="muted">Add an English title, area and description so international visitors can read your listing in English. Leave blank to show the original text. / Πρόσθεσε αγγλικό τίτλο, περιοχή και περιγραφή για τους διεθνείς επισκέπτες. Αν τα αφήσεις κενά, θα εμφανίζεται το αρχικό κείμενο.</p>
-<label>English title / Τίτλος στα Αγγλικά<input name="title_en" maxlength="120"></label>
-<label>English area / Περιοχή στα Αγγλικά<input name="area_en" maxlength="120"></label>
-<label class="wide">English description / Περιγραφή στα Αγγλικά<textarea name="description_en" maxlength="2000" rows="4"></textarea></label>
-<label>English price / note / Τιμή ή σημείωση στα Αγγλικά<input name="price_note_en" maxlength="160"></label></div>
+<div class="translation-editor"><h3 data-i18n="translationEditorTitle">English version (optional)</h3><p class="muted" data-i18n="translationEditorHelp">Add an English title, area and description so international visitors can read your listing in English. Leave blank to show the original text.</p>
+<label><span data-i18n="englishTitleLabel">English title</span><input name="title_en" maxlength="120"></label>
+<label><span data-i18n="englishAreaLabel">English area</span><input name="area_en" maxlength="120"></label>
+<label class="wide"><span data-i18n="englishDescriptionLabel">English description</span><textarea name="description_en" maxlength="2000" rows="4"></textarea></label>
+<label><span data-i18n="englishPriceLabel">English price / note</span><input name="price_note_en" maxlength="160"></label></div>
 <label><span data-i18n="priceNote">Ενδεικτική τιμή / σημείωση (προαιρετικό)</span><input name="priceNote" maxlength="160" placeholder="e.g. From €… — confirm with the business"></label>
 <label><span data-i18n="photos">Φωτογραφίες (έως 5 ανά ανέβασμα, JPG/PNG/WebP, έως 20 MB η καθεμία)</span><input name="images" type="file" accept="image/jpeg,image/png,image/webp" multiple></label>
 <div id="fileNames" class="muted"><span data-i18n="noPhotos">Δεν έχουν επιλεγεί φωτογραφίες.</span></div>
