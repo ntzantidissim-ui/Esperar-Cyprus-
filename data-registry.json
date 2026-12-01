@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 162,
+  "record_count": 167,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4161,6 +4161,131 @@
         "kind": "Jazz, blues & live music club",
         "description": "A live-music club in the heart of old Nicosia, opposite the Cyprus Coin Museum, presenting jazz, blues, soul, Latin and world music. The official venue website publishes its event calendar and ticket information; check the programme and reserve ahead.",
         "notes": "63 Faneromenis Street, 1011 Nicosia, opposite the Cyprus Coin Museum. Reservations: +357 95 147711. Official website: https://sarahsjazzclub.com/ . The programme is event-based; some nights are free while others require advance tickets. Check the official events calendar for each show's time and ticket price."
+      }
+    },
+    {
+      "id": "zanettos-tavern-nicosia",
+      "category": "restaurant",
+      "name": "Ζανέττος Κυπριακή Ταβέρνα",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Κυπριακή ταβέρνα",
+      "description": "Παραδοσιακή κυπριακή ταβέρνα που σερβίρει κυπριακό μεζέ από το 1938.",
+      "source_url": "https://zanettostavern.com/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Zannettos Tavern, 65 Trikoupi Street, Nicosia 1015, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 65 Trikoupi Street, Λευκωσία 1015. Τηλέφωνο: +357 22 765501. Ωράριο: Τετάρτη–Κυριακή, 19:00–23:00 (μόνο βραδινό).",
+      "english": {
+        "name": "Zannettos Cypriot Tavern",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Cypriot tavern",
+        "description": "Traditional Cypriot tavern serving authentic Cypriot meze since 1938.",
+        "notes": "Address: 65 Trikoupi Street, Nicosia 1015, Cyprus. Phone: +357 22 765501. Opening hours: Wednesday–Sunday, 19:00–23:00 (dinner only)."
+      }
+    },
+    {
+      "id": "topika-meze-bar-nicosia",
+      "category": "restaurant",
+      "name": "ΤΟΠΙΚΑ Meze Bar",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Εστιατόριο και Meze Bar",
+      "description": "Εστιατόριο στο κέντρο της Λευκωσίας με φαγητό και κρασιά από την Κύπρο και την Ανατολική Μεσόγειο, καθώς και κοκτέιλ εμπνευσμένα από τοπικές γεύσεις.",
+      "source_url": "https://www.topikamezebar.com/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Topika Meze Bar, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τηλέφωνο: +357 94 041900. Ωράριο: Δευτέρα κλειστά, Τρίτη–Πέμπτη 19:00–00:00, Παρασκευή–Σάββατο 19:00–00:30, Κυριακή κλειστά. Κουζίνα: 19:00–23:00. Η online κράτηση επιβεβαιώνεται μόνο μετά από τηλεφωνική επικοινωνία ή SMS από το εστιατόριο.",
+      "english": {
+        "name": "Topika Meze Bar",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Restaurant and meze bar",
+        "description": "A restaurant in central Nicosia focusing on food and wines from Cyprus and the Eastern Mediterranean, with cocktails inspired by local flavours.",
+        "notes": "Phone: +357 94 041900. Opening hours: Monday closed; Tuesday–Thursday 19:00–00:00; Friday–Saturday 19:00–00:30; Sunday closed. Kitchen: 19:00–23:00. Online booking requests are confirmed only after a call or SMS from the restaurant."
+      }
+    },
+    {
+      "id": "sentio-nicosia",
+      "category": "restaurant",
+      "name": "SENTIO",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Μεσογειακή και μεσανατολική κουζίνα",
+      "description": "Εστιατόριο που συνδυάζει σύγχρονη μεσογειακή κουζίνα με γεύσεις της Μέσης Ανατολής και της Ασίας. Το μενού αξιοποιεί εποχικά υλικά.",
+      "source_url": "https://sentio.com.cy/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "SENTIO, Stasandrou 13, Nicosia 1060, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Stasandrou 13, Λευκωσία 1060. Τηλέφωνο: +357 22 322324. Ωράριο: Δευτέρα–Κυριακή, 18:00–01:00.",
+      "english": {
+        "name": "SENTIO",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Mediterranean and Middle Eastern cuisine",
+        "description": "A restaurant combining contemporary Mediterranean cuisine with Middle Eastern and Asian flavours. Its menu uses seasonal ingredients.",
+        "notes": "Address: Stasandrou 13, Nicosia 1060, Cyprus. Phone: +357 22 322324. Opening hours: Monday–Sunday, 18:00–01:00."
+      }
+    },
+    {
+      "id": "paparouna-meze-nicosia",
+      "category": "restaurant",
+      "name": "Paparouna Meze",
+      "locality": "Καϊμακλί",
+      "district": "Λευκωσία",
+      "kind": "Κυπριακός μεζές",
+      "description": "Εστιατόριο με μεζέδες που συνδυάζουν την κυπριακή παράδοση με σύγχρονες γαστρονομικές πινελιές.",
+      "source_url": "https://www.paparounameze.com/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Paparouna Meze, Arrenagogeiou 34, Kaimakli, Nicosia 1021, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Αρρεναγωγείου 34, Καϊμακλί, 1021 Λευκωσία. Τηλέφωνο κρατήσεων: +357 22 435982. Email: info@paparounameze.com. Η ιστοσελίδα παρέχει online κράτηση.",
+      "english": {
+        "name": "Paparouna Meze",
+        "locality": "Kaimakli",
+        "district": "Nicosia",
+        "kind": "Cypriot meze",
+        "description": "A restaurant serving meze that combines Cypriot tradition with contemporary gastronomic touches.",
+        "notes": "Address: Arrenagogeiou 34, Kaimakli, 1021 Nicosia, Cyprus. Reservations phone: +357 22 435982. Email: info@paparounameze.com. Online booking is available on the website."
+      }
+    },
+    {
+      "id": "gefsikleous-62-nicosia",
+      "category": "restaurant",
+      "name": "Γευσηκλέους 62",
+      "locality": "Στρόβολος",
+      "district": "Λευκωσία",
+      "kind": "Μαγειρείο",
+      "description": "Μαγειρείο με παραδοσιακές γεύσεις και σύγχρονο χώρο. Η ιστοσελίδα αναφέρει καθημερινά νέο μενού και χρήση τοπικών υλικών.",
+      "source_url": "https://geusicleous62.com/?lang=el",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Gefsikleous 62, Perikleous 62, Strovolos 2021, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Περικλέους 62, Στρόβολος 2021, Λευκωσία. Τηλέφωνο κρατήσεων: 7000 1980. Ωράριο που δημοσιεύεται στη σελίδα επικοινωνίας: Δευτέρα κλειστά, Τρίτη–Παρασκευή 12:30–15:30 και 19:30–22:30, Κυριακή 12:30–15:30.",
+      "english": {
+        "name": "Gefsikleous 62",
+        "locality": "Strovolos",
+        "district": "Nicosia",
+        "kind": "Cooked-food restaurant",
+        "description": "A restaurant offering traditional flavours in a modern space. Its website states that it has a new menu daily and uses local ingredients.",
+        "notes": "Address: Perikleous 62, Strovolos 2021, Nicosia, Cyprus. Reservations phone: 7000 1980. Hours published on the contact page: Monday closed; Tuesday–Friday 12:30–15:30 and 19:30–22:30; Sunday 12:30–15:30."
       }
     }
   ]
