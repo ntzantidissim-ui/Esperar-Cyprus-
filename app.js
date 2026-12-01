@@ -73,6 +73,26 @@ async function loadBelovedCityDirectory(){
  try{
   const registryRes=await fetch('/data-registry.json',{headers:{Accept:'application/json'}});
   if(registryRes.ok){const d=await registryRes.json();belovedRegistryRecords=Array.isArray(d.records)?d.records:[];}
+  // Overlay editor-approved CMS translations without hiding the curated registry.
+  const language=document.documentElement.lang||'en';
+  if(language!=='el'){
+   try{
+    const url=new URL('/api/public/content',location.origin);url.searchParams.set('lang',language);
+    const res=await fetch(url,{headers:{Accept:'application/json'}});
+    if(res.ok){
+     const data=await res.json(),byId=new Map(belovedRegistryRecords.map(r=>[String(r.id),r]));
+     for(const translated of data.records||[]){
+      const original=byId.get(String(translated.id));if(!original)continue;
+      const patch={};
+      if(translated.name&&translated.name!==translated.base_name)patch.name=translated.name;
+      for(const field of ['locality','kind','description','address']){
+       if(translated[field]&&translated[field]!==original[field])patch[field]=translated[field];
+      }
+      Object.assign(original,patch);
+     }
+    }
+   }catch(e){console.warn('CMS translations unavailable; showing original directory text.',e);}
+  }
   // Query the public, owner-approved directory by destination area so one global
   // page limit cannot silently hide listings in less-popular towns.
   const areaNames=[...new Set(cities.flatMap(c=>[c.name,...cityAliases(c.id)]))];
@@ -229,7 +249,7 @@ function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};doc
 }
 function doSearch(){const input=document.querySelector('#searchInput');const q=input.value.trim().toLowerCase();const cards=[...document.querySelectorAll('.city-card')];if(!q){cards.forEach(card=>card.classList.remove('hidden-search'));document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});return}let found=false;cards.forEach(card=>{const c=cities.find(x=>x.id===card.dataset.city);const searchable=!!c?[c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id),c.type,c.intro,c.locality||'',c.district||''].join(' ').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase():'';const query=q.normalize('NFD').replace(/[\\u0300-\\u036f]/g,'');const ok=!!c&&searchable.includes(query);card.classList.toggle('hidden-search',!ok);if(ok)found=true});document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});if(!found)alert(document.documentElement.lang==='el'?'Δεν βρέθηκε προορισμός. Δοκίμασε Λευκωσία, Λεμεσό, Λάρνακα, Πάφο, Αγία Νάπα, Κερύνεια ή Τρόοδος.':'No destination found. Try Nicosia, Limassol, Larnaca, Paphos, Ayia Napa, Kyrenia or Troodos.');}
 renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();loadBelovedCityDirectory();
-document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=doSearch;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
+document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=doSearch;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
 
 
 
