@@ -8,3 +8,6 @@
 
 - Added Mangas Restaurant (Tavern) in Ayia Napa, cross-checked against the official Visit Cyprus portal and the 11 March 2026 catering directory.
 - Linked Karas Village Tavern directly to its official business website while retaining the official tourism directory as the verification reference.
+
+- Added Mandra Tavern in Paphos, Pylion Tavern in Pyla, Salamis Tavern in Larnaca and Omodos Tavern in the Limassol district, using official Visit Cyprus listings and the 2026 catering directory.
+- Added no unverified opening hours, prices, accessibility claims or coordinates; records remain source-linked and not operationally verified.
