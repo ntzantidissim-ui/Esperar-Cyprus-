@@ -173,7 +173,7 @@ async function applyPublishedAttractions(){
   for(const r of data.records||[]){
    const fields=new Set(r.translated_fields||[]);
    const use=(field,value)=>lang==='el'||fields.has(field)?cmsSafe(value):undefined;
-   const mapped={id:r.id,name:use('name',r.name),locality:use('locality',r.locality),district:cmsSafe(r.district),kind:use('kind',r.kind),summary:use('description',r.description),source:cmsSafe(r.source_url||'#'),map:cmsSafe(r.map_search||r.name)};
+   const mapped={id:r.id,name:use('name',r.name),locality:use('locality',r.locality),district:use('district',r.district),kind:use('kind',r.kind),summary:use('description',r.description),source:cmsSafe(r.source_url||'#'),map:cmsSafe(r.map_search||r.name)};
    Object.keys(mapped).forEach(key=>{if(mapped[key]===undefined)delete mapped[key]});
    const i=places.findIndex(x=>x.id===r.id); if(i>=0)places[i]={...places[i],...mapped}; else places.push(mapped);
   }
