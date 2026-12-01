@@ -7,3 +7,6 @@
 - Attraction, beach and experience pages now merge published CMS records into their existing directories and retain bundled content if the API is unavailable.
 - CMS editor now supports office address/phone, experience coverage scope and beach award/accessibility fields.
 - Added a release validator and Greek publication guide.
+
+- Added the existing server-supported `restaurant` and `nightlife` categories to both CMS category selectors so seeded entries can be filtered and edited.
+- Updated the publication guide to distinguish CMS/API support from public-page integration for restaurants and nightlife.
