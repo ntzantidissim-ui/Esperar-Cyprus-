@@ -127,7 +127,7 @@ const ATTRACTION_NOTICE_ENGLISH = {
  'mesa-potamos-waterfall':'Access and water flow depend on the season and weather.',
  'mavritsios-waterfall':'Access and water flow depend on the season and weather.'
 };
-const hasGreekText = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
+const hasGreekText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayAttraction = p => {
  if(document.documentElement.lang==='el')return p;
  const t=ATTRACTION_ENGLISH[p.id]||{};
