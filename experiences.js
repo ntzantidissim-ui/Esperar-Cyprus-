@@ -48,6 +48,16 @@ const experienceEnglish={
 };
 const categoryEnglish={'Φύση & πεζοπορία':'Nature & hiking','Οινικός τουρισμός':'Wine tourism','Πολιτισμός & θρησκεία':'Culture & religion','Αθλητισμός & θάλασσα':'Sport & sea','Οικογένεια':'Family','Προσβασιμότητα':'Accessibility','Πρακτικές πληροφορίες':'Practical information','Εκδηλώσεις & ποιότητα':'Events & quality'};
 const officeEnglish={'Λευκωσία':'Nicosia','Λεμεσός':'Limassol','Πάνω Πλάτρες':'Pano Platres','Λάρνακα – προσωρινός χώρος':'Larnaca – temporary location','Πάφος':'Paphos','Πόλις Χρυσοχούς':'Polis Chrysochous','Αγία Νάπα':'Ayia Napa','Πρωταράς – Παραλίμνι':'Protaras – Paralimni'};
+const officeAddressEnglish={
+'Λευκωσία':'11 Aristokyprou Street, Laiki Geitonia, 1011 Nicosia',
+'Λεμεσός':'Michali Kakogianni Square – Old Port, 3047 Limassol',
+'Πάνω Πλάτρες':'4G Olympus Street, 4820 Pano Platres',
+'Λάρνακα – προσωρινός χώρος':'Matei House, 3 Zenonos Kiteos Street, 6023 Larnaca',
+'Πάφος':'Corner of 31 Dimitraki Papamiltiadous Street and 27 Kostaki Karnavalou Street, 8010 Paphos',
+'Πόλις Χρυσοχούς':'2 Vasileos Stasioikou I Street, 8020 Polis Chrysochous',
+'Αγία Νάπα':'12 Kryou Nerou Avenue, 5330 Ayia Napa',
+'Πρωταράς – Παραλίμνι':'14 Protaras Avenue, 5296 Protaras – Paralimni'
+};
 const englishMode=()=>document.documentElement.lang!=='el';
 
 function render(){
@@ -81,7 +91,7 @@ function applyStaticLanguage(){
  const footer=document.querySelector('footer');if(footer)footer.innerHTML=en?'© 2026 ESPERAR Cyprus · Visitor guide · <a href="index.html">Home</a>':'© 2026 ESPERAR Cyprus · Οδηγός επισκεπτών · <a href="index.html">Αρχική</a>';
 }
 function renderOffices(){
- document.getElementById('officeGrid').innerHTML=offices.map(o=>'<article class="office"><h3>'+(englishMode()?(officeEnglish[o.name]||o.name):o.name)+'</h3><p>'+o.address+'</p>'+(o.phone?'<p><b>'+(englishMode()?'Phone:':'Τηλέφωνο:')+'</b> <a href="tel:'+o.phone.replaceAll(' ','')+'">'+o.phone+'</a></p>':'')+(o.note?'<p class="note">'+o.note+'</p>':'')+'<p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address+', Cyprus')+'">'+(englishMode()?'Map directions':'Οδηγίες χάρτη')+' ↗</a></p></article>').join('');
+ document.getElementById('officeGrid').innerHTML=offices.map(o=>'<article class="office"><h3>'+(englishMode()?(officeEnglish[o.name]||o.name):o.name)+'</h3><p>'+(englishMode()?(officeAddressEnglish[o.name]||o.address):o.address)+'</p>'+(o.phone?'<p><b>'+(englishMode()?'Phone:':'Τηλέφωνο:')+'</b> <a href="tel:'+o.phone.replaceAll(' ','')+'">'+o.phone+'</a></p>':'')+(o.note?'<p class="note">'+(englishMode()&&o.name==='Λάρνακα – προσωρινός χώρος'?'Temporary location due to renovation; the published period runs until mid-December 2026. Please confirm by phone.':o.note)+'</p>':'')+'<p><a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(o.address+', Cyprus')+'">'+(englishMode()?'Map directions':'Οδηγίες χάρτη')+' ↗</a></p></article>').join('');
 }
 search.addEventListener('input',render);category.addEventListener('change',render);document.getElementById('reset').addEventListener('click',()=>{search.value='';category.value='';render();});
 render();renderOffices();applyStaticLanguage();
