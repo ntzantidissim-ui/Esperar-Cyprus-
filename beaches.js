@@ -96,12 +96,45 @@ const rows = beaches.map(([id,name,locality,district,award,accessibility,summary
 const $ = id => document.getElementById(id);
 const norm = s => String(s||'').toLocaleLowerCase('el').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading:'Φόρτωση…',noBeaches:'Δεν βρέθηκαν παραλίες. Καθάρισε τα φίλτρα ή δοκίμασε άλλη αναζήτηση.'}[key]||key);}
+// Reviewed English display data for the first beach batch.
+// Original Greek records and filter values remain unchanged.
+const BEACH_ENGLISH = {
+ 'kafizis':{name:'Kafizis Beach',locality:'Pegeia',district:'Paphos',summary:'A beach in the Pegeia area. The 2025 accessibility guide classifies it as partially accessible.'},
+ 'laourou':{name:'Laourou Beach',locality:'Pegeia – Coral Bay',district:'Paphos',summary:'A beach in the Coral Bay area. Facilities and services may vary by season.'},
+ 'coral-bay':{name:'Coral Bay',locality:'Pegeia',district:'Paphos',summary:'A popular sandy bay in Pegeia. The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'kotsiatis':{name:'Kotsiatis Beach (Sandy Beach)',locality:'Paphos – coastal area',district:'Paphos',summary:'Listed among the 2026 award recipients. Confirm the exact location and available services with the local authority before visiting.'},
+ 'palaiokastro':{name:'Palaiokastro Beach (Venus Beach)',locality:'Paphos – coastal area',district:'Paphos',summary:'A beach included in the 2026 Blue Flag awards.'},
+ 'faros-paphos':{name:'Faros Beach',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A beach near the Paphos lighthouse. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'municipal-baths':{name:'Paphos Municipal Baths',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A seaside swimming area in central Paphos. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'alykes-paphos':{name:'Alykes Beach',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A beach in the Kato Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'vrysoudi-b':{name:'Vrysoudia B Beach',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'Part of the Vrysoudia coastal area.'},
+ 'vrysoudi-a':{name:'Vrysoudia A Beach (Sodap)',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A beach near the small harbour and Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'pachyammos-1':{name:'Pachyammos 1 Beach',locality:'Paphos – coastal area',district:'Paphos',summary:'The 2025 accessibility guide classifies Pachyammos as partially accessible, without access all the way to the sea. It does not specify whether this refers to section 1 or 2.'},
+ 'pachyammos-2':{name:'Pachyammos 2 Beach',locality:'Paphos – coastal area',district:'Paphos',summary:'The 2025 accessibility guide lists Pachyammos as partially accessible but does not distinguish sections 1 and 2. Confirm the exact location locally.'},
+ 'polis-municipal':{name:'Polis Chrysochous Municipal Beach',locality:'Polis Chrysochous',district:'Paphos',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'geroskipou-public':{name:'Geroskipou Public Beach',locality:'Geroskipou',district:'Paphos',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'pissouri':{name:'Pissouri Beach',locality:'Pissouri',district:'Limassol',summary:'A long beach in Pissouri Bay. The 2025 accessibility guide lists partial accessibility at the municipal beach.'},
+ 'kourion-beach':{name:'Kourion Beach',locality:'Episkopi',district:'Limassol',summary:'A beach below the Kourion archaeological site. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'parekklisia':{name:'Parekklisia Community Beach',locality:'Parekklisia',district:'Limassol',summary:'The 2025 accessibility guide lists the community beach and a floating-wheelchair facility in the area.'},
+ 'governors':{name:'Governor’s Beach',locality:'Pentakomo',district:'Limassol',summary:'Known for its white rock formations and small coves. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'mackenzie':{name:'Mackenzie Beach',locality:'Larnaca',district:'Larnaca',summary:'A beach near the airport and Larnaca’s seafront. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'kastella':{name:'Kastella Beach',locality:'Larnaca – Psarolimano area',district:'Larnaca',summary:'A beach along the Larnaca coast. The 2025 accessibility guide lists a floating wheelchair.'}
+};
+const hasGreekBeachText = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
+const displayBeach = b => {
+ if(document.documentElement.lang==='el')return b;
+ const t=BEACH_ENGLISH[b.id]||{},out={...b};
+ for(const field of ['name','locality','district','summary'])if(hasGreekBeachText(b[field])&&t[field])out[field]=t[field];
+ return out;
+};
 function render(){
  const q=norm($('search').value.trim()), district=$('district').value, locality=$('locality').value, award=$('award').value, access=$('access').value;
- const found=rows.filter(b=>(!district||b.district===district)&&(!locality||b.locality===locality)&&(!award||b.award===award)&&(!access||b.accessibility===access)&&(!q||norm(`${b.name} ${b.locality} ${b.district} ${b.summary}`).includes(q)));
+ const found=rows.filter(b=>(!district||b.district===district)&&(!locality||b.locality===locality)&&(!award||b.award===award)&&(!access||b.accessibility===access)&&(!q||norm([b.name,b.locality,b.district,b.summary,BEACH_ENGLISH[b.id]?.name,BEACH_ENGLISH[b.id]?.locality,BEACH_ENGLISH[b.id]?.summary].filter(Boolean).join(' ')).includes(q)));
+ const shown=found.map(displayBeach);
  $('count').textContent=ui('beachCount',{n:found.length,total:rows.length});
- $('cards').innerHTML=found.length?found.map(b=>`<article class="beach-card"><div class="beach-art photo-pending" data-photo-id="${b.id}"><img alt="${b.name}" loading="lazy" decoding="async"><small>${b.district}</small></div><div class="beach-body"><div class="badges"><span class="badge ${b.award===BLUE_FLAG_2026?'blue':'neutral'}">${b.award===BLUE_FLAG_2026?ui('award'):ui('notAwarded')}</span><span class="badge neutral">${ui('access')}: ${b.accessibility==='Δεν αναφέρεται'?ui('notListed'):ui(b.accessibility==='Πλήρης'?'full':'partial')+' · 2025'}</span></div><h2>${b.name}</h2><div class="locality">⌖ ${b.locality}</div><p>${b.summary}</p><div class="card-actions"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(b.map+' Cyprus')}" target="_blank" rel="noopener">${document.documentElement.lang!=='el'?'Map':'Χάρτης'} ↗</a></div></div></article>`).join(''):`<p class="empty">${ui('noBeaches')}</p>`;
-loadDirectoryPhotos(found.map(b=>({...b,photoQuery:BEACH_PHOTO_QUERIES[b.id]||b.map})), 'beach');}
+ $('cards').innerHTML=shown.length?shown.map(b=>{const original=rows.find(x=>x.id===b.id)||b;return `<article class="beach-card"><div class="beach-art photo-pending" data-photo-id="${b.id}"><img alt="${b.name}" loading="lazy" decoding="async"><small>${b.district}</small></div><div class="beach-body"><div class="badges"><span class="badge ${b.award===BLUE_FLAG_2026?'blue':'neutral'}">${b.award===BLUE_FLAG_2026?ui('award'):ui('notAwarded')}</span><span class="badge neutral">${ui('access')}: ${b.accessibility==='Δεν αναφέρεται'?ui('notListed'):ui(b.accessibility==='Πλήρης'?'full':'partial')+' · 2025'}</span></div><h2>${b.name}</h2><div class="locality">⌖ ${b.locality}</div><p>${b.summary}</p><div class="card-actions"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(original.map+' Cyprus')}" target="_blank" rel="noopener">${document.documentElement.lang!=='el'?'Map':'Χάρτης'} ↗</a></div></div></article>`}).join(''):`<p class="empty">${ui('noBeaches')}</p>`;
+ loadDirectoryPhotos(found.map(b=>({...b,photoQuery:BEACH_PHOTO_QUERIES[b.id]||b.map})), 'beach');
+}
 $('totalCount').textContent=rows.length;
 $('blueCount').textContent=rows.filter(x=>x.award===BLUE_FLAG_2026).length;
 $('accessibleCount').textContent=rows.filter(x=>x.accessibility==='Πλήρης'||x.accessibility==='Μερική').length;
