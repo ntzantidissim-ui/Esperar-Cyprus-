@@ -19,6 +19,8 @@ if (!registryRecords.length) errors.push('City directory registry is missing or 
 for (const record of registryRecords) {
   if (!record.english?.name || !record.english?.description) errors.push(`Registry record ${record.id} is missing reviewed English name/description`);
   if (record.category === 'nightlife' && !hasGreek(record.translations?.el?.description)) errors.push(`Nightlife record ${record.id} is missing a Greek-language description`);
+  if (record.category === 'nightlife' && !record.address) errors.push(`Nightlife record ${record.id} is missing a structured address`);
+  if (record.category === 'nightlife' && /(?:Τηλέφωνο|Τηλέφωνα|Κρατήσεις|Πληροφορίες|WhatsApp)[^:]{0,45}:\s*[^.]*\+?357[\s-]*\d{2}[\s-]*\d{6}/i.test(record.notes || '') && !record.phone) errors.push(`Nightlife record ${record.id} has a phone number in notes but no structured phone field`);
   for (const field of ['name','locality','district','kind','description','address','coverage_scope']) {
     if (hasGreek(record[field]) && !record.english?.[field] && !languages.every(code => record.translations?.[code]?.[field])) {
       errors.push(`Registry record ${record.id}.${field} has Greek source text but no English or complete language fallback`);
