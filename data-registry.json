@@ -4520,7 +4520,7 @@
       "locality": "Λευκωσία",
       "district": "Λευκωσία",
       "kind": "Asian-fusion και μεσογειακή κουζίνα",
-      "description": "Εστιατόριο και cocktail bar στην οδό Στασάνδρου, με ασιατικές επιρροές και μεσογειακή κουζίνα.",
+      "description": "Εστιατόριο και cocktail bar στην οδό Στασάνδρου, με πιάτα για μοίρασμα, φρέσκα θαλασσινά και ψητά σε ανοιχτή φωτιά. Η επίσημη ιστοσελίδα περιγράφει μεσογειακή βάση με ασιατικές και λεβαντίνικες επιρροές.",
       "source_url": "https://www.barrio.cy/",
       "source_type": "official_website",
       "verification_status": "source_linked_not_operationally_verified",
@@ -4528,14 +4528,14 @@
       "map_search": "BARRIÖ, Stasandrou 5, Nicosia 1060, Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Διεύθυνση: Στασάνδρου 5, 1060 Λευκωσία. Τηλέφωνο: +357 99 022622. Επίσημη ιστοσελίδα: barrio.cy. Δεν καταχωρίζονται ωράριο ή τιμές, επειδή δεν επιβεβαιώθηκαν από το αναγνώσιμο περιεχόμενο της επίσημης ιστοσελίδας.",
+      "notes": "Διεύθυνση: Στασάνδρου 5, 1060 Λευκωσία. Η επίσημη ιστοσελίδα διαθέτει online κράτηση τραπεζιού. Ωράριο: Δευτέρα κλειστά, Τρίτη–Σάββατο 18:00–00:00, Κυριακή κλειστά. Δεν προστίθεται τηλέφωνο, καθώς δεν εμφανίζεται στην επίσημη ιστοσελίδα.",
       "english": {
         "name": "BARRIÖ",
         "locality": "Nicosia",
         "district": "Nicosia",
         "kind": "Asian-fusion and Mediterranean cuisine",
-        "description": "A restaurant and cocktail bar on Stasandrou Street, combining Asian influences with Mediterranean cuisine.",
-        "notes": "Address: 5 Stasandrou Street, Nicosia 1060, Cyprus. Phone: +357 99 022622. Official website: barrio.cy. Opening hours and prices are omitted because they were not verified from the readable content of the official website."
+        "description": "A restaurant and cocktail bar on Stasandrou Street, serving sharing plates, fresh seafood and open-fire grilled dishes. Its official website describes Mediterranean roots with Asian and Levantine influences.",
+        "notes": "Address: 5 Stasandrou Street, Nicosia 1060, Cyprus. Online table booking is available through the official website. Opening hours: Monday closed; Tuesday–Saturday 18:00–00:00; Sunday closed. No phone number is added because it is not shown on the official website."
       }
     }
   ]
