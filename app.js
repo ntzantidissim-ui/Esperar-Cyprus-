@@ -6,8 +6,8 @@ const IMG={
  paphos:'IMG_9222.JPG',
  'ayia-napa':'IMG_9223.JPG',
  troodos:'IMG_9232(1).jpeg',
- paralimni:'IMG_9231.JPG',
- protaras:commonsFile('Protaras Beach.jpg'),
+ paralimni:commonsFile('FamagustaDistrict 01-2017 img03 Paralimni StDemetrius Church.jpg'),
+ protaras:'IMG_9231.JPG',
  kyrenia:''
 };
 const fallback=(a,b)=>`linear-gradient(135deg,${a},${b})`;
