@@ -4,7 +4,7 @@ const inviteToken=params.get("token");
 const api=async(path,options={})=>{
  const response=await fetch(path,{...options,headers:{"Content-Type":"application/json",...(options.headers||{})},credentials:"same-origin"});
  const data=await response.json().catch(()=>({}));
- if(!response.ok) throw new Error(data.error||"Παρουσιάστηκε σφάλμα.");
+ if(!response.ok) throw new Error(data.error||(document.documentElement.lang==="el"?"Παρουσιάστηκε σφάλμα.":"An error occurred."));
  return data;
 };
 const show=(el,on)=>el.hidden=!on;
@@ -12,7 +12,7 @@ function setMessage(id,message,ok=false){$(id).textContent=message;$(id).style.c
 async function loadProfile(){
  const {profile}=await api("/api/partner/me");
  $("businessName").textContent=profile.business_name;
- $("approvalStatus").textContent="Κατάσταση συνεργασίας: "+(profile.status==="approved"?"Εγκεκριμένη":"Σε έλεγχο");
+ $("approvalStatus").textContent=(document.documentElement.lang==="el"?"Κατάσταση συνεργασίας: ":"Partnership status: ")+(profile.status==="approved"?(document.documentElement.lang==="el"?"Εγκεκριμένη":"Approved"):(document.documentElement.lang==="el"?"Σε έλεγχο":"Under review"));
  const form=$("profileForm");
  for(const key of ["contact_name","location","website","services","description"]) form.elements[key].value=profile[key]||"";
  show($("loginPanel"),false);show($("activationPanel"),false);show($("profilePanel"),true);
