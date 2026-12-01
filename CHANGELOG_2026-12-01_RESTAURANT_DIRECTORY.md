@@ -18,3 +18,6 @@
 - Added nine official Visit Cyprus tavern listings: Giorgallas Fish Tavern, Zinon Mezedopoleio, Deilino Tavern, Kokos Psomas Tavern, Kathari Kardia Tavern, Markos–Lefkonoiko Fish Tavern, Anna Village Tavern, Blue Lantern Tavern and Kamares Tavern.
 - Added locality aliases for Zygi, Pervolia, Pentakomo, Germasogeia and Lofou to the destination directory matching logic; Lofou is also included in the Troodos-area matcher.
 - No unverified opening hours, prices, coordinates or accessibility claims were added.
+
+- Added five taverns in Ayia Napa, Deryneia and Paralimni (Asylum Bar & Grill, Napa Tavern, The New Inn Tavern, To Liodendro Tavern and Tselingas Tavern) from the official Visit Cyprus / Deputy Ministry of Tourism Famagusta directory dated 16 February 2026.
+- Added the Deryneia locality aliases to the Paralimni destination matching so these district listings can be found from the nearest supported eastern-area guide; kept all five records explicitly not operationally verified.
