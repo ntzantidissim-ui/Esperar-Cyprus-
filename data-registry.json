@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 175,
+  "record_count": 176,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4486,6 +4486,31 @@
         "kind": "Restaurant",
         "description": "A restaurant at 4 Nikokleous Street in Nicosia.",
         "notes": "Address: 4 Nikokleous Street, Nicosia 1011, Cyprus. Phone: +357 22 422002. Facebook: Tsolias Nicosia. Opening hours and prices are omitted because they were not verified from the official page."
+      }
+    },
+    {
+      "id": "stoa-tou-dimitri-nicosia",
+      "category": "restaurant",
+      "name": "Στοά του Δημήτρη",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Εστιατόριο",
+      "description": "Εστιατόριο στη Λεωφόρο Διγενή Ακρίτα, στη Λευκωσία.",
+      "source_url": "https://www.facebook.com/stoa.tou.dimitri/",
+      "source_type": "social_profile_reference_pending_verification",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Stoa tou Dimitri, 28 Digeni Akrita Avenue, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Λεωφόρος Διγενή Ακρίτα 28, Λευκωσία. Τηλέφωνο: +357 22 343030. Τα στοιχεία διεύθυνσης και τηλεφώνου εμφανίζονται σε πρόσφατη δημοσίευση τοπικού οδηγού. Η διεύθυνση κοινωνικού δικτύου χρειάζεται επιβεβαίωση πριν θεωρηθεί επίσημη. Δεν προστίθενται ωράριο ή τιμές.",
+      "english": {
+        "name": "Stoa tou Dimitri",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Restaurant",
+        "description": "A restaurant on Digeni Akrita Avenue in Nicosia.",
+        "notes": "Address: 28 Digeni Akrita Avenue, Nicosia, Cyprus. Phone: +357 22 343030. Address and phone appear in a recent local guide publication. The social profile URL needs confirmation before it can be treated as official. Opening hours and prices are omitted."
       }
     }
   ]
