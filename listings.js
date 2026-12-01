@@ -4,22 +4,22 @@ const api=async(path,options={})=>{
  if(!(options.body instanceof FormData)) headers["Content-Type"]="application/json";
  const response=await fetch(path,{...options,headers,credentials:"same-origin"});
  const data=await response.json().catch(()=>({}));
- if(!response.ok) throw new Error(data.error||"Παρουσιάστηκε σφάλμα.");
+ if(!response.ok) throw new Error(data.error||(document.documentElement.lang==="el"?"Παρουσιάστηκε σφάλμα.":"An error occurred."));
  return data;
 };
 const esc=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const statusName=s=>({pending_review:"Σε έλεγχο",published:"Δημοσιευμένη",rejected:"Χρειάζεται διόρθωση"}[s]||s);
+const statusName=s=>{const en=document.documentElement.lang!=="el";return ({pending_review:en?"Under review":"Σε έλεγχο",published:en?"Published":"Δημοσιευμένη",rejected:en?"Changes required":"Χρειάζεται διόρθωση"}[s]||s)};
 async function loadListings(){
- $("listingItems").innerHTML='<p class="muted">Φόρτωση…</p>';
+ $("listingItems").innerHTML=`<p class="muted">${document.documentElement.lang==="el"?"Φόρτωση…":"Loading…"}</p>`;
  try{
   const {listings}=await api("/api/partner/listings");
-  if(!listings.length){$("listingItems").innerHTML='<p class="muted">Δεν έχεις δημιουργήσει ακόμη καταχωρίσεις.</p>';return;}
+  if(!listings.length){$("listingItems").innerHTML=`<p class="muted">${document.documentElement.lang==="el"?"Δεν έχεις δημιουργήσει ακόμη καταχωρίσεις.":"You have not created any listings yet."}</p>`;return;}
   $("listingItems").innerHTML=listings.map(item=>`
    <article class="listing" data-id="${esc(item.id)}">
     <div class="listing-head"><div><h3>${esc(item.title)}</h3><p class="muted">${esc(item.area)} · ${esc(item.listing_type)}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
     <p>${esc(item.description)}</p><p class="muted">${esc(item.price_note)}</p>
     <div class="photos">${item.images.map(img=>`<figure><a href="${esc(img.originalUrl||img.largeUrl||img.url)}" target="_blank" rel="noopener" aria-label="Άνοιγμα πρωτότυπης φωτογραφίας"><img src="${esc(img.thumbUrl||img.url)}" alt="Φωτογραφία καταχώρισης" loading="lazy" decoding="async"></a><button type="button" data-delete-image="${esc(img.id)}" aria-label="Διαγραφή φωτογραφίας">×</button></figure>`).join("")}</div>
-    <div class="actions"><button type="button" data-edit="${esc(item.id)}">Επεξεργασία</button><button type="button" class="secondary" data-add-images="${esc(item.id)}">Προσθήκη φωτογραφιών</button><button type="button" class="danger" data-delete="${esc(item.id)}">Διαγραφή</button></div>
+    <div class="actions"><button type="button" data-edit="${esc(item.id)}">${document.documentElement.lang==="el"?"Επεξεργασία":"Edit"}</button><button type="button" class="secondary" data-add-images="${esc(item.id)}">${document.documentElement.lang==="el"?"Προσθήκη φωτογραφιών":"Add photos"}</button><button type="button" class="danger" data-delete="${esc(item.id)}">${document.documentElement.lang==="el"?"Διαγραφή":"Delete"}</button></div>
     <form class="editbox" data-edit-form="${esc(item.id)}" hidden>
      <label>Τίτλος<input name="title" maxlength="120" value="${esc(item.title)}" required></label>
      <label>Περιοχή<input name="area" maxlength="120" value="${esc(item.area)}" required></label>
