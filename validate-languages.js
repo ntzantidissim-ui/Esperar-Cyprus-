@@ -36,8 +36,8 @@ const mainCodes = mainCodesMatch ? [...mainCodesMatch[1].matchAll(/'([a-z]+)'/g)
 if (JSON.stringify(mainCodes) !== JSON.stringify(expectedCodes)) errors.push('Main language runtime allowlist does not exactly match the approved languages');
 const homeSelector = homepage.match(/<select id="lang"[^>]*>([\s\S]*?)<\/select>/);
 const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]) : [];
-if (!homepage.includes('<script src="language.js"></script>') || !homepage.includes('<script src="language-ui.js"></script>')) errors.push('Homepage is missing the shared language runtimes');
-if (!(homepage.indexOf('<script src="language.js"></script>') < homepage.indexOf('<script src="language-ui.js"></script>') && homepage.indexOf('<script src="language-ui.js"></script>') < homepage.indexOf('<script src="app.js"></script>'))) errors.push('Homepage language runtimes must load before app.js');
+if (!homepage.includes('<script src="app.js"></script>')) errors.push('Homepage is missing its application runtime');
+if (!app.includes('const i18n={') || !app.includes('function translate(lang)') || !app.includes("document.querySelector('#lang').onchange")) errors.push('Homepage is missing its native language selection runtime');
 if (JSON.stringify(homeCodes) !== JSON.stringify(expectedCodes)) errors.push('Homepage language menu does not exactly match the approved languages');
 for (const test of [{code:'ru',dir:'ltr'},{code:'ar',dir:'rtl'}]) {
   try {
