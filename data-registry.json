@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 176,
+  "record_count": 177,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4511,6 +4511,31 @@
         "kind": "Restaurant",
         "description": "A restaurant on Digeni Akrita Avenue in Nicosia.",
         "notes": "Address: 28 Digeni Akrita Avenue, Nicosia, Cyprus. Phone: +357 22 343030. Facebook: Stoa tou Dimitri. Instagram: @stoa_tou_demetri. Contact details and social profiles are listed in a SigmaLive article. Opening hours and prices are omitted."
+      }
+    },
+    {
+      "id": "barrio-nicosia",
+      "category": "restaurant",
+      "name": "BARRIÖ",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Asian-fusion και μεσογειακή κουζίνα",
+      "description": "Εστιατόριο και cocktail bar στην οδό Στασάνδρου, με ασιατικές επιρροές και μεσογειακή κουζίνα.",
+      "source_url": "https://www.barrio.cy/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "BARRIÖ, Stasandrou 5, Nicosia 1060, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Στασάνδρου 5, 1060 Λευκωσία. Τηλέφωνο: +357 99 022622. Επίσημη ιστοσελίδα: barrio.cy. Δεν καταχωρίζονται ωράριο ή τιμές, επειδή δεν επιβεβαιώθηκαν από το αναγνώσιμο περιεχόμενο της επίσημης ιστοσελίδας.",
+      "english": {
+        "name": "BARRIÖ",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Asian-fusion and Mediterranean cuisine",
+        "description": "A restaurant and cocktail bar on Stasandrou Street, combining Asian influences with Mediterranean cuisine.",
+        "notes": "Address: 5 Stasandrou Street, Nicosia 1060, Cyprus. Phone: +357 99 022622. Official website: barrio.cy. Opening hours and prices are omitted because they were not verified from the readable content of the official website."
       }
     }
   ]
