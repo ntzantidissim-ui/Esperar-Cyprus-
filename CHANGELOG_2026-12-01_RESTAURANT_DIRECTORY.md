@@ -11,3 +11,6 @@
 
 - Added Mandra Tavern in Paphos, Pylion Tavern in Pyla, Salamis Tavern in Larnaca and Omodos Tavern in the Limassol district, using official Visit Cyprus listings and the 2026 catering directory.
 - Added no unverified opening hours, prices, accessibility claims or coordinates; records remain source-linked and not operationally verified.
+
+- Added six more official tourism-directory tavern entries: Moustakallis Tavern (Polis Chrysochous), Efta Ai Giorgides (Geroskipou), Masa Soura Tavern (Tala), Klimataria Tavern (Mandria), Kokkinos Tavern (Polemi) and Psarolimano Tavern (Larnaca).
+- Matched the names, localities, addresses and available telephone numbers against Visit Cyprus listings and the 2026 catering directories; did not invent hours, prices, coordinates or accessibility details.
