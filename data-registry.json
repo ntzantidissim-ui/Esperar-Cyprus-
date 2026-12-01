@@ -5570,8 +5570,12 @@
         "district": "Nicosia",
         "kind": "Cypriot tavern",
         "description": "Traditional Cypriot tavern serving authentic Cypriot meze since 1938.",
-        "notes": "Address: 65 Trikoupi Street, Nicosia 1015, Cyprus. Phone: +357 22 765501. Opening hours: Wednesday–Sunday, 19:00–23:00 (dinner only)."
-      }
+        "notes": "Address: 65 Trikoupi Street, Nicosia 1015, Cyprus. Phone: +357 22 765501. Opening hours: Wednesday–Sunday, 19:00–23:00 (dinner only).",
+        "address": "65 Trikoupi Street, Nicosia 1015, Cyprus",
+        "phone": "+357 22 765501"
+      },
+      "address": "65 Trikoupi Street, Λευκωσία 1015",
+      "phone": "+357 22 765501"
     },
     {
       "id": "topika-meze-bar-nicosia",
@@ -5595,8 +5599,10 @@
         "district": "Nicosia",
         "kind": "Restaurant and meze bar",
         "description": "A restaurant in central Nicosia focusing on food and wines from Cyprus and the Eastern Mediterranean, with cocktails inspired by local flavours.",
-        "notes": "Phone: +357 94 041900. Opening hours: Monday closed; Tuesday–Thursday 19:00–00:00; Friday–Saturday 19:00–00:30; Sunday closed. Kitchen: 19:00–23:00. Online booking requests are confirmed only after a call or SMS from the restaurant."
-      }
+        "notes": "Phone: +357 94 041900. Opening hours: Monday closed; Tuesday–Thursday 19:00–00:00; Friday–Saturday 19:00–00:30; Sunday closed. Kitchen: 19:00–23:00. Online booking requests are confirmed only after a call or SMS from the restaurant.",
+        "phone": "+357 94 041900"
+      },
+      "phone": "+357 94 041900"
     },
     {
       "id": "sentio-nicosia",
@@ -5620,8 +5626,12 @@
         "district": "Nicosia",
         "kind": "Mediterranean and Middle Eastern cuisine",
         "description": "A restaurant combining contemporary Mediterranean cuisine with Middle Eastern and Asian flavours. Its menu uses seasonal ingredients.",
-        "notes": "Address: Stasandrou 13, Nicosia 1060, Cyprus. Phone: +357 22 322324. Opening hours: Monday–Sunday, 18:00–01:00."
-      }
+        "notes": "Address: Stasandrou 13, Nicosia 1060, Cyprus. Phone: +357 22 322324. Opening hours: Monday–Sunday, 18:00–01:00.",
+        "address": "Stasandrou 13, Nicosia 1060, Cyprus",
+        "phone": "+357 22 322324"
+      },
+      "address": "Stasandrou 13, Λευκωσία 1060",
+      "phone": "+357 22 322324"
     },
     {
       "id": "paparouna-meze-nicosia",
@@ -5645,8 +5655,12 @@
         "district": "Nicosia",
         "kind": "Cypriot meze",
         "description": "A restaurant serving meze that combines Cypriot tradition with contemporary gastronomic touches.",
-        "notes": "Address: Arrenagogeiou 34, Kaimakli, 1021 Nicosia, Cyprus. Reservations phone: +357 22 435982. Email: info@paparounameze.com. Online booking is available on the website."
-      }
+        "notes": "Address: Arrenagogeiou 34, Kaimakli, 1021 Nicosia, Cyprus. Reservations phone: +357 22 435982. Email: info@paparounameze.com. Online booking is available on the website.",
+        "address": "Arrenagogeiou 34, Kaimakli, 1021 Nicosia, Cyprus",
+        "phone": "+357 22 435982"
+      },
+      "address": "Αρρεναγωγείου 34, Καϊμακλί, 1021 Λευκωσία",
+      "phone": "+357 22 435982"
     },
     {
       "id": "gefsikleous-62-nicosia",
@@ -5670,8 +5684,12 @@
         "district": "Nicosia",
         "kind": "Cooked-food restaurant",
         "description": "A restaurant offering traditional flavours in a modern space. Its website states that it has a new menu daily and uses local ingredients.",
-        "notes": "Address: Perikleous 62, Strovolos 2021, Nicosia, Cyprus. Reservations phone: 7000 1980. Hours published on the contact page: Monday closed; Tuesday–Friday 12:30–15:30 and 19:30–22:30; Sunday 12:30–15:30."
-      }
+        "notes": "Address: Perikleous 62, Strovolos 2021, Nicosia, Cyprus. Reservations phone: 7000 1980. Hours published on the contact page: Monday closed; Tuesday–Friday 12:30–15:30 and 19:30–22:30; Sunday 12:30–15:30.",
+        "address": "Perikleous 62, Strovolos 2021, Nicosia, Cyprus",
+        "phone": "7000 1980"
+      },
+      "address": "Περικλέους 62, Στρόβολος 2021, Λευκωσία",
+      "phone": "7000 1980"
     },
     {
       "id": "plaka-tavern-egkomi",
@@ -5695,8 +5713,12 @@
         "district": "Nicosia",
         "kind": "Traditional Cypriot tavern",
         "description": "A traditional Cypriot tavern in Egkomi, serving Cypriot meze, individual portions and live music. The website states that its history began in 1970.",
-        "notes": "Address: 6–8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus. Phone: +357 22 352898. Email: info@plakataverncy.com. Opening hours: Monday closed; Tuesday–Thursday 19:30–00:00; Friday–Saturday 19:30–01:00; Sunday closed."
-      }
+        "notes": "Address: 6–8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus. Phone: +357 22 352898. Email: info@plakataverncy.com. Opening hours: Monday closed; Tuesday–Thursday 19:30–00:00; Friday–Saturday 19:30–01:00; Sunday closed.",
+        "address": "6–8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus",
+        "phone": "+357 22 352898"
+      },
+      "address": "Πλατεία Αρχιεπισκόπου Μακαρίου Γ΄ 6–8, Έγκωμη",
+      "phone": "+357 22 352898"
     },
     {
       "id": "to-anamma-nicosia",
@@ -5720,8 +5742,12 @@
         "district": "Nicosia",
         "kind": "Greek and Cypriot cuisine",
         "description": "A traditional taverna in the heart of Nicosia's old town on Ledra Street, serving Greek and Cypriot flavours. It has an inner courtyard and offers online reservations, delivery and takeaway.",
-        "notes": "Address: 89 Ledra Street, Lefkosia 1011, Nicosia, Cyprus. Phone: +357 22 210200. Opening hours listed on the official website: daily 12:00–23:00. The official website provides online reservations and online delivery/takeaway orders."
-      }
+        "notes": "Address: 89 Ledra Street, Lefkosia 1011, Nicosia, Cyprus. Phone: +357 22 210200. Opening hours listed on the official website: daily 12:00–23:00. The official website provides online reservations and online delivery/takeaway orders.",
+        "address": "89 Ledra Street, Lefkosia 1011, Nicosia, Cyprus",
+        "phone": "+357 22 210200"
+      },
+      "address": "Ledra Street 89, Lefkosia 1011, Λευκωσία",
+      "phone": "+357 22 210200"
     },
     {
       "id": "beba-restaurant-nicosia",
@@ -5745,8 +5771,12 @@
         "district": "Nicosia",
         "kind": "Greek and Mediterranean cuisine",
         "description": "A restaurant in Nicosia. Its official social media presence is on Instagram.",
-        "notes": "Address: Pindarou 2A–C, Nicosia 1060, Cyprus. Phone: +357 22 252626. Instagram: @beba_restaurant. Opening hours are omitted because they were not verified from the official page."
-      }
+        "notes": "Address: Pindarou 2A–C, Nicosia 1060, Cyprus. Phone: +357 22 252626. Instagram: @beba_restaurant. Opening hours are omitted because they were not verified from the official page.",
+        "address": "Pindarou 2A–C, Nicosia 1060, Cyprus",
+        "phone": "+357 22 252626"
+      },
+      "address": "Πινδάρου 2A–C, 1060 Λευκωσία",
+      "phone": "+357 22 252626"
     },
     {
       "id": "picnic-social-house-nicosia",
@@ -5770,8 +5800,12 @@
         "district": "Nicosia",
         "kind": "Restaurant",
         "description": "A restaurant on Asklipiou Street in Nicosia.",
-        "notes": "Address: Asklipiou 36, Nicosia 1011, Cyprus. Phone: +357 22 312962. Instagram: @picnicc___. Address and phone cross-checked against the gov.cy restaurant directory (11 March 2026)."
-      }
+        "notes": "Address: Asklipiou 36, Nicosia 1011, Cyprus. Phone: +357 22 312962. Instagram: @picnicc___. Address and phone cross-checked against the gov.cy restaurant directory (11 March 2026).",
+        "address": "Asklipiou 36, Nicosia 1011, Cyprus",
+        "phone": "+357 22 312962"
+      },
+      "address": "Ασκληπιού 36, 1011 Λευκωσία",
+      "phone": "+357 22 312962"
     },
     {
       "id": "to-istorikon-agios-dometios",
@@ -5795,8 +5829,12 @@
         "district": "Nicosia",
         "kind": "Cypriot tavern",
         "description": "An authentic Cypriot tavern in the historic core of Agios Dometios, with a spacious courtyard and local cuisine.",
-        "notes": "Address: Markou Drakou 5, Agios Dometios, Nicosia 2369, Cyprus. Phone: +357 22 780555. Email: chriniky5@gmail.com. Hours listed on the official website: Monday closed; Tuesday–Saturday 18:30–00:30; Sunday 12:30–17:30."
-      }
+        "notes": "Address: Markou Drakou 5, Agios Dometios, Nicosia 2369, Cyprus. Phone: +357 22 780555. Email: chriniky5@gmail.com. Hours listed on the official website: Monday closed; Tuesday–Saturday 18:30–00:30; Sunday 12:30–17:30.",
+        "address": "Markou Drakou 5, Agios Dometios, Nicosia 2369, Cyprus",
+        "phone": "+357 22 780555"
+      },
+      "address": "Μάρκου Δράκου 5, Άγιος Δομέτιος, 2369 Λευκωσία",
+      "phone": "+357 22 780555"
     },
     {
       "id": "kathodon-nicosia",
@@ -5820,8 +5858,12 @@
         "district": "Nicosia",
         "kind": "Greek meze restaurant and kafeouzeri",
         "description": "A Greek meze restaurant and kafeouzeri on Ledras Street in old Nicosia.",
-        "notes": "Address: Ledras 62D, Nicosia 1011, Cyprus. Phone: +357 22 661656. Email: kathodon@primetel.com.cy. Facebook: Kathodon."
-      }
+        "notes": "Address: Ledras 62D, Nicosia 1011, Cyprus. Phone: +357 22 661656. Email: kathodon@primetel.com.cy. Facebook: Kathodon.",
+        "address": "Ledras 62D, Nicosia 1011, Cyprus",
+        "phone": "+357 22 661656"
+      },
+      "address": "Λήδρας 62Δ, 1011 Λευκωσία",
+      "phone": "+357 22 661656"
     },
     {
       "id": "mezostrati-tavern-nicosia",
@@ -5845,8 +5887,12 @@
         "district": "Nicosia",
         "kind": "Greek and Cypriot tavern",
         "description": "A tavern at 18E Evagorou Avenue in central Nicosia.",
-        "notes": "Address: 18E Evagorou Avenue, Nicosia 1066, Cyprus. Phone: +357 22 662727. Email: info@mezostrati.com.cy. The official website provides a dedicated contact page."
-      }
+        "notes": "Address: 18E Evagorou Avenue, Nicosia 1066, Cyprus. Phone: +357 22 662727. Email: info@mezostrati.com.cy. The official website provides a dedicated contact page.",
+        "address": "18E Evagorou Avenue, Nicosia 1066, Cyprus",
+        "phone": "+357 22 662727"
+      },
+      "address": "Λεωφόρος Ευαγόρου 18Ε, 1066 Λευκωσία",
+      "phone": "+357 22 662727"
     },
     {
       "id": "tsolias-nicosia",
@@ -5870,8 +5916,12 @@
         "district": "Nicosia",
         "kind": "Restaurant",
         "description": "A restaurant at 4 Nikokleous Street in Nicosia.",
-        "notes": "Address: 4 Nikokleous Street, Nicosia 1011, Cyprus. Phone: +357 22 422002. Facebook: Tsolias Nicosia. Address and phone are cross-checked against the official gov.cy directory of outdoor restaurants (16 February 2026). No opening hours or prices are added without confirmation from an official source."
-      }
+        "notes": "Address: 4 Nikokleous Street, Nicosia 1011, Cyprus. Phone: +357 22 422002. Facebook: Tsolias Nicosia. Address and phone are cross-checked against the official gov.cy directory of outdoor restaurants (16 February 2026). No opening hours or prices are added without confirmation from an official source.",
+        "address": "4 Nikokleous Street, Nicosia 1011, Cyprus",
+        "phone": "+357 22 422002"
+      },
+      "address": "Νικοκλέους 4, 1011 Λευκωσία",
+      "phone": "+357 22 422002"
     },
     {
       "id": "stoa-tou-dimitri-nicosia",
@@ -5895,8 +5945,12 @@
         "district": "Nicosia",
         "kind": "Restaurant",
         "description": "A restaurant on Digeni Akrita Avenue in Nicosia.",
-        "notes": "Address: 28 Digeni Akrita Avenue, Nicosia 1045, Cyprus. Phone: +357 22 343030. Facebook: Stoa tou Dimitri. Instagram: @stoa_tou_demetri. Address and phone details are cross-checked against an official gov.cy directory (10 October 2025). No opening hours or prices are added without confirmation from an official source."
-      }
+        "notes": "Address: 28 Digeni Akrita Avenue, Nicosia 1045, Cyprus. Phone: +357 22 343030. Facebook: Stoa tou Dimitri. Instagram: @stoa_tou_demetri. Address and phone details are cross-checked against an official gov.cy directory (10 October 2025). No opening hours or prices are added without confirmation from an official source.",
+        "address": "28 Digeni Akrita Avenue, Nicosia 1045, Cyprus",
+        "phone": "+357 22 343030"
+      },
+      "address": "Λεωφόρος Διγενή Ακρίτα 28, 1045 Λευκωσία",
+      "phone": "+357 22 343030"
     },
     {
       "id": "barrio-nicosia",
@@ -5920,8 +5974,10 @@
         "district": "Nicosia",
         "kind": "Asian-fusion and Mediterranean cuisine",
         "description": "A restaurant and cocktail bar on Stasandrou Street, serving sharing plates, fresh seafood and open-fire grilled dishes. Its official website describes Mediterranean roots with Asian and Levantine influences.",
-        "notes": "Address: 5 Stasandrou Street, Nicosia 1060, Cyprus. Online table booking is available through the official website. Opening hours: Monday closed; Tuesday–Saturday 18:00–00:00; Sunday closed. No phone number is added because it is not shown on the official website."
-      }
+        "notes": "Address: 5 Stasandrou Street, Nicosia 1060, Cyprus. Online table booking is available through the official website. Opening hours: Monday closed; Tuesday–Saturday 18:00–00:00; Sunday closed. No phone number is added because it is not shown on the official website.",
+        "address": "5 Stasandrou Street, Nicosia 1060, Cyprus"
+      },
+      "address": "Στασάνδρου 5, 1060 Λευκωσία"
     },
     {
       "id": "areti-traditional-tavern-fasoula",
@@ -5945,8 +6001,12 @@
         "district": "Limassol",
         "kind": "Traditional Cypriot tavern",
         "description": "A traditional tavern in Fasoula serving homemade Cypriot food and meze in a village setting.",
-        "notes": "Address: 5 Giannaki Aeroporou Street, Fasoula 4551, Limassol District, Cyprus. Booking phone on the official website: +357 70 005121. Website hours: Wednesday–Saturday 20:00–00:00; Sunday 13:00–17:00; closed Monday–Tuesday. The official tourism directory dated 11 March 2026 also lists Areti Traditional Tavern at this address, but shows a different phone number; the website's current contact number is retained."
-      }
+        "notes": "Address: 5 Giannaki Aeroporou Street, Fasoula 4551, Limassol District, Cyprus. Booking phone on the official website: +357 70 005121. Website hours: Wednesday–Saturday 20:00–00:00; Sunday 13:00–17:00; closed Monday–Tuesday. The official tourism directory dated 11 March 2026 also lists Areti Traditional Tavern at this address, but shows a different phone number; the website's current contact number is retained.",
+        "address": "5 Giannaki Aeroporou Street, Fasoula 4551, Limassol District, Cyprus",
+        "phone": "+357 70 005121"
+      },
+      "address": "Γιαννάκη Αεροπόρου 5, Φασούλα 4551, επαρχία Λεμεσού",
+      "phone": "+357 70 005121"
     },
     {
       "id": "vraka-tavern-agios-athanasios",
@@ -5970,8 +6030,12 @@
         "district": "Limassol",
         "kind": "Traditional Cypriot tavern and meze restaurant",
         "description": "A Cypriot tavern serving traditional meze, with live Greek music and dance entertainment on selected days.",
-        "notes": "Address: 11 Elpidos Street, Linopetra Commercial Centre, Agios Athanasios 4102, Limassol, Cyprus. Phone on the official website: +357 94 049090. Website hours: Friday–Saturday 19:00–01:00; Sunday 12:00–18:00; closed Monday–Thursday. The name VRAKA and address are cross-checked against the official tourism directory dated 11 March 2026."
-      }
+        "notes": "Address: 11 Elpidos Street, Linopetra Commercial Centre, Agios Athanasios 4102, Limassol, Cyprus. Phone on the official website: +357 94 049090. Website hours: Friday–Saturday 19:00–01:00; Sunday 12:00–18:00; closed Monday–Thursday. The name VRAKA and address are cross-checked against the official tourism directory dated 11 March 2026.",
+        "address": "11 Elpidos Street, Linopetra Commercial Centre, Agios Athanasios 4102, Limassol, Cyprus",
+        "phone": "+357 94 049090"
+      },
+      "address": "Ελπίδος 11, εμπορικό κέντρο Λινοπέτρας, Άγιος Αθανάσιος 4102, Λεμεσός",
+      "phone": "+357 94 049090"
     },
     {
       "id": "famelia-tavern-larnaca",
@@ -5995,8 +6059,12 @@
         "district": "Larnaca",
         "kind": "Family-run Cypriot tavern",
         "description": "A family-run Cypriot tavern near the sea, serving traditional recipes, grilled dishes and Cypriot meze.",
-        "notes": "Address: 10 Istiklal Street, Larnaca 6026, Cyprus. Phones: 70 000113 and +357 99 227219. Official website hours: daily 12:00–23:00. The establishment is also listed on the official Visit Cyprus website."
-      }
+        "notes": "Address: 10 Istiklal Street, Larnaca 6026, Cyprus. Phones: 70 000113 and +357 99 227219. Official website hours: daily 12:00–23:00. The establishment is also listed on the official Visit Cyprus website.",
+        "address": "10 Istiklal Street, Larnaca 6026, Cyprus",
+        "phone": "70 000113 / +357 99 227219"
+      },
+      "address": "Ιστικλάλ 10, Λάρνακα 6026",
+      "phone": "70 000113 / +357 99 227219"
     },
     {
       "id": "christos-vlachos-tavern-pyla",
@@ -6020,8 +6088,12 @@
         "district": "Larnaca",
         "kind": "Traditional Cypriot tavern",
         "description": "A family-run tavern in Pyla serving Cypriot meze, grilled meats and fresh seafood.",
-        "notes": "Address: 10 Kantaras Street, Pyla 7081, Larnaca District, Cyprus. Phone: +357 24 644244. Listed as Christos Vlachos Tavern on the official Visit Cyprus tourism portal and in Larnaca district catering directories. Opening hours are omitted because they were not clearly confirmed on the official website."
-      }
+        "notes": "Address: 10 Kantaras Street, Pyla 7081, Larnaca District, Cyprus. Phone: +357 24 644244. Listed as Christos Vlachos Tavern on the official Visit Cyprus tourism portal and in Larnaca district catering directories. Opening hours are omitted because they were not clearly confirmed on the official website.",
+        "address": "10 Kantaras Street, Pyla 7081, Larnaca District, Cyprus",
+        "phone": "+357 24 644244"
+      },
+      "address": "Καντάρας 10, Πύλα 7081, επαρχία Λάρνακας",
+      "phone": "+357 24 644244"
     },
     {
       "id": "myrra-tavern-paphos",
@@ -6045,8 +6117,12 @@
         "district": "Paphos",
         "kind": "Cypriot tavern and meze restaurant",
         "description": "A tavern in Paphos serving traditional Cypriot meze, meat dishes and vegetarian options.",
-        "notes": "Address: 37 Neapoleos Street, Paphos, Cyprus. Phone: +357 26 936009. WhatsApp: +357 96 540260. Official website hours: Monday–Saturday 18:30–23:00. The name, address and phone are cross-checked against the official catering directory dated 11 March 2026; the postcode differs between sources and is omitted."
-      }
+        "notes": "Address: 37 Neapoleos Street, Paphos, Cyprus. Phone: +357 26 936009. WhatsApp: +357 96 540260. Official website hours: Monday–Saturday 18:30–23:00. The name, address and phone are cross-checked against the official catering directory dated 11 March 2026; the postcode differs between sources and is omitted.",
+        "address": "37 Neapoleos Street, Paphos, Cyprus",
+        "phone": "+357 26 936009 / +357 96 540260"
+      },
+      "address": "Νεαπόλεως 37, Πάφος",
+      "phone": "+357 26 936009 / +357 96 540260"
     },
     {
       "id": "demokritos-restaurant-paphos",
@@ -6070,8 +6146,12 @@
         "district": "Paphos",
         "kind": "Restaurant",
         "description": "A restaurant on Dionysou Street in the Kato Paphos area.",
-        "notes": "Address: 1 Dionysou Street, Paphos 8041, Cyprus. Phones listed on the official Visit Cyprus tourism portal: +357 96 277532 and +357 99 478536. The listing and RESTAURANT category are cross-checked against the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference."
-      }
+        "notes": "Address: 1 Dionysou Street, Paphos 8041, Cyprus. Phones listed on the official Visit Cyprus tourism portal: +357 96 277532 and +357 99 478536. The listing and RESTAURANT category are cross-checked against the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference.",
+        "address": "1 Dionysou Street, Paphos 8041, Cyprus",
+        "phone": "+357 96 277532 / +357 99 478536"
+      },
+      "address": "Διονύσου 1, Πάφος 8041",
+      "phone": "+357 96 277532 / +357 99 478536"
     },
     {
       "id": "karas-village-tavern-paralimni",
@@ -6095,8 +6175,12 @@
         "district": "Famagusta",
         "kind": "Traditional tavern and fish restaurant",
         "description": "A tavern in the Kapparis area of Paralimni, with a focus on fish and seafood.",
-        "notes": "Address: 55 Kapparis Avenue, Paralimni 5290, Cyprus. Phone: +357 23 820565. Official business website/page: https://www.kapparistasteavenue.com/fish-tavern/. Name, address, phone and restaurant category are cross-checked against the official Visit Cyprus portal and the catering directory dated 11 March 2026."
-      }
+        "notes": "Address: 55 Kapparis Avenue, Paralimni 5290, Cyprus. Phone: +357 23 820565. Official business website/page: https://www.kapparistasteavenue.com/fish-tavern/. Name, address, phone and restaurant category are cross-checked against the official Visit Cyprus portal and the catering directory dated 11 March 2026.",
+        "address": "55 Kapparis Avenue, Paralimni 5290, Cyprus",
+        "phone": "+357 23 820565"
+      },
+      "address": "Λεωφόρος Καππαρή 55, Παραλίμνι 5290",
+      "phone": "+357 23 820565"
     },
     {
       "id": "kartanas-meze-tavern-paralimni",
@@ -6120,8 +6204,12 @@
         "district": "Famagusta",
         "kind": "Meze restaurant and tavern",
         "description": "A meze restaurant in the Pernera area of Paralimni serving Cypriot and Mediterranean cuisine.",
-        "notes": "Address: 4 Perneras Avenue, Paralimni 5296, Cyprus. Phone: +357 23 832954. Name, address and phone appear in the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No opening hours or prices are added without confirmation from an official source."
-      }
+        "notes": "Address: 4 Perneras Avenue, Paralimni 5296, Cyprus. Phone: +357 23 832954. Name, address and phone appear in the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No opening hours or prices are added without confirmation from an official source.",
+        "address": "4 Perneras Avenue, Paralimni 5296, Cyprus",
+        "phone": "+357 23 832954"
+      },
+      "address": "Λεωφόρος Περνέρας 4, Παραλίμνι 5296",
+      "phone": "+357 23 832954"
     },
     {
       "id": "mangas-restaurant-tavern-ayia-napa",
@@ -6145,8 +6233,12 @@
         "district": "Famagusta",
         "kind": "Restaurant and tavern",
         "description": "A restaurant and tavern on Nissi Avenue in Ayia Napa.",
-        "notes": "Address: 80 Nissi Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 722976. Name, address, phone and RESTAURANT category are cross-checked against the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference."
-      }
+        "notes": "Address: 80 Nissi Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 722976. Name, address, phone and RESTAURANT category are cross-checked against the official Visit Cyprus tourism portal and the official catering directory dated 11 March 2026. No verified official business website was found; the official tourism listing is used as the reference.",
+        "address": "80 Nissi Avenue, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 722976"
+      },
+      "address": "Λεωφόρος Νησί 80, Αγία Νάπα 5330",
+      "phone": "+357 23 722976"
     },
     {
       "id": "mandra-tavern-paphos",
@@ -6170,8 +6262,12 @@
         "district": "Paphos",
         "kind": "Cypriot tavern",
         "description": "A traditional tavern on Dionysou Street in the Kato Paphos area.",
-        "notes": "Address: 4 Dionysou Street, Paphos 8041, Cyprus. Phones: +357 26 934129 and +357 99 424743. The official Visit Cyprus page also lists the business website, www.mandra-tavern.com, and its RESTAURANT category. No opening hours or prices are added without confirmation."
-      }
+        "notes": "Address: 4 Dionysou Street, Paphos 8041, Cyprus. Phones: +357 26 934129 and +357 99 424743. The official Visit Cyprus page also lists the business website, www.mandra-tavern.com, and its RESTAURANT category. No opening hours or prices are added without confirmation.",
+        "address": "4 Dionysou Street, Paphos 8041, Cyprus",
+        "phone": "+357 26 934129 / +357 99 424743"
+      },
+      "address": "Διονύσου 4, Πάφος 8041",
+      "phone": "+357 26 934129 / +357 99 424743"
     },
     {
       "id": "pylion-tavern-pyla",
@@ -6195,8 +6291,12 @@
         "district": "Larnaca",
         "kind": "Traditional tavern",
         "description": "A tavern in the tourist area of Pyla, in Larnaca District.",
-        "notes": "Address: Pyliou Street, tourist area of Pyla, Pyla 7081, Cyprus. Phone: +357 24 645533. The name, address, phone and TAVERN category are listed on the official Visit Cyprus page and in the 2026 official catering directory. No opening hours or prices are added without confirmation."
-      }
+        "notes": "Address: Pyliou Street, tourist area of Pyla, Pyla 7081, Cyprus. Phone: +357 24 645533. The name, address, phone and TAVERN category are listed on the official Visit Cyprus page and in the 2026 official catering directory. No opening hours or prices are added without confirmation.",
+        "address": "Pyliou Street, tourist area of Pyla, Pyla 7081, Cyprus",
+        "phone": "+357 24 645533"
+      },
+      "address": "Οδός Πυλίου, τουριστική περιοχή Πύλας, Πύλα 7081",
+      "phone": "+357 24 645533"
     },
     {
       "id": "salamis-tavern-larnaca",
@@ -6220,8 +6320,12 @@
         "district": "Larnaca",
         "kind": "Cypriot tavern",
         "description": "A tavern in Larnaca on Frederick Garcia Lorca Street.",
-        "notes": "Address: Frederick Garcia Lorca Street, Larnaca 6028, Cyprus. Phones: +357 24 623761 and +357 99 585377. The official Visit Cyprus page classifies the business as a TAVERN. The address and main phone also appear in the 2026 official catering directory. No opening hours or prices are added without confirmation."
-      }
+        "notes": "Address: Frederick Garcia Lorca Street, Larnaca 6028, Cyprus. Phones: +357 24 623761 and +357 99 585377. The official Visit Cyprus page classifies the business as a TAVERN. The address and main phone also appear in the 2026 official catering directory. No opening hours or prices are added without confirmation.",
+        "address": "Frederick Garcia Lorca Street, Larnaca 6028, Cyprus",
+        "phone": "+357 24 623761 / +357 99 585377"
+      },
+      "address": "Οδός Φεντερίκο Γκαρθία Λόρκα, Λάρνακα 6028",
+      "phone": "+357 24 623761 / +357 99 585377"
     },
     {
       "id": "omodos-tavern-omodos",
@@ -6245,8 +6349,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A tavern in the village of Omodos, in the mountainous part of Limassol District.",
-        "notes": "Location: Omodos 4760, Limassol District, Cyprus. Phone: +357 25 421493. The business appears in the official Visit Cyprus catering directory dated 11 March 2026 under TAVERN. The dedicated Visit Cyprus page is used as the reference link. No street address, opening hours or prices are added without confirmation."
-      }
+        "notes": "Location: Omodos 4760, Limassol District, Cyprus. Phone: +357 25 421493. The business appears in the official Visit Cyprus catering directory dated 11 March 2026 under TAVERN. The dedicated Visit Cyprus page is used as the reference link. No street address, opening hours or prices are added without confirmation.",
+        "address": "Omodos 4760, Limassol District, Cyprus",
+        "phone": "+357 25 421493"
+      },
+      "address": "Όμοδος 4760, επαρχία Λεμεσού",
+      "phone": "+357 25 421493"
     },
     {
       "id": "moustakallis-tavern-polis",
@@ -6270,8 +6378,12 @@
         "district": "Paphos",
         "kind": "Traditional tavern",
         "description": "A traditional tavern in Polis Chrysochous on 9th of July Street.",
-        "notes": "Address: 10 9th of July Street, Polis Chrysochous 8820, Cyprus. Phone: +357 26 322883. Website listed by the official Visit Cyprus directory: www.moustakallis.com. Name, address, phone and TAVERN category are confirmed by the official tourism portal and the 2026 catering directory."
-      }
+        "notes": "Address: 10 9th of July Street, Polis Chrysochous 8820, Cyprus. Phone: +357 26 322883. Website listed by the official Visit Cyprus directory: www.moustakallis.com. Name, address, phone and TAVERN category are confirmed by the official tourism portal and the 2026 catering directory.",
+        "address": "10 9th of July Street, Polis Chrysochous 8820, Cyprus",
+        "phone": "+357 26 322883"
+      },
+      "address": "9ης Ιουλίου 10, Πόλις Χρυσοχούς 8820",
+      "phone": "+357 26 322883"
     },
     {
       "id": "efta-ai-giorgides-geroskipou",
@@ -6295,8 +6407,12 @@
         "district": "Paphos",
         "kind": "Traditional tavern",
         "description": "A tavern in Geroskipou on Anthypaspisti Georgiou Savva Street.",
-        "notes": "Address: 37 Anthypaspisti Georgiou Savva Street, Geroskipou 8201, Cyprus. Phones: +357 26 963176 and +357 99 655824. The official Visit Cyprus page and the catering directory dated 8 April 2026 classify the business as a TAVERN."
-      }
+        "notes": "Address: 37 Anthypaspisti Georgiou Savva Street, Geroskipou 8201, Cyprus. Phones: +357 26 963176 and +357 99 655824. The official Visit Cyprus page and the catering directory dated 8 April 2026 classify the business as a TAVERN.",
+        "address": "37 Anthypaspisti Georgiou Savva Street, Geroskipou 8201, Cyprus",
+        "phone": "+357 26 963176 / +357 99 655824"
+      },
+      "address": "Ανθυπασπιστή Γεωργίου Σάββα 37, Γεροσκήπου 8201",
+      "phone": "+357 26 963176 / +357 99 655824"
     },
     {
       "id": "masa-soura-tavern-tala",
@@ -6320,8 +6436,12 @@
         "district": "Paphos",
         "kind": "Traditional tavern",
         "description": "A tavern in the village of Tala on Mavrovouniou Street.",
-        "notes": "Address: 4 Mavrovouniou Street, Tala 8577, Cyprus. Phones: +357 96 566952 and +357 99 603531. The name, address, phone numbers and TAVERN category appear on the official Visit Cyprus page and in the 2026 official catering directory."
-      }
+        "notes": "Address: 4 Mavrovouniou Street, Tala 8577, Cyprus. Phones: +357 96 566952 and +357 99 603531. The name, address, phone numbers and TAVERN category appear on the official Visit Cyprus page and in the 2026 official catering directory.",
+        "address": "4 Mavrovouniou Street, Tala 8577, Cyprus",
+        "phone": "+357 96 566952 / +357 99 603531"
+      },
+      "address": "Μαυροβουνίου 4, Τάλα 8577",
+      "phone": "+357 96 566952 / +357 99 603531"
     },
     {
       "id": "klimataria-tavern-mandria",
@@ -6345,8 +6465,12 @@
         "district": "Paphos",
         "kind": "Traditional tavern",
         "description": "A tavern on Mandria village square in Paphos District.",
-        "notes": "Address: Mandrion Square, Mandria 8504, Cyprus. Phone: +357 26 422258. The business is listed as a TAVERN in the official Visit Cyprus catering directory dated 8 April 2026 and has a dedicated listing on the tourism portal."
-      }
+        "notes": "Address: Mandrion Square, Mandria 8504, Cyprus. Phone: +357 26 422258. The business is listed as a TAVERN in the official Visit Cyprus catering directory dated 8 April 2026 and has a dedicated listing on the tourism portal.",
+        "address": "Mandrion Square, Mandria 8504, Cyprus",
+        "phone": "+357 26 422258"
+      },
+      "address": "Πλατεία Μανδριών 8504",
+      "phone": "+357 26 422258"
     },
     {
       "id": "kokkinos-tavern-polemi",
@@ -6370,8 +6494,12 @@
         "district": "Paphos",
         "kind": "Traditional tavern",
         "description": "A tavern in the village of Polemi on Archbishop Makarios Street.",
-        "notes": "Address: 62 Archbishop Makarios Street, Polemi 8549, Cyprus. Phone: +357 26 633663. The official Visit Cyprus page and the catering directory dated 8 April 2026 list the business under the TAVERN category."
-      }
+        "notes": "Address: 62 Archbishop Makarios Street, Polemi 8549, Cyprus. Phone: +357 26 633663. The official Visit Cyprus page and the catering directory dated 8 April 2026 list the business under the TAVERN category.",
+        "address": "62 Archbishop Makarios Street, Polemi 8549, Cyprus",
+        "phone": "+357 26 633663"
+      },
+      "address": "Αρχιεπισκόπου Μακαρίου 62, Πόλεμι 8549",
+      "phone": "+357 26 633663"
     },
     {
       "id": "psarolimano-fish-tavern-larnaca",
@@ -6395,8 +6523,12 @@
         "district": "Larnaca",
         "kind": "Fish tavern",
         "description": "A fish tavern in the Mackenzie area on Tasou Mitsopoulou Street, near the small harbour.",
-        "notes": "Address: 5 Tasou Mitsopoulou Street, Larnaca 6028, Cyprus. Phones: +357 24 655408 and +357 99 643683. The name, address and phone numbers appear on the official Visit Cyprus page and in the catering directory dated 8 April 2026. The description of its location near the small harbour comes from the business presentation."
-      }
+        "notes": "Address: 5 Tasou Mitsopoulou Street, Larnaca 6028, Cyprus. Phones: +357 24 655408 and +357 99 643683. The name, address and phone numbers appear on the official Visit Cyprus page and in the catering directory dated 8 April 2026. The description of its location near the small harbour comes from the business presentation.",
+        "address": "5 Tasou Mitsopoulou Street, Larnaca 6028, Cyprus",
+        "phone": "+357 24 655408 / +357 99 643683"
+      },
+      "address": "Τάσου Μητσοπούλου 5, Λάρνακα 6028",
+      "phone": "+357 24 655408 / +357 99 643683"
     },
     {
       "id": "giorgallas-fish-tavern-zygi",
@@ -6420,8 +6552,12 @@
         "district": "Larnaca",
         "kind": "Fish tavern",
         "description": "A fish tavern in Zygi, a well-known seaside village in Larnaca District.",
-        "notes": "Address: 7 Constantinoupoleos Street, Zygi 7739, Cyprus. Phones: +357 24 332038 and +357 24 817024. The official Visit Cyprus page and the catering directory dated 11 March 2026 list the business as a TAVERN."
-      }
+        "notes": "Address: 7 Constantinoupoleos Street, Zygi 7739, Cyprus. Phones: +357 24 332038 and +357 24 817024. The official Visit Cyprus page and the catering directory dated 11 March 2026 list the business as a TAVERN.",
+        "address": "7 Constantinoupoleos Street, Zygi 7739, Cyprus",
+        "phone": "+357 24 332038 / +357 24 817024"
+      },
+      "address": "Κωνσταντινουπόλεως 7, Ζύγι 7739",
+      "phone": "+357 24 332038 / +357 24 817024"
     },
     {
       "id": "zinon-mezedopoleio-larnaca",
@@ -6445,8 +6581,12 @@
         "district": "Larnaca",
         "kind": "Meze restaurant and tavern",
         "description": "A meze restaurant on Makedonias Street in Larnaca.",
-        "notes": "Address: 8 Makedonias Street, Larnaca 6030, Cyprus. Phone: +357 70 002450. The official Visit Cyprus page classifies the business as a TAVERN and provides its contact details."
-      }
+        "notes": "Address: 8 Makedonias Street, Larnaca 6030, Cyprus. Phone: +357 70 002450. The official Visit Cyprus page classifies the business as a TAVERN and provides its contact details.",
+        "address": "8 Makedonias Street, Larnaca 6030, Cyprus",
+        "phone": "+357 70 002450"
+      },
+      "address": "Μακεδονίας 8, Λάρνακα 6030",
+      "phone": "+357 70 002450"
     },
     {
       "id": "deilino-tavern-larnaca",
@@ -6470,8 +6610,12 @@
         "district": "Larnaca",
         "kind": "Traditional tavern",
         "description": "A tavern on Agiou Georgiou Kontou Street in Larnaca.",
-        "notes": "Address: 93 Agiou Georgiou Kontou Street, Larnaca, Cyprus. Phone: +357 24 638708. The official Visit Cyprus page lists the business under the TAVERN category."
-      }
+        "notes": "Address: 93 Agiou Georgiou Kontou Street, Larnaca, Cyprus. Phone: +357 24 638708. The official Visit Cyprus page lists the business under the TAVERN category.",
+        "address": "93 Agiou Georgiou Kontou Street, Larnaca, Cyprus",
+        "phone": "+357 24 638708"
+      },
+      "address": "Αγίου Γεωργίου Κοντού 93, Λάρνακα",
+      "phone": "+357 24 638708"
     },
     {
       "id": "kokos-psomas-tavern-pervolia",
@@ -6495,8 +6639,12 @@
         "district": "Larnaca",
         "kind": "Traditional tavern",
         "description": "A tavern on Demokratias Street in Pervolia, Larnaca District.",
-        "notes": "Address: 3 Demokratias Street, Pervolia 7560, Cyprus. Phones: +357 24 422688 and +357 99 717146. The official Visit Cyprus page lists the business as a TAVERN."
-      }
+        "notes": "Address: 3 Demokratias Street, Pervolia 7560, Cyprus. Phones: +357 24 422688 and +357 99 717146. The official Visit Cyprus page lists the business as a TAVERN.",
+        "address": "3 Demokratias Street, Pervolia 7560, Cyprus",
+        "phone": "+357 24 422688 / +357 99 717146"
+      },
+      "address": "Δημοκρατίας 3, Περβόλια 7560",
+      "phone": "+357 24 422688 / +357 99 717146"
     },
     {
       "id": "kathari-kardia-tavern-zygi",
@@ -6520,8 +6668,12 @@
         "district": "Larnaca",
         "kind": "Traditional tavern",
         "description": "A tavern on Constantinoupoleos Street in Zygi.",
-        "notes": "Address: 1 Constantinoupoleos Street, Zygi 7739, Cyprus. Phone: +357 24 332415. The official Visit Cyprus page lists the business under the TAVERN category."
-      }
+        "notes": "Address: 1 Constantinoupoleos Street, Zygi 7739, Cyprus. Phone: +357 24 332415. The official Visit Cyprus page lists the business under the TAVERN category.",
+        "address": "1 Constantinoupoleos Street, Zygi 7739, Cyprus",
+        "phone": "+357 24 332415"
+      },
+      "address": "Κωνσταντινουπόλεως 1, Ζύγι 7739",
+      "phone": "+357 24 332415"
     },
     {
       "id": "markos-lefkoniko-fish-tavern-zygi",
@@ -6545,8 +6697,12 @@
         "district": "Larnaca",
         "kind": "Fish tavern",
         "description": "A fish tavern on Grigori Afxentiou Street in Zygi.",
-        "notes": "Address: Grigori Afxentiou Street, Zygi 7739, Cyprus. Phone: +357 24 333404. The official Visit Cyprus page lists the business as a TAVERN."
-      }
+        "notes": "Address: Grigori Afxentiou Street, Zygi 7739, Cyprus. Phone: +357 24 333404. The official Visit Cyprus page lists the business as a TAVERN.",
+        "address": "Grigori Afxentiou Street, Zygi 7739, Cyprus",
+        "phone": "+357 24 333404"
+      },
+      "address": "Οδός Γρηγόρη Αυξεντίου, Ζύγι 7739",
+      "phone": "+357 24 333404"
     },
     {
       "id": "anna-village-tavern-pentakomo",
@@ -6570,8 +6726,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A tavern on Pentakomou Avenue in the village of Pentakomo.",
-        "notes": "Address: 53 Pentakomou Avenue, Pentakomo 4528, Cyprus. Phone: +357 25 632418. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN."
-      }
+        "notes": "Address: 53 Pentakomou Avenue, Pentakomo 4528, Cyprus. Phone: +357 25 632418. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN.",
+        "address": "53 Pentakomou Avenue, Pentakomo 4528, Cyprus",
+        "phone": "+357 25 632418"
+      },
+      "address": "Λεωφόρος Πεντακώμου 53, Πεντάκωμο 4528",
+      "phone": "+357 25 632418"
     },
     {
       "id": "blue-lantern-tavern-germasogeia",
@@ -6595,8 +6755,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A tavern on Amerikanas Street in Germasogeia.",
-        "notes": "Address: 6 Amerikanas Street, Germasogeia 4046, Cyprus. Phone: +357 25 323181. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN."
-      }
+        "notes": "Address: 6 Amerikanas Street, Germasogeia 4046, Cyprus. Phone: +357 25 323181. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN.",
+        "address": "6 Amerikanas Street, Germasogeia 4046, Cyprus",
+        "phone": "+357 25 323181"
+      },
+      "address": "Αμερικάνας 6, Γερμασόγεια 4046",
+      "phone": "+357 25 323181"
     },
     {
       "id": "kamares-tavern-lofou",
@@ -6620,8 +6784,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A tavern in the village of Lofou on Ilia Kannaurou Street.",
-        "notes": "Address: Ilia Kannaurou Street, Lofou 4716, Cyprus. Phone: +357 25 470719. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN."
-      }
+        "notes": "Address: Ilia Kannaurou Street, Lofou 4716, Cyprus. Phone: +357 25 470719. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN.",
+        "address": "Ilia Kannaurou Street, Lofou 4716, Cyprus",
+        "phone": "+357 25 470719"
+      },
+      "address": "Οδός Ηλία Κανναούρου, Λόφου 4716",
+      "phone": "+357 25 470719"
     },
     {
       "id": "asylum-bar-grill-ayia-napa",
@@ -6645,8 +6813,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A restaurant and tavern on Arch. Makarios Avenue in Ayia Napa.",
-        "notes": "Address: 1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 723923. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
-      }
+        "notes": "Address: 1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 723923. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation.",
+        "address": "1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 723923"
+      },
+      "address": "1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus",
+      "phone": "+357 23 723923"
     },
     {
       "id": "napa-tavern-ayia-napa",
@@ -6670,8 +6842,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A tavern on Demokratias Street in central Ayia Napa.",
-        "notes": "Address: 15 Demokratias Street, Ayia Napa 5330, Cyprus. Phone: +357 23 721280. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
-      }
+        "notes": "Address: 15 Demokratias Street, Ayia Napa 5330, Cyprus. Phone: +357 23 721280. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation.",
+        "address": "15 Demokratias Street, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 721280"
+      },
+      "address": "15 Demokratias Street, Ayia Napa 5330, Cyprus",
+      "phone": "+357 23 721280"
     },
     {
       "id": "new-inn-tavern-derynia",
@@ -6695,8 +6871,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A tavern on Eleftherias Avenue in Deryneia.",
-        "notes": "Address: 27 Eleftherias Avenue, Deryneia 5380, Cyprus. Phone: +357 23 743130 / +357 23 740279. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
-      }
+        "notes": "Address: 27 Eleftherias Avenue, Deryneia 5380, Cyprus. Phone: +357 23 743130 / +357 23 740279. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation.",
+        "address": "27 Eleftherias Avenue, Deryneia 5380, Cyprus",
+        "phone": "+357 23 743130 / +357 23 740279"
+      },
+      "address": "27 Eleftherias Avenue, Deryneia 5380, Cyprus",
+      "phone": "+357 23 743130 / +357 23 740279"
     },
     {
       "id": "to-liodendro-tavern-derynia",
@@ -6720,8 +6900,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A tavern on Stadiou Street in Deryneia.",
-        "notes": "Address: 52 Stadiou Street, Deryneia 5380, Cyprus. Phone: +357 23 731331. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
-      }
+        "notes": "Address: 52 Stadiou Street, Deryneia 5380, Cyprus. Phone: +357 23 731331. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation.",
+        "address": "52 Stadiou Street, Deryneia 5380, Cyprus",
+        "phone": "+357 23 731331"
+      },
+      "address": "52 Stadiou Street, Deryneia 5380, Cyprus",
+      "phone": "+357 23 731331"
     },
     {
       "id": "tselingas-tavern-paralimni",
@@ -6745,8 +6929,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A tavern on Arch. Makarios Street in Paralimni.",
-        "notes": "Address: 34 Arch. Makarios Street, Paralimni 5280, Cyprus. Phone: +357 23 821123. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
-      }
+        "notes": "Address: 34 Arch. Makarios Street, Paralimni 5280, Cyprus. Phone: +357 23 821123. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation.",
+        "address": "34 Arch. Makarios Street, Paralimni 5280, Cyprus",
+        "phone": "+357 23 821123"
+      },
+      "address": "34 Arch. Makarios Street, Paralimni 5280, Cyprus",
+      "phone": "+357 23 821123"
     },
     {
       "id": "anemomylos-aglantzia",
@@ -6770,8 +6958,12 @@
         "district": "Nicosia",
         "kind": "Tavern",
         "description": "A tavern on Aglantzias Avenue in the Aglantzia area.",
-        "notes": "Address: 20 Aglantzias Avenue, Aglantzia 2108, Nicosia, Cyprus. Phone: +357 70 007127. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 20 Aglantzias Avenue, Aglantzia 2108, Nicosia, Cyprus. Phone: +357 70 007127. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "20 Aglantzias Avenue, Aglantzia 2108, Nicosia, Cyprus",
+        "phone": "+357 70 007127"
+      },
+      "address": "20 Aglantzias Avenue, Aglantzia 2108, Nicosia, Cyprus",
+      "phone": "+357 70 007127"
     },
     {
       "id": "gia-souvlaki-opos-palia-strovolos",
@@ -6795,8 +6987,12 @@
         "district": "Nicosia",
         "kind": "Tavern and grill",
         "description": "A tavern and grill in Strovolos serving traditional Cypriot souvlaki.",
-        "notes": "Address: 1 Strovolou Avenue & Machera, Strovolos 2019, Nicosia, Cyprus. Phone: +357 22 311181 / +357 96 679667. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 1 Strovolou Avenue & Machera, Strovolos 2019, Nicosia, Cyprus. Phone: +357 22 311181 / +357 96 679667. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "1 Strovolou Avenue & Machera, Strovolos 2019, Nicosia, Cyprus",
+        "phone": "+357 22 311181 / +357 96 679667"
+      },
+      "address": "1 Strovolou Avenue & Machera, Strovolos 2019, Nicosia, Cyprus",
+      "phone": "+357 22 311181 / +357 96 679667"
     },
     {
       "id": "faros-tavern-kaimakli",
@@ -6820,8 +7016,12 @@
         "district": "Nicosia",
         "kind": "Tavern",
         "description": "A tavern in Kaimakli on Archbishop Makarios III Street.",
-        "notes": "Address: 48 Arch. Makariou C. Street, Kaimakli 1021, Nicosia, Cyprus. Phone: +357 22 430277 / +357 99 623567. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 48 Arch. Makariou C. Street, Kaimakli 1021, Nicosia, Cyprus. Phone: +357 22 430277 / +357 99 623567. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "48 Arch. Makariou C",
+        "phone": "+357 22 430277 / +357 99 623567"
+      },
+      "address": "48 Arch. Makariou C",
+      "phone": "+357 22 430277 / +357 99 623567"
     },
     {
       "id": "to-patriko-taverna-tersefanou",
@@ -6845,8 +7045,12 @@
         "district": "Larnaca",
         "kind": "Tavern",
         "description": "A tavern on Archbishop Makarios Avenue in Tersefanou.",
-        "notes": "Address: 4 Arch. Makariou Avenue, Tersefanou 7562, Larnaca, Cyprus. Phone: +357 24 424831 / +357 96 662960. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 4 Arch. Makariou Avenue, Tersefanou 7562, Larnaca, Cyprus. Phone: +357 24 424831 / +357 96 662960. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "4 Arch. Makariou Avenue, Tersefanou 7562, Larnaca, Cyprus",
+        "phone": "+357 24 424831 / +357 96 662960"
+      },
+      "address": "4 Arch. Makariou Avenue, Tersefanou 7562, Larnaca, Cyprus",
+      "phone": "+357 24 424831 / +357 96 662960"
     },
     {
       "id": "eftychia-tavern-agios-theodoros",
@@ -6870,8 +7074,12 @@
         "district": "Larnaca",
         "kind": "Tavern",
         "description": "A tavern in Agios Theodoros in Larnaca District.",
-        "notes": "Address: 2 Kyriakou Hadjikoumi Street, Agios Theodoros 7730, Larnaca, Cyprus. Phone: +357 99 861141. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 2 Kyriakou Hadjikoumi Street, Agios Theodoros 7730, Larnaca, Cyprus. Phone: +357 99 861141. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "2 Kyriakou Hadjikoumi Street, Agios Theodoros 7730, Larnaca, Cyprus",
+        "phone": "+357 99 861141"
+      },
+      "address": "2 Kyriakou Hadjikoumi Street, Agios Theodoros 7730, Larnaca, Cyprus",
+      "phone": "+357 99 861141"
     },
     {
       "id": "agios-amvrosios-tavern-kofinou",
@@ -6895,8 +7103,12 @@
         "district": "Larnaca",
         "kind": "Tavern",
         "description": "A tavern in Kofinou in Larnaca District.",
-        "notes": "Address: Kofinou 7735, Larnaca, Cyprus. Phone: +357 24 323124. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: Kofinou 7735, Larnaca, Cyprus. Phone: +357 24 323124. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "Kofinou 7735, Larnaca, Cyprus",
+        "phone": "+357 24 323124"
+      },
+      "address": "Kofinou 7735, Larnaca, Cyprus",
+      "phone": "+357 24 323124"
     },
     {
       "id": "costas-koloni-tavern-koloni",
@@ -6920,8 +7132,12 @@
         "district": "Paphos",
         "kind": "Traditional Cypriot tavern",
         "description": "A family-run Cypriot tavern in Koloni serving traditional meze and charcoal-grilled dishes.",
-        "notes": "Address: 120 Arch. Makariou III Avenue, Koloni 8310, Paphos, Cyprus. Phone: +357 99 175807 / +357 26 961774. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 120 Arch. Makariou III Avenue, Koloni 8310, Paphos, Cyprus. Phone: +357 99 175807 / +357 26 961774. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "120 Arch. Makariou III Avenue, Koloni 8310, Paphos, Cyprus",
+        "phone": "+357 99 175807 / +357 26 961774"
+      },
+      "address": "120 Arch. Makariou III Avenue, Koloni 8310, Paphos, Cyprus",
+      "phone": "+357 99 175807 / +357 26 961774"
     },
     {
       "id": "cousins-tavern-pegeia",
@@ -6945,8 +7161,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern in Pegeia on Diakonou Street.",
-        "notes": "Address: 4 Diakonou Street, Pegeia 8560, Paphos, Cyprus. Phone: +357 26 621400. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 4 Diakonou Street, Pegeia 8560, Paphos, Cyprus. Phone: +357 26 621400. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "4 Diakonou Street, Pegeia 8560, Paphos, Cyprus",
+        "phone": "+357 26 621400"
+      },
+      "address": "4 Diakonou Street, Pegeia 8560, Paphos, Cyprus",
+      "phone": "+357 26 621400"
     },
     {
       "id": "letymbou-tavern",
@@ -6970,8 +7190,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern in the village of Letymbou on Ellados Avenue.",
-        "notes": "Address: 40 Ellados Avenue, Letymbou 8546, Paphos, Cyprus. Phone: +357 99 945457. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 40 Ellados Avenue, Letymbou 8546, Paphos, Cyprus. Phone: +357 99 945457. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "40 Ellados Avenue, Letymbou 8546, Paphos, Cyprus",
+        "phone": "+357 99 945457"
+      },
+      "address": "40 Ellados Avenue, Letymbou 8546, Paphos, Cyprus",
+      "phone": "+357 99 945457"
     },
     {
       "id": "foinikas-restaurant-polis",
@@ -6995,8 +7219,12 @@
         "district": "Paphos",
         "kind": "Restaurant",
         "description": "A restaurant in Polis Chrysochous on Dem. Papamiltiadous Street.",
-        "notes": "Address: 11 Dem. Papamiltiadous Street, Polis Chrysochous 8820, Paphos, Cyprus. Phone: +357 26 323403. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 11 Dem. Papamiltiadous Street, Polis Chrysochous 8820, Paphos, Cyprus. Phone: +357 26 323403. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "11 Dem. Papamiltiadous Street, Polis Chrysochous 8820, Paphos, Cyprus",
+        "phone": "+357 26 323403"
+      },
+      "address": "11 Dem. Papamiltiadous Street, Polis Chrysochous 8820, Paphos, Cyprus",
+      "phone": "+357 26 323403"
     },
     {
       "id": "karatello-tavern-limassol",
@@ -7020,8 +7248,12 @@
         "district": "Limassol",
         "kind": "Cypriot-Greek tavern",
         "description": "A tavern in Limassol Old Town at the Lanitis Carob Mill Complex, serving Cypriot-Greek meze.",
-        "notes": "Address: Lanitis Carob Mill Complex, Vasilissis Street, Limassol 3042, Cyprus. Phone: +357 25 820464. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: Lanitis Carob Mill Complex, Vasilissis Street, Limassol 3042, Cyprus. Phone: +357 25 820464. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "Lanitis Carob Mill Complex, Vasilissis Street, Limassol 3042, Cyprus",
+        "phone": "+357 25 820464"
+      },
+      "address": "Lanitis Carob Mill Complex, Vasilissis Street, Limassol 3042, Cyprus",
+      "phone": "+357 25 820464"
     },
     {
       "id": "7-linoi-restaurant-kapileio",
@@ -7045,8 +7277,12 @@
         "district": "Limassol",
         "kind": "Restaurant",
         "description": "A restaurant in the village of Kapileio in Limassol District.",
-        "notes": "Address: Kapileio 4544, Limassol, Cyprus. Phone: +357 99 039004. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: Kapileio 4544, Limassol, Cyprus. Phone: +357 99 039004. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "Kapileio 4544, Limassol, Cyprus",
+        "phone": "+357 99 039004"
+      },
+      "address": "Kapileio 4544, Limassol, Cyprus",
+      "phone": "+357 99 039004"
     },
     {
       "id": "fresh-house-restaurant-paralimni",
@@ -7070,8 +7306,12 @@
         "district": "Famagusta",
         "kind": "Restaurant",
         "description": "A restaurant on Perneras Avenue in Paralimni.",
-        "notes": "Address: 69 Perneras Avenue, Paralimni 5296, Famagusta, Cyprus. Phone: +357 23 826864 / +357 99 751993. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 69 Perneras Avenue, Paralimni 5296, Famagusta, Cyprus. Phone: +357 23 826864 / +357 99 751993. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "69 Perneras Avenue, Paralimni 5296, Famagusta, Cyprus",
+        "phone": "+357 23 826864 / +357 99 751993"
+      },
+      "address": "69 Perneras Avenue, Paralimni 5296, Famagusta, Cyprus",
+      "phone": "+357 23 826864 / +357 99 751993"
     },
     {
       "id": "pinch-restaurant-paralimni",
@@ -7095,8 +7335,12 @@
         "district": "Famagusta",
         "kind": "Restaurant",
         "description": "A restaurant on Kapparis Avenue in Paralimni.",
-        "notes": "Address: 56 Kapparis Avenue, Paralimni 5290, Famagusta, Cyprus. Phone: +357 23 741690. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 56 Kapparis Avenue, Paralimni 5290, Famagusta, Cyprus. Phone: +357 23 741690. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "56 Kapparis Avenue, Paralimni 5290, Famagusta, Cyprus",
+        "phone": "+357 23 741690"
+      },
+      "address": "56 Kapparis Avenue, Paralimni 5290, Famagusta, Cyprus",
+      "phone": "+357 23 741690"
     },
     {
       "id": "passaggio-restaurant-ayia-napa",
@@ -7120,8 +7364,12 @@
         "district": "Famagusta",
         "kind": "Restaurant",
         "description": "A restaurant on Nissi Avenue in Ayia Napa.",
-        "notes": "Address: 37 Nissi Avenue, Ayia Napa 5330, Famagusta, Cyprus. Phone: +357 23 722470. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation."
-      }
+        "notes": "Address: 37 Nissi Avenue, Ayia Napa 5330, Famagusta, Cyprus. Phone: +357 23 722470. Listing details were cross-checked against the official tourism source and/or business website cited. The source does not confirm current operation.",
+        "address": "37 Nissi Avenue, Ayia Napa 5330, Famagusta, Cyprus",
+        "phone": "+357 23 722470"
+      },
+      "address": "37 Nissi Avenue, Ayia Napa 5330, Famagusta, Cyprus",
+      "phone": "+357 23 722470"
     },
     {
       "id": "kofini-tavern-agios-tychonas",
@@ -7145,8 +7393,12 @@
         "district": "Limassol",
         "kind": "Cypriot tavern",
         "description": "A tavern on Amathountos Avenue in Agios Tychonas, listed in the official Cyprus tourism directory.",
-        "notes": "Address: 78E Amathountos Avenue, Agios Tychonas 4532, Limassol, Cyprus. Phone: +357 25 310332. Details cross-checked against the official Limassol catering directory dated 19 June 2026. The source does not confirm current operation."
-      }
+        "notes": "Address: 78E Amathountos Avenue, Agios Tychonas 4532, Limassol, Cyprus. Phone: +357 25 310332. Details cross-checked against the official Limassol catering directory dated 19 June 2026. The source does not confirm current operation.",
+        "address": "78E Amathountos Avenue, Agios Tychonas 4532, Limassol, Cyprus",
+        "phone": "+357 25 310332"
+      },
+      "address": "Λεωφόρος Αμαθούντος 78Ε, Άγιος Τύχωνας 4532, Λεμεσός",
+      "phone": "+357 25 310332"
     },
     {
       "id": "linari-tavern-agros",
@@ -7170,8 +7422,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A tavern on Agrou Avenue in Agros, included in the official Visit Cyprus gastronomy directory.",
-        "notes": "Address: 35 Agrou Avenue, Agros 4860, Limassol, Cyprus. Phone: +357 25 522215. Email: anokatioo@hotmail.com. The official listing classifies it as a tavern and links to its Facebook page. No opening hours or prices are added without confirmation."
-      }
+        "notes": "Address: 35 Agrou Avenue, Agros 4860, Limassol, Cyprus. Phone: +357 25 522215. Email: anokatioo@hotmail.com. The official listing classifies it as a tavern and links to its Facebook page. No opening hours or prices are added without confirmation.",
+        "address": "35 Agrou Avenue, Agros 4860, Limassol, Cyprus",
+        "phone": "+357 25 522215"
+      },
+      "address": "Λεωφόρος Αγρού 35, Αγρός 4860, Λεμεσός",
+      "phone": "+357 25 522215"
     },
     {
       "id": "agora-tavern-arsos",
@@ -7195,8 +7451,12 @@
         "district": "Limassol",
         "kind": "Tavern",
         "description": "A tavern on Apostolou Philippou Square in the village of Arsos, Limassol district.",
-        "notes": "Address: 1 Apostolou Philippou Square, Arsos 4770, Limassol, Cyprus. Phone: +357 25 943223. Details are included in the official Limassol catering directory. The source does not confirm current operation."
-      }
+        "notes": "Address: 1 Apostolou Philippou Square, Arsos 4770, Limassol, Cyprus. Phone: +357 25 943223. Details are included in the official Limassol catering directory. The source does not confirm current operation.",
+        "address": "1 Apostolou Philippou Square, Arsos 4770, Limassol, Cyprus",
+        "phone": "+357 25 943223"
+      },
+      "address": "Πλατεία Αποστόλου Φιλίππου 1, Άρσος 4770, Λεμεσός",
+      "phone": "+357 25 943223"
     },
     {
       "id": "tochni-tavern-larnaca",
@@ -7220,8 +7480,10 @@
         "district": "Larnaca",
         "kind": "Traditional tavern",
         "description": "A tavern on Mersinis Street in the village of Tochni, listed in the official Cyprus tourism directory.",
-        "notes": "Address: 3 Mersinis Street, Tochni 7740, Larnaca, Cyprus. The official Larnaca catering directory dated 29 January 2026 lists the establishment without a telephone number. No phone number or opening hours are added without official confirmation."
-      }
+        "notes": "Address: 3 Mersinis Street, Tochni 7740, Larnaca, Cyprus. The official Larnaca catering directory dated 29 January 2026 lists the establishment without a telephone number. No phone number or opening hours are added without official confirmation.",
+        "address": "3 Mersinis Street, Tochni 7740, Larnaca, Cyprus"
+      },
+      "address": "Οδός Μερσίνης 3, Τόχνη 7740, Λάρνακα"
     },
     {
       "id": "old-simos-tavern-sotira",
@@ -7245,8 +7507,12 @@
         "district": "Famagusta",
         "kind": "Restaurant and tavern",
         "description": "A restaurant and tavern on Grigoris Afxentiou Street in Sotira, Famagusta district.",
-        "notes": "Address: 4 Grigoris Afxentiou Street, Sotira 5390, Famagusta, Cyprus. Phone: +357 23 730189. Details are confirmed by the official Visit Cyprus listing and the Famagusta directory dated 19 June 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 4 Grigoris Afxentiou Street, Sotira 5390, Famagusta, Cyprus. Phone: +357 23 730189. Details are confirmed by the official Visit Cyprus listing and the Famagusta directory dated 19 June 2026. Current operation is not independently confirmed.",
+        "address": "4 Grigoris Afxentiou Street, Sotira 5390, Famagusta, Cyprus",
+        "phone": "+357 23 730189"
+      },
+      "address": "Γρηγόρη Αυξεντίου 4, Σωτήρα 5390, Αμμόχωστος",
+      "phone": "+357 23 730189"
     },
     {
       "id": "diarizos-karpis-kouklia",
@@ -7270,8 +7536,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern on Apostolou Louka Avenue in Kouklia, Paphos district.",
-        "notes": "Address: 21 Apostolou Louka Avenue, Kouklia 8500, Paphos, Cyprus. Phone: +357 99 632340 (Karpis). Listed under the TAVERN category in the official Visit Cyprus / Deputy Ministry of Tourism directory dated 8 April 2026."
-      }
+        "notes": "Address: 21 Apostolou Louka Avenue, Kouklia 8500, Paphos, Cyprus. Phone: +357 99 632340 (Karpis). Listed under the TAVERN category in the official Visit Cyprus / Deputy Ministry of Tourism directory dated 8 April 2026.",
+        "address": "21 Apostolou Louka Avenue, Kouklia 8500, Paphos, Cyprus",
+        "phone": "+357 99 632340"
+      },
+      "address": "Λεωφόρος Αποστόλου Λουκά 21, Κούκλια 8500, Πάφος",
+      "phone": "+357 99 632340"
     },
     {
       "id": "farmyard-chinese-thai-kathikas",
@@ -7295,8 +7565,12 @@
         "district": "Paphos",
         "kind": "Chinese and Thai cuisine",
         "description": "A Chinese and Thai restaurant in Kathikas, Paphos district.",
-        "notes": "Location: Kathikas 8573, Paphos, Cyprus. Phones: +357 26 632745 / +357 99 323765. The official Visit Cyprus listing and the Paphos tavern directory dated 8 April 2026 classify it under TAVERN."
-      }
+        "notes": "Location: Kathikas 8573, Paphos, Cyprus. Phones: +357 26 632745 / +357 99 323765. The official Visit Cyprus listing and the Paphos tavern directory dated 8 April 2026 classify it under TAVERN.",
+        "address": "Kathikas 8573, Paphos, Cyprus",
+        "phone": "+357 26 632745 / +357 99 323765"
+      },
+      "address": "Κάθηκας 8573, Πάφος",
+      "phone": "+357 26 632745 / +357 99 323765"
     },
     {
       "id": "fitos-souvlaki-pano-arodes",
@@ -7320,8 +7594,12 @@
         "district": "Paphos",
         "kind": "Souvlaki restaurant and tavern",
         "description": "A souvlaki restaurant on Xerolimnis Street in Pano Arodes, Paphos district.",
-        "notes": "Address: Xerolimnis Street, Pano Arodes 8703, Paphos, Cyprus. Phone: +357 26 632965. The official Visit Cyprus listing classifies it under TAVERN."
-      }
+        "notes": "Address: Xerolimnis Street, Pano Arodes 8703, Paphos, Cyprus. Phone: +357 26 632965. The official Visit Cyprus listing classifies it under TAVERN.",
+        "address": "Xerolimnis Street, Pano Arodes 8703, Paphos, Cyprus",
+        "phone": "+357 26 632965"
+      },
+      "address": "Οδός Ξερολίμνης, Πάνω Αρόδες 8703, Πάφος",
+      "phone": "+357 26 632965"
     },
     {
       "id": "kikas-homemade-kallepeia",
@@ -7345,8 +7623,10 @@
         "district": "Paphos",
         "kind": "Homemade food and local produce",
         "description": "A food and local-produce venue in Kallepeia, Paphos district, listed in the official tavern directory.",
-        "notes": "Address: 17 Theodorou Kolokotroni Street, Kallepeia 8541, Paphos, Cyprus. No phone number is shown in the official Paphos tavern directory dated 8 April 2026. No opening hours or phone number are added without confirmation."
-      }
+        "notes": "Address: 17 Theodorou Kolokotroni Street, Kallepeia 8541, Paphos, Cyprus. No phone number is shown in the official Paphos tavern directory dated 8 April 2026. No opening hours or phone number are added without confirmation.",
+        "address": "17 Theodorou Kolokotroni Street, Kallepeia 8541, Paphos, Cyprus"
+      },
+      "address": "Θεόδωρου Κολοκοτρώνη 17, Καλλέπεια 8541, Πάφος"
     },
     {
       "id": "mesogi-arms-tavern",
@@ -7370,8 +7650,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A traditional tavern on Agias Faneromenis Street in Mesogi, Paphos district.",
-        "notes": "Address: 29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus. Phone: +357 26 654144. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
-      }
+        "notes": "Address: 29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus. Phone: +357 26 654144. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation.",
+        "address": "29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus",
+        "phone": "+357 26 654144"
+      },
+      "address": "29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus",
+      "phone": "+357 26 654144"
     },
     {
       "id": "neromylos-watermill-steni",
@@ -7395,8 +7679,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern at the main square of Steni village in Paphos district.",
-        "notes": "Address: Steni Village Main Square, Steni 8884, Paphos, Cyprus. Phone: +357 26 352059. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
-      }
+        "notes": "Address: Steni Village Main Square, Steni 8884, Paphos, Cyprus. Phone: +357 26 352059. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation.",
+        "address": "Steni Village Main Square, Steni 8884, Paphos, Cyprus",
+        "phone": "+357 26 352059"
+      },
+      "address": "Steni Village Main Square, Steni 8884, Paphos, Cyprus",
+      "phone": "+357 26 352059"
     },
     {
       "id": "ollies-tavern-tremithousa",
@@ -7420,8 +7708,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern on Athinon Street in Tremithousa, Paphos district.",
-        "notes": "Address: 24A Athinon Street, Tremithousa 8270, Paphos, Cyprus. Phone: +357 26 654060. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
-      }
+        "notes": "Address: 24A Athinon Street, Tremithousa 8270, Paphos, Cyprus. Phone: +357 26 654060. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation.",
+        "address": "24A Athinon Street, Tremithousa 8270, Paphos, Cyprus",
+        "phone": "+357 26 654060"
+      },
+      "address": "24A Athinon Street, Tremithousa 8270, Paphos, Cyprus",
+      "phone": "+357 26 654060"
     },
     {
       "id": "out-of-africa-tavern-paphos",
@@ -7445,8 +7737,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern on Agiou Antoniou Street in Paphos.",
-        "notes": "Address: 10 Agiou Antoniou Street, Paphos 8041, Cyprus. Phone: +357 70 000500 / +357 99 078722. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
-      }
+        "notes": "Address: 10 Agiou Antoniou Street, Paphos 8041, Cyprus. Phone: +357 70 000500 / +357 99 078722. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation.",
+        "address": "10 Agiou Antoniou Street, Paphos 8041, Cyprus",
+        "phone": "+357 70 000500 / +357 99 078722"
+      },
+      "address": "10 Agiou Antoniou Street, Paphos 8041, Cyprus",
+      "phone": "+357 70 000500 / +357 99 078722"
     },
     {
       "id": "phinikas-tavern-drousia",
@@ -7470,8 +7766,12 @@
         "district": "Paphos",
         "kind": "Tavern",
         "description": "A tavern in the village of Drousia in Paphos district.",
-        "notes": "Address: Drousia 8700, Paphos, Cyprus. Phone: +357 26 332336. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
-      }
+        "notes": "Address: Drousia 8700, Paphos, Cyprus. Phone: +357 26 332336. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation.",
+        "address": "Drousia 8700, Paphos, Cyprus",
+        "phone": "+357 26 332336"
+      },
+      "address": "Drousia 8700, Paphos, Cyprus",
+      "phone": "+357 26 332336"
     },
     {
       "id": "aigaion-tavern-nicosia",
@@ -7495,8 +7795,12 @@
         "district": "Nicosia",
         "kind": "Cypriot tavern",
         "description": "A Cypriot tavern on Ektoros Street in the walled city of Nicosia.",
-        "notes": "Address: 40 Ektoros Street, Nicosia 1016, Cyprus. Phone: +357 22 253030. Name, address and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation."
-      }
+        "notes": "Address: 40 Ektoros Street, Nicosia 1016, Cyprus. Phone: +357 22 253030. Name, address and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation.",
+        "address": "40 Ektoros Street, Nicosia 1016, Cyprus",
+        "phone": "+357 22 253030"
+      },
+      "address": "Έκτορος 40, Λευκωσία 1016",
+      "phone": "+357 22 253030"
     },
     {
       "id": "aes-giorkis-family-tavern-kakopetria",
@@ -7520,8 +7824,12 @@
         "district": "Nicosia",
         "kind": "Family tavern",
         "description": "A family tavern on Agiou Georgiou Street in Kakopetria, Nicosia district.",
-        "notes": "Address: 3 Agiou Georgiou Street, Kakopetria 2800, Cyprus. Phone: +357 22 923600. Name, address and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation."
-      }
+        "notes": "Address: 3 Agiou Georgiou Street, Kakopetria 2800, Cyprus. Phone: +357 22 923600. Name, address and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation.",
+        "address": "3 Agiou Georgiou Street, Kakopetria 2800, Cyprus",
+        "phone": "+357 22 923600"
+      },
+      "address": "Αγίου Γεωργίου 3, Κακοπετριά 2800",
+      "phone": "+357 22 923600"
     },
     {
       "id": "the-novel-yard-events-agia-varvara",
@@ -7545,8 +7853,12 @@
         "district": "Nicosia",
         "kind": "Restaurant and tavern",
         "description": "A dining venue on Riga Fereou Street in Agia Varvara, Nicosia district.",
-        "notes": "Address: 7A Riga Fereou Street, Agia Varvara 2560, Cyprus. Phone: +357 96 535265. The official Visit Cyprus directory lists it as a restaurant/tavern. The source does not confirm current operation."
-      }
+        "notes": "Address: 7A Riga Fereou Street, Agia Varvara 2560, Cyprus. Phone: +357 96 535265. The official Visit Cyprus directory lists it as a restaurant/tavern. The source does not confirm current operation.",
+        "address": "7A Riga Fereou Street, Agia Varvara 2560, Cyprus",
+        "phone": "+357 96 535265"
+      },
+      "address": "Ρήγα Φεραίου 7Α, Αγία Βαρβάρα 2560",
+      "phone": "+357 96 535265"
     },
     {
       "id": "vavatsinia-tavern-larnaca",
@@ -7570,8 +7882,12 @@
         "district": "Larnaca",
         "kind": "Cypriot tavern",
         "description": "A tavern in the mountain village of Vavatsinia in Larnaca district.",
-        "notes": "Address: Vavatsinia 7712, Larnaca, Cyprus. Phone: +357 24 342780. Name, locality and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation."
-      }
+        "notes": "Address: Vavatsinia 7712, Larnaca, Cyprus. Phone: +357 24 342780. Name, locality and phone are listed by the official Visit Cyprus portal. The listing does not confirm current operation.",
+        "address": "Vavatsinia 7712, Larnaca, Cyprus",
+        "phone": "+357 24 342780"
+      },
+      "address": "Βαβατσινιά 7712, Λάρνακα",
+      "phone": "+357 24 342780"
     },
     {
       "id": "apostolos-andreas-tavern-larnaca",
@@ -7595,8 +7911,12 @@
         "district": "Larnaca",
         "kind": "Cypriot tavern",
         "description": "A Cypriot tavern on Luther King Street in Larnaca municipality.",
-        "notes": "Address: 9 Luther King Street, Larnaca 6057, Cyprus. Phone: +357 24 667999. Name, address, phone and Cypriot cuisine are listed by the official Visit Cyprus portal. The listing does not confirm current operation."
-      }
+        "notes": "Address: 9 Luther King Street, Larnaca 6057, Cyprus. Phone: +357 24 667999. Name, address, phone and Cypriot cuisine are listed by the official Visit Cyprus portal. The listing does not confirm current operation.",
+        "address": "9 Luther King Street, Larnaca 6057, Cyprus",
+        "phone": "+357 24 667999"
+      },
+      "address": "Λούθερ Κινγκ 9, Λάρνακα 6057",
+      "phone": "+357 24 667999"
     },
     {
       "id": "stou-roushia-tavern-larnaca",
@@ -7620,8 +7940,10 @@
         "district": "Larnaca",
         "kind": "Cypriot tavern",
         "description": "A tavern on Nikolaou Laniti Street in Larnaca municipality.",
-        "notes": "Address: 26 Nikolaou Laniti Street, Larnaca 6022, Cyprus. The checked official Visit Cyprus listing does not display a phone number. The listing does not confirm current operation."
-      }
+        "notes": "Address: 26 Nikolaou Laniti Street, Larnaca 6022, Cyprus. The checked official Visit Cyprus listing does not display a phone number. The listing does not confirm current operation.",
+        "address": "26 Nikolaou Laniti Street, Larnaca 6022, Cyprus"
+      },
+      "address": "Νικολάου Λανίτη 26, Λάρνακα 6022"
     },
     {
       "id": "platanos-tis-lanias",
@@ -7645,8 +7967,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A traditional tavern in the village of Lania in Limassol district.",
-        "notes": "Location: Lania 4744, Limassol, Cyprus. Phone: +357 25 434273. Name, locality and phone are listed by Visit Cyprus and the Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Location: Lania 4744, Limassol, Cyprus. Phone: +357 25 434273. Name, locality and phone are listed by Visit Cyprus and the Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "Lania 4744, Limassol, Cyprus",
+        "phone": "+357 25 434273"
+      },
+      "address": "Λάνια 4744, Λεμεσός",
+      "phone": "+357 25 434273"
     },
     {
       "id": "polydentri-tavern-pelendri",
@@ -7670,8 +7996,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A traditional tavern at 56 Sotiri Tsangari Street in Pelendri, Limassol district.",
-        "notes": "Address: 56 Sotiri Tsangari Street, Pelendri 4878, Limassol, Cyprus. Phone: +357 25 552651. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 56 Sotiri Tsangari Street, Pelendri 4878, Limassol, Cyprus. Phone: +357 25 552651. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "56 Sotiri Tsangari Street, Pelendri 4878, Limassol, Cyprus",
+        "phone": "+357 25 552651"
+      },
+      "address": "Σωτήρη Τσάγγαρη 56, Πελένδρι 4878, Λεμεσός",
+      "phone": "+357 25 552651"
     },
     {
       "id": "proavlio-taverna-parekklisia",
@@ -7695,8 +8025,12 @@
         "district": "Limassol",
         "kind": "Tavern",
         "description": "A tavern on Timiou Stavrou Street in Parekklisia, Limassol district.",
-        "notes": "Address: 19A Timiou Stavrou Street, Parekklisia 4520, Limassol, Cyprus. Phone: +357 25 222444. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 19A Timiou Stavrou Street, Parekklisia 4520, Limassol, Cyprus. Phone: +357 25 222444. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "19A Timiou Stavrou Street, Parekklisia 4520, Limassol, Cyprus",
+        "phone": "+357 25 222444"
+      },
+      "address": "Τιμίου Σταυρού 19Α, Παρεκκλησιά 4520, Λεμεσός",
+      "phone": "+357 25 222444"
     },
     {
       "id": "pyrkos-tavern-vasa-kilaniou",
@@ -7720,8 +8054,12 @@
         "district": "Limassol",
         "kind": "Traditional tavern",
         "description": "A traditional tavern in Vasa Koilaniou village in Limassol district.",
-        "notes": "Location: Vasa Koilaniou 4771, Limassol, Cyprus. Phone: +357 25 942655. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Location: Vasa Koilaniou 4771, Limassol, Cyprus. Phone: +357 25 942655. Details are from the official Limassol catering directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "Vasa Koilaniou 4771, Limassol, Cyprus",
+        "phone": "+357 25 942655"
+      },
+      "address": "Βάσα Κοιλανίου 4771, Λεμεσός",
+      "phone": "+357 25 942655"
     },
     {
       "id": "savvas-tavern-avgorou",
@@ -7745,8 +8083,12 @@
         "district": "Famagusta",
         "kind": "Traditional tavern",
         "description": "A traditional tavern on Karyion Avenue in Avgorou, Famagusta district.",
-        "notes": "Address: 61 Karyion Avenue, Avgorou 5510, Famagusta, Cyprus. Phone: +357 23 922830. Details are from the official Visit Cyprus listing and Famagusta directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 61 Karyion Avenue, Avgorou 5510, Famagusta, Cyprus. Phone: +357 23 922830. Details are from the official Visit Cyprus listing and Famagusta directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "61 Karyion Avenue, Avgorou 5510, Famagusta, Cyprus",
+        "phone": "+357 23 922830"
+      },
+      "address": "Λεωφόρος Καρυών 61, Αυγόρου 5510, Αμμόχωστος",
+      "phone": "+357 23 922830"
     },
     {
       "id": "the-vinery-restaurant-derynia",
@@ -7770,8 +8112,12 @@
         "district": "Famagusta",
         "kind": "Tavern",
         "description": "A restaurant and tavern at 32 Stadiou Street in Deryneia, Famagusta district.",
-        "notes": "Address: 32 Stadiou Street, Deryneia 5380, Famagusta, Cyprus. Phone: +357 23 822135. Details are from the official Visit Cyprus listing and Famagusta directory dated 8 April 2026. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 32 Stadiou Street, Deryneia 5380, Famagusta, Cyprus. Phone: +357 23 822135. Details are from the official Visit Cyprus listing and Famagusta directory dated 8 April 2026. Current operation is not independently confirmed.",
+        "address": "32 Stadiou Street, Deryneia 5380, Famagusta, Cyprus",
+        "phone": "+357 23 822135"
+      },
+      "address": "Σταδίου 32, Δερύνεια 5380, Αμμόχωστος",
+      "phone": "+357 23 822135"
     },
     {
       "id": "to-dihoron-taverna-avgorou",
@@ -7795,8 +8141,12 @@
         "district": "Famagusta",
         "kind": "Traditional tavern",
         "description": "A traditional tavern at 1A Archbishop Makarios III Avenue in Avgorou, Famagusta district.",
-        "notes": "Address: 1A Archbishop Makarios III Avenue, Avgorou 5510, Famagusta, Cyprus. Phone: +357 23 922138. The official Visit Cyprus listing also uses the name Evagoreion Tavern. Current operation is not independently confirmed."
-      }
+        "notes": "Address: 1A Archbishop Makarios III Avenue, Avgorou 5510, Famagusta, Cyprus. Phone: +357 23 922138. The official Visit Cyprus listing also uses the name Evagoreion Tavern. Current operation is not independently confirmed.",
+        "address": "1A Archbishop Makarios III Avenue, Avgorou 5510, Famagusta, Cyprus",
+        "phone": "+357 23 922138"
+      },
+      "address": "Λεωφόρος Αρχιεπισκόπου Μακαρίου Γ΄ 1Α, Αυγόρου 5510, Αμμόχωστος",
+      "phone": "+357 23 922138"
     },
     {
       "id": "psarotaverna-potamos-liopetri",
@@ -7820,8 +8170,12 @@
         "district": "Famagusta",
         "kind": "Fish tavern",
         "description": "A fish tavern at the Liopetri River area in Famagusta district.",
-        "notes": "Location: Liopetri River, Liopetri 5320, Famagusta, Cyprus. Phones: +357 99 658243, +357 99 388844. Official Visit Cyprus listing. Current operation is not independently confirmed."
-      }
+        "notes": "Location: Liopetri River, Liopetri 5320, Famagusta, Cyprus. Phones: +357 99 658243, +357 99 388844. Official Visit Cyprus listing. Current operation is not independently confirmed.",
+        "address": "Liopetri River, Liopetri 5320, Famagusta, Cyprus",
+        "phone": "+357 99 658243 / +357 99 388844"
+      },
+      "address": "Ποταμός Λιοπετρίου, Λιοπέτρι 5320, Αμμόχωστος",
+      "phone": "+357 99 658243 / +357 99 388844"
     },
     {
       "id": "guaba-beach-bar-limassol",
