@@ -9,8 +9,25 @@ const ui = fs.readFileSync(path.join(root,'language-ui.js'),'utf8');
 const mainUi = fs.readFileSync(path.join(root,'language.js'),'utf8');
 const homepage = fs.readFileSync(path.join(root,'index.html'),'utf8');
 const server = fs.readFileSync(path.join(root,'server.js'),'utf8');
+const app = fs.readFileSync(path.join(root,'app.js'),'utf8');
+const registry = JSON.parse(fs.readFileSync(path.join(root,'data-registry.json'),'utf8'));
 const errors=[];
 const expectedCodes = languages;
+const hasGreek = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value || ''));
+const registryRecords = Array.isArray(registry.records) ? registry.records : [];
+if (!registryRecords.length) errors.push('City directory registry is missing or empty');
+for (const record of registryRecords) {
+  if (!record.english?.name || !record.english?.description) errors.push(`Registry record ${record.id} is missing reviewed English name/description`);
+  for (const field of ['name','locality','district','kind','description','address','coverage_scope']) {
+    if (hasGreek(record[field]) && !record.english?.[field] && !languages.every(code => record.translations?.[code]?.[field])) {
+      errors.push(`Registry record ${record.id}.${field} has Greek source text but no English or complete language fallback`);
+    }
+  }
+}
+if (!app.includes("const localized=record.translations?.[language]||{};") ||
+    !app.includes("else if(english[field])record[field]=english[field];")) {
+  errors.push('City directory is missing reviewed translation / English fallback handling');
+}
 const mainCodesMatch = mainUi.match(/const langNames=\[([^\]]+)\];/);
 const mainCodes = mainCodesMatch ? [...mainCodesMatch[1].matchAll(/'([a-z]+)'/g)].map(m=>m[1]) : [];
 if (JSON.stringify(mainCodes) !== JSON.stringify(expectedCodes)) errors.push('Main language runtime allowlist does not exactly match the approved languages');
