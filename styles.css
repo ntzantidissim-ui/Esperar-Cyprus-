@@ -244,3 +244,54 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .city-directory-card-top{align-items:flex-start;flex-wrap:wrap}
 .city-directory-card-top small{min-width:0;max-width:100%;line-height:1.4;overflow-wrap:anywhere}
 @media(max-width:700px){.city-directory-card-top small{flex:1 1 100%;text-align:left}}
+
+
+/* Mobile city-window stability: prevent horizontal drift and keep the panel
+   and its internal content constrained to the visible viewport. */
+.destination-panel{
+  width:100%;
+  max-width:100vw;
+  box-sizing:border-box;
+  overflow-x:hidden;
+  overflow-y:auto;
+  overscroll-behavior-x:none;
+  -webkit-overflow-scrolling:touch;
+}
+.destination-panel:not([hidden]) .destination-body{
+  width:100%;
+  max-width:1180px;
+  min-width:0;
+  box-sizing:border-box;
+  margin-left:auto;
+  margin-right:auto;
+}
+.destination-panel:not([hidden]) .destination-hero{
+  width:100%;
+  max-width:1180px;
+  box-sizing:border-box;
+}
+.destination-panel .destination-columns,
+.destination-panel .destination-columns article,
+.destination-panel .city-directory-section,
+.destination-panel .city-directory-results,
+.destination-panel .city-directory-card,
+.destination-panel .tourist-information-section,
+.destination-panel .tourist-information-card{
+  min-width:0;
+  max-width:100%;
+}
+.destination-panel .destination-body p,
+.destination-panel .destination-body li,
+.destination-panel .city-record-details,
+.destination-panel .city-directory-card-top,
+.destination-panel .city-record-links{
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+@media(max-width:600px){
+  .destination-panel{inset:0;padding:10px;width:100vw;max-width:100vw}
+  .destination-panel:not([hidden]) .destination-hero{width:100%;height:220px}
+  .destination-panel:not([hidden]) .destination-body{width:100%;padding:22px 16px 30px}
+  .destination-panel .city-directory-results,
+  .destination-panel .tourist-information-results{grid-template-columns:minmax(0,1fr)}
+}
