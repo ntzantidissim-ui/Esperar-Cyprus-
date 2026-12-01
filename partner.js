@@ -23,12 +23,12 @@ form.addEventListener("submit",async event=>{
  const data=Object.fromEntries(new FormData(form).entries()); data.privacyAccepted=form.elements.privacyAccepted.checked;
  try{
   const response=await fetch("/api/partners/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
-  const result=await response.json(); if(!response.ok) throw new Error(result.error||"Η υποβολή απέτυχε.");
-  statusEl.textContent=result.message+" Κωδικός αίτησης: "+result.applicationId; statusEl.style.color="#147b73"; form.reset();
+  const result=await response.json(); if(!response.ok) throw new Error(result.error||(document.documentElement.lang==="el"?"Η υποβολή απέτυχε.":"Submission failed."));
+  statusEl.textContent=document.documentElement.lang==="el"?result.message+" Κωδικός αίτησης: "+result.applicationId:(result.message||"Your application was submitted.")+" Application reference: "+result.applicationId; statusEl.style.color="#147b73"; form.reset();
  }catch(error){
-  statusEl.textContent=error.message.includes("Failed to fetch")?"Η υπηρεσία δεν είναι ακόμη συνδεδεμένη. Η αίτηση δεν υποβλήθηκε.":error.message; statusEl.style.color="#a33b32";
+  statusEl.textContent=error.message.includes("Failed to fetch")?"The application service is not connected yet. Nothing was submitted.":error.message; statusEl.style.color="#a33b32";
  }finally{
   try{const r=await fetch("/api/public/config",{cache:"no-store"});const c=await r.json();submitBtn.disabled=!c.partnerApplicationsEnabled;}catch{submitBtn.disabled=true;}
-  submitBtn.textContent="Υποβολή αίτησης";
+  submitBtn.textContent=document.documentElement.lang==="el"?"Υποβολή αίτησης":"Submit application";
  }
 });
