@@ -1,18 +1,18 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 273,
+  "record_count": 283,
   "categories": {
     "attraction": 52,
     "beach": 64,
     "experience": 20,
     "tourist_information_office": 8,
-    "nightlife": 38,
+    "nightlife": 48,
     "restaurant": 91
   },
   "duplicate_ids": false,
   "nightlife": {
-    "total": 38,
-    "outside_nicosia": 20,
+    "total": 48,
+    "outside_nicosia": 27,
     "approved_non_english_languages": [
       "el",
       "de",
@@ -33,18 +33,30 @@
       "description",
       "notes"
     ],
-    "records_with_structured_address": 38,
-    "records_with_english_address": 38,
-    "records_with_map_search": 38,
-    "records_with_source_url": 38,
-    "records_with_phone": 34,
-    "records_without_phone": 4,
+    "records_with_structured_address": 48,
+    "records_with_english_address": 48,
+    "records_with_map_search": 48,
+    "records_with_source_url": 48,
+    "records_with_phone": 41,
+    "records_without_phone": 7,
     "verified_coordinates": 0,
-    "operational_status_note": "Source linkage and published details do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
-    "csv_rows": 273,
-    "csv_nightlife_rows": 38,
+    "operational_status_note": "Source linkage, published venue information and directory listings do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
+    "csv_rows": 283,
+    "csv_nightlife_rows": 48,
     "json_csv_field_mismatches": 0,
-    "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter"
+    "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter",
+    "new_additions": [
+      "Neverland Rock Bar (Nicosia)",
+      "Ella Music House (Nicosia)",
+      "Summer Breeze Club (Limassol; seasonal return announced for summer 2027)",
+      "7seas (Limassol)",
+      "Columbia Beach (Limassol)",
+      "ETKO (Limassol; event venue)",
+      "Ammos Beach Bar & Restaurant (Larnaca)",
+      "Antasia Beach Club (Paphos)",
+      "Kaliva On The Beach (Ayia Napa)",
+      "Aqua Club (Ayia Napa)"
+    ]
   },
   "errors": []
 }
