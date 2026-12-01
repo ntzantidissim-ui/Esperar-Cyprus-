@@ -34,17 +34,21 @@ if (JSON.stringify(mainCodes) !== JSON.stringify(expectedCodes)) errors.push('Ma
 const homeSelector = homepage.match(/<select id="lang"[^>]*>([\s\S]*?)<\/select>/);
 const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]) : [];
 if (JSON.stringify(homeCodes) !== JSON.stringify(expectedCodes)) errors.push('Homepage language menu does not exactly match the approved languages');
-try {
-  const runtimeContext = {
-    document: {documentElement:{},body:{},querySelectorAll:()=>[],getElementById:()=>null,dispatchEvent:()=>{}},
-    window: {},
-    localStorage: {getItem:()=> 'ru',setItem:()=>{}},
-    CustomEvent: class { constructor(type, options) { this.type=type; this.detail=options?.detail; } }
-  };
-  vm.runInNewContext(mainUi, runtimeContext, {timeout:1000});
-  if (runtimeContext.window.BelovedCyprusLanguage !== 'ru') errors.push('Main language runtime failed its Russian initialization smoke test');
-} catch (error) {
-  errors.push('Main language runtime smoke test failed: ' + error.message);
+for (const test of [{code:'ru',dir:'ltr'},{code:'ar',dir:'rtl'}]) {
+  try {
+    const runtimeContext = {
+      document: {documentElement:{},body:{},querySelectorAll:()=>[],getElementById:()=>null,dispatchEvent:()=>{}},
+      window: {},
+      localStorage: {getItem:()=>test.code,setItem:()=>{}},
+      CustomEvent: class { constructor(type, options) { this.type=type; this.detail=options?.detail; } }
+    };
+    vm.runInNewContext(mainUi, runtimeContext, {timeout:1000});
+    if (runtimeContext.window.BelovedCyprusLanguage !== test.code) errors.push(`Main language runtime failed its ${test.code} initialization smoke test`);
+    if (runtimeContext.document.documentElement.lang !== test.code) errors.push(`Main language runtime did not set document language to ${test.code}`);
+    if (runtimeContext.document.body.dir !== test.dir) errors.push(`Main language runtime set an incorrect text direction for ${test.code}`);
+  } catch (error) {
+    errors.push(`Main language runtime ${test.code} smoke test failed: ` + error.message);
+  }
 }
 for (const code of languages) {
   const marker = new RegExp(`${code}:\\{`);
