@@ -147,9 +147,8 @@ for (const column of ["thumb_filename", "display_filename", "large_filename"]) {
 const openai = process.env.OPENAI_API_KEY ? new OpenAI({ apiKey: process.env.OPENAI_API_KEY }) : null;
 
 const SUPPORTED_LANGUAGES = {
- en: "English", el: "Greek", es: "Spanish", it: "Italian", zh: "Chinese", ja: "Japanese",
- ar: "Arabic", tr: "Turkish", de: "German", fr: "French", pt: "Portuguese", hi: "Hindi",
- fi: "Finnish", sv: "Swedish", da: "Danish", pl: "Polish", ro: "Romanian", bg: "Bulgarian", fil: "Filipino"
+ en: "English", el: "Greek", de: "German", fr: "French", es: "Spanish",
+ it: "Italian", ru: "Russian", ar: "Arabic", pl: "Polish", zh: "Chinese"
 };
 function normalizeLanguage(value) {
  const code = typeof value === "string" ? value.trim().toLowerCase().split(/[-_]/)[0] : "";
@@ -157,6 +156,7 @@ function normalizeLanguage(value) {
 }
 const CHAT_ERRORS = {
  en: { short: "Please enter a message of 2–2,000 characters.", unavailable: "ESPERAR AI is not connected yet. Please try again later.", failed: "A reply could not be generated right now. Your request was not confirmed." },
+ ru: { short: "Пожалуйста, введите сообщение длиной от 2 до 2 000 символов.", unavailable: "ESPERAR AI ещё не подключён. Пожалуйста, попробуйте позже.", failed: "Сейчас не удалось сформировать ответ. Ваш запрос не был подтверждён." },
  el: { short: "Το μήνυμα πρέπει να έχει 2–2.000 χαρακτήρες.", unavailable: "Ο ESPERAR AI δεν έχει συνδεθεί ακόμη. Δοκίμασε ξανά αργότερα.", failed: "Δεν ήταν δυνατή η απάντηση αυτή τη στιγμή. Το αίτημά σου δεν επιβεβαιώθηκε." },
  es: { short: "Escribe un mensaje de 2 a 2.000 caracteres.", unavailable: "ESPERAR AI aún no está conectado. Inténtalo más tarde.", failed: "No se pudo generar una respuesta ahora. Tu solicitud no ha sido confirmada." },
  it: { short: "Inserisci un messaggio da 2 a 2.000 caratteri.", unavailable: "ESPERAR AI non è ancora collegato. Riprova più tardi.", failed: "Al momento non è stato possibile rispondere. La richiesta non è stata confermata." },
