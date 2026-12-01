@@ -32,3 +32,13 @@
 - Refreshed `DATA_REGISTRY_QA_REPORT.json` and `DATA_REGISTRY_GUIDE_EL.md` to reflect the 273-record registry and current Nightlife QA results.
 - Official licensing cross-reference: the Deputy Ministry of Tourism's Catering and Entertainment Establishments List, published 22/06/2026, with the referenced district PDFs dated 19/06/2026: https://www.gov.cy/tourism/en/documents/catering-and-entertainment-establishments-list/
 - Operational caveat retained: source-linked information and licensing-directory inclusion do not independently confirm that a venue is currently open. Opening hours, seasonal operation and availability must be confirmed directly.
+
+
+## 2 December 2026 — Ten curated Nightlife additions
+
+- Added ten new venues across Nicosia, Limassol, Larnaca, Paphos and Ayia Napa: Neverland Rock Bar, Ella Music House, Summer Breeze Club, 7seas, Columbia Beach, ETKO, Ammos Beach Bar & Restaurant, Antasia Beach Club, Kaliva On The Beach and Aqua Club.
+- Selection focused on venues with official websites/current event information, with Ella Music House supported by recent Cyprus Mail coverage and event listings. Each record includes a source link, structured Greek and English addresses, a map-search query and the required language fields.
+- Added the nine approved language fields (Greek, German, French, Spanish, Italian, Russian, Arabic, Polish and Chinese) for every new record.
+- Recorded seasonal/operational caveats rather than implying guaranteed current opening: Summer Breeze's official site announces a summer 2027 return; Antasia's current contact page lists its rooftop and beach areas as closed; ETKO is classified as an event venue/music space.
+- Phone numbers were included only where supported by source evidence. No coordinates were invented and no restaurant records were added.
+- Synchronized the JSON and CSV registries. Latest totals: 48 Nightlife records and 283 total records.
