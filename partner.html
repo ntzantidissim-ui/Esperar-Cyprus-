@@ -26,22 +26,22 @@
   <form id="partnerForm" class="form">
     <div class="grid">
       <label><span data-i18n="business">Επωνυμία επιχείρησης *</span><input name="businessName" maxlength="120" required></label>
-      <label>Κατηγορία *
+      <label><span data-i18n="category">Category</span> *
         <select name="category" required>
-          <option value=""><span data-i18n="choose">Επίλεξε</span> κατηγορία</option>
-          <option value="accommodation"><span data-i18n="accommodation">Διαμονή</span></option>
-          <option value="restaurant"><span data-i18n="restaurant">Εστιατόριο / Καφέ</span></option>
-          <option value="transport"><span data-i18n="transport">Μεταφορές</span></option>
-          <option value="tours"><span data-i18n="tours">Εκδρομές / Δραστηριότητες</span></option>
-          <option value="other"><span data-i18n="other">Άλλο</span></option>
+          <option value="" data-i18n="chooseCategory">Choose a category</option>
+          <option value="accommodation" data-i18n="accommodation">Accommodation</option>
+          <option value="restaurant" data-i18n="restaurant">Restaurant / Café</option>
+          <option value="transport" data-i18n="transport">Transport</option>
+          <option value="tours" data-i18n="tours">Tours / Activities</option>
+          <option value="other" data-i18n="other">Other</option>
         </select>
       </label>
       <label><span data-i18n="contactName">Ονοματεπώνυμο υπευθύνου *</span><input name="contactName" maxlength="100" required></label>
       <label><span data-i18n="email">Email επικοινωνίας *</span><input name="email" type="email" maxlength="254" required></label>
-      <label><span data-i18n="cityArea">Πόλη / Περιοχή</span> στην Κύπρο *<input name="location" maxlength="120" required></label>
-      <label><span data-i18n="website">Ιστότοπος</span> (προαιρετικό)<input name="website" type="url" maxlength="300" placeholder="https://"></label>
+      <label><span data-i18n="cyprusArea">City / area in Cyprus</span> *<input name="location" maxlength="120" required></label>
+      <label><span data-i18n="websiteOptional">Website (optional)</span><input name="website" type="url" maxlength="300" placeholder="https://"></label>
     </div>
-    <label><span data-i18n="services">Υπηρεσίες</span> που προσφέρεις *<input name="services" maxlength="500" placeholder="π.χ. διαμονή, πρωινό, μεταφορά από αεροδρόμιο" required></label>
+    <label><span data-i18n="servicesOffer">Services you offer</span> *<input name="services" maxlength="500" placeholder="e.g. accommodation, breakfast, airport transfer" required></label>
     <label><span data-i18n="businessDescription">Σύντομη περιγραφή επιχείρησης *</span><textarea name="description" rows="5" maxlength="1500" required></textarea></label>
     <label class="consent"><input type="checkbox" name="privacyAccepted" required><span><span data-i18n="privacy">Έχω διαβάσει την ενημέρωση απορρήτου και συμφωνώ να χρησιμοποιηθούν τα στοιχεία επικοινωνίας μου για την αξιολόγηση αυτής της αίτησης. *</span></span></label>
     <p class="hint"><span data-i18n="sensitive">Μην καταχωρείς αριθμούς ταυτότητας, τραπεζικά στοιχεία, στοιχεία κάρτας ή άλλα ευαίσθητα δεδομένα.</span></p>
