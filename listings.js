@@ -14,21 +14,27 @@ async function loadListings(){
  try{
   const {listings}=await api("/api/partner/listings");
   if(!listings.length){$("listingItems").innerHTML=`<p class="muted">${document.documentElement.lang==="el"?"Δεν έχεις δημιουργήσει ακόμη καταχωρίσεις.":"You have not created any listings yet."}</p>`;return;}
-  $("listingItems").innerHTML=listings.map(item=>`
+  $("listingItems").innerHTML=listings.map(item=>{const en=item.translations?.en||{},english=document.documentElement.lang!=="el";const displayTitle=english?(en.title||item.title):item.title,displayArea=english?(en.area||item.area):item.area,displayDescription=english?(en.description||item.description):item.description,displayPrice=english?(en.price_note||item.price_note):item.price_note;return `
    <article class="listing" data-id="${esc(item.id)}">
-    <div class="listing-head"><div><h3>${esc(item.title)}</h3><p class="muted">${esc(item.area)} · ${esc(item.listing_type)}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
-    <p>${esc(item.description)}</p><p class="muted">${esc(item.price_note)}</p>
+    <div class="listing-head"><div><h3>${esc(displayTitle)}</h3><p class="muted">${esc(displayArea)} · ${esc(item.listing_type)}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
+    <p>${esc(displayDescription)}</p><p class="muted">${esc(displayPrice)}</p>
     <div class="photos">${item.images.map(img=>`<figure><a href="${esc(img.originalUrl||img.largeUrl||img.url)}" target="_blank" rel="noopener" aria-label="${document.documentElement.lang==="el"?"Άνοιγμα πρωτότυπης φωτογραφίας":"Open original photo"}"><img src="${esc(img.thumbUrl||img.url)}" alt="${document.documentElement.lang==="el"?"Φωτογραφία καταχώρισης":"Listing photo"}" loading="lazy" decoding="async"></a><button type="button" data-delete-image="${esc(img.id)}" aria-label="${document.documentElement.lang==="el"?"Διαγραφή φωτογραφίας":"Delete photo"}">×</button></figure>`).join("")}</div>
     <div class="actions"><button type="button" data-edit="${esc(item.id)}">${document.documentElement.lang==="el"?"Επεξεργασία":"Edit"}</button><button type="button" class="secondary" data-add-images="${esc(item.id)}">${document.documentElement.lang==="el"?"Προσθήκη φωτογραφιών":"Add photos"}</button><button type="button" class="danger" data-delete="${esc(item.id)}">${document.documentElement.lang==="el"?"Διαγραφή":"Delete"}</button></div>
     <form class="editbox" data-edit-form="${esc(item.id)}" hidden>
      <label>${document.documentElement.lang==="el"?"Τίτλος":"Title"}<input name="title" maxlength="120" value="${esc(item.title)}" required></label>
      <label>${document.documentElement.lang==="el"?"Περιοχή":"Area"}<input name="area" maxlength="120" value="${esc(item.area)}" required></label>
      <label>${document.documentElement.lang==="el"?"Περιγραφή":"Description"}<textarea name="description" maxlength="2000" rows="4" required>${esc(item.description)}</textarea></label>
+     <div class="translation-editor"><h4>English version (optional)</h4>
+      <label>English title<input name="title_en" maxlength="120" value="${esc(en.title||"")}"></label>
+      <label>English area<input name="area_en" maxlength="120" value="${esc(en.area||"")}"></label>
+      <label>English description<textarea name="description_en" maxlength="2000" rows="4">${esc(en.description||"")}</textarea></label>
+      <label>English price / note<input name="price_note_en" maxlength="160" value="${esc(en.price_note||"")}"></label>
+     </div>
      <label>${document.documentElement.lang==="el"?"Τιμή / σημείωση":"Price / note"}<input name="price_note" maxlength="160" value="${esc(item.price_note)}"></label>
      <div class="actions"><button>${document.documentElement.lang==="el"?"Αποθήκευση αλλαγών":"Save changes"}</button><button type="button" class="secondary" data-cancel="${esc(item.id)}">${document.documentElement.lang==="el"?"Άκυρο":"Cancel"}</button></div>
     </form>
     <form hidden data-image-form="${esc(item.id)}"><input type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple><button>${document.documentElement.lang==="el"?"Ανέβασμα φωτογραφιών":"Upload photos"}</button></form>
-   </article>`).join("");
+   </article>`;}).join("");
   bindListingActions();
  }catch(error){
   $("listingItems").innerHTML=`<p class="status">${esc(error.message)} ${document.documentElement.lang==="el"?"Αν δεν έχεις συνδεθεί, άνοιξε πρώτα την πύλη συνεργατών.":"If you are not signed in, open the partner portal first."}</p>`;
