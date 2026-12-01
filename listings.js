@@ -18,20 +18,20 @@ async function loadListings(){
    <article class="listing" data-id="${esc(item.id)}">
     <div class="listing-head"><div><h3>${esc(item.title)}</h3><p class="muted">${esc(item.area)} · ${esc(item.listing_type)}</p></div><span class="pill ${esc(item.status)}">${statusName(item.status)}</span></div>
     <p>${esc(item.description)}</p><p class="muted">${esc(item.price_note)}</p>
-    <div class="photos">${item.images.map(img=>`<figure><a href="${esc(img.originalUrl||img.largeUrl||img.url)}" target="_blank" rel="noopener" aria-label="Άνοιγμα πρωτότυπης φωτογραφίας"><img src="${esc(img.thumbUrl||img.url)}" alt="Φωτογραφία καταχώρισης" loading="lazy" decoding="async"></a><button type="button" data-delete-image="${esc(img.id)}" aria-label="Διαγραφή φωτογραφίας">×</button></figure>`).join("")}</div>
+    <div class="photos">${item.images.map(img=>`<figure><a href="${esc(img.originalUrl||img.largeUrl||img.url)}" target="_blank" rel="noopener" aria-label="${document.documentElement.lang==="el"?"Άνοιγμα πρωτότυπης φωτογραφίας":"Open original photo"}"><img src="${esc(img.thumbUrl||img.url)}" alt="${document.documentElement.lang==="el"?"Φωτογραφία καταχώρισης":"Listing photo"}" loading="lazy" decoding="async"></a><button type="button" data-delete-image="${esc(img.id)}" aria-label="${document.documentElement.lang==="el"?"Διαγραφή φωτογραφίας":"Delete photo"}">×</button></figure>`).join("")}</div>
     <div class="actions"><button type="button" data-edit="${esc(item.id)}">${document.documentElement.lang==="el"?"Επεξεργασία":"Edit"}</button><button type="button" class="secondary" data-add-images="${esc(item.id)}">${document.documentElement.lang==="el"?"Προσθήκη φωτογραφιών":"Add photos"}</button><button type="button" class="danger" data-delete="${esc(item.id)}">${document.documentElement.lang==="el"?"Διαγραφή":"Delete"}</button></div>
     <form class="editbox" data-edit-form="${esc(item.id)}" hidden>
-     <label>Τίτλος<input name="title" maxlength="120" value="${esc(item.title)}" required></label>
-     <label>Περιοχή<input name="area" maxlength="120" value="${esc(item.area)}" required></label>
-     <label>Περιγραφή<textarea name="description" maxlength="2000" rows="4" required>${esc(item.description)}</textarea></label>
-     <label>Τιμή / σημείωση<input name="price_note" maxlength="160" value="${esc(item.price_note)}"></label>
-     <div class="actions"><button>Αποθήκευση αλλαγών</button><button type="button" class="secondary" data-cancel="${esc(item.id)}">Άκυρο</button></div>
+     <label>${document.documentElement.lang==="el"?"Τίτλος":"Title"}<input name="title" maxlength="120" value="${esc(item.title)}" required></label>
+     <label>${document.documentElement.lang==="el"?"Περιοχή":"Area"}<input name="area" maxlength="120" value="${esc(item.area)}" required></label>
+     <label>${document.documentElement.lang==="el"?"Περιγραφή":"Description"}<textarea name="description" maxlength="2000" rows="4" required>${esc(item.description)}</textarea></label>
+     <label>${document.documentElement.lang==="el"?"Τιμή / σημείωση":"Price / note"}<input name="price_note" maxlength="160" value="${esc(item.price_note)}"></label>
+     <div class="actions"><button>${document.documentElement.lang==="el"?"Αποθήκευση αλλαγών":"Save changes"}</button><button type="button" class="secondary" data-cancel="${esc(item.id)}">${document.documentElement.lang==="el"?"Άκυρο":"Cancel"}</button></div>
     </form>
-    <form hidden data-image-form="${esc(item.id)}"><input type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple><button>Ανέβασμα φωτογραφιών</button></form>
+    <form hidden data-image-form="${esc(item.id)}"><input type="file" name="images" accept="image/jpeg,image/png,image/webp" multiple><button>${document.documentElement.lang==="el"?"Ανέβασμα φωτογραφιών":"Upload photos"}</button></form>
    </article>`).join("");
   bindListingActions();
  }catch(error){
-  $("listingItems").innerHTML=`<p class="status">${esc(error.message)} Αν δεν έχεις συνδεθεί, άνοιξε πρώτα την πύλη συνεργατών.</p>`;
+  $("listingItems").innerHTML=`<p class="status">${esc(error.message)} ${document.documentElement.lang==="el"?"Αν δεν έχεις συνδεθεί, άνοιξε πρώτα την πύλη συνεργατών.":"If you are not signed in, open the partner portal first."}</p>`;
  }
 }
 function bindListingActions(){
