@@ -50,7 +50,7 @@ for (const page of ['attractions.html','beaches.html','catalog.html','experience
   if (!html.includes('language-ui.js')) errors.push(`${page}: missing shared language runtime`);
   const selector=html.match(/<select id="pageLanguage"[^>]*>([\s\S]*?)<\/select>/);
   const matches=selector?[...selector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]):[];
-  if (JSON.stringify(matches) !== JSON.stringify(expectedCodes)) errors.push(\`${page}: language menu does not exactly match the approved languages\`);
+  if (JSON.stringify(matches) !== JSON.stringify(expectedCodes)) errors.push(page + ': language menu does not exactly match the approved languages');
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(JSON.stringify({languages:languages.length,requiredDynamicKeys:requiredKeys.length,pagesChecked:7,status:'PASS'},null,2));
