@@ -74,7 +74,14 @@ const ATTRACTION_ENGLISH = {
  'choirokoitia':{name:'Choirokoitia Neolithic Settlement',locality:'Choirokoitia',district:'Larnaca',kind:'Archaeology',summary:'One of the best-preserved prehistoric settlements in the eastern Mediterranean and a UNESCO World Heritage Site.'},
  'lefkara':{name:'Lefkara – Historic Centre',locality:'Pano Lefkara',district:'Larnaca',kind:'Village & tradition',summary:'A traditional village renowned for Lefkaritika lace and silversmithing, with narrow lanes and distinctive local architecture.'}
 };
-const displayAttraction = p => document.documentElement.lang === 'el' ? p : ({...p,...(ATTRACTION_ENGLISH[p.id]||{})});
+const hasGreekText = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
+const displayAttraction = p => {
+ if(document.documentElement.lang==='el')return p;
+ const t=ATTRACTION_ENGLISH[p.id]||{};
+ const out={...p};
+ for(const field of ['name','locality','district','kind','summary'])if(hasGreekText(p[field])&&t[field])out[field]=t[field];
+ return out;
+};
 const $=id=>document.getElementById(id);
 const normalize=s=>String(s||'').toLocaleLowerCase('el').normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading:'Φόρτωση…',noAttractions:'Δεν βρέθηκαν αποτελέσματα. Δοκίμασε άλλη αναζήτηση ή καθάρισε τα φίλτρα.'}[key]||key);}
