@@ -366,3 +366,6 @@ renderEmergencyHospital();
  observer?.observe(destination,{attributes:true,attributeFilter:['hidden']});
  update();
 })();
+
+Object.assign(i18n.en,{navCityAreas:'Cities & areas',navTraditionalVillages:'Traditional villages',navCyprusMap:'Cyprus map',navAttractions:'Attractions',navBeaches:'Beaches',navActivities:'Activities',navAccommodation:'Accommodation',navRestaurants:'Restaurants',navMap:'Map',heroSubtitle:'Beaches · Culture · Nature · Food · Experiences',featureNature:'Nature & Mountains',featureCulture:'Culture',experienceShowcaseTitle:'Experience Cyprus your way',featureFood:'Food & Flavours',touristInformationOffice:'Tourist Information Office',cityCategories:'City categories'});
+Object.assign(i18n.el,{navCityAreas:'Πόλεις & περιοχές',navTraditionalVillages:'Παραδοσιακά χωριά',navCyprusMap:'Χάρτης Κύπρου',navAttractions:'Αξιοθέατα',navBeaches:'Παραλίες',navActivities:'Δραστηριότητες',navAccommodation:'Διαμονή',navRestaurants:'Εστιατόρια',navMap:'Χάρτης',heroSubtitle:'Παραλίες · Πολιτισμός · Φύση · Γεύσεις · Εμπειρίες',featureNature:'Φύση & Βουνά',featureCulture:'Πολιτισμός',experienceShowcaseTitle:'Ζήσε την Κύπρο με τον δικό σου τρόπο',featureFood:'Γεύσεις',touristInformationOffice:'Γραφείο Τουριστικών Πληροφοριών',cityCategories:'Κατηγορίες πόλης'});
