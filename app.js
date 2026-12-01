@@ -96,7 +96,7 @@ async function loadBelovedCityDirectory(){
   // Fill any remaining Greek source fields with the curated English fallback.
   // Editor-approved CMS translations take precedence when they are available.
   if(language==='en'){
-   const hasGreek=value=>/[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
+   const hasGreek=value=>/[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
    for(const record of belovedRegistryRecords){
     const english=record.english||{};
     for(const field of ['name','locality','district','kind','description','address','coverage_scope']){
