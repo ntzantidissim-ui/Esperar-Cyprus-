@@ -46,6 +46,9 @@ const experienceEnglish={
 'Σήματα πιστοποίησης και θεματικές ποιότητας':['Quality labels and themed experiences','Events & quality','Across Cyprus','Explore Blue Flag beaches, nature trails, Troodos Geopark, Heartland of Legends, Colourful Villages, Cypriot Breakfast, Taste Cyprus, Commandaria, wine routes and seasonal villages.'],
 'Γραφεία Τουριστικών Πληροφοριών':['Tourist information offices','Practical information','Nicosia · Limassol · Platres · Larnaca · Paphos · Polis · Ayia Napa · Protaras','Visitor information offices operated by the Deputy Ministry of Tourism. Addresses and phone numbers are listed below.']
 };
+const experienceDetailsEnglish={
+ 'Επτά επίσημες οινικές διαδρομές':['Vouni Panagias – Ampelitis','Diarizos Valley','Commandaria','Limassol Wine Villages','Laona – Akamas','Mountainous Larnaca – Nicosia','Pitsilia']
+};
 const categoryEnglish={'Φύση & πεζοπορία':'Nature & hiking','Οινικός τουρισμός':'Wine tourism','Πολιτισμός & θρησκεία':'Culture & religion','Αθλητισμός & θάλασσα':'Sport & sea','Οικογένεια':'Family','Προσβασιμότητα':'Accessibility','Πρακτικές πληροφορίες':'Practical information','Εκδηλώσεις & ποιότητα':'Events & quality'};
 const officeEnglish={'Λευκωσία':'Nicosia','Λεμεσός':'Limassol','Πάνω Πλάτρες':'Pano Platres','Λάρνακα – προσωρινός χώρος':'Larnaca – temporary location','Πάφος':'Paphos','Πόλις Χρυσοχούς':'Polis Chrysochous','Αγία Νάπα':'Ayia Napa','Πρωταράς – Παραλίμνι':'Protaras – Paralimni'};
 const officeAddressEnglish={
@@ -63,7 +66,7 @@ const englishMode=()=>document.documentElement.lang!=='el';
 function render(){
  const q=norm(search.value.trim()),c=category.value;
  const found=items.filter(x=>(!c||x.cat===c)&&(!q||norm([x.title,x.desc,x.scope,x.cat,(x.details||[]).join(' ')].join(' ')).includes(q)));
- const view=found.map(x=>{const en=experienceEnglish[x.title];return {...x,title:englishMode()&&en?en[0]:x.title,cat:englishMode()?(categoryEnglish[x.cat]||x.cat):x.cat,scope:englishMode()&&en?en[2]:x.scope,desc:englishMode()&&en?en[3]:x.desc,details:x.details};});
+ const view=found.map(x=>{const en=experienceEnglish[x.title];return {...x,title:englishMode()&&en?en[0]:x.title,cat:englishMode()?(categoryEnglish[x.cat]||x.cat):x.cat,scope:englishMode()&&en?en[2]:x.scope,desc:englishMode()&&en?en[3]:x.desc,details:englishMode()&&experienceDetailsEnglish[x.title]?experienceDetailsEnglish[x.title]:x.details};});
  document.getElementById('count').textContent=englishMode()?found.length+' of '+items.length+' topics':found.length+' από '+items.length+' θεματικές ενότητες';
  cards.innerHTML=view.map(x=>'<article class="card"><span class="card-icon">'+x.icon+'</span><div class="meta"><span class="tag">'+x.cat+'</span><span class="scope">'+x.scope+'</span></div><h3>'+x.title+'</h3><p>'+x.desc+'</p>'+(x.details?'<ul>'+x.details.map(v=>'<li>'+v+'</li>').join('')+'</ul>':'')+'<a href="'+x.url+'" target="_blank" rel="noopener">'+(englishMode()?'Official information':'Επίσημες πληροφορίες')+' ↗</a></article>').join('')||(englishMode()?'<p>No results found.</p>':'<p>Δεν βρέθηκαν αποτελέσματα.</p>');
 }
