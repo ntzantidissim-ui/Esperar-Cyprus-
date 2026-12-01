@@ -139,7 +139,30 @@ const BEACH_ENGLISH = {
  'nisia':{name:'Nisia Beach',locality:'Protaras',district:'Famagusta',summary:'A beach along the Protaras coastline.'},
  'vyzakia':{name:'Vyzakia Beach',locality:'Protaras – Cavo Maris area',district:'Famagusta',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair in the Vyzakia / Cavo Maris area.'},
  'kastella':{name:'Kastella Beach',locality:'Larnaca – Psarolimano area',district:'Larnaca',summary:'A beach along the Larnaca coast. The 2025 accessibility guide lists a floating wheelchair.'}
-};
+,
+ 'lombardi':{name:'Lombardi Beach',locality:'Protaras',district:'Famagusta',summary:'A beach in the Protaras resort area.'},
+ 'fig-tree':{name:'Fig Tree Bay Beach',locality:'Protaras',district:'Famagusta',summary:'A well-known sandy beach with shallow water. The 2025 accessibility guide lists a floating wheelchair.'},
+ 'vrysi-a':{name:'Vrysi A Beach',locality:'Protaras – town centre',district:'Famagusta',summary:'The 2025 accessibility guide lists a floating wheelchair.'},
+ 'vrysi-b':{name:'Vrysi B Beach',locality:'Protaras – town centre',district:'Famagusta',summary:'The 2025 accessibility guide lists a floating wheelchair.'},
+ 'vrysi-c':{name:'Vrysi C Beach',locality:'Protaras – town centre',district:'Famagusta',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'pernera-pro':{name:'Pernera Beach (Protaras)',locality:'Pernera – Protaras',district:'Famagusta',summary:'The 2025 accessibility guide lists a floating wheelchair.'},
+ 'louma-pro':{name:'Louma Beach / Golden Coast',locality:'Pernera – Protaras',district:'Famagusta',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'mina':{name:'Mina Beach',locality:'Protaras – Pernera area',district:'Famagusta',summary:'Listed among the 2026 Blue Flag awards.'},
+ 'vrysoudi-pro':{name:'Vrysoudia Beach',locality:'Protaras – Pernera area',district:'Famagusta',summary:'The 2025 accessibility guide lists a Vrysoudia beach in Paralimni as partially accessible. Confirm that this applies to this specific section of Pernera.'},
+ 'agia-triada':{name:'Agia Triada Beach',locality:'Paralimni – Agia Triada',district:'Famagusta',summary:'A beach near the small church of Agia Triada. The 2025 guide lists Seatrac and a floating wheelchair.'},
+ 'skoutarospilioi':{name:'Skoutarospilioi Beach',locality:'Paralimni – Protaras area',district:'Famagusta',summary:'Included in the original 2026 Blue Flag list. No separate accessibility entry was identified in the 2025 guide.'},
+ 'kapparis':{name:'Kapparis Beach',locality:'Paralimni – Kapparis',district:'Famagusta',summary:'A beach in the Kapparis area. The 2025 guide lists a floating wheelchair.'},
+ 'armyropigado':{name:'Armyropigado Beach',locality:'Paralimni – east coast',district:'Famagusta',summary:'Listed among the 2026 Blue Flag awards.'},
+ 'glyki-nero-pro':{name:'Glyki Nero Beach (Protaras)',locality:'Protaras – east coast',district:'Famagusta',summary:'A separate entry in the 2026 Blue Flag awards list.'},
+ 'potami':{name:'Potami Beach',locality:'Paralimni – Protaras area',district:'Famagusta',summary:'Listed among the 2026 Blue Flag awards.'},
+ 'ladys-mile':{name:'Lady’s Mile Beach',locality:'Akrotiri – Limassol',district:'Limassol',summary:'A long coastal stretch south of Limassol, with sandy and shallow sections. It is not listed as a 2026 Blue Flag beach in the referenced awards list.'},
+ 'dasoudi':{name:'Dasoudi Beach',locality:'Germasogeia – Limassol',district:'Limassol',summary:'A beach with a coastal woodland park. The 2025 accessibility guide lists a floating wheelchair. It is not listed as a 2026 Blue Flag beach in the referenced awards list.'},
+ 'latchi':{name:'Latchi Beach',locality:'Latchi – Polis Chrysochous',district:'Paphos',summary:'A beach near Latchi harbour. The 2025 accessibility guide lists Latchi A, B and C beaches with different facilities.'},
+ 'lara':{name:'Lara Beach',locality:'Akamas – Ineia / Pegeia',district:'Paphos',summary:'An important sea turtle nesting area. Seasonal protection rules and access restrictions apply. It is not an organised beach with standard facilities.'},
+ 'toxeftra':{name:'Toxeftra Beach',locality:'Akamas – Pegeia',district:'Paphos',summary:'A protected coastal turtle area. Follow all restrictions and posted signs.'},
+ 'paramali':{name:'Paramali Beach',locality:'Paramali – Akrotiri area',district:'Limassol',summary:'A coastal area also used for water sports when conditions permit. Check local access rules and restrictions.'},
+ 'white-river':{name:'White River Beach',locality:'Pegeia – Akamas',district:'Paphos',summary:'A natural beach in the Pegeia area. Access may be difficult and facilities are limited.'},
+ 'polys-latchi-cove':{name:'Polis Chrysochous Coastline',locality:'Polis Chrysochous',district:'Paphos',summary:'The wider coastal area of Polis Chrysochous. Confirm the exact location before setting out.'}};
 const hasGreekBeachText = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
