@@ -30,3 +30,7 @@
 - Added nine more curated listings from official Visit Cyprus pages and district catering directories: Kofini Tavern, Linari Tavern and Agora Tavern (Arsos) in Limassol; Tochni Tavern in Larnaca; Old Simos Restaurant–Bar in Sotira; and Diarizos Karpis Restaurant, Farmyard Chinese & Thai Restaurant, Fitos Souvlaki Arodes and Kika’s Homemade Food & Produce in Paphos.
 - Added Sotira as a locality alias in the Paralimni-area directory so the Sotira listing can be found from the supported eastern Cyprus destination guide; did not distribute it to Ayia Napa or Protaras.
 - Kept records source-linked but not operationally verified; omitted unconfirmed phone numbers, hours, prices, coordinates and accessibility claims.
+
+
+- Added five more Paphos tavern listings from the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026: Mesogi Arms Tavern, Neromylos Watermill Steni, Ollie's Tavern (Tremithousa), Out of Africa Tavern and Phinikas Tavern (Drousia).
+- Retained explicit source-linked / not operationally verified status and did not add unconfirmed opening hours, prices, coordinates or accessibility claims.
