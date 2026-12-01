@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 270,
+  "record_count": 273,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -8118,6 +8118,303 @@
           "kind": "现场音乐酒吧",
           "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
           "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。 · 地址: Byzantium Gardens 10, Tombs of the Kings Avenue, Paphos 8046, Cyprus · 电话: +357 94 089168 · 来源: https://www.monaralivemusicsportsbar.com/"
+        }
+      }
+    },
+    {
+      "id": "library-bar-limassol",
+      "category": "nightlife",
+      "name": "Library Bar",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Cocktail bar & wine bar",
+      "description": "Σύγχρονο cocktail bar στην παλιά πόλη της Λεμεσού, με cocktails, κρασί και αυλή/κήπο. Ο επίσημος ιστότοπος δίνει τη διεύθυνση και στοιχεία κρατήσεων.",
+      "source_url": "https://www.librarybarcy.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_contact_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Library Bar, Themidos 1, 3036 Limassol, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Θέμιδος 1, 3036, Λεμεσός, Κύπρος. Τηλέφωνο/κρατήσεις: +357 96 108877. Επίσημη ιστοσελίδα: https://www.librarybarcy.com/. Η ιστοσελίδα αναφέρει cocktails, κρασί, φαγητό, κήπο και δυνατότητα κρατήσεων/εκδηλώσεων. Επιβεβαίωσε το τρέχον ωράριο πριν πας.",
+      "english": {
+        "name": "Library Bar",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Cocktail bar & wine bar",
+        "description": "A contemporary cocktail and wine bar in Limassol Old Town, with cocktails, wine and a garden courtyard. The official website provides the address and booking details.",
+        "notes": "Address: Themidos 1, 3036, Limassol, Cyprus. Phone/reservations: +357 96 108877. Official website: https://www.librarybarcy.com/. The venue promotes cocktails, wine, food, a garden and private events. Confirm current opening hours before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Library Bar",
+          "locality": "Λεμεσός",
+          "district": "Λεμεσός",
+          "kind": "Cocktail bar & wine bar",
+          "description": "Σύγχρονο cocktail bar στην παλιά πόλη της Λεμεσού, με cocktails, κρασί και αυλή/κήπο. Ο επίσημος ιστότοπος δίνει τη διεύθυνση και στοιχεία κρατήσεων.",
+          "notes": "Διεύθυνση: Θέμιδος 1, 3036, Λεμεσός, Κύπρος. Τηλέφωνο/κρατήσεις: +357 96 108877. Επίσημη ιστοσελίδα: https://www.librarybarcy.com/. Η ιστοσελίδα αναφέρει cocktails, κρασί, φαγητό, κήπο και δυνατότητα κρατήσεων/εκδηλώσεων. Επιβεβαίωσε το τρέχον ωράριο πριν πας."
+        },
+        "de": {
+          "name": "Library Bar",
+          "locality": "Limassol",
+          "district": "Limassol",
+          "kind": "Cocktail- und Weinbar",
+          "description": "Eine Bar für das Nachtleben in Limassol. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Betrieb finden Sie auf der offiziellen Website.",
+          "notes": "Öffnungszeiten und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch die offiziellen Angaben prüfen. · Adresse: Themidos 1, 3036 Limassol, Cyprus · Telefon: +357 96 108877 · Quelle: https://www.librarybarcy.com/"
+        },
+        "fr": {
+          "name": "Library Bar",
+          "locality": "Limassol",
+          "district": "Limassol",
+          "kind": "Bar à cocktails et à vin",
+          "description": "Un lieu de vie nocturne à Limassol. Consultez le site officiel pour les horaires, les événements et les périodes d'ouverture saisonnières.",
+          "notes": "Les horaires et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite. · Adresse: Themidos 1, 3036 Limassol, Cyprus · Téléphone: +357 96 108877 · Source: https://www.librarybarcy.com/"
+        },
+        "es": {
+          "name": "Library Bar",
+          "locality": "Limassol",
+          "district": "Limassol",
+          "kind": "Bar de cócteles y vinos",
+          "description": "Un local de ocio nocturno en Limassol. Consulte la web oficial para conocer los horarios, eventos y periodos de apertura estacional.",
+          "notes": "Los horarios y la apertura estacional pueden cambiar. Consulte la información oficial antes de su visita. · Dirección: Themidos 1, 3036 Limassol, Cyprus · Teléfono: +357 96 108877 · Fuente: https://www.librarybarcy.com/"
+        },
+        "it": {
+          "name": "Library Bar",
+          "locality": "Limassol",
+          "district": "Limassol",
+          "kind": "Cocktail bar ed enoteca",
+          "description": "Un locale per la vita notturna a Limassol. Consulta il sito ufficiale per orari, eventi e aperture stagionali.",
+          "notes": "Orari e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita. · Indirizzo: Themidos 1, 3036 Limassol, Cyprus · Telefono: +357 96 108877 · Fonte: https://www.librarybarcy.com/"
+        },
+        "ru": {
+          "name": "Library Bar",
+          "locality": "Лимасол",
+          "district": "Лимасол",
+          "kind": "Коктейльный и винный бар",
+          "description": "Место для вечернего отдыха в районе Лимасол. Актуальные часы работы, мероприятия и сезонное расписание уточняйте на официальном сайте.",
+          "notes": "Часы работы и сезонный график могут меняться. Перед посещением проверьте официальную информацию. · Адрес: Themidos 1, 3036 Limassol, Cyprus · Телефон: +357 96 108877 · Источник: https://www.librarybarcy.com/"
+        },
+        "ar": {
+          "name": "Library Bar",
+          "locality": "ليماسول",
+          "district": "ليماسول",
+          "kind": "بار كوكتيل ونبيذ",
+          "description": "مكان للسهر في ليماسول. يُرجى مراجعة الموقع الرسمي لمعرفة ساعات العمل والفعاليات ومواعيد التشغيل الموسمية.",
+          "notes": "قد تتغير ساعات العمل ومواعيد التشغيل الموسمية. يُرجى التحقق من المعلومات الرسمية قبل الزيارة. · العنوان: Themidos 1, 3036 Limassol, Cyprus · الهاتف: +357 96 108877 · المصدر: https://www.librarybarcy.com/"
+        },
+        "pl": {
+          "name": "Library Bar",
+          "locality": "Limassol",
+          "district": "Limassol",
+          "kind": "Bar koktajlowy i winiarnia",
+          "description": "Miejsce wieczornej rozrywki w Limassol. Aktualne godziny, wydarzenia i działalność sezonową sprawdź na oficjalnej stronie.",
+          "notes": "Godziny otwarcia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne informacje. · Adres: Themidos 1, 3036 Limassol, Cyprus · Telefon: +357 96 108877 · Źródło: https://www.librarybarcy.com/"
+        },
+        "zh": {
+          "name": "Library Bar",
+          "locality": "利马索尔",
+          "district": "利马索尔",
+          "kind": "鸡尾酒与葡萄酒吧",
+          "description": "位于利马索尔的夜间娱乐场所。请查看官方网站，了解营业时间、活动安排及季节性开放信息。",
+          "notes": "营业时间和季节性开放安排可能变化。到访前请查看官方信息。 · 地址: Themidos 1, 3036 Limassol, Cyprus · 电话: +357 96 108877 · 来源: https://www.librarybarcy.com/"
+        }
+      }
+    },
+    {
+      "id": "the-bell-ayia-napa",
+      "category": "nightlife",
+      "name": "The Bell",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "DJ bar & cocktail bar",
+      "description": "Οικογενειακό bar στην Αγία Νάπα, με DJ sets και μουσική UK urban, R&B και συναφή είδη. Ο επίσημος ιστότοπος δημοσιεύει το ωράριο και την τοποθεσία· επιβεβαίωσε την εποχική λειτουργία.",
+      "source_url": "https://thebellbarayianapa.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_location_and_hours_listed",
+      "last_checked": "2026-12-01",
+      "map_search": "The Bell, Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τοποθεσία που αναφέρει ο επίσημος ιστότοπος: Οδός Γρηγόρη Αυξεντίου, Αγία Νάπα 5330, Κύπρος (χωρίς αριθμό οδού). Ωράριο που δημοσιεύεται: Δευτέρα–Πέμπτη και Κυριακή 21:00–02:30, Παρασκευή–Σάββατο 21:00–03:30. Επίσημη ιστοσελίδα: https://thebellbarayianapa.com/. Δεν καταχωρείται τηλέφωνο χωρίς επιβεβαίωση από επίσημη πηγή. Επιβεβαίωσε αν λειτουργεί εκτός καλοκαιρινής σεζόν.",
+      "english": {
+        "name": "The Bell",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "DJ bar & cocktail bar",
+        "description": "A family-owned bar in Ayia Napa featuring DJ sets and UK urban, R&B and related music. The official website lists its location and hours; confirm seasonal operation before visiting.",
+        "notes": "Location listed by the official website: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus (no street number published). Published hours: Mon–Thu and Sun 21:00–02:30; Fri–Sat 21:00–03:30. Official website: https://thebellbarayianapa.com/. No phone number is listed without official confirmation. Confirm whether it is operating outside the summer season."
+      },
+      "translations": {
+        "el": {
+          "name": "The Bell",
+          "locality": "Αγία Νάπα",
+          "district": "Αμμόχωστος",
+          "kind": "DJ bar & cocktail bar",
+          "description": "Οικογενειακό bar στην Αγία Νάπα, με DJ sets και μουσική UK urban, R&B και συναφή είδη. Ο επίσημος ιστότοπος δημοσιεύει το ωράριο και την τοποθεσία· επιβεβαίωσε την εποχική λειτουργία.",
+          "notes": "Τοποθεσία που αναφέρει ο επίσημος ιστότοπος: Οδός Γρηγόρη Αυξεντίου, Αγία Νάπα 5330, Κύπρος (χωρίς αριθμό οδού). Ωράριο που δημοσιεύεται: Δευτέρα–Πέμπτη και Κυριακή 21:00–02:30, Παρασκευή–Σάββατο 21:00–03:30. Επίσημη ιστοσελίδα: https://thebellbarayianapa.com/. Δεν καταχωρείται τηλέφωνο χωρίς επιβεβαίωση από επίσημη πηγή. Επιβεβαίωσε αν λειτουργεί εκτός καλοκαιρινής σεζόν."
+        },
+        "de": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Famagusta",
+          "kind": "DJ- und Cocktailbar",
+          "description": "Eine Bar für das Nachtleben in Ayia Napa. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Betrieb finden Sie auf der offiziellen Website.",
+          "notes": "Öffnungszeiten und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch die offiziellen Angaben prüfen. · Adresse: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Quelle: https://thebellbarayianapa.com/"
+        },
+        "fr": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Famagouste",
+          "kind": "Bar à DJ et à cocktails",
+          "description": "Un lieu de vie nocturne à Ayia Napa. Consultez le site officiel pour les horaires, les événements et les périodes d'ouverture saisonnières.",
+          "notes": "Les horaires et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite. · Adresse: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Source: https://thebellbarayianapa.com/"
+        },
+        "es": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Famagusta",
+          "kind": "Bar de DJ y cócteles",
+          "description": "Un local de ocio nocturno en Ayia Napa. Consulte la web oficial para conocer los horarios, eventos y periodos de apertura estacional.",
+          "notes": "Los horarios y la apertura estacional pueden cambiar. Consulte la información oficial antes de su visita. · Dirección: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Fuente: https://thebellbarayianapa.com/"
+        },
+        "it": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Famagosta",
+          "kind": "Bar con DJ e cocktail",
+          "description": "Un locale per la vita notturna a Ayia Napa. Consulta il sito ufficiale per orari, eventi e aperture stagionali.",
+          "notes": "Orari e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita. · Indirizzo: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Fonte: https://thebellbarayianapa.com/"
+        },
+        "ru": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Фамагуста",
+          "kind": "Бар с диджеями и коктейлями",
+          "description": "Место для вечернего отдыха в районе Ayia Napa. Актуальные часы работы, мероприятия и сезонное расписание уточняйте на официальном сайте.",
+          "notes": "Часы работы и сезонный график могут меняться. Перед посещением проверьте официальную информацию. · Адрес: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Источник: https://thebellbarayianapa.com/"
+        },
+        "ar": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "فاماغوستا",
+          "kind": "بار مع منسقي موسيقى وكوكتيلات",
+          "description": "مكان للسهر في Ayia Napa. يُرجى مراجعة الموقع الرسمي لمعرفة ساعات العمل والفعاليات ومواعيد التشغيل الموسمية.",
+          "notes": "قد تتغير ساعات العمل ومواعيد التشغيل الموسمية. يُرجى التحقق من المعلومات الرسمية قبل الزيارة. · العنوان: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · المصدر: https://thebellbarayianapa.com/"
+        },
+        "pl": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "Famagusta",
+          "kind": "Bar z DJ-em i koktajlami",
+          "description": "Miejsce wieczornej rozrywki w Ayia Napa. Aktualne godziny, wydarzenia i działalność sezonową sprawdź na oficjalnej stronie.",
+          "notes": "Godziny otwarcia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne informacje. · Adres: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · Źródło: https://thebellbarayianapa.com/"
+        },
+        "zh": {
+          "name": "The Bell",
+          "locality": "Ayia Napa",
+          "district": "法马古斯塔",
+          "kind": "DJ鸡尾酒吧",
+          "description": "位于Ayia Napa的夜间娱乐场所。请查看官方网站，了解营业时间、活动安排及季节性开放信息。",
+          "notes": "营业时间和季节性开放安排可能变化。到访前请查看官方信息。 · 地址: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · 来源: https://thebellbarayianapa.com/"
+        }
+      }
+    },
+    {
+      "id": "cosmos-cocktail-bar-protaras",
+      "category": "nightlife",
+      "name": "Cosmos Cocktail Bar",
+      "locality": "Πρωταράς",
+      "district": "Αμμόχωστος",
+      "kind": "Craft cocktail bar",
+      "description": "Cocktail bar μέσα στο Flamingo Paradise Beach Hotel στον Πρωταρά, με θεματικό κατάλογο signature cocktails εμπνευσμένων από διαφορετικούς προορισμούς και βεράντα. Ο επίσημος ιστότοπος αναφέρει καθημερινό βραδινό ωράριο.",
+      "source_url": "https://cosmoscocktailbar.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_hours_listed",
+      "last_checked": "2026-12-01",
+      "map_search": "Cosmos Cocktail Bar, Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τοποθεσία: Flamingo Paradise Beach Hotel, Αμφιτρίτης 9, 5295, Πρωταράς, Κύπρος, επίπεδο -1. Ωράριο που δημοσιεύεται: καθημερινά 19:00–00:00. Επίσημη ιστοσελίδα και κρατήσεις: https://cosmoscocktailbar.com/. Ο χώρος εμφανίζεται ως εποχικά κλειστός σε ορισμένες καταχωρίσεις· έλεγξε πριν από την επίσκεψη.",
+      "english": {
+        "name": "Cosmos Cocktail Bar",
+        "locality": "Protaras",
+        "district": "Famagusta",
+        "kind": "Craft cocktail bar",
+        "description": "A cocktail bar inside Flamingo Paradise Beach Hotel in Protaras, featuring a signature menu inspired by destinations around the world and a terrace. The official website lists evening opening hours every day.",
+        "notes": "Location: Flamingo Paradise Beach Hotel, Amfitritis 9, 5295, Protaras, Cyprus, Floor -1. Published hours: daily 19:00–00:00. Official website and reservations: https://cosmoscocktailbar.com/. Some listings show seasonal closure; check before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Πρωταράς",
+          "district": "Αμμόχωστος",
+          "kind": "Craft cocktail bar",
+          "description": "Cocktail bar μέσα στο Flamingo Paradise Beach Hotel στον Πρωταρά, με θεματικό κατάλογο signature cocktails εμπνευσμένων από διαφορετικούς προορισμούς και βεράντα. Ο επίσημος ιστότοπος αναφέρει καθημερινό βραδινό ωράριο.",
+          "notes": "Τοποθεσία: Flamingo Paradise Beach Hotel, Αμφιτρίτης 9, 5295, Πρωταράς, Κύπρος, επίπεδο -1. Ωράριο που δημοσιεύεται: καθημερινά 19:00–00:00. Επίσημη ιστοσελίδα και κρατήσεις: https://cosmoscocktailbar.com/. Ο χώρος εμφανίζεται ως εποχικά κλειστός σε ορισμένες καταχωρίσεις· έλεγξε πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Famagusta",
+          "kind": "Cocktail- und Weinbar",
+          "description": "Eine Bar für das Nachtleben in Protaras. Aktuelle Öffnungszeiten, Veranstaltungen und saisonalen Betrieb finden Sie auf der offiziellen Website.",
+          "notes": "Öffnungszeiten und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch die offiziellen Angaben prüfen. · Adresse: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Quelle: https://cosmoscocktailbar.com/"
+        },
+        "fr": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Famagouste",
+          "kind": "Bar à cocktails et à vin",
+          "description": "Un lieu de vie nocturne à Protaras. Consultez le site officiel pour les horaires, les événements et les périodes d'ouverture saisonnières.",
+          "notes": "Les horaires et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite. · Adresse: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Source: https://cosmoscocktailbar.com/"
+        },
+        "es": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Famagusta",
+          "kind": "Bar de cócteles y vinos",
+          "description": "Un local de ocio nocturno en Protaras. Consulte la web oficial para conocer los horarios, eventos y periodos de apertura estacional.",
+          "notes": "Los horarios y la apertura estacional pueden cambiar. Consulte la información oficial antes de su visita. · Dirección: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Fuente: https://cosmoscocktailbar.com/"
+        },
+        "it": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Famagosta",
+          "kind": "Cocktail bar ed enoteca",
+          "description": "Un locale per la vita notturna a Protaras. Consulta il sito ufficiale per orari, eventi e aperture stagionali.",
+          "notes": "Orari e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita. · Indirizzo: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Fonte: https://cosmoscocktailbar.com/"
+        },
+        "ru": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Фамагуста",
+          "kind": "Коктейльный и винный бар",
+          "description": "Место для вечернего отдыха в районе Protaras. Актуальные часы работы, мероприятия и сезонное расписание уточняйте на официальном сайте.",
+          "notes": "Часы работы и сезонный график могут меняться. Перед посещением проверьте официальную информацию. · Адрес: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Источник: https://cosmoscocktailbar.com/"
+        },
+        "ar": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "فاماغوستا",
+          "kind": "بار كوكتيل ونبيذ",
+          "description": "مكان للسهر في Protaras. يُرجى مراجعة الموقع الرسمي لمعرفة ساعات العمل والفعاليات ومواعيد التشغيل الموسمية.",
+          "notes": "قد تتغير ساعات العمل ومواعيد التشغيل الموسمية. يُرجى التحقق من المعلومات الرسمية قبل الزيارة. · العنوان: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · المصدر: https://cosmoscocktailbar.com/"
+        },
+        "pl": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Famagusta",
+          "kind": "Bar koktajlowy i winiarnia",
+          "description": "Miejsce wieczornej rozrywki w Protaras. Aktualne godziny, wydarzenia i działalność sezonową sprawdź na oficjalnej stronie.",
+          "notes": "Godziny otwarcia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne informacje. · Adres: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · Źródło: https://cosmoscocktailbar.com/"
+        },
+        "zh": {
+          "name": "Cosmos Cocktail Bar",
+          "locality": "Protaras",
+          "district": "法马古斯塔",
+          "kind": "鸡尾酒与葡萄酒吧",
+          "description": "位于Protaras的夜间娱乐场所。请查看官方网站，了解营业时间、活动安排及季节性开放信息。",
+          "notes": "营业时间和季节性开放安排可能变化。到访前请查看官方信息。 · 地址: Flamingo Paradise Beach Hotel, Amfitritis 9, Protaras 5295, Cyprus · 来源: https://cosmoscocktailbar.com/"
         }
       }
     }
