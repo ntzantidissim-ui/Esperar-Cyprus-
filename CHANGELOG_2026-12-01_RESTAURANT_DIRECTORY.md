@@ -1,7 +1,10 @@
 # Changelog — Restaurant directory expansion — 2026-12-01
 
-- Added eight curated restaurant/tavern records across Limassol, Larnaca, Paphos and Famagusta districts.
+- Added nine curated restaurant/tavern records across Limassol, Larnaca, Paphos and Famagusta districts.
 - Cross-checked business names, addresses and available phone numbers against official Deputy Ministry of Tourism / Visit Cyprus directory entries dated 11 March 2026 where available.
 - Used business websites for current contact details and opening hours when explicitly published; omitted uncertain hours, prices and accessibility claims.
 - Added Fasoula, Agios Athanasios and Pyla locality aliases so their listings appear under the relevant Limassol and Larnaca destination guides.
 - Retained the existing static city-directory feed, which reads curated records from data-registry.json. New records are not marked as operationally verified solely because they appear in an official directory.
+
+- Added Mangas Restaurant (Tavern) in Ayia Napa, cross-checked against the official Visit Cyprus portal and the 11 March 2026 catering directory.
+- Linked Karas Village Tavern directly to its official business website while retaining the official tourism directory as the verification reference.
