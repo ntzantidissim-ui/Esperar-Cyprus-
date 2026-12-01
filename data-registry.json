@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 167,
+  "record_count": 168,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4286,6 +4286,31 @@
         "kind": "Cooked-food restaurant",
         "description": "A restaurant offering traditional flavours in a modern space. Its website states that it has a new menu daily and uses local ingredients.",
         "notes": "Address: Perikleous 62, Strovolos 2021, Nicosia, Cyprus. Reservations phone: 7000 1980. Hours published on the contact page: Monday closed; Tuesday–Friday 12:30–15:30 and 19:30–22:30; Sunday 12:30–15:30."
+      }
+    },
+    {
+      "id": "plaka-tavern-egkomi",
+      "category": "restaurant",
+      "name": "Ταβέρνα Πλάκα",
+      "locality": "Έγκωμη",
+      "district": "Λευκωσία",
+      "kind": "Παραδοσιακή κυπριακή ταβέρνα",
+      "description": "Παραδοσιακή κυπριακή ταβέρνα στην Έγκωμη, με κυπριακούς μεζέδες, μερίδες και ζωντανή μουσική. Η ιστοσελίδα αναφέρει ότι η ιστορία της ξεκινά το 1970.",
+      "source_url": "https://plakataverncy.com/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Plaka Tavern, 6-8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Πλατεία Αρχιεπισκόπου Μακαρίου Γ΄ 6–8, Έγκωμη. Τηλέφωνο: +357 22 352898. Email: info@plakataverncy.com. Ωράριο: Δευτέρα κλειστά, Τρίτη–Πέμπτη 19:30–00:00, Παρασκευή–Σάββατο 19:30–01:00, Κυριακή κλειστά.",
+      "english": {
+        "name": "Plaka Tavern",
+        "locality": "Egkomi",
+        "district": "Nicosia",
+        "kind": "Traditional Cypriot tavern",
+        "description": "A traditional Cypriot tavern in Egkomi, serving Cypriot meze, individual portions and live music. The website states that its history began in 1970.",
+        "notes": "Address: 6–8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus. Phone: +357 22 352898. Email: info@plakataverncy.com. Opening hours: Monday closed; Tuesday–Thursday 19:30–00:00; Friday–Saturday 19:30–01:00; Sunday closed."
       }
     }
   ]
