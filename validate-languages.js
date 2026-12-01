@@ -1,6 +1,7 @@
-const fs = require('fs');
-const path = require('path');
-const root = __dirname;
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.dirname(fileURLToPath(import.meta.url));
 const languages = ['en','el','es','it','zh','ja','ar','tr','de','fr','pt','hi','fi','sv','da','pl','ro','bg','fil'];
 const requiredKeys = ['loading','attractionCount','beachCount','noAttractions','noBeaches','searching','listingOne','listingMany','noListings','serverError','map','source','official','access','full','partial','notListed','award','notAwarded','accommodation','restaurant','transport','tour','activity','other'];
 const ui = fs.readFileSync(path.join(root,'language-ui.js'),'utf8');
