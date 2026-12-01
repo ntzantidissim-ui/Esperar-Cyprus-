@@ -12,7 +12,7 @@
   "duplicate_ids": false,
   "nightlife": {
     "total": 48,
-    "outside_nicosia": 27,
+    "outside_nicosia": 28,
     "approved_non_english_languages": [
       "el",
       "de",
@@ -56,7 +56,17 @@
       "Antasia Beach Club (Paphos)",
       "Kaliva On The Beach (Ayia Napa)",
       "Aqua Club (Ayia Napa)"
-    ]
+    ],
+    "by_locality": {
+      "Λευκωσία": 20,
+      "Λεμεσός": 8,
+      "Λάρνακα": 4,
+      "Πάφος": 6,
+      "Αγία Νάπα": 5,
+      "Πρωταράς": 3,
+      "Καλοπαναγιώτης": 1,
+      "Κάτω Πάφος": 1
+    }
   },
   "errors": []
 }
