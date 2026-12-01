@@ -14,3 +14,7 @@
 
 - Added six more official tourism-directory tavern entries: Moustakallis Tavern (Polis Chrysochous), Efta Ai Giorgides (Geroskipou), Masa Soura Tavern (Tala), Klimataria Tavern (Mandria), Kokkinos Tavern (Polemi) and Psarolimano Tavern (Larnaca).
 - Matched the names, localities, addresses and available telephone numbers against Visit Cyprus listings and the 2026 catering directories; did not invent hours, prices, coordinates or accessibility details.
+
+- Added nine official Visit Cyprus tavern listings: Giorgallas Fish Tavern, Zinon Mezedopoleio, Deilino Tavern, Kokos Psomas Tavern, Kathari Kardia Tavern, Markos–Lefkonoiko Fish Tavern, Anna Village Tavern, Blue Lantern Tavern and Kamares Tavern.
+- Added locality aliases for Zygi, Pervolia, Pentakomo, Germasogeia and Lofou to the destination directory matching logic; Lofou is also included in the Troodos-area matcher.
+- No unverified opening hours, prices, coordinates or accessibility claims were added.
