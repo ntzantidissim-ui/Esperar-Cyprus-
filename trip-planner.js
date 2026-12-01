@@ -27,7 +27,7 @@ function makePlan(){
  const days=+$("tripDays").value,region=$("tripRegion").value,pace=$("tripPace").value,limit=pace==="relaxed"?3:pace==="full"?5:4;
  const th=[...document.querySelectorAll('input[name="theme"]:checked')].map(x=>x.value);
  const englishRegion=({"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αμμόχωστος":"Famagusta"})[region]||region;
- let list=state.records.filter(r=>(region==="all"||(r.district||"").includes(region)||(state.language==="en"&&(r.district||"").includes(englishRegion))||/παγκύπρια|κύπρος|πολλαπλές επαρχίες/i.test(r.district||""))&&(!th.length||matches(r,th)));
+ let list=state.records.filter(r=>(region==="all"||(r.district||"").includes(region)||(state.language==="en"&&(r.district||"").includes(englishRegion))||/(παγκύπρια|κύπρος|πολλαπλές επαρχίες|across cyprus|all cyprus|multiple districts|cyprus-wide)/i.test(r.district||""))&&(!th.length||matches(r,th)));
  list.sort((a,b)=>(a.district||"").localeCompare(b.district||"")||(a.locality||"").localeCompare(b.locality||"")||a.name.localeCompare(b.name));
  let chosen=list.slice(0,days*limit),plan=[];
  for(let d=0;d<days;d++){let spots=chosen.slice(d*limit,(d+1)*limit);if(spots.length){let ds=[...new Set(spots.map(x=>x.district).filter(Boolean))];plan.push({day:d+1,district:ds.join(" · ")||"Cyprus",spots})}}
