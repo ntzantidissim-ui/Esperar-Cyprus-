@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 267,
+  "record_count": 270,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -6461,6 +6461,80 @@
         "kind": "Beach bar & music venue",
         "description": "A beachfront entertainment venue in Mouttagiaka, with music, DJs and events. Programming and operation may vary by season; check the official website before visiting.",
         "notes": "Address: Amathountos 7, 4531, Mouttagiaka, Limassol, Cyprus. Phone: +357 96 340000 (WhatsApp). Official website: https://guababeachbar.com/ · Contact: https://guababeachbar.com/contact-us. Confirm current events and operation before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Guaba Beach Bar",
+          "locality": "Λεμεσός",
+          "district": "Λεμεσός",
+          "kind": "Beach bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λεμεσός. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Guaba Beach Bar",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Strandbar",
+          "description": "Eine Location für das Nachtleben in Limassol. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Guaba Beach Bar",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Bar de plage",
+          "description": "Un lieu de vie nocturne à Limassol. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Guaba Beach Bar",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Bar de playa",
+          "description": "Un local de ocio nocturno en Limassol. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Guaba Beach Bar",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Beach bar",
+          "description": "Un locale per la vita notturna a Limassol. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Guaba Beach Bar",
+          "locality": "Лимасол",
+          "district": "район Лимасол",
+          "kind": "Пляжный бар",
+          "description": "Место для вечернего отдыха в районе Лимасол. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Guaba Beach Bar",
+          "locality": "ليماسول",
+          "district": "منطقة ليماسول",
+          "kind": "بار شاطئي",
+          "description": "مكان للسهر في ليماسول. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Guaba Beach Bar",
+          "locality": "Limassol",
+          "district": "dystrykt Limassol",
+          "kind": "Bar plażowy",
+          "description": "Miejsce wieczornej rozrywki w Limassol. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Guaba Beach Bar",
+          "locality": "利马索尔",
+          "district": "利马索尔区",
+          "kind": "海滩酒吧",
+          "description": "位于利马索尔的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6486,6 +6560,80 @@
         "kind": "Cocktail bar",
         "description": "A small cocktail bar in Limassol Old Town, focused on craft cocktails and bartender-led hospitality. Confirm current details directly with the venue.",
         "notes": "Address: Ifigeneias 6, 3036, Limassol, Cyprus. Phone: +357 99 775794. Website: https://www.lastwordcy.com/ · Instagram: https://www.instagram.com/lastwordcy/. Confirm opening hours before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Last Word",
+          "locality": "Λεμεσός",
+          "district": "Λεμεσός",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λεμεσός. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Last Word",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Limassol. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Last Word",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Limassol. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Last Word",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Limassol. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Last Word",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Limassol. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Last Word",
+          "locality": "Лимасол",
+          "district": "район Лимасол",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Лимасол. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Last Word",
+          "locality": "ليماسول",
+          "district": "منطقة ليماسول",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في ليماسول. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Last Word",
+          "locality": "Limassol",
+          "district": "dystrykt Limassol",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Limassol. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Last Word",
+          "locality": "利马索尔",
+          "district": "利马索尔区",
+          "kind": "鸡尾酒吧",
+          "description": "位于利马索尔的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6511,6 +6659,80 @@
         "kind": "Tropical cocktail bar",
         "description": "A tropical-themed cocktail bar on Saripolou Street, serving cocktails with music and DJ nights. Check the venue’s announcements for current hours and events.",
         "notes": "Address: Saripolou 75, 3041, Limassol, Cyprus. Phone in the Deputy Ministry of Tourism directory (19 June 2026): +357 99 388093. Instagram: https://www.instagram.com/tikitiki.limassol/. Licensing source: https://www.gov.cy/app/uploads/sites/26/2026/06/GASTRONOMY_LEMESOS_JUNE_EN.pdf. Confirm current hours before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Λεμεσός",
+          "district": "Λεμεσός",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λεμεσός. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Limassol. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Limassol. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Limassol. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Limassol. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Лимасол",
+          "district": "район Лимасол",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Лимасол. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Tiki Tiki Bar",
+          "locality": "ليماسول",
+          "district": "منطقة ليماسول",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في ليماسول. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Tiki Tiki Bar",
+          "locality": "Limassol",
+          "district": "dystrykt Limassol",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Limassol. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Tiki Tiki Bar",
+          "locality": "利马索尔",
+          "district": "利马索尔区",
+          "kind": "鸡尾酒吧",
+          "description": "位于利马索尔的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6536,6 +6758,80 @@
         "kind": "Rock bar & live music venue",
         "description": "A rock bar and live-music venue in central Larnaca, with a programme of events. Check the official website for the current schedule.",
         "notes": "Address: Watkins 9, 6022, Larnaca, Cyprus. Phone: +357 24 620861. Official website: https://savinorockbar.com/. Check event announcements for the current programme."
+      },
+      "translations": {
+        "el": {
+          "name": "Savino Rock Bar",
+          "locality": "Λάρνακα",
+          "district": "Λάρνακα",
+          "kind": "Bar ζωντανής μουσικής",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λάρνακα. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Savino Rock Bar",
+          "locality": "Larnaka",
+          "district": "Bezirk Larnaka",
+          "kind": "Bar mit Livemusik",
+          "description": "Eine Location für das Nachtleben in Larnaka. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Savino Rock Bar",
+          "locality": "Larnaca",
+          "district": "district de Larnaca",
+          "kind": "Bar avec musique live",
+          "description": "Un lieu de vie nocturne à Larnaca. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Savino Rock Bar",
+          "locality": "Lárnaca",
+          "district": "distrito de Lárnaca",
+          "kind": "Bar con música en directo",
+          "description": "Un local de ocio nocturno en Lárnaca. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Savino Rock Bar",
+          "locality": "Larnaca",
+          "district": "distretto di Larnaca",
+          "kind": "Bar con musica dal vivo",
+          "description": "Un locale per la vita notturna a Larnaca. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Savino Rock Bar",
+          "locality": "Ларнака",
+          "district": "район Ларнака",
+          "kind": "Бар с живой музыкой",
+          "description": "Место для вечернего отдыха в районе Ларнака. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Savino Rock Bar",
+          "locality": "لارنكا",
+          "district": "منطقة لارنكا",
+          "kind": "بار للموسيقى الحية",
+          "description": "مكان للسهر في لارنكا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Savino Rock Bar",
+          "locality": "Larnaka",
+          "district": "dystrykt Larnaka",
+          "kind": "Bar z muzyką na żywo",
+          "description": "Miejsce wieczornej rozrywki w Larnaka. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Savino Rock Bar",
+          "locality": "拉纳卡",
+          "district": "拉纳卡区",
+          "kind": "现场音乐酒吧",
+          "description": "位于拉纳卡的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6561,6 +6857,80 @@
         "kind": "Beach bar & lounge",
         "description": "A beachfront bar and restaurant at Makenzy, with cocktails, music and events. Atmosphere and programming vary by season; confirm details before visiting.",
         "notes": "Address: Tasou Mitsopoulou (Piale Pasha), Makenzy, 6028, Larnaca, Cyprus. Phones: +357 70 008089 / +357 24 658088. Website: https://lushbeachbar.com/ · Contact: https://lushbeachbar.com/contact-us/. Check current events and opening hours before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Λάρνακα",
+          "district": "Λάρνακα",
+          "kind": "Beach bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λάρνακα. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Larnaka",
+          "district": "Bezirk Larnaka",
+          "kind": "Strandbar",
+          "description": "Eine Location für das Nachtleben in Larnaka. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Larnaca",
+          "district": "district de Larnaca",
+          "kind": "Bar de plage",
+          "description": "Un lieu de vie nocturne à Larnaca. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Lárnaca",
+          "district": "distrito de Lárnaca",
+          "kind": "Bar de playa",
+          "description": "Un local de ocio nocturno en Lárnaca. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Larnaca",
+          "district": "distretto di Larnaca",
+          "kind": "Beach bar",
+          "description": "Un locale per la vita notturna a Larnaca. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Ларнака",
+          "district": "район Ларнака",
+          "kind": "Пляжный бар",
+          "description": "Место для вечернего отдыха в районе Ларнака. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "لارنكا",
+          "district": "منطقة لارنكا",
+          "kind": "بار شاطئي",
+          "description": "مكان للسهر في لارنكا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "Larnaka",
+          "district": "dystrykt Larnaka",
+          "kind": "Bar plażowy",
+          "description": "Miejsce wieczornej rozrywki w Larnaka. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Lush Beach Bar Resto",
+          "locality": "拉纳卡",
+          "district": "拉纳卡区",
+          "kind": "海滩酒吧",
+          "description": "位于拉纳卡的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6586,6 +6956,80 @@
         "kind": "Cocktail bar & lounge",
         "description": "A Larnaca cocktail bar serving creative cocktails and mocktails, with DJ music and a courtyard. Check its social channels for current hours and events.",
         "notes": "Address: Kleanthi Kalogera 19, 6022, Larnaca, Cyprus. Phone: +357 96 378781. Instagram: https://www.instagram.com/duende_cocktailandmore/. Confirm hours and events directly with the venue."
+      },
+      "translations": {
+        "el": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Λάρνακα",
+          "district": "Λάρνακα",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Λάρνακα. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Larnaka",
+          "district": "Bezirk Larnaka",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Larnaka. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Larnaca",
+          "district": "district de Larnaca",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Larnaca. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Lárnaca",
+          "district": "distrito de Lárnaca",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Lárnaca. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Larnaca",
+          "district": "distretto di Larnaca",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Larnaca. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Ларнака",
+          "district": "район Ларнака",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Ларнака. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "لارنكا",
+          "district": "منطقة لارنكا",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في لارنكا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "Larnaka",
+          "district": "dystrykt Larnaka",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Larnaka. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "DUENDE Cocktail & more",
+          "locality": "拉纳卡",
+          "district": "拉纳卡区",
+          "kind": "鸡尾酒吧",
+          "description": "位于拉纳卡的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6595,7 +7039,7 @@
       "locality": "Πάφος",
       "district": "Πάφος",
       "kind": "Cocktail bar",
-      "description": "Cocktail bar στην παλιά πόλη της Πάφου με signature cocktails και έμφαση στο mixology. Το επίσημο site διαθέτει μενού και στοιχεία επικοινωνίας· επιβεβαίωσε ωράριο πριν πας.",
+      "description": "Cocktail bar στην παλιά πόλη της Πάφου με signature cocktails και έμφαση στο mixology. Σύμφωνα με το FAQ της επίσημης ιστοσελίδας, λειτουργεί καθημερινά 20:00–01:00 εκτός Τετάρτης· επιβεβαίωσε πριν από την επίσκεψη.",
       "source_url": "https://chernobylcocktailbar.com/",
       "source_type": "official_venue_website",
       "verification_status": "source_linked_not_operationally_verified",
@@ -6603,14 +7047,88 @@
       "map_search": "Chernobyl Cocktail Bar, Constantinou Kanari 13, Paphos 8010, Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Διεύθυνση: Κωνσταντίνου Κανάρη 13, 8010, Πάφος, Κύπρος. Τηλέφωνο: +357 99 313020. Ιστοσελίδα: https://chernobylcocktailbar.com/ · Μενού: https://chernobylcocktailbar.com/menu/. Το ωράριο που εμφανίζεται σε διαφορετικά σημεία της ιστοσελίδας δεν είναι απολύτως συνεπές· επιβεβαίωσε πριν πας.",
+      "notes": "Διεύθυνση: Κωνσταντίνου Κανάρη 13, 8010, Πάφος, Κύπρος. Τηλέφωνο: +357 99 313020. Επίσημη ιστοσελίδα: https://chernobylcocktailbar.com/ · FAQ και ώρες: https://chernobylcocktailbar.com/faq/. Το FAQ αναφέρει κλειστά τις Τετάρτες και ωράριο 20:00–01:00. Οι τιμές μενού μπορεί να αλλάξουν.",
       "english": {
         "name": "Chernobyl Cocktail Bar",
         "locality": "Paphos",
         "district": "Paphos",
         "kind": "Cocktail bar",
-        "description": "A cocktail bar in Paphos Old Town, focused on signature cocktails and mixology. The official site provides its menu and contact details; confirm opening hours before visiting.",
-        "notes": "Address: Constantinou Kanari 13, 8010, Paphos, Cyprus. Phone: +357 99 313020. Website: https://chernobylcocktailbar.com/ · Menu: https://chernobylcocktailbar.com/menu/. Opening hours shown in different parts of the website are not fully consistent; confirm before visiting."
+        "description": "A cocktail bar in Paphos Old Town, focused on signature cocktails and mixology. The official FAQ lists opening hours as 20:00–01:00 daily except Wednesday; confirm before visiting.",
+        "notes": "Address: Constantinou Kanari 13, 8010, Paphos, Cyprus. Phone: +357 99 313020. Official website: https://chernobylcocktailbar.com/ · FAQ and hours: https://chernobylcocktailbar.com/faq/. The FAQ lists the venue as closed on Wednesdays and open 20:00–01:00. Menu prices may change."
+      },
+      "translations": {
+        "el": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Πάφος",
+          "district": "Πάφος",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Пафос",
+          "district": "район Пафос",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "بافوس",
+          "district": "منطقة بافوس",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Chernobyl Cocktail Bar",
+          "locality": "帕福斯",
+          "district": "帕福斯区",
+          "kind": "鸡尾酒吧",
+          "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6621,21 +7139,95 @@
       "district": "Πάφος",
       "kind": "Craft beer pub",
       "description": "Craft beer pub στην παλιά πόλη της Πάφου με επιλογές μπύρας από taps και μπουκάλια, καθώς και φαγητό. Έλεγξε τον επίσημο κατάλογο και το ωράριο πριν από την επίσκεψη.",
-      "source_url": "https://www.beeroom.com.cy/",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/04/GASTRONOMY_PAFOS_8.4.2026_EN.pdf",
       "source_type": "official_venue_website",
       "verification_status": "source_linked_not_operationally_verified",
       "last_checked": "2026-12-01",
-      "map_search": "Beeroom Craft Pub, Alfredou 4, Paphos 8010, Cyprus",
+      "map_search": "Beeroom, Alfredou 4 & 6, Paphos 8010, Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Διεύθυνση: Αλφρέδου 4, 8010, Πάφος, Κύπρος. Τηλέφωνο που εμφανίζεται στην επίσημη ιστοσελίδα: +357 24 123456. Ιστοσελίδα: https://www.beeroom.com.cy/. Επιβεβαίωσε ωράριο πριν πας.",
+      "notes": "Διεύθυνση: Αλφρέδου 4 & 6, 8010, Πάφος, Κύπρος. Καταχώριση στον επίσημο κατάλογο κέντρων αναψυχής του Υφυπουργείου Τουρισμού (Πάφος, 8 Απριλίου 2026). Δεν αναγράφεται τηλέφωνο στον επίσημο κατάλογο· αφαιρέθηκε ο μη επιβεβαιωμένος αριθμός. Επίσημη ιστοσελίδα: https://www.beeroom.com.cy/.",
       "english": {
         "name": "Beeroom Craft Pub",
         "locality": "Paphos",
         "district": "Paphos",
         "kind": "Craft beer pub",
         "description": "A craft beer pub in Paphos Old Town, offering draught and bottled craft beers as well as food. Check the official menu and opening hours before visiting.",
-        "notes": "Address: Alfredou 4, 8010, Paphos, Cyprus. Phone shown on the official website: +357 24 123456. Website: https://www.beeroom.com.cy/. Confirm hours before visiting."
+        "notes": "Address: Alfredou 4 & 6, 8010, Paphos, Cyprus. Listed in the Deputy Ministry of Tourism’s official Paphos entertainment directory dated 8 April 2026. No phone number appears in the official directory, so the previously listed unverified number has been removed. Official website: https://www.beeroom.com.cy/."
+      },
+      "translations": {
+        "el": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Πάφος",
+          "district": "Πάφος",
+          "kind": "Pub",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Pub",
+          "description": "Eine Location für das Nachtleben in Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Pub",
+          "description": "Un lieu de vie nocturne à Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Pub",
+          "description": "Un local de ocio nocturno en Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Pub",
+          "description": "Un locale per la vita notturna a Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Пафос",
+          "district": "район Пафос",
+          "kind": "Паб",
+          "description": "Место для вечернего отдыха в районе Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Beeroom Craft Pub",
+          "locality": "بافوس",
+          "district": "منطقة بافوس",
+          "kind": "حانة",
+          "description": "مكان للسهر في بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Beeroom Craft Pub",
+          "locality": "Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Pub",
+          "description": "Miejsce wieczornej rozrywki w Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Beeroom Craft Pub",
+          "locality": "帕福斯",
+          "district": "帕福斯区",
+          "kind": "酒吧",
+          "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6661,6 +7253,80 @@
         "kind": "Pub",
         "description": "A pub in the Agiou Antoniou area of Paphos, listed in the Deputy Ministry of Tourism’s official directory. The listing does not confirm current operation; contact the venue before visiting.",
         "notes": "Address: 6 Agiou Antoniou Street, 8041, Paphos, Cyprus. Phone: +357 99 562416. Listed in the Deputy Ministry of Tourism’s official Paphos directory. An official directory entry does not confirm current operation; contact the venue before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Red Lion Pub",
+          "locality": "Πάφος",
+          "district": "Πάφος",
+          "kind": "Pub",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Red Lion Pub",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Pub",
+          "description": "Eine Location für das Nachtleben in Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Red Lion Pub",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Pub",
+          "description": "Un lieu de vie nocturne à Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Red Lion Pub",
+          "locality": "Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Pub",
+          "description": "Un local de ocio nocturno en Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Red Lion Pub",
+          "locality": "Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Pub",
+          "description": "Un locale per la vita notturna a Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Red Lion Pub",
+          "locality": "Пафос",
+          "district": "район Пафос",
+          "kind": "Паб",
+          "description": "Место для вечернего отдыха в районе Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Red Lion Pub",
+          "locality": "بافوس",
+          "district": "منطقة بافوس",
+          "kind": "حانة",
+          "description": "مكان للسهر في بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Red Lion Pub",
+          "locality": "Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Pub",
+          "description": "Miejsce wieczornej rozrywki w Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Red Lion Pub",
+          "locality": "帕福斯",
+          "district": "帕福斯区",
+          "kind": "酒吧",
+          "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6670,22 +7336,96 @@
       "locality": "Αγία Νάπα",
       "district": "Αμμόχωστος",
       "kind": "Nightclub",
-      "description": "Μεγάλο nightclub στο κέντρο της Αγίας Νάπας με πολλαπλές μουσικές αίθουσες, chill-out terrace και VIP χώρο. Το πρόγραμμα, η λειτουργία και οι όροι εισόδου εξαρτώνται από την εκδήλωση· έλεγξε την επίσημη ιστοσελίδα.",
+      "description": "Μεγάλο nightclub στο κέντρο της Αγίας Νάπας με πολλαπλές μουσικές αίθουσες, chill-out terrace και VIP χώρο. Η επίσημη ιστοσελίδα αναφέρει εποχική λειτουργία επτά βραδιές την εβδομάδα από Απρίλιο έως Οκτώβριο, συνήθως από τις 22:00.",
       "source_url": "https://thecastleclub.com/",
       "source_type": "official_venue_website",
       "verification_status": "source_linked_not_operationally_verified",
       "last_checked": "2026-12-01",
       "map_search": "The Castle Club, 20-22 Louka Louka Street, Ayia Napa 5330, Cyprus",
-      "accessibility_status": "not_assessed",
+      "accessibility_status": "wheelchair_accessible",
       "coordinates": null,
-      "notes": "Διεύθυνση: Louka Louka 20–22, 5330, Αγία Νάπα, Κύπρος. Τηλέφωνο: +357 97 775550. Επίσημη ιστοσελίδα: https://thecastleclub.com/. Έλεγξε το πρόγραμμα, τα ωράρια και τους όρους εισόδου για τη συγκεκριμένη βραδιά.",
+      "notes": "Διεύθυνση: Louka Louka 20–22, 5330, Αγία Νάπα, Κύπρος. Τηλέφωνο: +357 97 775550. Επίσημη ιστοσελίδα: https://thecastleclub.com/. Έλεγξε το πρόγραμμα, τα ωράρια και τους όρους εισόδου για τη συγκεκριμένη βραδιά. Η επίσημη ιστοσελίδα αναφέρει πρόσβαση για αμαξίδιο: https://thecastleclub.com/faq/.",
       "english": {
         "name": "The Castle Club",
         "locality": "Ayia Napa",
         "district": "Famagusta",
         "kind": "Nightclub",
-        "description": "A large nightclub in central Ayia Napa with multiple music arenas, a chill-out terrace and VIP facilities. Programming, operation and entry conditions depend on the event; check the official website.",
-        "notes": "Address: 20–22 Louka Louka Street, 5330, Ayia Napa, Cyprus. Phone: +357 97 775550. Official website: https://thecastleclub.com/. Check the programme, opening times and entry conditions for the specific night."
+        "description": "A large nightclub in central Ayia Napa with multiple music arenas, a chill-out terrace and VIP facilities. The official website states that it operates seven nights a week from April to October, typically opening at 22:00.",
+        "notes": "Address: 20–22 Louka Louka Street, 5330, Ayia Napa, Cyprus. Phone: +357 97 775550. Official website: https://thecastleclub.com/. Check the programme, opening times and entry conditions for the specific night. The official FAQ states that the venue is wheelchair accessible: https://thecastleclub.com/faq/."
+      },
+      "translations": {
+        "el": {
+          "name": "The Castle Club",
+          "locality": "Αγία Νάπα",
+          "district": "Αμμόχωστος",
+          "kind": "Nightclub",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Αγία Νάπα. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "The Castle Club",
+          "locality": "Ayia Napa",
+          "district": "Bezirk Famagusta",
+          "kind": "Nachtclub",
+          "description": "Eine Location für das Nachtleben in Ayia Napa. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "The Castle Club",
+          "locality": "Ayia Napa",
+          "district": "district de Famagouste",
+          "kind": "Boîte de nuit",
+          "description": "Un lieu de vie nocturne à Ayia Napa. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "The Castle Club",
+          "locality": "Ayia Napa",
+          "district": "distrito de Famagusta",
+          "kind": "Discoteca",
+          "description": "Un local de ocio nocturno en Ayia Napa. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "The Castle Club",
+          "locality": "Ayia Napa",
+          "district": "distretto di Famagosta",
+          "kind": "Nightclub",
+          "description": "Un locale per la vita notturna a Ayia Napa. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "The Castle Club",
+          "locality": "Айя-Напа",
+          "district": "район Фамагуста",
+          "kind": "Ночной клуб",
+          "description": "Место для вечернего отдыха в районе Айя-Напа. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "The Castle Club",
+          "locality": "أيا نابا",
+          "district": "منطقة فاماغوستا",
+          "kind": "نادٍ ليلي",
+          "description": "مكان للسهر في أيا نابا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "The Castle Club",
+          "locality": "Ayia Napa",
+          "district": "dystrykt Famagusta",
+          "kind": "Klub nocny",
+          "description": "Miejsce wieczornej rozrywki w Ayia Napa. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "The Castle Club",
+          "locality": "阿依纳帕",
+          "district": "法马古斯塔区",
+          "kind": "夜总会",
+          "description": "位于阿依纳帕的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6711,6 +7451,80 @@
         "kind": "Pub",
         "description": "A pub in Ayia Napa, listed in the Deputy Ministry of Tourism’s official directory. Confirm current operation and programming directly.",
         "notes": "Address: 3 Xylouris Street, 5330, Ayia Napa, Cyprus. Phone: +357 23 722733. Listed in the Deputy Ministry of Tourism’s Famagusta entertainment directory dated 19 June 2026. Confirm current operation directly."
+      },
+      "translations": {
+        "el": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Αγία Νάπα",
+          "district": "Αμμόχωστος",
+          "kind": "Pub",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Αγία Νάπα. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Ayia Napa",
+          "district": "Bezirk Famagusta",
+          "kind": "Pub",
+          "description": "Eine Location für das Nachtleben in Ayia Napa. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Ayia Napa",
+          "district": "district de Famagouste",
+          "kind": "Pub",
+          "description": "Un lieu de vie nocturne à Ayia Napa. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Ayia Napa",
+          "district": "distrito de Famagusta",
+          "kind": "Pub",
+          "description": "Un local de ocio nocturno en Ayia Napa. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Ayia Napa",
+          "district": "distretto di Famagosta",
+          "kind": "Pub",
+          "description": "Un locale per la vita notturna a Ayia Napa. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Айя-Напа",
+          "district": "район Фамагуста",
+          "kind": "Паб",
+          "description": "Место для вечернего отдыха в районе Айя-Напа. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "أيا نابا",
+          "district": "منطقة فاماغوستا",
+          "kind": "حانة",
+          "description": "مكان للسهر في أيا نابا. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "Ayia Napa",
+          "district": "dystrykt Famagusta",
+          "kind": "Pub",
+          "description": "Miejsce wieczornej rozrywki w Ayia Napa. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Hollywood Boulevard Pub",
+          "locality": "阿依纳帕",
+          "district": "法马古斯塔区",
+          "kind": "酒吧",
+          "description": "位于阿依纳帕的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6736,6 +7550,80 @@
         "kind": "Cocktail bar & live entertainment",
         "description": "A family-run cocktail bar at the entrance to the Protaras Main Strip, offering cocktails and live entertainment. It opens seasonally; check the official website before visiting.",
         "notes": "Location: entrance to Protaras Main Strip (Hotel Street), Paralimni 5296, Famagusta, Cyprus. Phone: +357 99 747703. Official website: https://www.ghettococktailbar.com/. The venue states its seasonal opening begins in the first week of April, with daily opening from 16:00 until late. Confirm before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Πρωταράς",
+          "district": "Αμμόχωστος",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πρωταράς. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Protaras",
+          "district": "Bezirk Famagusta",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Protaras. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Protaras",
+          "district": "district de Famagouste",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Protaras. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Protaras",
+          "district": "distrito de Famagusta",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Protaras. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Protaras",
+          "district": "distretto di Famagosta",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Protaras. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Протарас",
+          "district": "район Фамагуста",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Протарас. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "بروتاراس",
+          "district": "منطقة فاماغوستا",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في بروتاراس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "Protaras",
+          "district": "dystrykt Famagusta",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Protaras. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Ghetto Cocktail Bar",
+          "locality": "普罗塔拉斯",
+          "district": "法马古斯塔区",
+          "kind": "鸡尾酒吧",
+          "description": "位于普罗塔拉斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6761,6 +7649,80 @@
         "kind": "Pub",
         "description": "A pub on Protaras Avenue, listed in the Deputy Ministry of Tourism’s official directory. Confirm current operation directly with the venue.",
         "notes": "Address in the official directory: 50 Protaras Avenue, 5288, Paralimni, Famagusta, Cyprus. Phone: +357 23 831109. Listed in the Deputy Ministry of Tourism’s Famagusta entertainment directory dated 19 June 2026. Confirm current operation and exact access before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Fools & Horses Pub",
+          "locality": "Πρωταράς",
+          "district": "Αμμόχωστος",
+          "kind": "Pub",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πρωταράς. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Fools & Horses Pub",
+          "locality": "Protaras",
+          "district": "Bezirk Famagusta",
+          "kind": "Pub",
+          "description": "Eine Location für das Nachtleben in Protaras. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Fools & Horses Pub",
+          "locality": "Protaras",
+          "district": "district de Famagouste",
+          "kind": "Pub",
+          "description": "Un lieu de vie nocturne à Protaras. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Fools & Horses Pub",
+          "locality": "Protaras",
+          "district": "distrito de Famagusta",
+          "kind": "Pub",
+          "description": "Un local de ocio nocturno en Protaras. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Fools & Horses Pub",
+          "locality": "Protaras",
+          "district": "distretto di Famagosta",
+          "kind": "Pub",
+          "description": "Un locale per la vita notturna a Protaras. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Fools & Horses Pub",
+          "locality": "Протарас",
+          "district": "район Фамагуста",
+          "kind": "Паб",
+          "description": "Место для вечернего отдыха в районе Протарас. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Fools & Horses Pub",
+          "locality": "بروتاراس",
+          "district": "منطقة فاماغوستا",
+          "kind": "حانة",
+          "description": "مكان للسهر في بروتاراس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Fools & Horses Pub",
+          "locality": "Protaras",
+          "district": "dystrykt Famagusta",
+          "kind": "Pub",
+          "description": "Miejsce wieczornej rozrywki w Protaras. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Fools & Horses Pub",
+          "locality": "普罗塔拉斯",
+          "district": "法马古斯塔区",
+          "kind": "酒吧",
+          "description": "位于普罗塔拉斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     },
     {
@@ -6786,6 +7748,377 @@
         "kind": "Wine bar & coffee shop",
         "description": "A wine bar and coffee shop in Kalopanayiotis, serving local wine, local beer, cocktails and coffee. A quieter evening option in the Troodos region; check the official hours before visiting.",
         "notes": "Address: 110 Markou Drakou Street, Kalopanayiotis 2862, Cyprus. Phone: +357 99 789331. Official website: https://kafeoinos.com/. Also listed in the Troodos Geopark guide: https://el.mytroodos.com/kafe-oinos/. Check opening hours before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Καλοπαναγιώτης",
+          "district": "Λευκωσία",
+          "kind": "Wine bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Καλοπαναγιώτης. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Kalopanagiotis",
+          "district": "Bezirk Nikosia",
+          "kind": "Weinbar",
+          "description": "Eine Location für das Nachtleben in Kalopanagiotis. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Kalopanayiotis",
+          "district": "district de Nicosie",
+          "kind": "Bar à vin",
+          "description": "Un lieu de vie nocturne à Kalopanayiotis. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Kalopanayiotis",
+          "district": "distrito de Nicosia",
+          "kind": "Bar de vinos",
+          "description": "Un local de ocio nocturno en Kalopanayiotis. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Kalopanayiotis",
+          "district": "distretto di Nicosia",
+          "kind": "Enoteca",
+          "description": "Un locale per la vita notturna a Kalopanayiotis. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Калопанайотис",
+          "district": "район Никосия",
+          "kind": "Винный бар",
+          "description": "Место для вечернего отдыха в районе Калопанайотис. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "كالوبانايوتيس",
+          "district": "منطقة نيقوسيا",
+          "kind": "بار نبيذ",
+          "description": "مكان للسهر في كالوبانايوتيس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "Kalopanagiotis",
+          "district": "dystrykt Nikozja",
+          "kind": "Winiarnia",
+          "description": "Miejsce wieczornej rozrywki w Kalopanagiotis. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "ΚαφεΟίνος (KafeOinos)",
+          "locality": "卡洛帕纳约蒂斯",
+          "district": "尼科西亚区",
+          "kind": "葡萄酒吧",
+          "description": "位于卡洛帕纳约蒂斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
+      }
+    },
+    {
+      "id": "meeting-bar-paphos",
+      "category": "nightlife",
+      "name": "The Meeting Bar",
+      "locality": "Κάτω Πάφος",
+      "district": "Πάφος",
+      "kind": "Pub, live music & sports bar",
+      "description": "Bar και pub στην Κάτω Πάφο με ζωντανή μουσική, tribute acts, karaoke, αθλητικές μεταδόσεις και φαγητό. Το επίσημο site δημοσιεύει το πρόγραμμα και τις ώρες λειτουργίας.",
+      "source_url": "https://themeetingbar.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_events_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "The Meeting Bar, 13 Kostandias Street, Kato Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Κωνσταντιάς 13, Κάτω Πάφος, Κύπρος. Τηλέφωνο/WhatsApp: +357 95 132093. Ωράριο που δημοσιεύεται: Δευτέρα–Παρασκευή 13:00–01:00, Σάββατο–Κυριακή 11:00–02:00. Ζωντανή μουσική, karaoke, quiz/pool nights και αθλητικές μεταδόσεις. Επίσημη ιστοσελίδα: https://themeetingbar.com/ · Έλεγξε το πρόγραμμα πριν από την επίσκεψη.",
+      "english": {
+        "name": "The Meeting Bar",
+        "locality": "Kato Paphos",
+        "district": "Paphos",
+        "kind": "Pub, live music & sports bar",
+        "description": "A pub in Kato Paphos offering live singers, tribute acts, karaoke, live sport and food. The official website publishes its entertainment programme and opening hours.",
+        "notes": "Address: 13 Kostandias Street, Kato Paphos, Cyprus. Phone/WhatsApp: +357 95 132093. Published hours: Mon–Fri 13:00–01:00; Sat–Sun 11:00–02:00. Live music, karaoke, quiz/pool nights and sports broadcasts. Official website: https://themeetingbar.com/ · Check the programme before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "The Meeting Bar",
+          "locality": "Κάτω Πάφος",
+          "district": "Πάφος",
+          "kind": "Bar ζωντανής μουσικής",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Κάτω Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "The Meeting Bar",
+          "locality": "Kato Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Bar mit Livemusik",
+          "description": "Eine Location für das Nachtleben in Kato Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "The Meeting Bar",
+          "locality": "Kato Paphos",
+          "district": "district de Paphos",
+          "kind": "Bar avec musique live",
+          "description": "Un lieu de vie nocturne à Kato Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "The Meeting Bar",
+          "locality": "Kato Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Bar con música en directo",
+          "description": "Un local de ocio nocturno en Kato Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "The Meeting Bar",
+          "locality": "Kato Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Bar con musica dal vivo",
+          "description": "Un locale per la vita notturna a Kato Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "The Meeting Bar",
+          "locality": "Като-Пафос",
+          "district": "район Пафос",
+          "kind": "Бар с живой музыкой",
+          "description": "Место для вечернего отдыха в районе Като-Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "The Meeting Bar",
+          "locality": "كاتو بافوس",
+          "district": "منطقة بافوس",
+          "kind": "بار للموسيقى الحية",
+          "description": "مكان للسهر في كاتو بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "The Meeting Bar",
+          "locality": "Kato Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Bar z muzyką na żywo",
+          "description": "Miejsce wieczornej rozrywki w Kato Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "The Meeting Bar",
+          "locality": "卡托帕福斯",
+          "district": "帕福斯区",
+          "kind": "现场音乐酒吧",
+          "description": "位于卡托帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
+      }
+    },
+    {
+      "id": "rum-and-jam-paphos",
+      "category": "nightlife",
+      "name": "Rum & Jam",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "Cocktail bar & restaurant",
+      "description": "Cocktail bar και χώρος εστίασης στην παλιά πόλη της Πάφου, με φρεσκοφτιαγμένα cocktails, πίτσες ναπολιτάνικου τύπου, φαγητό και χαλαρή αυλή με μουσική.",
+      "source_url": "https://www.rumandjam.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_contact_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Rum & Jam, Ayoras 6, Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Αγοράς 6 (Ayoras 6), Πάφος, Κύπρος. Τηλέφωνο: +357 26 422246. Ωράριο που δημοσιεύεται: Δευτέρα–Πέμπτη 10:00–01:00, Παρασκευή–Κυριακή 09:00–02:00. Επίσημη ιστοσελίδα/κρατήσεις: https://www.rumandjam.com/.",
+      "english": {
+        "name": "Rum & Jam",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "Cocktail bar & restaurant",
+        "description": "A cocktail bar and restaurant in Paphos Old Town, serving freshly made cocktails, Neapolitan-style pizzas, food and specialty coffee in a relaxed garden setting with music.",
+        "notes": "Address: Ayoras 6, Paphos, Cyprus. Phone: +357 26 422246. Published hours: Mon–Thu 10:00–01:00; Fri–Sun 09:00–02:00. Official website and reservations: https://www.rumandjam.com/."
+      },
+      "translations": {
+        "el": {
+          "name": "Rum & Jam",
+          "locality": "Πάφος",
+          "district": "Πάφος",
+          "kind": "Cocktail bar",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Rum & Jam",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Cocktailbar",
+          "description": "Eine Location für das Nachtleben in Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Rum & Jam",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Bar à cocktails",
+          "description": "Un lieu de vie nocturne à Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Rum & Jam",
+          "locality": "Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Bar de cócteles",
+          "description": "Un local de ocio nocturno en Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Rum & Jam",
+          "locality": "Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Cocktail bar",
+          "description": "Un locale per la vita notturna a Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Rum & Jam",
+          "locality": "Пафос",
+          "district": "район Пафос",
+          "kind": "Коктейль-бар",
+          "description": "Место для вечернего отдыха в районе Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Rum & Jam",
+          "locality": "بافوس",
+          "district": "منطقة بافوس",
+          "kind": "بار كوكتيل",
+          "description": "مكان للسهر في بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Rum & Jam",
+          "locality": "Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Bar koktajlowy",
+          "description": "Miejsce wieczornej rozrywki w Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Rum & Jam",
+          "locality": "帕福斯",
+          "district": "帕福斯区",
+          "kind": "鸡尾酒吧",
+          "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
+      }
+    },
+    {
+      "id": "monara-live-music-paphos",
+      "category": "nightlife",
+      "name": "Monara Live Music Sports Bar",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "Live music & sports bar",
+      "description": "Χώρος νυχτερινής διασκέδασης στην Πάφο με ζωντανή μουσική, φιλοξενούμενους καλλιτέχνες, μεγάλες οθόνες για αθλητικές μεταδόσεις και cocktails. Το επίσημο site αναρτά πρόγραμμα ψυχαγωγίας.",
+      "source_url": "https://www.monaralivemusicsportsbar.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_events_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Monara Live Music Sports Bar, Byzantium Gardens 10, Tombs of the Kings Avenue, Paphos 8046, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Byzantium Gardens 10, Λεωφόρος Τάφων των Βασιλέων, 8046, Πάφος, Κύπρος. Τηλέφωνο: +357 94 089168. Ωράριο που δημοσιεύεται: καθημερινά 10:00–01:00. Ζωντανή μουσική, guest acts, quiz nights και αθλητικές μεταδόσεις. Επίσημη ιστοσελίδα: https://www.monaralivemusicsportsbar.com/ · Έλεγξε το πρόγραμμα πριν πας.",
+      "english": {
+        "name": "Monara Live Music Sports Bar",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "Live music & sports bar",
+        "description": "A Paphos nightlife venue with live music, guest performers, big-screen sports and cocktails. Its official website publishes the entertainment programme.",
+        "notes": "Address: Byzantium Gardens 10, Tombs of the Kings Avenue, 8046, Paphos, Cyprus. Phone: +357 94 089168. Published hours: daily 10:00–01:00. Live music, guest acts, quiz nights and sports broadcasts. Official website: https://www.monaralivemusicsportsbar.com/ · Check the programme before visiting."
+      },
+      "translations": {
+        "el": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Πάφος",
+          "district": "Πάφος",
+          "kind": "Bar ζωντανής μουσικής",
+          "description": "Χώρος νυχτερινής διασκέδασης στην περιοχή Πάφος. Ελέγξτε την επίσημη ιστοσελίδα ή τα κοινωνικά δίκτυα για το τρέχον ωράριο, τις εκδηλώσεις και τυχόν εποχικές αλλαγές.",
+          "notes": "Το ωράριο, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Ελέγξτε τις επίσημες ανακοινώσεις πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Bar mit Livemusik",
+          "description": "Eine Location für das Nachtleben in Paphos. Aktuelle Öffnungszeiten, Veranstaltungen und saisonale Änderungen finden Sie auf der offiziellen Website oder den Social-Media-Kanälen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte informieren Sie sich vor dem Besuch über die offiziellen Kanäle."
+        },
+        "fr": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Bar avec musique live",
+          "description": "Un lieu de vie nocturne à Paphos. Consultez le site officiel ou les réseaux sociaux pour connaître les horaires, les événements et les éventuels changements saisonniers.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez les informations officielles avant votre visite."
+        },
+        "es": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Pafos",
+          "district": "distrito de Pafos",
+          "kind": "Bar con música en directo",
+          "description": "Un local de ocio nocturno en Pafos. Consulte la web oficial o las redes sociales para conocer los horarios, eventos y posibles cambios de temporada.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Consulte los canales oficiales antes de su visita."
+        },
+        "it": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Paphos",
+          "district": "distretto di Paphos",
+          "kind": "Bar con musica dal vivo",
+          "description": "Un locale per la vita notturna a Paphos. Consulta il sito ufficiale o i canali social per gli orari aggiornati, gli eventi e le eventuali variazioni stagionali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica le informazioni ufficiali prima della visita."
+        },
+        "ru": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Пафос",
+          "district": "район Пафос",
+          "kind": "Бар с живой музыкой",
+          "description": "Место для вечернего отдыха в районе Пафос. Актуальные часы работы, мероприятия и сезонные изменения уточняйте на официальном сайте или в социальных сетях.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением проверьте официальные источники."
+        },
+        "ar": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "بافوس",
+          "district": "منطقة بافوس",
+          "kind": "بار للموسيقى الحية",
+          "description": "مكان للسهر في بافوس. يُرجى مراجعة الموقع الرسمي أو صفحات التواصل الاجتماعي لمعرفة ساعات العمل والفعاليات وأي تغييرات موسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التحقق من القنوات الرسمية قبل الزيارة."
+        },
+        "pl": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "Pafos",
+          "district": "dystrykt Pafos",
+          "kind": "Bar z muzyką na żywo",
+          "description": "Miejsce wieczornej rozrywki w Pafos. Aktualne godziny otwarcia, wydarzenia i zmiany sezonowe sprawdź na oficjalnej stronie lub w mediach społecznościowych.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą sprawdź oficjalne kanały."
+        },
+        "zh": {
+          "name": "Monara Live Music Sports Bar",
+          "locality": "帕福斯",
+          "district": "帕福斯区",
+          "kind": "现场音乐酒吧",
+          "description": "位于帕福斯的夜间娱乐场所。请查看官方网站或社交媒体，了解最新营业时间、活动安排及季节性变更。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。"
+        }
       }
     }
   ]
