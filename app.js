@@ -226,7 +226,7 @@ function renderCityDirectory(id){
    const loc=lang!=='el'&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
    const rawAddress=localized.address||((lang!=='el'&&hasGreek(r.address))?(reviewed.address&&!hasGreek(reviewed.address)?reviewed.address:''):r.address||'');
    const addressText=rawAddress||(r.category==='nightlife'&&lang!=='el'?'Contact the venue for address details':'');
-   const phoneText=r.category==='nightlife'?(r.phone||''):'';
+   const phoneText=(r.category==='nightlife'||r.category==='restaurant')?(r.phone||''):'';
    const phoneNumber=phoneText.split('/')[0].replace(/[^+0-9]/g,'');
    const contactLabels={en:{address:'Address',phone:'Phone',whatsapp:'WhatsApp'},el:{address:'Διεύθυνση',phone:'Τηλέφωνο',whatsapp:'WhatsApp'},de:{address:'Adresse',phone:'Telefon',whatsapp:'WhatsApp'},fr:{address:'Adresse',phone:'Téléphone',whatsapp:'WhatsApp'},es:{address:'Dirección',phone:'Teléfono',whatsapp:'WhatsApp'},it:{address:'Indirizzo',phone:'Telefono',whatsapp:'WhatsApp'},ru:{address:'Адрес',phone:'Телефон',whatsapp:'WhatsApp'},ar:{address:'العنوان',phone:'الهاتف',whatsapp:'واتساب'},pl:{address:'Adres',phone:'Telefon',whatsapp:'WhatsApp'},zh:{address:'地址',phone:'电话',whatsapp:'WhatsApp'}};
    const contactWords=contactLabels[lang]||contactLabels.en;
