@@ -33,6 +33,15 @@
         "district": "Paphos",
         "kind": "Archaeology",
         "description": "A major archaeological site featuring monuments from the Hellenistic period through the Middle Ages, including renowned Roman mosaics. It forms part of the UNESCO World Heritage listing for Paphos."
+      },
+      "translations": {
+        "fr": {
+          "name": "Parc archéologique de Kato Paphos",
+          "locality": "Kato Paphos",
+          "district": "Paphos",
+          "kind": "Archéologie",
+          "description": "Un vaste site archéologique présentant des monuments de la période hellénistique au Moyen Âge, notamment de célèbres mosaïques romaines. Il fait partie de l’inscription de Paphos au patrimoine mondial de l’UNESCO."
+        }
       }
     },
     {
@@ -64,6 +73,15 @@
         "district": "Paphos",
         "kind": "Archaeology",
         "description": "Monumental underground tombs carved into natural rock and dating from the Hellenistic and Roman periods. Despite the name, they were used for high-ranking officials and aristocrats rather than kings."
+      },
+      "translations": {
+        "fr": {
+          "name": "Tombeaux des Rois",
+          "locality": "Kato Paphos",
+          "district": "Paphos",
+          "kind": "Archéologie",
+          "description": "Monumentales tombes souterraines creusées dans la roche naturelle et datant des périodes hellénistique et romaine. Malgré leur nom, elles accueillaient des hauts fonctionnaires et des aristocrates, et non des rois."
+        }
       }
     },
     {
@@ -88,6 +106,15 @@
         "district": "Paphos",
         "kind": "Nature",
         "description": "A striking coastal rock formation near Kouklia, associated with the myth of Aphrodite’s birth. It is one of the best-known landscapes in western Cyprus."
+      },
+      "translations": {
+        "fr": {
+          "name": "Petra tou Romiou (Rocher d’Aphrodite)",
+          "locality": "Kouklia",
+          "district": "Paphos",
+          "kind": "Site naturel et mythologique",
+          "description": "Une formation rocheuse côtière remarquable près de Kouklia, associée au mythe de la naissance d’Aphrodite. C’est l’un des paysages les plus connus de l’ouest de Chypre."
+        }
       }
     },
     {
@@ -112,6 +139,15 @@
         "district": "Nicosia",
         "kind": "Museum",
         "description": "The island’s largest archaeological museum, with collections tracing Cypriot culture from the Neolithic period to the Early Byzantine era."
+      },
+      "translations": {
+        "fr": {
+          "name": "Musée de Chypre",
+          "locality": "Nicosie",
+          "district": "Nicosie",
+          "kind": "Archéologie",
+          "description": "Le plus grand musée archéologique de l’île. Ses collections retracent la culture chypriote de la période néolithique au début de l’époque byzantine."
+        }
       }
     },
     {
@@ -136,6 +172,15 @@
         "district": "Nicosia",
         "kind": "Museum",
         "description": "Explore the history of Nicosia from prehistory to the present through collections, maps, documents, artworks and costumes."
+      },
+      "translations": {
+        "fr": {
+          "name": "Musée municipal Leventis de Nicosie",
+          "locality": "Nicosie",
+          "district": "Nicosie",
+          "kind": "Histoire",
+          "description": "Découvrez l’histoire de Nicosie, de la préhistoire à nos jours, à travers des collections, des cartes, des documents, des œuvres d’art et des costumes."
+        }
       }
     },
     {
@@ -160,6 +205,15 @@
         "district": "Nicosia",
         "kind": "Monument",
         "description": "The historic fortifications and one of the old city’s important gates are key landmarks for discovering historic Nicosia."
+      },
+      "translations": {
+        "fr": {
+          "name": "Remparts vénitiens et porte de Famagouste",
+          "locality": "Nicosie",
+          "district": "Nicosie",
+          "kind": "Monument historique",
+          "description": "Les fortifications historiques et l’une des principales portes de la vieille ville sont des lieux incontournables pour découvrir la Nicosie historique."
+        }
       }
     },
     {
@@ -184,6 +238,15 @@
         "district": "Nicosia",
         "kind": "Historic area",
         "description": "Discover pedestrian streets, historic buildings, shopping streets and cultural landmarks in and around the walled city."
+      },
+      "translations": {
+        "fr": {
+          "name": "Vieille ville de Nicosie et rue Ledra",
+          "locality": "Vieille ville",
+          "district": "Nicosie",
+          "kind": "Patrimoine historique",
+          "description": "Découvrez les rues piétonnes, les bâtiments historiques, les rues commerçantes et les sites culturels de la ville fortifiée et de ses environs."
+        }
       }
     },
     {
@@ -208,6 +271,15 @@
         "district": "Limassol",
         "kind": "Archaeology",
         "description": "An ancient city with a Greco-Roman theatre, houses, mosaics and public buildings in a spectacular coastal setting near Episkopi."
+      },
+      "translations": {
+        "fr": {
+          "name": "Site archéologique de Kourion",
+          "locality": "Episkopi",
+          "district": "Limassol",
+          "kind": "Archéologie",
+          "description": "Une ancienne cité avec un théâtre gréco-romain, des maisons, des mosaïques et des bâtiments publics, dans un cadre côtier spectaculaire près d’Episkopi."
+        }
       }
     },
     {
@@ -232,6 +304,15 @@
         "district": "Limassol",
         "kind": "Monument",
         "description": "A fortified monument first built in the 13th century and reconstructed in its present form in the 15th century. It is associated with the Knights Hospitaller and the history of Commandaria wine."
+      },
+      "translations": {
+        "fr": {
+          "name": "Château médiéval de Kolossi",
+          "locality": "Kolossi",
+          "district": "Limassol",
+          "kind": "Monument historique",
+          "description": "Un monument fortifié construit au XIIIe siècle puis reconstruit sous sa forme actuelle au XVe siècle. Il est lié aux Hospitaliers et à l’histoire du vin de Commandaria."
+        }
       }
     },
     {
@@ -256,6 +337,15 @@
         "district": "Limassol",
         "kind": "Archaeology",
         "description": "One of the ancient city-kingdoms of Cyprus, located on the eastern coast of Limassol near Agios Tychonas."
+      },
+      "translations": {
+        "fr": {
+          "name": "Site archéologique d’Amathonte",
+          "locality": "Agios Tychonas",
+          "district": "Limassol",
+          "kind": "Archéologie",
+          "description": "L’un des anciens royaumes-cités de Chypre, situé sur la côte est de Limassol, près d’Agios Tychonas."
+        }
       }
     },
     {
@@ -280,6 +370,15 @@
         "district": "Larnaca",
         "kind": "Religious site",
         "description": "An important historic church in central Larnaca, dedicated to Saint Lazarus and closely connected with the city’s religious history."
+      },
+      "translations": {
+        "fr": {
+          "name": "Église Saint-Lazare",
+          "locality": "Centre-ville de Larnaca",
+          "district": "Larnaca",
+          "kind": "Monument religieux",
+          "description": "Une importante église historique au centre de Larnaca, dédiée à saint Lazare et étroitement liée à l’histoire religieuse de la ville."
+        }
       }
     },
     {
@@ -311,6 +410,15 @@
         "district": "Larnaca",
         "kind": "Religious site",
         "description": "An Islamic monument on the western shore of Larnaca Salt Lake, associated with Umm Haram. It remains an active place of religious significance."
+      },
+      "translations": {
+        "fr": {
+          "name": "Hala Sultan Tekke",
+          "locality": "Lac salé de Larnaca",
+          "district": "Larnaca",
+          "kind": "Monument religieux",
+          "description": "Un monument islamique situé sur la rive ouest du lac salé de Larnaca et associé à Umm Haram. Il demeure un lieu actif d’importance religieuse."
+        }
       }
     },
     {
@@ -366,6 +474,15 @@
         "district": "Larnaca",
         "kind": "Archaeology",
         "description": "One of the best-preserved prehistoric settlements in the eastern Mediterranean and a UNESCO World Heritage Site."
+      },
+      "translations": {
+        "fr": {
+          "name": "Site néolithique de Choirokoitia",
+          "locality": "Choirokoitia",
+          "district": "Larnaca",
+          "kind": "Archéologie",
+          "description": "L’un des établissements préhistoriques les mieux préservés de la Méditerranée orientale et un site inscrit au patrimoine mondial de l’UNESCO."
+        }
       }
     },
     {
@@ -438,6 +555,15 @@
         "district": "Famagusta",
         "kind": "Religious site",
         "description": "A historic monastic complex in Ayia Napa’s central square and one of the town’s best-known landmarks."
+      },
+      "translations": {
+        "fr": {
+          "name": "Monastère médiéval d’Ayia Napa",
+          "locality": "Ayia Napa",
+          "district": "Famagouste",
+          "kind": "Monument historique",
+          "description": "Un ensemble monastique historique situé sur la place centrale d’Ayia Napa et l’un des monuments les plus connus de la ville."
+        }
       }
     },
     {
@@ -462,6 +588,15 @@
         "district": "Famagusta",
         "kind": "Museum",
         "description": "A museum dedicated to maritime history and Cyprus’s relationship with the sea, located in Ayia Napa."
+      },
+      "translations": {
+        "fr": {
+          "name": "Musée municipal Thalassa",
+          "locality": "Ayia Napa",
+          "district": "Famagouste",
+          "kind": "Musée",
+          "description": "Un musée consacré à l’histoire maritime et aux liens de Chypre avec la mer, situé à Ayia Napa."
+        }
       }
     },
     {
@@ -517,6 +652,15 @@
         "district": "Famagusta",
         "kind": "Museum",
         "description": "A museum with historical exhibits from Greece and Cyprus covering 1821–1974, alongside medieval exhibits. Check the official source for current opening hours and admission."
+      },
+      "translations": {
+        "fr": {
+          "name": "Musée municipal d’histoire nationale de Paralimni",
+          "locality": "Paralimni",
+          "district": "Famagouste",
+          "kind": "Musée",
+          "description": "Un musée présentant des objets historiques de Grèce et de Chypre couvrant la période 1821–1974, ainsi que des expositions médiévales. Consultez la source officielle pour les horaires et les tarifs actuels."
+        }
       }
     },
     {
@@ -565,6 +709,15 @@
         "district": "Multiple districts",
         "kind": "Religious heritage",
         "description": "A UNESCO World Heritage group listing. The churches are located in different mountain villages; this entry does not represent a single site or churches within Troodos town."
+      },
+      "translations": {
+        "fr": {
+          "name": "Églises peintes de la région du Troodos (UNESCO)",
+          "locality": "Villages du Troodos",
+          "district": "Plusieurs districts",
+          "kind": "Patrimoine religieux",
+          "description": "Une inscription collective au patrimoine mondial de l’UNESCO. Les églises se trouvent dans différents villages de montagne; cette entrée ne désigne pas un seul site ni des églises situées dans la ville de Troodos."
+        }
       }
     },
     {
@@ -589,6 +742,15 @@
         "district": "Nicosia",
         "kind": "Religious site",
         "description": "A historic mountain monastery renowned for its religious heritage and icon collection. Check current visitor access rules before travelling."
+      },
+      "translations": {
+        "fr": {
+          "name": "Monastère de Kykkos",
+          "locality": "Massif du Troodos",
+          "district": "Nicosie",
+          "kind": "Monastère historique",
+          "description": "Un monastère historique de montagne réputé pour son patrimoine religieux et sa collection d’icônes. Vérifiez les conditions d’accès actuelles avant votre visite."
+        }
       }
     },
     {
@@ -613,6 +775,15 @@
         "district": "Limassol",
         "kind": "Village & tradition",
         "description": "A traditional wine-growing village with cobbled lanes, a distinctive local character and a historic monastery complex."
+      },
+      "translations": {
+        "fr": {
+          "name": "Omodos – Centre du village traditionnel",
+          "locality": "Omodos",
+          "district": "Limassol",
+          "kind": "Village traditionnel",
+          "description": "Un village viticole traditionnel aux ruelles pavées, au caractère local marqué et doté d’un ensemble monastique historique."
+        }
       }
     },
     {
@@ -994,6 +1165,15 @@
         "district": "Famagusta",
         "kind": "Archaeology",
         "description": "A Hellenistic and Roman-period necropolis beside Makronissos Beach, comprising 19 rock-cut underground tombs. This is an archaeological site, not part of the beach."
+      },
+      "translations": {
+        "fr": {
+          "name": "Tombeaux de Makronissos",
+          "locality": "Makronissos",
+          "district": "Famagouste",
+          "kind": "Archéologie",
+          "description": "Une nécropole des périodes hellénistique et romaine près de la plage de Makronissos, comprenant 19 tombes souterraines creusées dans la roche. Il s’agit d’un site archéologique distinct de la plage."
+        }
       }
     },
     {
