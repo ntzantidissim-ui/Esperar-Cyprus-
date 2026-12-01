@@ -134,7 +134,7 @@ async function loadBelovedCityDirectory(){
 function cityAliases(id){
  const map={
   nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios','Πεντάκωμο','Pentakomo','Γερμασόγεια','Germasogeia','Λόφου','Lofou'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla','Ζύγι','Zygi','Περβόλια','Pervolia'],
-  paphos:['Πάφος','Paphos'], 'ayia-napa':['Αγία Νάπα','Ayia Napa'],paralimni:['Παραλίμνι','Paralimni'],
+  paphos:['Πάφος','Paphos'], 'ayia-napa':['Αγία Νάπα','Ayia Napa'],paralimni:['Παραλίμνι','Paralimni','Δερύνεια','Deryneia','Derynia'],
   protaras:['Πρωταράς','Protaras'],troodos:['Τρόοδος','Troodos']
  };
  return map[id]||[id];
