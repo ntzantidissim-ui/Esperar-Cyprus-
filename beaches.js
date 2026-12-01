@@ -138,6 +138,7 @@ const BEACH_ENGLISH = {
  'nissia-gardens':{name:'Nissia Gardens Beach',locality:'Protaras',district:'Famagusta',summary:'Listed among the 2026 Blue Flag awards. Check the local signs to confirm the exact access point and name.'},
  'nisia':{name:'Nisia Beach',locality:'Protaras',district:'Famagusta',summary:'A beach along the Protaras coastline.'},
  'vyzakia':{name:'Vyzakia Beach',locality:'Protaras – Cavo Maris area',district:'Famagusta',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair in the Vyzakia / Cavo Maris area.'},
+ 'finikoudes':{name:'Finikoudes Beach',locality:'Larnaca – city centre',district:'Larnaca',summary:'Larnaca’s central organised beach. The 2025 accessibility guide lists a floating wheelchair.'},
  'kastella':{name:'Kastella Beach',locality:'Larnaca – Psarolimano area',district:'Larnaca',summary:'A beach along the Larnaca coast. The 2025 accessibility guide lists a floating wheelchair.'}
 ,
  'lombardi':{name:'Lombardi Beach',locality:'Protaras',district:'Famagusta',summary:'A beach in the Protaras resort area.'},
