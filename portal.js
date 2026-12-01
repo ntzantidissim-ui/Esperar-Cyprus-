@@ -30,7 +30,7 @@ $("loginForm").addEventListener("submit",async e=>{
 });
 $("profileForm").addEventListener("submit",async e=>{
  e.preventDefault();const form=e.currentTarget;const payload=Object.fromEntries(["contact_name","location","website","services","description"].map(k=>[k,form.elements[k].value]));
- try{await api("/api/partner/me",{method:"PATCH",body:JSON.stringify(payload)});setMessage("saveStatus","Οι αλλαγές αποθηκεύτηκαν.",true);}
+ try{await api("/api/partner/me",{method:"PATCH",body:JSON.stringify(payload)});setMessage("saveStatus",document.documentElement.lang==="el"?"Οι αλλαγές αποθηκεύτηκαν.":"Your changes have been saved.",true);}
  catch(err){setMessage("saveStatus",err.message);}
 });
 $("logoutBtn").addEventListener("click",async()=>{try{await api("/api/partner/logout",{method:"POST",body:"{}"});}catch{}show($("profilePanel"),false);show($("loginPanel"),true);});
