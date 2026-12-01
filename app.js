@@ -240,7 +240,7 @@ function renderCityDirectory(id){
    const statusText=r.category==='nightlife'
     ?(nightlifeStatusText[lang]||nightlifeStatusText.en)[status==='temporarily_closed_status_reported_not_reconfirmed'?'closed':status.startsWith('official_website_')?'official':'unverified']
     :(status==='published'?words.partner:words.source);
-   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${statusText}</small></div>`;<h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${details?`<p class="city-record-details">${escapeHTML(details)}</p>`:''}${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links">${r.source_url?`<a href="${escapeHTML(r.source_url)}" target="_blank" rel="noopener noreferrer">${words.website} ↗</a>`:''}<a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${words.map} ↗</a></div></article>`;
+   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${statusText}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${details?`<p class="city-record-details">${escapeHTML(details)}</p>`:''}${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links">${r.source_url?`<a href="${escapeHTML(r.source_url)}" target="_blank" rel="noopener noreferrer">${words.website} ↗</a>`:''}<a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${words.map} ↗</a></div></article>`;
   }).join('');
  }
  draw();
