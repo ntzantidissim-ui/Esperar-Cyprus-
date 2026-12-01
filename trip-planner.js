@@ -10,7 +10,7 @@ function normalize(r){const en=state.language==="en"?(r.english||{}):{};return {
 async function load(){
  let base=[];try{let r=await fetch("data-registry.json",{cache:"no-cache"});if(r.ok){let j=await r.json();base=(j.records||[]).map(normalize)}}catch{}
  let live=[],hidden=[];try{let r=await fetch("/api/public/content?lang="+encodeURIComponent(state.language),{cache:"no-store"});if(r.ok){let j=await r.json();live=(j.records||[]).map(normalize);hidden=j.hiddenIds||[]}}catch{}
- let m=new Map(base.map(x=>[x.id,x]));hidden.forEach(id=>m.delete(id));live.forEach(x=>{const prior=m.get(x.id)||{},merged={...prior,...x};if(x.coordinate_status==="needs_review"){merged.coordinates=null;merged.coordinate_status="needs_review"}else if(!x.coordinates&&prior.coordinate_status==="verified"){merged.coordinates=prior.coordinates;merged.coordinate_status=prior.coordinate_status;merged.coordinate_source_url=prior.coordinate_source_url;merged.coordinate_verified_at=prior.coordinate_verified_at}m.set(x.id,merged)});
+ let m=new Map(base.map(x=>[x.id,x]));hidden.forEach(id=>m.delete(id));live.forEach(x=>{const prior=m.get(x.id)||{},merged={...prior,...x};if(state.language==="en"){const hasGreek=value=>/[\u0370-\u03ff\u1f00-\u1fff]/.test(String(value||""));for(const field of ["name","locality","district","kind","description","coverage_scope","address"])if(hasGreek(x[field])&&prior[field]&&!hasGreek(prior[field]))merged[field]=prior[field];}if(x.coordinate_status==="needs_review"){merged.coordinates=null;merged.coordinate_status="needs_review"}else if(!x.coordinates&&prior.coordinate_status==="verified"){merged.coordinates=prior.coordinates;merged.coordinate_status=prior.coordinate_status;merged.coordinate_source_url=prior.coordinate_source_url;merged.coordinate_verified_at=prior.coordinate_verified_at}m.set(x.id,merged)});
  state.records=[...m.values()].filter(x=>["attraction","beach","experience"].includes(x.category));
  $("plannerStatus").textContent=state.records.length?t("ready"):t("noResults");if(!state.records.length)$("buildPlan").disabled=true;
 }
@@ -26,7 +26,8 @@ function matches(r,th){
 function makePlan(){
  const days=+$("tripDays").value,region=$("tripRegion").value,pace=$("tripPace").value,limit=pace==="relaxed"?3:pace==="full"?5:4;
  const th=[...document.querySelectorAll('input[name="theme"]:checked')].map(x=>x.value);
- let list=state.records.filter(r=>(region==="all"||(r.district||"").includes(region)||/παγκύπρια|κύπρος|πολλαπλές επαρχίες/i.test(r.district||""))&&(!th.length||matches(r,th)));
+ const englishRegion=({"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αμμόχωστος":"Famagusta"})[region]||region;
+ let list=state.records.filter(r=>(region==="all"||(r.district||"").includes(region)||(state.language==="en"&&(r.district||"").includes(englishRegion))||/παγκύπρια|κύπρος|πολλαπλές επαρχίες/i.test(r.district||""))&&(!th.length||matches(r,th)));
  list.sort((a,b)=>(a.district||"").localeCompare(b.district||"")||(a.locality||"").localeCompare(b.locality||"")||a.name.localeCompare(b.name));
  let chosen=list.slice(0,days*limit),plan=[];
  for(let d=0;d<days;d++){let spots=chosen.slice(d*limit,(d+1)*limit);if(spots.length){let ds=[...new Set(spots.map(x=>x.district).filter(Boolean))];plan.push({day:d+1,district:ds.join(" · ")||"Cyprus",spots})}}
