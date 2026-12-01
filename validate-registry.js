@@ -1,6 +1,9 @@
 #!/usr/bin/env node
-const fs = require('node:fs');
-const data = JSON.parse(fs.readFileSync(require('node:path').join(__dirname, 'data-registry.json'), 'utf8'));
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+const root = path.dirname(fileURLToPath(import.meta.url));
+const data = JSON.parse(fs.readFileSync(path.join(root, 'data-registry.json'), 'utf8'));
 const errors = [];
 const seen = new Set();
 for (const r of data.records) {
