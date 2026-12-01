@@ -194,17 +194,22 @@ function renderCityDirectory(id){
   }
   results.innerHTML=visible.map(r=>{
    const status=r.status||r.verification_status||'pending_verification';
-   const hasGreek=value=>/[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
-   const rawName=r.name||r.title||'';
-   const rawDescription=r.description||r.kind||r.listing_type||'';
-   const rawLocation=[r.locality,r.area,r.district].filter(Boolean).join(' · ');
-   // Partner-submitted text is not machine-translated. Avoid showing Greek copy
-   // inside the English interface when the provider has not supplied a translation.
-   const displayName=english&&hasGreek(rawName)?'Local business listing':rawName;
-   const desc=english&&hasGreek(rawDescription)?'The provider has not added an English description yet. Please contact them directly for details.':(rawDescription||(english?'Local listing':'Τοπική καταχώριση'));
-   const loc=english&&hasGreek(rawLocation)?'Location details available from the provider':rawLocation;
-   const mapQuery=r.map_search||[r.name,r.locality,r.district,'Cyprus'].filter(Boolean).join(' ');
-   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[english?'en':'label']||r.kind||(english?'Information':'Πληροφορία');
+   const hasGreek=value=>/[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
+   // Curated registry records carry reviewed English fields. Read those fields
+   // directly at render time so a CMS/base-language value cannot replace them.
+   const reviewed=r.english||{};
+   const rawName=(english&&reviewed.name)||r.name||r.title||'';
+   const rawDescription=(english&&reviewed.description)||r.description||r.kind||r.listing_type||'';
+   const locality=(english&&reviewed.locality)||r.locality;
+   const district=(english&&reviewed.district)||r.district;
+   const rawLocation=[locality,r.area,district].filter(Boolean).join(' · ');
+   // Only use a neutral fallback for partner entries that genuinely lack
+   // an English version; curated attractions and places use reviewed copy above.
+   const displayName=english&&hasGreek(rawName)?'Local listing':rawName;
+   const desc=english&&hasGreek(rawDescription)?'English description coming soon. Please contact the provider for details.':(rawDescription||(english?'Local listing':'Τοπική καταχώριση'));
+   const loc=english&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
+   const mapQuery=r.map_search||[rawName,locality,district,'Cyprus'].filter(Boolean).join(' ');
+   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[english?'en':'label']||((english&&reviewed.kind)||r.kind)||(english?'Information':'Πληροφορία');
    return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(english?'Partner':'Συνεργάτης'):(english?'Source to verify':'Πηγή προς επιβεβαίωση')}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${english?'Map ↗':'Χάρτης ↗'}</a></div></article>`;
   }).join('');
  }
