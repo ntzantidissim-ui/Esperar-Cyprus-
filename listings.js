@@ -43,7 +43,7 @@ function bindListingActions(){
   catch(err){alert(err.message);}
  });
  document.querySelectorAll("[data-delete]").forEach(b=>b.onclick=async()=>{
-  if(!confirm("Να διαγραφεί οριστικά αυτή η καταχώριση και οι φωτογραφίες της;"))return;
+  if(!confirm(document.documentElement.lang==="el"?"Να διαγραφεί οριστικά αυτή η καταχώριση και οι φωτογραφίες της?":"Permanently delete this listing and its photos?"))return;
   try{await api(`/api/partner/listings/${b.dataset.delete}`,{method:"DELETE"});await loadListings();}catch(err){alert(err.message);}
  });
  document.querySelectorAll("[data-add-images]").forEach(b=>b.onclick=()=>{const f=document.querySelector(`[data-image-form="${b.dataset.addImages}"]`);f.hidden=!f.hidden;});
@@ -53,19 +53,19 @@ function bindListingActions(){
  });
  document.querySelectorAll("[data-delete-image]").forEach(b=>b.onclick=async()=>{
   const article=b.closest(".listing");const id=article.dataset.id;
-  if(!confirm("Να διαγραφεί αυτή η φωτογραφία;"))return;
+  if(!confirm(document.documentElement.lang==="el"?"Να διαγραφεί αυτή η φωτογραφία;":"Delete this photo?"))return;
   try{await api(`/api/partner/listings/${id}/images/${b.dataset.deleteImage}`,{method:"DELETE"});await loadListings();}catch(err){alert(err.message);}
  });
 }
 $("listingForm").elements.images.addEventListener("change",e=>{
- $("fileNames").textContent=[...e.target.files].map(f=>f.name).join(" · ")||"Δεν έχουν επιλεγεί φωτογραφίες.";
+ $("fileNames").textContent=[...e.target.files].map(f=>f.name).join(" · ")||(document.documentElement.lang==="el"?"Δεν έχουν επιλεγεί φωτογραφίες.":"No photos selected.");
 });
 $("listingForm").addEventListener("submit",async e=>{
  e.preventDefault();const form=e.currentTarget;const files=form.elements.images.files;
- if(files.length>5){$("createStatus").textContent="Επίλεξε έως 5 φωτογραφίες κάθε φορά.";return;}
+ if(files.length>5){$("createStatus").textContent=document.documentElement.lang==="el"?"Επίλεξε έως 5 φωτογραφίες κάθε φορά.":"Select up to 5 photos at a time.";return;}
  const fd=new FormData(form);
  $("submitListing").disabled=true;
- try{const result=await api("/api/partner/listings",{method:"POST",body:fd});$("createStatus").textContent=result.message;$("createStatus").style.color="#147b73";form.reset();$("fileNames").textContent="Δεν έχουν επιλεγεί φωτογραφίες.";await loadListings();}
+ try{const result=await api("/api/partner/listings",{method:"POST",body:fd});$("createStatus").textContent=result.message;$("createStatus").style.color="#147b73";form.reset();$("fileNames").textContent=document.documentElement.lang==="el"?"Δεν έχουν επιλεγεί φωτογραφίες.":"No photos selected.";await loadListings();}
  catch(err){$("createStatus").textContent=err.message;$("createStatus").style.color="#a33b32";}
  finally{$("submitListing").disabled=false;}
 });
