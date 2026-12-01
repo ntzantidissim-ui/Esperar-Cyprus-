@@ -18,6 +18,7 @@ const registryRecords = Array.isArray(registry.records) ? registry.records : [];
 if (!registryRecords.length) errors.push('City directory registry is missing or empty');
 for (const record of registryRecords) {
   if (!record.english?.name || !record.english?.description) errors.push(`Registry record ${record.id} is missing reviewed English name/description`);
+  if (record.category === 'nightlife' && !hasGreek(record.translations?.el?.description)) errors.push(`Nightlife record ${record.id} is missing a Greek-language description`);
   for (const field of ['name','locality','district','kind','description','address','coverage_scope']) {
     if (hasGreek(record[field]) && !record.english?.[field] && !languages.every(code => record.translations?.[code]?.[field])) {
       errors.push(`Registry record ${record.id}.${field} has Greek source text but no English or complete language fallback`);
