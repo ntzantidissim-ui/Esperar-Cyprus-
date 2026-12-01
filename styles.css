@@ -118,10 +118,10 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .experience-card:hover{transform:translateY(-3px)}
 .experience-card:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,transparent 38%,rgba(0,34,48,.8))}
 .experience-card>span{position:absolute;z-index:1;bottom:12px;left:15px;right:14px;color:#fff;font-weight:800;font-size:16px;display:flex;justify-content:space-between;align-items:center}.experience-card b{font-size:23px;font-weight:400}
-.exp-beaches{background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Protaras%20Beach.jpg?width=1000')}
-.exp-sights{background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Kourion%20Archaeological%20Site.jpg?width=1000')}
-.exp-food{background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Halloumi.jpg?width=1000')}
-.exp-activities{background-image:url('https://commons.wikimedia.org/wiki/Special:FilePath/Troodos%20mountains%20Cyprus.jpg?width=1000')}
+.exp-beaches{background-image:url('IMG_9231.JPG')}
+.exp-sights{background-image:url('IMG_9229(1).WEBP')}
+.exp-food{background-image:url('IMG_9237.JPG')}
+.exp-activities{background-image:url('IMG_9232(1).jpeg')}
 .map-card{border-radius:20px;background:#f7f5ef}.map-card h2{color:#10264b}
 .destination-panel{background:rgba(3,23,38,.58);backdrop-filter:blur(5px);padding:3vh 2vw}
 .destination-panel:not([hidden]) .destination-body{background:#fff;border-radius:0 0 20px 20px;padding:30px clamp(18px,4vw,50px) 45px}
