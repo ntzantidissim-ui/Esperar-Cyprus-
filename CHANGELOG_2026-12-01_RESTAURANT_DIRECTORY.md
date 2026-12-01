@@ -25,3 +25,8 @@
 - Added 15 curated restaurant and tavern listings across all five districts: Anemomylos tis Aglantzias, Gia Souvlaki Opos Palia, Faros Tavern (Kaimakli), Demiourgiki Taverna To Patriko, Eftychia Tavern, Agios Amvrosios Tavern (Kofinou), Costas Koloni Tavern, Cousins Tavern (Pegeia), Letymbou Tavern, Foinikas Restaurant (Polis Chrysochous), Karatello Tavern, 7 Linoi Restaurant, Fresh House Restaurant and Pinch Restaurant, plus Passaggio Restaurant in Ayia Napa.
 - Used official Visit Cyprus business records, Deputy Ministry of Tourism district directories and official business websites; no unverified coordinates or accessibility claims were added.
 - All additions remain source-linked and not operationally verified.
+
+
+- Added nine more curated listings from official Visit Cyprus pages and district catering directories: Kofini Tavern, Linari Tavern and Agora Tavern (Arsos) in Limassol; Tochni Tavern in Larnaca; Old Simos Restaurant–Bar in Sotira; and Diarizos Karpis Restaurant, Farmyard Chinese & Thai Restaurant, Fitos Souvlaki Arodes and Kika’s Homemade Food & Produce in Paphos.
+- Added Sotira as a locality alias in the Paralimni-area directory so the Sotira listing can be found from the supported eastern Cyprus destination guide; did not distribute it to Ayia Napa or Protaras.
+- Kept records source-linked but not operationally verified; omitted unconfirmed phone numbers, hours, prices, coordinates and accessibility claims.
