@@ -1,3 +1,4 @@
+const commonsFile=name=>'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(name)+'?width=1400';
 const IMG={
  nicosia:'IMG_9220(4).WEBP',
  limassol:'IMG_9221.JPG',
