@@ -4496,21 +4496,21 @@
       "district": "Λευκωσία",
       "kind": "Εστιατόριο",
       "description": "Εστιατόριο στη Λεωφόρο Διγενή Ακρίτα, στη Λευκωσία.",
-      "source_url": "https://www.facebook.com/stoa.tou.dimitri/",
-      "source_type": "social_profile_reference_pending_verification",
+      "source_url": "https://en.sigmalive.com/where-to-have-lunch-13-affordable-spots-for-a-good-meal/",
+      "source_type": "reliable_local_editorial_listing",
       "verification_status": "source_linked_not_operationally_verified",
       "last_checked": "2026-12-01",
       "map_search": "Stoa tou Dimitri, 28 Digeni Akrita Avenue, Nicosia, Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Διεύθυνση: Λεωφόρος Διγενή Ακρίτα 28, Λευκωσία. Τηλέφωνο: +357 22 343030. Τα στοιχεία διεύθυνσης και τηλεφώνου εμφανίζονται σε πρόσφατη δημοσίευση τοπικού οδηγού. Η διεύθυνση κοινωνικού δικτύου χρειάζεται επιβεβαίωση πριν θεωρηθεί επίσημη. Δεν προστίθενται ωράριο ή τιμές.",
+      "notes": "Διεύθυνση: Λεωφόρος Διγενή Ακρίτα 28, Λευκωσία. Τηλέφωνο: +357 22 343030. Facebook: Stoa tou Dimitri. Instagram: @stoa_tou_demetri. Τα στοιχεία επικοινωνίας και τα κοινωνικά δίκτυα αναφέρονται σε δημοσίευση του SigmaLive. Δεν προστίθενται ωράριο ή τιμές.",
       "english": {
         "name": "Stoa tou Dimitri",
         "locality": "Nicosia",
         "district": "Nicosia",
         "kind": "Restaurant",
         "description": "A restaurant on Digeni Akrita Avenue in Nicosia.",
-        "notes": "Address: 28 Digeni Akrita Avenue, Nicosia, Cyprus. Phone: +357 22 343030. Address and phone appear in a recent local guide publication. The social profile URL needs confirmation before it can be treated as official. Opening hours and prices are omitted."
+        "notes": "Address: 28 Digeni Akrita Avenue, Nicosia, Cyprus. Phone: +357 22 343030. Facebook: Stoa tou Dimitri. Instagram: @stoa_tou_demetri. Contact details and social profiles are listed in a SigmaLive article. Opening hours and prices are omitted."
       }
     }
   ]
