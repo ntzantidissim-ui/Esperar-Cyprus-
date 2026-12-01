@@ -10,16 +10,16 @@ submitBtn.disabled=true;
   const config=await response.json();
   if(config.partnerApplicationsEnabled){
    submitBtn.disabled=false;
-   gateNotice.textContent="Οι αιτήσεις συνεργατών είναι διαθέσιμες. Διάβασε την ενημέρωση απορρήτου πριν από την υποβολή.";
+   gateNotice.textContent=document.documentElement.lang==="el"?"Οι αιτήσεις συνεργατών είναι διαθέσιμες. Διάβασε την ενημέρωση απορρήτου πριν από την υποβολή.":"Partner applications are open. Please read the privacy notice before submitting.";
   }else{
-   gateNotice.textContent="Οι αιτήσεις συνεργατών δεν έχουν ανοίξει ακόμη. Η φόρμα θα ενεργοποιηθεί μετά την ολοκλήρωση και δημοσίευση της ενημέρωσης απορρήτου και των όρων συνεργασίας.";
+   gateNotice.textContent=document.documentElement.lang==="el"?"Οι αιτήσεις συνεργατών δεν έχουν ανοίξει ακόμη. Η φόρμα θα ενεργοποιηθεί μετά την ολοκλήρωση και δημοσίευση της ενημέρωσης απορρήτου και των όρων συνεργασίας.":"Partner applications are not open yet. The form will be enabled once the privacy notice and partnership terms are finalised and published.";
   }
  }catch{
-  gateNotice.textContent="Η υπηρεσία αιτήσεων δεν είναι διαθέσιμη. Δεν έχει αποσταλεί κανένα στοιχείο.";
+  gateNotice.textContent=document.documentElement.lang==="el"?"Η υπηρεσία αιτήσεων δεν είναι διαθέσιμη. Δεν έχει αποσταλεί κανένα στοιχείο.":"The application service is unavailable. No information has been submitted.";
  }
 })();
 form.addEventListener("submit",async event=>{
- event.preventDefault(); if(submitBtn.disabled)return; statusEl.textContent=""; submitBtn.disabled=true; submitBtn.textContent="Υποβολή…";
+ event.preventDefault(); if(submitBtn.disabled)return; statusEl.textContent=""; submitBtn.disabled=true; submitBtn.textContent=document.documentElement.lang==="el"?"Υποβολή…":"Submitting…";
  const data=Object.fromEntries(new FormData(form).entries()); data.privacyAccepted=form.elements.privacyAccepted.checked;
  try{
   const response=await fetch("/api/partners/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
