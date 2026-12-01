@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
-  "generated_at": "2026-11-29",
-  "record_count": 144,
+  "generated_at": "2026-12-01",
+  "record_count": 145,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -3711,6 +3711,30 @@
         "kind": "Nature & wildlife watching",
         "description": "Cyprus lies on an important migratory route and offers birdwatching opportunities, especially at wetlands such as Larnaca and Akrotiri Salt Lakes. Species and numbers vary by season and conditions. Observe from permitted areas, keep your distance and do not feed or disturb birds.",
         "coverage_scope": "Larnaca Salt Lake · Akrotiri Salt Lake · wetlands and protected areas"
+      }
+    },
+    {
+      "id": "balza-rooftop-nicosia",
+      "category": "nightlife",
+      "name": "Balza Rooftop Bar & Restaurant",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Rooftop bar & restaurant",
+      "description": "Rooftop bar-restaurant στον 7ο όροφο του Μεγάρου Χατζησάββα, στη γωνία Λεωφόρου Ευαγόρου και Ομήρου, με θέα προς την Πλατεία Ελευθερίας και την παλιά Λευκωσία. Συνδυάζει cocktails, φαγητό, μουσική και υπαίθρια θέα στην πόλη. Λειτουργεί εποχικά: η σεζόν του 2026 ολοκληρώθηκε στις 3 Οκτωβρίου και το κατάστημα αναμένεται να ανακοινώσει την επόμενη επαναλειτουργία του. Τον χειμώνα μπορεί να παραμένει κλειστό λόγω βροχών και καιρού· έλεγξε τα επίσημα κοινωνικά δίκτυα ή τηλεφώνησε πριν από την επίσκεψη.",
+      "source_url": "https://www.instagram.com/balzanicosia/",
+      "source_type": "official_social_and_official_government_listing",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Balza Rooftop Bar Restaurant, 2 Evagorou Avenue, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Μέγαρο Χατζησάββα, Λεωφόρος Ευαγόρου 2, 7ος όροφος, Λευκωσία. Τηλέφωνο: +357 22 253232. Η λειτουργία είναι εποχική και εξαρτάται από τον καιρό· επιβεβαίωσε πριν πας. Instagram: https://www.instagram.com/balzanicosia/ · Facebook: https://www.facebook.com/balzacyprus. Δεν καταχωρείται σταθερή τιμή ανά άτομο, επειδή δεν επαληθεύτηκε τρέχων τιμοκατάλογος.",
+      "english": {
+        "name": "Balza Rooftop Bar & Restaurant",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Rooftop bar & restaurant",
+        "description": "A rooftop bar-restaurant on the 7th floor of the Hatzisavvas Building, at the corner of Evagorou Avenue and Omirou Street, overlooking Eleftheria Square and old Nicosia. It combines cocktails, food, music and open-air city views. It operates seasonally: the 2026 season ended on 3 October, and the venue is expected to announce its next reopening. It may remain closed during winter because of rain and weather; check its official social pages or call before visiting."
       }
     }
   ]
