@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 161,
+  "record_count": 162,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4119,6 +4119,30 @@
         "district": "Nicosia",
         "kind": "Wine & cocktail bar",
         "description": "Wine and cocktail bar near central Nicosia, listed at 2–4 Archbishop Makariou III Avenue. Recent directory information reports the venue as temporarily closed, so visitors should verify directly whether it has reopened before planning a visit."
+      }
+    },
+    {
+      "id": "sarahs-jazz-blues-club-nicosia",
+      "category": "nightlife",
+      "name": "Sarah’s Jazz & Blues Club",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Jazz, blues & live music club",
+      "description": "A live-music club in the heart of old Nicosia, opposite the Cyprus Coin Museum, presenting jazz, blues, soul, Latin and world music. The official venue website publishes its event calendar and ticket information; check the programme and reserve ahead.",
+      "source_url": "https://sarahsjazzclub.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_events_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Sarah's Jazz & Blues Club, Faneromenis 63, Nicosia 1011, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Faneromenis 63, Λευκωσία 1011 (απέναντι από το Cyprus Coin Museum). Κρατήσεις: +357 95 147711. Επίσημη ιστοσελίδα: https://sarahsjazzclub.com/ . Το πρόγραμμα, οι ώρες και οι τιμές εισόδου εξαρτώνται από την εκδήλωση· έλεγξε την επίσημη σελίδα πριν την επίσκεψη.",
+      "english": {
+        "name": "Sarah’s Jazz & Blues Club",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Jazz, blues & live music club",
+        "description": "A live-music club in the heart of old Nicosia, opposite the Cyprus Coin Museum, presenting jazz, blues, soul, Latin and world music. The official venue website publishes its event calendar and ticket information; check the programme and reserve ahead."
       }
     }
   ]
