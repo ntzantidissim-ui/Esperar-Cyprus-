@@ -26,6 +26,12 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Check JavaScript syntax
+        run: |
+          for file in app.js attractions.js beaches.js experiences.js catalog.js listings.js dashboard.js server.js; do
+            node --check "$file"
+          done
+
       - name: Configure Pages
         uses: actions/configure-pages@v5
 
