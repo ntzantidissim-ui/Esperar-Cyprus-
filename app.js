@@ -174,7 +174,7 @@ function renderTouristInformation(id){
   const address=r.address||[r.locality,r.district].filter(Boolean).join(' · ');
   const phone=r.phone?'<a class="tourist-information-phone" href="tel:'+escapeHTML(String(r.phone).replace(/[^+0-9]/g,''))+'">☎ '+escapeHTML(r.phone)+'</a>':'';
   const mapQuery=r.map_search||address||r.name||'';
-  const english=document.documentElement.lang!=='el';return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>'+(english?'Information':'Πληροφορία')+'</span><small>'+(english?'Source to verify':'Πηγή προς επιβεβαίωση')+'</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">'+(english?'Map ↗':'Χάρτης ↗')+'</a>'+phone+'</div></article>';
+  const english=document.documentElement.lang==='en';return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>'+(english?'Information':'Πληροφορία')+'</span><small>'+(english?'Source to verify':'Πηγή προς επιβεβαίωση')+'</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">'+(english?'Map ↗':'Χάρτης ↗')+'</a>'+phone+'</div></article>';
  }).join('');
 }
 function renderCityDirectory(id){
@@ -185,7 +185,7 @@ function renderCityDirectory(id){
  const all=[...records,...partners].map(r=>({...r,_category:cityCategoryFor(r)}));
  let active='all';
  function draw(){
-  const english=document.documentElement.lang!=='el';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${english?c.en:c.label}</button>`).join('');
+  const english=document.documentElement.lang==='en';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${english?c.en:c.label}</button>`).join('');
   filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.category;draw()}));
   const visible=all.filter(r=>active==='all'||r._category===active);
   if(!visible.length){
@@ -375,7 +375,7 @@ renderEmergencyHospital();
   const send=async(value)=>{
     const q=value.trim();if(!q)return;
     add(q,'user');
-    const english=document.documentElement.lang!=='el';
+    const english=document.documentElement.lang==='en';
     const waiting=add(english?'Preparing your answer…':'Ετοιμάζω την απάντησή σου…','assistant');
     const submit=form.querySelector('button[type="submit"]');if(submit)submit.disabled=true;
     try{
