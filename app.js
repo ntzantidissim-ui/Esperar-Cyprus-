@@ -85,7 +85,7 @@ async function loadBelovedCityDirectory(){
       const original=byId.get(String(translated.id));if(!original)continue;
       const patch={};
       if(translated.name&&translated.name!==translated.base_name)patch.name=translated.name;
-      for(const field of ['locality','kind','description','address']){
+      for(const field of ['locality','district','kind','description','address']){
        if(translated[field]&&translated[field]!==original[field])patch[field]=translated[field];
       }
       Object.assign(original,patch);
