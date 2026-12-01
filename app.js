@@ -133,7 +133,7 @@ async function loadBelovedCityDirectory(){
 }
 function cityAliases(id){
  const map={
-  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla'],
+  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios','Πεντάκωμο','Pentakomo','Γερμασόγεια','Germasogeia','Λόφου','Lofou'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla','Ζύγι','Zygi','Περβόλια','Pervolia'],
   paphos:['Πάφος','Paphos'], 'ayia-napa':['Αγία Νάπα','Ayia Napa'],paralimni:['Παραλίμνι','Paralimni'],
   protaras:['Πρωταράς','Protaras'],troodos:['Τρόοδος','Troodos']
  };
@@ -146,7 +146,7 @@ function cityRecordMatches(record,id){
  const district=String(record.district||'').toLocaleLowerCase();
  const name=String(record.name||record.title||'').toLocaleLowerCase();
  const matches=(value)=>aliases.some(a=>value===a||value.includes(a));
- if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|όμοδ|omodos|αγρός|agros|πέδουλ|pedoul/.test([locality,area,district,name].join(' '));
+ if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|όμοδ|omodos|λόφου|lofou|αγρός|agros|πέδουλ|pedoul/.test([locality,area,district,name].join(' '));
  // Prefer the actual locality/partner area. District fallback is limited to
  // the major city itself; never spread all Famagusta-district records across
  // Ayia Napa, Paralimni and Protaras.
