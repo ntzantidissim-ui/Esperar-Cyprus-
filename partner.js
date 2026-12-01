@@ -30,9 +30,13 @@ form.addEventListener("submit",async event=>{
  try{
   const response=await fetch("/api/partners/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
   const result=await response.json(); if(!response.ok) throw new Error(result.error||(document.documentElement.lang==="el"?"Η υποβολή απέτυχε.":"Submission failed."));
-  statusEl.textContent=document.documentElement.lang==="el"?result.message+" Κωδικός αίτησης: "+result.applicationId:(result.message||"Your application was submitted.")+" Application reference: "+result.applicationId; statusEl.style.color="#147b73"; form.reset();
+  const isGreek=document.documentElement.lang==="el";
+  const safeMessage=isGreek?(result.message||"Η αίτηση υποβλήθηκε."):"Your application was submitted.";
+  statusEl.textContent=isGreek?safeMessage+" Κωδικός αίτησης: "+result.applicationId:safeMessage+" Application reference: "+result.applicationId; statusEl.style.color="#147b73"; form.reset();
  }catch(error){
-  statusEl.textContent=error.message.includes("Failed to fetch")?"The application service is not connected yet. Nothing was submitted.":error.message; statusEl.style.color="#a33b32";
+  const isGreek=document.documentElement.lang==="el";
+  const message=String(error.message||"");
+  statusEl.textContent=isGreek?(message.includes("Failed to fetch")?"Η υπηρεσία αιτήσεων δεν είναι συνδεδεμένη. Δεν υποβλήθηκε κανένα στοιχείο.":message):(/^[\u0370-\u03ff\u1f00-\u1fff]/.test(message)?"The application could not be submitted. Please try again later.":message.includes("Failed to fetch")?"The application service is not connected yet. Nothing was submitted.":message); statusEl.style.color="#a33b32";
  }finally{
   try{const r=await fetch("/api/public/config",{cache:"no-store"});const c=await r.json();submitBtn.disabled=!c.partnerApplicationsEnabled;}catch{submitBtn.disabled=true;}
   submitBtn.textContent=document.documentElement.lang==="el"?"Υποβολή αίτησης":"Submit application";
