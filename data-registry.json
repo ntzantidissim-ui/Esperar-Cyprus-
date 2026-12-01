@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 205,
+  "record_count": 210,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -5236,6 +5236,131 @@
         "kind": "Traditional tavern",
         "description": "A tavern in the village of Lofou on Ilia Kannaurou Street.",
         "notes": "Address: Ilia Kannaurou Street, Lofou 4716, Cyprus. Phone: +357 25 470719. The official Visit Cyprus page and the Limassol catering directory list the business as a TAVERN."
+      }
+    },
+    {
+      "id": "asylum-bar-grill-ayia-napa",
+      "category": "restaurant",
+      "name": "Asylum Bar & Grill",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Ταβέρνα",
+      "description": "Εστιατόριο και ταβέρνα στη λεωφόρο Αρχιεπισκόπου Μακαρίου στην Αγία Νάπα.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/GASTRONOMY_AMMOCHOSTOS_16.2.2026_EN.pdf#page=16",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Asylum Bar & Grill, 1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus. Τηλέφωνο: +357 23 723923. Η επωνυμία, η διεύθυνση και τα διαθέσιμα τηλέφωνα αναφέρονται στον επίσημο κατάλογο κέντρων εστίασης Αμμοχώστου του Υφυπουργείου Τουρισμού / Visit Cyprus (16/02/2026). Η καταχώριση δεν αποτελεί επιβεβαίωση τρέχουσας λειτουργίας.",
+      "english": {
+        "name": "Asylum Bar & Grill",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Tavern",
+        "description": "A restaurant and tavern on Arch. Makarios Avenue in Ayia Napa.",
+        "notes": "Address: 1 Arch. Makarios Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 723923. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "napa-tavern-ayia-napa",
+      "category": "restaurant",
+      "name": "Napa Tavern",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Δημοκρατίας, στο κέντρο της Αγίας Νάπας.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/GASTRONOMY_AMMOCHOSTOS_16.2.2026_EN.pdf#page=16",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Napa Tavern, 15 Demokratias Street, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 15 Demokratias Street, Ayia Napa 5330, Cyprus. Τηλέφωνο: +357 23 721280. Η επωνυμία, η διεύθυνση και τα διαθέσιμα τηλέφωνα αναφέρονται στον επίσημο κατάλογο κέντρων εστίασης Αμμοχώστου του Υφυπουργείου Τουρισμού / Visit Cyprus (16/02/2026). Η καταχώριση δεν αποτελεί επιβεβαίωση τρέχουσας λειτουργίας.",
+      "english": {
+        "name": "Napa Tavern",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Tavern",
+        "description": "A tavern on Demokratias Street in central Ayia Napa.",
+        "notes": "Address: 15 Demokratias Street, Ayia Napa 5330, Cyprus. Phone: +357 23 721280. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "new-inn-tavern-derynia",
+      "category": "restaurant",
+      "name": "The New Inn Tavern",
+      "locality": "Δερύνεια",
+      "district": "Αμμόχωστος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στη λεωφόρο Ελευθερίας στη Δερύνεια.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/GASTRONOMY_AMMOCHOSTOS_16.2.2026_EN.pdf#page=16",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "The New Inn Tavern, 27 Eleftherias Avenue, Deryneia 5380, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 27 Eleftherias Avenue, Deryneia 5380, Cyprus. Τηλέφωνο: +357 23 743130 / +357 23 740279. Η επωνυμία, η διεύθυνση και τα διαθέσιμα τηλέφωνα αναφέρονται στον επίσημο κατάλογο κέντρων εστίασης Αμμοχώστου του Υφυπουργείου Τουρισμού / Visit Cyprus (16/02/2026). Η καταχώριση δεν αποτελεί επιβεβαίωση τρέχουσας λειτουργίας.",
+      "english": {
+        "name": "The New Inn Tavern",
+        "locality": "Deryneia",
+        "district": "Famagusta",
+        "kind": "Tavern",
+        "description": "A tavern on Eleftherias Avenue in Deryneia.",
+        "notes": "Address: 27 Eleftherias Avenue, Deryneia 5380, Cyprus. Phone: +357 23 743130 / +357 23 740279. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "to-liodendro-tavern-derynia",
+      "category": "restaurant",
+      "name": "To Liodendro Tavern",
+      "locality": "Δερύνεια",
+      "district": "Αμμόχωστος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Σταδίου στη Δερύνεια.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/GASTRONOMY_AMMOCHOSTOS_16.2.2026_EN.pdf#page=16",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "To Liodendro Tavern, 52 Stadiou Street, Deryneia 5380, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 52 Stadiou Street, Deryneia 5380, Cyprus. Τηλέφωνο: +357 23 731331. Η επωνυμία, η διεύθυνση και τα διαθέσιμα τηλέφωνα αναφέρονται στον επίσημο κατάλογο κέντρων εστίασης Αμμοχώστου του Υφυπουργείου Τουρισμού / Visit Cyprus (16/02/2026). Η καταχώριση δεν αποτελεί επιβεβαίωση τρέχουσας λειτουργίας.",
+      "english": {
+        "name": "To Liodendro Tavern",
+        "locality": "Deryneia",
+        "district": "Famagusta",
+        "kind": "Tavern",
+        "description": "A tavern on Stadiou Street in Deryneia.",
+        "notes": "Address: 52 Stadiou Street, Deryneia 5380, Cyprus. Phone: +357 23 731331. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "tselingas-tavern-paralimni",
+      "category": "restaurant",
+      "name": "Tselingas Tavern",
+      "locality": "Παραλίμνι",
+      "district": "Αμμόχωστος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Αρχιεπισκόπου Μακαρίου στο Παραλίμνι.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/02/GASTRONOMY_AMMOCHOSTOS_16.2.2026_EN.pdf#page=16",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Tselingas Tavern, 34 Arch. Makarios Street, Paralimni 5280, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 34 Arch. Makarios Street, Paralimni 5280, Cyprus. Τηλέφωνο: +357 23 821123. Η επωνυμία, η διεύθυνση και τα διαθέσιμα τηλέφωνα αναφέρονται στον επίσημο κατάλογο κέντρων εστίασης Αμμοχώστου του Υφυπουργείου Τουρισμού / Visit Cyprus (16/02/2026). Η καταχώριση δεν αποτελεί επιβεβαίωση τρέχουσας λειτουργίας.",
+      "english": {
+        "name": "Tselingas Tavern",
+        "locality": "Paralimni",
+        "district": "Famagusta",
+        "kind": "Tavern",
+        "description": "A tavern on Arch. Makarios Street in Paralimni.",
+        "notes": "Address: 34 Arch. Makarios Street, Paralimni 5280, Cyprus. Phone: +357 23 821123. The name, address and available phone numbers are listed in the official Deputy Ministry of Tourism / Visit Cyprus Famagusta catering directory (16 February 2026). This listing does not confirm current operation."
       }
     }
   ]
