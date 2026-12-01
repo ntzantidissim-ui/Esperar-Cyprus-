@@ -211,10 +211,11 @@ function renderCityDirectory(id){
    // an English version; curated attractions and places use reviewed copy above.
    const displayName=english&&hasGreek(rawName)?'Local listing':rawName;
    const desc=english&&hasGreek(rawDescription)?'English description coming soon. Please contact the provider for details.':(rawDescription||(lang!=='el'?'Local listing':'Τοπική καταχώριση'));
+   const details=localized.notes||((lang!=='el'&&reviewed.notes)||r.notes||'');
    const loc=lang!=='el'&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
    const mapQuery=r.map_search||[rawName,locality,district,'Cyprus'].filter(Boolean).join(' ');
    const category=localized.kind||cityDirectoryCategories.find(c=>c.id===r._category)?.[lang]||cityDirectoryCategories.find(c=>c.id===r._category)?.en||((english&&reviewed.kind)||r.kind)||(lang!=='el'?'Information':'Πληροφορία');const words=lang==='fr'?{partner:'Partenaire',source:'Source à vérifier',map:'Carte'}:{partner:'Partner',source:'Source to verify',map:'Map'};
-   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(lang==='el'?'Συνεργάτης':words.partner):(lang==='el'?'Πηγή προς επιβεβαίωση':words.source)}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${lang==='el'?'Χάρτης':words.map} ↗</a></div></article>`;
+   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(lang==='el'?'Συνεργάτης':words.partner):(lang==='el'?'Πηγή προς επιβεβαίωση':words.source)}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${details?`<p class="city-record-details">${escapeHTML(details)}</p>`:''}${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${lang==='el'?'Χάρτης':words.map} ↗</a></div></article>`;
   }).join('');
  }
  draw();
