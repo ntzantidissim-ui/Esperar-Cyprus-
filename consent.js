@@ -1,23 +1,25 @@
 (() => {
   const MEASUREMENT_ID = 'G-1NVFGL5LGJ';
   const STORAGE_KEY = 'esperar_cookie_consent_v1';
-  const language = (document.documentElement.lang || 'en').toLowerCase().startsWith('el') ? 'el' : 'en';
-  const copy = {
-    el: {
-      title:'Η ιδιωτικότητά σου έχει σημασία',
-      body:'Χρησιμοποιούμε απαραίτητη αποθήκευση για να λειτουργεί σωστά η ιστοσελίδα. Με την άδειά σου, χρησιμοποιούμε επίσης το Google Analytics για να καταλαβαίνουμε πώς χρησιμοποιείται το ESPERAR Cyprus και να το βελτιώνουμε.',
-      accept:'Αποδοχή όλων', reject:'Απόρριψη προαιρετικών', settings:'Ρυθμίσεις', save:'Αποθήκευση επιλογής',
-      analytics:'Στατιστικά επισκεψιμότητας (Google Analytics)', necessary:'Απαραίτητη αποθήκευση επιλογής (πάντα ενεργή)',
-      privacy:'Πολιτική Απορρήτου & Cookies', close:'Κλείσιμο', reopen:'Ρυθμίσεις cookies'
-    },
-    en: {
-      title:'Your privacy matters',
-      body:'We use essential storage to make this website work. With your permission, we also use Google Analytics to understand how ESPERAR Cyprus is used and improve it.',
-      accept:'Accept all', reject:'Reject optional', settings:'Settings', save:'Save my choice',
-      analytics:'Visitor statistics (Google Analytics)', necessary:'Essential preference storage (always active)',
-      privacy:'Privacy & Cookie Policy', close:'Close', reopen:'Cookie settings'
-    }
-  }[language];
+  function getCopy() {
+    const language = (document.documentElement.lang || 'en').toLowerCase().startsWith('el') ? 'el' : 'en';
+    return ({
+      el: {
+        title:'Η ιδιωτικότητά σου έχει σημασία',
+        body:'Χρησιμοποιούμε απαραίτητη αποθήκευση για να λειτουργεί σωστά η ιστοσελίδα. Με την άδειά σου, χρησιμοποιούμε επίσης το Google Analytics για να καταλαβαίνουμε πώς χρησιμοποιείται το ESPERAR Cyprus και να το βελτιώνουμε.',
+        accept:'Αποδοχή όλων', reject:'Απόρριψη προαιρετικών', settings:'Ρυθμίσεις', save:'Αποθήκευση επιλογής',
+        analytics:'Στατιστικά επισκεψιμότητας (Google Analytics)', necessary:'Απαραίτητη αποθήκευση επιλογής (πάντα ενεργή)',
+        privacy:'Πολιτική Απορρήτου & Cookies', close:'Κλείσιμο', reopen:'Ρυθμίσεις cookies'
+      },
+      en: {
+        title:'Your privacy matters',
+        body:'We use essential storage to make this website work. With your permission, we also use Google Analytics to understand how ESPERAR Cyprus is used and improve it.',
+        accept:'Accept all', reject:'Reject optional', settings:'Settings', save:'Save my choice',
+        analytics:'Visitor statistics (Google Analytics)', necessary:'Essential preference storage (always active)',
+        privacy:'Privacy & Cookie Policy', close:'Close', reopen:'Cookie settings'
+      }
+    })[language];
+  }
   let saved = null;
   try { saved = localStorage.getItem(STORAGE_KEY); } catch (_) {}
   function loadAnalytics() {
@@ -44,6 +46,7 @@
   style.href = 'consent.css';
   document.head.appendChild(style);
   function render(show) {
+    const copy = getCopy();
     document.getElementById('esperar-consent-root')?.remove();
     const root = document.createElement('div');
     root.id = 'esperar-consent-root';
@@ -90,6 +93,20 @@
     root.querySelector('[data-action="save"]').addEventListener('click', () => storeChoice(analytics.checked));
     if (show) open();
   }
+  document.addEventListener('beloved:languagechange', () => {
+    const root = document.getElementById('esperar-consent-root');
+    const backdrop = root?.querySelector('.ec-backdrop');
+    const wasOpen = !!backdrop && !backdrop.hidden;
+    const settingsOpen = !!root?.querySelector('.ec-options:not([hidden])');
+    const analyticsChecked = !!root?.querySelector('.ec-analytics')?.checked;
+    render(wasOpen);
+    if (settingsOpen) {
+      const settingsButton = document.querySelector('#esperar-consent-root [data-action="settings"]');
+      settingsButton?.click();
+      const analytics = document.querySelector('#esperar-consent-root .ec-analytics');
+      if (analytics) analytics.checked = analyticsChecked;
+    }
+  });
   let hasChoice = false;
   try { hasChoice = !!saved && typeof JSON.parse(saved).analytics === 'boolean'; } catch (_) {}
   if (hasChoice) {
