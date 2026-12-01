@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
-  "generated_at": "2026-12-01",
-  "record_count": 273,
+  "generated_at": "2026-12-02",
+  "record_count": 283,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -10214,6 +10214,1020 @@
         }
       },
       "address": "Flamingo Paradise Beach Hotel, Αμφιτρίτης 9, 5295, Πρωταράς, Κύπρος, επίπεδο -1"
+    },
+    {
+      "id": "neverland-rock-bar-nicosia",
+      "category": "nightlife",
+      "name": "Neverland Rock Bar",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Rock bar",
+      "description": "Rock bar στην παλιά Λευκωσία, με rock και metal μουσική, βραδιές live, DJ sets με βινύλια και αφιερώματα.",
+      "source_url": "https://neverlandrockbar.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Neverland Rock Bar, Nikiforou Foka 1, Nicosia 1016, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 70 087575.",
+      "english": {
+        "name": "Neverland Rock Bar",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Rock bar",
+        "description": "A rock bar in Old Nicosia focused on rock and metal, with live nights, vinyl DJ sets and tribute events.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 70 087575.",
+        "address": "Nikiforou Foka 1, 1016, Nicosia, Cyprus",
+        "phone": "+357 70 087575"
+      },
+      "translations": {
+        "el": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nicosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Rock bar",
+          "description": "A rock bar in Old Nicosia focused on rock and metal, with live nights, vinyl DJ sets and tribute events.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 70 087575."
+        },
+        "de": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nikosia",
+          "district": "district de Nicosie",
+          "kind": "Rockbar",
+          "description": "Eine Rockbar in der Altstadt von Nikosia mit Rock und Metal, Live-Abenden, Vinyl-DJ-Sets und Tribute-Veranstaltungen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 70 087575."
+        },
+        "fr": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nicosie",
+          "district": "distrito de Nicosia",
+          "kind": "Bar rock",
+          "description": "Un bar rock dans la vieille ville de Nicosie, consacré au rock et au metal, avec des soirées live, des DJ sets vinyles et des hommages musicaux.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 70 087575."
+        },
+        "es": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "Bar de rock",
+          "description": "Un bar de rock en el casco antiguo de Nicosia, dedicado al rock y al metal, con noches en directo, sesiones de DJ con vinilos y eventos tributo.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 70 087575."
+        },
+        "it": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nicosia",
+          "district": "район Никосия",
+          "kind": "Rock bar",
+          "description": "Un rock bar nella città vecchia di Nicosia, dedicato a rock e metal, con serate live, DJ set in vinile ed eventi tributo.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 70 087575."
+        },
+        "ru": {
+          "name": "Neverland Rock Bar",
+          "locality": "Никосия",
+          "district": "منطقة نيقوسيا",
+          "kind": "Рок-бар",
+          "description": "Рок-бар в старом городе Никосии с рок- и метал-музыкой, живыми выступлениями, DJ-сетами с винила и тематическими вечерами.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 70 087575."
+        },
+        "ar": {
+          "name": "Neverland Rock Bar",
+          "locality": "نيقوسيا",
+          "district": "dystrykt Nikozja",
+          "kind": "بار روك",
+          "description": "بار روك في البلدة القديمة في نيقوسيا، يركز على موسيقى الروك والميتال، مع أمسيات حية وعروض دي جي بأقراص الفينيل وفعاليات تكريمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 70 087575."
+        },
+        "pl": {
+          "name": "Neverland Rock Bar",
+          "locality": "Nikozja",
+          "district": "尼科西亚区",
+          "kind": "Bar rockowy",
+          "description": "Rockowy bar na Starym Mieście w Nikozji, skupiony na rocku i metalu, z koncertami na żywo, setami DJ-skimi z winyli i wieczorami tribute.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 70 087575."
+        },
+        "zh": {
+          "name": "Neverland Rock Bar",
+          "locality": "尼科西亚",
+          "kind": "摇滚酒吧",
+          "description": "位于尼科西亚老城的摇滚酒吧，主打摇滚与金属音乐，举办现场演出、黑胶DJ之夜及致敬主题活动。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 70 087575."
+        }
+      },
+      "address": "Νικηφόρου Φωκά 1, 1016, Λευκωσία, Κύπρος",
+      "phone": "+357 70 087575"
+    },
+    {
+      "id": "ella-music-house-nicosia",
+      "category": "nightlife",
+      "name": "Ella Music House",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Jazz & live music bar",
+      "description": "Μικρός χώρος ζωντανής μουσικής στην παλιά Λευκωσία, με επίκεντρο την jazz, ζωντανές εμφανίσεις και βραδιές βινυλίου. Έλεγξε το πρόγραμμα πριν από την επίσκεψη.",
+      "source_url": "https://cyprus-mail.com/2026/05/01/a-night-out-at-cyprus-new-jazz-bar",
+      "source_type": "official_venue_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Ella Music House, 7-9 Lykourgou Street, Nicosia 1010, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη.",
+      "english": {
+        "name": "Ella Music House",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Jazz & live music bar",
+        "description": "An intimate live-music venue in Old Nicosia focused on jazz, live performances and vinyl nights. Check the event programme before visiting.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen.",
+        "address": "7–9 Lykourgou Street, 1010, Nicosia, Cyprus"
+      },
+      "translations": {
+        "el": {
+          "name": "Ella Music House",
+          "locality": "Nicosia",
+          "district": "Bezirk Nikosia",
+          "kind": "Jazz & live music bar",
+          "description": "An intimate live-music venue in Old Nicosia focused on jazz, live performances and vinyl nights. Check the event programme before visiting.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Ella Music House",
+          "locality": "Nikosia",
+          "district": "district de Nicosie",
+          "kind": "Jazz- und Livemusikbar",
+          "description": "Ein intimer Veranstaltungsort für Livemusik in der Altstadt von Nikosia mit Schwerpunkt auf Jazz, Live-Auftritten und Vinyl-Abenden. Bitte vor dem Besuch das Programm prüfen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen."
+        },
+        "fr": {
+          "name": "Ella Music House",
+          "locality": "Nicosie",
+          "district": "distrito de Nicosia",
+          "kind": "Bar jazz et musique live",
+          "description": "Une salle intimiste de musique live dans la vieille ville de Nicosie, axée sur le jazz, les concerts et les soirées vinyles. Consultez le programme avant votre visite.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite."
+        },
+        "es": {
+          "name": "Ella Music House",
+          "locality": "Nicosia",
+          "district": "distretto di Nicosia",
+          "kind": "Bar de jazz y música en directo",
+          "description": "Un íntimo local de música en directo en el casco antiguo de Nicosia, centrado en el jazz, las actuaciones en vivo y las noches de vinilos. Consulte la programación antes de visitarlo.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo."
+        },
+        "it": {
+          "name": "Ella Music House",
+          "locality": "Nicosia",
+          "district": "район Никосия",
+          "kind": "Jazz bar e musica dal vivo",
+          "description": "Un intimo locale di musica dal vivo nella città vecchia di Nicosia, incentrato su jazz, concerti e serate in vinile. Controlla il programma prima della visita.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita."
+        },
+        "ru": {
+          "name": "Ella Music House",
+          "locality": "Никосия",
+          "district": "منطقة نيقوسيا",
+          "kind": "Джаз-бар и площадка живой музыки",
+          "description": "Камерная площадка живой музыки в старом городе Никосии с акцентом на джаз, концерты и вечера винила. Перед посещением проверьте афишу.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения."
+        },
+        "ar": {
+          "name": "Ella Music House",
+          "locality": "نيقوسيا",
+          "district": "dystrykt Nikozja",
+          "kind": "بار جاز وموسيقى مباشرة",
+          "description": "مكان حميم للموسيقى الحية في البلدة القديمة في نيقوسيا، يركز على الجاز والعروض المباشرة وأمسيات الفينيل. يُرجى مراجعة البرنامج قبل الزيارة.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة."
+        },
+        "pl": {
+          "name": "Ella Music House",
+          "locality": "Nikozja",
+          "district": "尼科西亚区",
+          "kind": "Bar jazzowy i muzyka na żywo",
+          "description": "Kameralne miejsce z muzyką na żywo na Starym Mieście w Nikozji, skupione na jazzie, koncertach i wieczorach winylowych. Przed wizytą sprawdź repertuar.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu."
+        },
+        "zh": {
+          "name": "Ella Music House",
+          "locality": "尼科西亚",
+          "kind": "爵士与现场音乐酒吧",
+          "description": "位于尼科西亚老城的小型现场音乐场所，以爵士乐、现场演出和黑胶之夜为特色。到访前请查看活动安排。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。"
+        }
+      },
+      "address": "Λυκούργου 7–9, 1010, Λευκωσία, Κύπρος"
+    },
+    {
+      "id": "summer-breeze-club-limassol",
+      "category": "nightlife",
+      "name": "Summer Breeze Club",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Nightclub",
+      "description": "Εποχικό υπαίθριο nightclub στη Γερμασόγεια, γνωστό για καλοκαιρινά parties, DJs και VIP κρατήσεις. Η επίσημη ιστοσελίδα αναφέρει επιστροφή το καλοκαίρι του 2027· επιβεβαίωσε την ημερομηνία έναρξης.",
+      "source_url": "https://www.breezesummer.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "temporarily_closed_status_reported_not_reconfirmed",
+      "last_checked": "2026-12-02",
+      "map_search": "Summer Breeze Club, 98 Georgiou A Avenue, Germasogeia, Limassol 4048, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 70 005868.",
+      "english": {
+        "name": "Summer Breeze Club",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Nightclub",
+        "description": "A seasonal open-air nightclub in Germasogeia known for summer parties, DJs and VIP bookings. Its official website currently says “See you next summer 2027”; confirm the reopening date before planning a visit.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 70 005868.",
+        "address": "98 Georgiou A Avenue, Potamos Germasogeias, 4048, Limassol, Cyprus",
+        "phone": "+357 70 005868"
+      },
+      "translations": {
+        "el": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Nightclub",
+          "description": "A seasonal open-air nightclub in Germasogeia known for summer parties, DJs and VIP bookings. Its official website currently says “See you next summer 2027”; confirm the reopening date before planning a visit.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 70 005868."
+        },
+        "de": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Nachtclub",
+          "description": "Ein saisonaler Open-Air-Nachtclub in Germasogeia, bekannt für Sommerpartys, DJs und VIP-Reservierungen. Die offizielle Website kündigt derzeit ein Wiedersehen im Sommer 2027 an; bitte das genaue Eröffnungsdatum bestätigen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 70 005868."
+        },
+        "fr": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Boîte de nuit",
+          "description": "Une discothèque saisonnière en plein air à Germasogeia, connue pour ses soirées d'été, ses DJ et ses réservations VIP. Le site officiel annonce un retour à l'été 2027 ; confirmez la date de réouverture.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 70 005868."
+        },
+        "es": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Discoteca",
+          "description": "Una discoteca al aire libre de temporada en Germasogeia, conocida por sus fiestas de verano, DJ y reservas VIP. La web oficial anuncia su regreso para el verano de 2027; confirme la fecha de reapertura.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 70 005868."
+        },
+        "it": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "район Лимасол",
+          "kind": "Nightclub",
+          "description": "Un nightclub stagionale all'aperto a Germasogeia, noto per feste estive, DJ e prenotazioni VIP. Il sito ufficiale indica il ritorno per l'estate 2027; verifica la data di riapertura.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 70 005868."
+        },
+        "ru": {
+          "name": "Summer Breeze Club",
+          "locality": "Лимасол",
+          "district": "منطقة ليماسول",
+          "kind": "Ночной клуб",
+          "description": "Сезонный ночной клуб под открытым небом в Гермасойе, известный летними вечеринками, DJ-сетами и VIP-бронированием. На официальном сайте указано возвращение летом 2027 года; уточните дату открытия.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 70 005868."
+        },
+        "ar": {
+          "name": "Summer Breeze Club",
+          "locality": "ليماسول",
+          "district": "dystrykt Limassol",
+          "kind": "نادٍ ليلي",
+          "description": "نادٍ ليلي موسمي في الهواء الطلق في ييرماسويّا، معروف بحفلات الصيف وعروض الدي جي وحجوزات VIP. يشير الموقع الرسمي إلى العودة في صيف 2027؛ يُرجى التأكد من موعد إعادة الافتتاح.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 70 005868."
+        },
+        "pl": {
+          "name": "Summer Breeze Club",
+          "locality": "Limassol",
+          "district": "利马索尔区",
+          "kind": "Klub nocny",
+          "description": "Sezonowy klub nocny na świeżym powietrzu w Germasogeia, znany z letnich imprez, DJ-ów i rezerwacji VIP. Oficjalna strona zapowiada powrót latem 2027 roku; potwierdź datę otwarcia.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 70 005868."
+        },
+        "zh": {
+          "name": "Summer Breeze Club",
+          "locality": "利马索尔",
+          "kind": "夜总会",
+          "description": "位于耶尔马索亚的季节性露天夜总会，以夏季派对、DJ演出和VIP预订闻名。官方网站注明将于2027年夏季回归；请确认重新开业日期。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 70 005868."
+        }
+      },
+      "address": "Λεωφόρος Γεωργίου Α΄ 98, Ποταμός Γερμασόγειας, 4048, Λεμεσός, Κύπρος",
+      "phone": "+357 70 005868"
+    },
+    {
+      "id": "7seas-music-bar-limassol",
+      "category": "nightlife",
+      "name": "7seas",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Music bar / nightclub",
+      "description": "Καθιερωμένος χώρος μουσικής και νυχτερινής διασκέδασης στην Columbia Plaza, με DJ, ζωντανές εμφανίσεις, θεματικές βραδιές και ιδιωτικές εκδηλώσεις. Έλεγξε το επίσημο ημερολόγιο για το πρόγραμμα.",
+      "source_url": "https://7seas.cy/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_events_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "7seas, Columbia Plaza, Agiou Andreou 223, Limassol 3036, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 25 321777.",
+      "english": {
+        "name": "7seas",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Music bar / nightclub",
+        "description": "An established Limassol music and nightlife venue at Columbia Plaza, hosting DJs, live performances, themed nights and private events. Check the official calendar for the programme.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 25 321777.",
+        "address": "Columbia Plaza, Agiou Andreou 223, 3036, Limassol, Cyprus",
+        "phone": "+357 25 321777"
+      },
+      "translations": {
+        "el": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Music bar / nightclub",
+          "description": "An established Limassol music and nightlife venue at Columbia Plaza, hosting DJs, live performances, themed nights and private events. Check the official calendar for the programme.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 25 321777."
+        },
+        "de": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Musikbar / Nachtclub",
+          "description": "Ein etablierter Musik- und Nachtleben-Treffpunkt in der Columbia Plaza in Limassol mit DJs, Live-Auftritten, Themenabenden und privaten Veranstaltungen. Das offizielle Programm prüfen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 25 321777."
+        },
+        "fr": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Bar musical / boîte de nuit",
+          "description": "Un lieu réputé de musique et de vie nocturne à Columbia Plaza, à Limassol, accueillant des DJ, des concerts, des soirées à thème et des événements privés. Consultez le calendrier officiel.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 25 321777."
+        },
+        "es": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Bar musical / discoteca",
+          "description": "Un conocido local de música y ocio nocturno en Columbia Plaza, Limassol, con DJ, actuaciones en directo, noches temáticas y eventos privados. Consulte la agenda oficial.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 25 321777."
+        },
+        "it": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "район Лимасол",
+          "kind": "Music bar / nightclub",
+          "description": "Un affermato locale di musica e vita notturna a Columbia Plaza, Limassol, con DJ, esibizioni dal vivo, serate a tema ed eventi privati. Consulta il calendario ufficiale.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 25 321777."
+        },
+        "ru": {
+          "name": "7seas",
+          "locality": "Лимасол",
+          "district": "منطقة ليماسول",
+          "kind": "Музыкальный бар / ночной клуб",
+          "description": "Известная площадка ночной жизни и музыки в Columbia Plaza, Лимасол: DJ, живые выступления, тематические вечера и частные мероприятия. Проверьте официальный календарь.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 25 321777."
+        },
+        "ar": {
+          "name": "7seas",
+          "locality": "ليماسول",
+          "district": "dystrykt Limassol",
+          "kind": "بار موسيقي / نادٍ ليلي",
+          "description": "مكان معروف للموسيقى والحياة الليلية في Columbia Plaza في ليماسول، يستضيف عروض دي جي وموسيقى حية وأمسيات خاصة. راجع التقويم الرسمي للبرنامج.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 25 321777."
+        },
+        "pl": {
+          "name": "7seas",
+          "locality": "Limassol",
+          "district": "利马索尔区",
+          "kind": "Bar muzyczny / klub nocny",
+          "description": "Znane miejsce muzyki i nocnego życia w Columbia Plaza w Limassol, organizujące sety DJ-skie, koncerty, wieczory tematyczne i imprezy prywatne. Sprawdź oficjalny kalendarz.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 25 321777."
+        },
+        "zh": {
+          "name": "7seas",
+          "locality": "利马索尔",
+          "kind": "音乐酒吧 / 夜总会",
+          "description": "位于利马索尔Columbia Plaza的知名音乐与夜生活场所，举办DJ演出、现场音乐、主题之夜及私人活动。请查看官方网站日历。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 25 321777."
+        }
+      },
+      "address": "Columbia Plaza, Αγίου Ανδρέου 223, 3036, Λεμεσός, Κύπρος",
+      "phone": "+357 25 321777"
+    },
+    {
+      "id": "columbia-beach-limassol",
+      "category": "nightlife",
+      "name": "Columbia Beach",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Beach club & bar",
+      "description": "Παραθαλάσσιο beach club στη Λεμεσό με bar, πισίνα, εστιατόριο, cocktails και μουσική. Συνδυάζει χαλαρή ημερήσια παραμονή με πιο ζωντανή ατμόσφαιρα και εκδηλώσεις· επιβεβαίωσε τις ώρες.",
+      "source_url": "https://columbia-beach.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Columbia Beach, 6 Promachon Eleftherias, Limassol 4103, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 25 321500.",
+      "english": {
+        "name": "Columbia Beach",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Beach club & bar",
+        "description": "A Limassol beachfront club with a bar, pool, restaurant, cocktails and music. It combines relaxed daytime stays with a livelier atmosphere and events; confirm current hours.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 25 321500.",
+        "address": "6 Promachon Eleftherias, Agios Athanasios, 4103, Limassol, Cyprus",
+        "phone": "+357 25 321500"
+      },
+      "translations": {
+        "el": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Beach club & bar",
+          "description": "A Limassol beachfront club with a bar, pool, restaurant, cocktails and music. It combines relaxed daytime stays with a livelier atmosphere and events; confirm current hours.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 25 321500."
+        },
+        "de": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Beachclub & Bar",
+          "description": "Ein Beachclub in Limassol mit Bar, Pool, Restaurant, Cocktails und Musik. Er verbindet entspannte Aufenthalte am Tag mit einer lebhafteren Atmosphäre und Veranstaltungen; aktuelle Zeiten bestätigen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 25 321500."
+        },
+        "fr": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Beach club et bar",
+          "description": "Un beach club en bord de mer à Limassol avec bar, piscine, restaurant, cocktails et musique. Il associe détente en journée et ambiance plus animée avec des événements ; vérifiez les horaires.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 25 321500."
+        },
+        "es": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Beach club y bar",
+          "description": "Un beach club frente al mar en Limassol con bar, piscina, restaurante, cócteles y música. Combina estancias relajadas durante el día con un ambiente más animado y eventos; confirme los horarios.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 25 321500."
+        },
+        "it": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "район Лимасол",
+          "kind": "Beach club e bar",
+          "description": "Un beach club sul mare a Limassol con bar, piscina, ristorante, cocktail e musica. Unisce momenti rilassanti diurni a un'atmosfera più vivace ed eventi; verifica gli orari.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 25 321500."
+        },
+        "ru": {
+          "name": "Columbia Beach",
+          "locality": "Лимасол",
+          "district": "منطقة ليماسول",
+          "kind": "Пляжный клуб и бар",
+          "description": "Пляжный клуб на побережье Лимасола с баром, бассейном, рестораном, коктейлями и музыкой. Здесь сочетаются спокойный дневной отдых и оживлённая атмосфера с мероприятиями; уточняйте часы.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 25 321500."
+        },
+        "ar": {
+          "name": "Columbia Beach",
+          "locality": "ليماسول",
+          "district": "dystrykt Limassol",
+          "kind": "نادٍ شاطئي وبار",
+          "description": "نادٍ شاطئي في ليماسول يضم باراً ومسبحاً ومطعماً وكوكتيلات وموسيقى. يجمع بين الاسترخاء نهاراً وأجواء أكثر حيوية وفعاليات؛ يُرجى التأكد من المواعيد.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 25 321500."
+        },
+        "pl": {
+          "name": "Columbia Beach",
+          "locality": "Limassol",
+          "district": "利马索尔区",
+          "kind": "Beach club i bar",
+          "description": "Nadmorski beach club w Limassol z barem, basenem, restauracją, koktajlami i muzyką. Łączy spokojny wypoczynek w dzień z bardziej ożywioną atmosferą i wydarzeniami; potwierdź godziny.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 25 321500."
+        },
+        "zh": {
+          "name": "Columbia Beach",
+          "locality": "利马索尔",
+          "kind": "海滩俱乐部与酒吧",
+          "description": "利马索尔海滨俱乐部，设有酒吧、泳池、餐厅，提供鸡尾酒和音乐。白天氛围轻松，活动时段更热闹；请确认营业时间。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 25 321500."
+        }
+      },
+      "address": "Προμαχών Ελευθερίας 6, Άγιος Αθανάσιος, 4103, Λεμεσός, Κύπρος",
+      "phone": "+357 25 321500"
+    },
+    {
+      "id": "etko-event-venue-limassol",
+      "category": "nightlife",
+      "name": "ETKO",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Event venue & music space",
+      "description": "Μεγάλος χώρος εκδηλώσεων στο παλιό βιομηχανικό λιμάνι της Λεμεσού, με το Hangar να φιλοξενεί συναυλίες, ηλεκτρονική μουσική και μεγάλα μουσικά events. Έλεγξε τις ημερομηνίες και τα εισιτήρια.",
+      "source_url": "https://etkocyprus.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_events_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "ETKO, 31 Tsiflikoudia, Limassol 3045, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη.",
+      "english": {
+        "name": "ETKO",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Event venue & music space",
+        "description": "A large event venue in Limassol’s former industrial port area. Its Hangar hosts concerts, electronic music and major music events; check dates and tickets on the official website.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen.",
+        "address": "31 Tsiflikoudia, 3045, Limassol, Cyprus"
+      },
+      "translations": {
+        "el": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "Bezirk Limassol",
+          "kind": "Event venue & music space",
+          "description": "A large event venue in Limassol’s former industrial port area. Its Hangar hosts concerts, electronic music and major music events; check dates and tickets on the official website.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "district de Limassol",
+          "kind": "Veranstaltungsort & Musiklocation",
+          "description": "Ein großer Veranstaltungsort im ehemaligen Industriehafen von Limassol. Die Hangar-Halle bietet Konzerte, elektronische Musik und große Musikveranstaltungen; Termine und Tickets auf der offiziellen Website prüfen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen."
+        },
+        "fr": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "distrito de Limassol",
+          "kind": "Lieu événementiel et musical",
+          "description": "Un grand espace événementiel dans l'ancien port industriel de Limassol. Son Hangar accueille concerts, musique électronique et grands événements musicaux ; consultez le site officiel.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite."
+        },
+        "es": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "distretto di Limassol",
+          "kind": "Espacio para eventos y música",
+          "description": "Un gran espacio para eventos en la antigua zona portuaria industrial de Limassol. Su Hangar acoge conciertos, música electrónica y grandes eventos musicales; consulte fechas y entradas en la web oficial.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo."
+        },
+        "it": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "район Лимасол",
+          "kind": "Spazio per eventi e musica",
+          "description": "Un grande spazio per eventi nell'ex area portuale industriale di Limassol. Il suo Hangar ospita concerti, musica elettronica e grandi eventi musicali; controlla date e biglietti sul sito ufficiale.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita."
+        },
+        "ru": {
+          "name": "ETKO",
+          "locality": "Лимасол",
+          "district": "منطقة ليماسول",
+          "kind": "Площадка для мероприятий и музыки",
+          "description": "Крупная площадка в бывшей промышленной портовой зоне Лимасола. В Hangar проходят концерты, электронная музыка и масштабные события; даты и билеты смотрите на официальном сайте.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения."
+        },
+        "ar": {
+          "name": "ETKO",
+          "locality": "ليماسول",
+          "district": "dystrykt Limassol",
+          "kind": "مكان للفعاليات والموسيقى",
+          "description": "مساحة كبيرة للفعاليات في منطقة الميناء الصناعي القديم في ليماسول. يستضيف Hangar الحفلات والموسيقى الإلكترونية والفعاليات الكبرى؛ راجع الموقع الرسمي للتواريخ والتذاكر.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة."
+        },
+        "pl": {
+          "name": "ETKO",
+          "locality": "Limassol",
+          "district": "利马索尔区",
+          "kind": "Miejsce wydarzeń i muzyki",
+          "description": "Duża przestrzeń eventowa na terenie dawnego portu przemysłowego w Limassol. W hali Hangar odbywają się koncerty i wydarzenia muzyki elektronicznej; daty i bilety sprawdź na stronie.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu."
+        },
+        "zh": {
+          "name": "ETKO",
+          "locality": "利马索尔",
+          "kind": "活动与音乐场地",
+          "description": "位于利马索尔旧工业港区的大型活动场地。Hangar空间举办音乐会、电子音乐演出及大型音乐活动；请在官方网站查看日期和门票。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。"
+        }
+      },
+      "address": "Τσιφλικούδια 31, 3045, Λεμεσός, Κύπρος"
+    },
+    {
+      "id": "ammos-beach-bar-larnaca",
+      "category": "nightlife",
+      "name": "Ammos Beach Bar & Restaurant",
+      "locality": "Λάρνακα",
+      "district": "Λάρνακα",
+      "kind": "Beach bar & restaurant",
+      "description": "Παραθαλάσσιο bar και εστιατόριο στην παραλία Μακένζι, με cocktails, βραδινή βεράντα, resident DJs και μουσικές εκδηλώσεις. Έλεγξε το ημερολόγιο εκδηλώσεων.",
+      "source_url": "https://ammos.eu/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_contact_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Ammos Beach Bar & Restaurant, Makenzy Beach, Larnaca 6028, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 24 828844.",
+      "english": {
+        "name": "Ammos Beach Bar & Restaurant",
+        "locality": "Larnaca",
+        "district": "Larnaca",
+        "kind": "Beach bar & restaurant",
+        "description": "A beachfront bar and restaurant on Mackenzie Beach with cocktails, an evening terrace, resident DJs and music events. Check its events calendar.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 24 828844.",
+        "address": "Makenzy Beach, 6028, Larnaca, Cyprus",
+        "phone": "+357 24 828844"
+      },
+      "translations": {
+        "el": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Larnaca",
+          "district": "Bezirk Larnaka",
+          "kind": "Beach bar & restaurant",
+          "description": "A beachfront bar and restaurant on Mackenzie Beach with cocktails, an evening terrace, resident DJs and music events. Check its events calendar.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 24 828844."
+        },
+        "de": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Larnaka",
+          "district": "district de Larnaca",
+          "kind": "Strandbar & Restaurant",
+          "description": "Eine Strandbar und ein Restaurant am Mackenzie Beach mit Cocktails, Abendterrasse, Resident-DJs und Musikveranstaltungen. Den Veranstaltungskalender prüfen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 24 828844."
+        },
+        "fr": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Larnaca",
+          "district": "distrito de Larnaca",
+          "kind": "Bar de plage et restaurant",
+          "description": "Un bar et restaurant en bord de mer sur la plage de Mackenzie, avec cocktails, terrasse en soirée, DJ résidents et événements musicaux. Consultez le calendrier.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 24 828844."
+        },
+        "es": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Lárnaca",
+          "district": "distretto di Larnaca",
+          "kind": "Bar de playa y restaurante",
+          "description": "Un bar y restaurante junto al mar en la playa de Mackenzie, con cócteles, terraza nocturna, DJ residentes y eventos musicales. Consulte el calendario.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 24 828844."
+        },
+        "it": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Larnaca",
+          "district": "район Ларнака",
+          "kind": "Beach bar e ristorante",
+          "description": "Un bar e ristorante sul mare a Mackenzie Beach, con cocktail, terrazza serale, DJ resident ed eventi musicali. Consulta il calendario.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 24 828844."
+        },
+        "ru": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Ларнака",
+          "district": "منطقة لارنكا",
+          "kind": "Пляжный бар и ресторан",
+          "description": "Пляжный бар и ресторан на пляже Маккензи с коктейлями, вечерней террасой, резидентами-DJ и музыкальными мероприятиями. Проверьте календарь событий.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 24 828844."
+        },
+        "ar": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "لارنكا",
+          "district": "dystrykt Larnaka",
+          "kind": "بار شاطئي ومطعم",
+          "description": "بار ومطعم على شاطئ ماكنزي، يقدم الكوكتيلات ويضم شرفة مسائية وعروض دي جي وفعاليات موسيقية. راجع تقويم الفعاليات.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 24 828844."
+        },
+        "pl": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "Larnaka",
+          "district": "拉纳卡区",
+          "kind": "Bar na plaży i restauracja",
+          "description": "Bar i restauracja przy plaży Mackenzie z koktajlami, wieczornym tarasem, rezydentami DJ-skimi i wydarzeniami muzycznymi. Sprawdź kalendarz.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 24 828844."
+        },
+        "zh": {
+          "name": "Ammos Beach Bar & Restaurant",
+          "locality": "拉纳卡",
+          "kind": "海滩酒吧与餐厅",
+          "description": "位于麦肯齐海滩的海滨酒吧与餐厅，提供鸡尾酒、夜间露台、驻场DJ及音乐活动。请查看活动日历。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 24 828844."
+        }
+      },
+      "address": "Παραλία Μακένζι, 6028, Λάρνακα, Κύπρος",
+      "phone": "+357 24 828844"
+    },
+    {
+      "id": "antasia-beach-club-paphos",
+      "category": "nightlife",
+      "name": "Antasia Beach Club",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "Beach club & bar",
+      "description": "Beach club στην παραλιακή της Πάφου με bar, cocktails, θέα στη θάλασσα, μουσική από DJs και ειδικές εκδηλώσεις. Επιβεβαίωσε ποιες εγκαταστάσεις λειτουργούν και το τρέχον πρόγραμμα.",
+      "source_url": "https://www.antasiabeachclub.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_address_and_contact_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Antasia Beach Club, Poseidonos Avenue 28, Paphos 8042, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 26 888002.",
+      "english": {
+        "name": "Antasia Beach Club",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "Beach club & bar",
+        "description": "A beachfront club on the Paphos seafront with a bar, cocktails, sea views, DJ music and special events. Confirm which facilities are operating and check the current programme.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 26 888002.",
+        "address": "Poseidonos Avenue 28, 8042, Paphos, Cyprus",
+        "phone": "+357 26 888002"
+      },
+      "translations": {
+        "el": {
+          "name": "Antasia Beach Club",
+          "locality": "Paphos",
+          "district": "Bezirk Paphos",
+          "kind": "Beach club & bar",
+          "description": "A beachfront club on the Paphos seafront with a bar, cocktails, sea views, DJ music and special events. Confirm which facilities are operating and check the current programme.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 26 888002."
+        },
+        "de": {
+          "name": "Antasia Beach Club",
+          "locality": "Paphos",
+          "district": "district de Paphos",
+          "kind": "Beachclub & Bar",
+          "description": "Ein Beachclub an der Küste von Paphos mit Bar, Cocktails, Meerblick, DJ-Musik und Veranstaltungen. Bitte prüfen, welche Bereiche geöffnet sind und welches Programm gilt.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 26 888002."
+        },
+        "fr": {
+          "name": "Antasia Beach Club",
+          "locality": "Paphos",
+          "district": "distrito de Pafos",
+          "kind": "Beach club et bar",
+          "description": "Un beach club sur le front de mer de Paphos avec bar, cocktails, vue sur la mer, DJ et événements. Vérifiez les espaces ouverts et le programme actuel.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 26 888002."
+        },
+        "es": {
+          "name": "Antasia Beach Club",
+          "locality": "Pafos",
+          "district": "distretto di Paphos",
+          "kind": "Beach club y bar",
+          "description": "Un beach club en el paseo marítimo de Pafos con bar, cócteles, vistas al mar, música de DJ y eventos. Confirme qué instalaciones están operativas y consulte el programa.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 26 888002."
+        },
+        "it": {
+          "name": "Antasia Beach Club",
+          "locality": "Paphos",
+          "district": "район Пафос",
+          "kind": "Beach club e bar",
+          "description": "Un beach club sul lungomare di Paphos con bar, cocktail, vista mare, musica DJ ed eventi. Verifica quali aree sono operative e il programma aggiornato.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 26 888002."
+        },
+        "ru": {
+          "name": "Antasia Beach Club",
+          "locality": "Пафос",
+          "district": "منطقة بافوس",
+          "kind": "Пляжный клуб и бар",
+          "description": "Пляжный клуб на набережной Пафоса с баром, коктейлями, видом на море, DJ-музыкой и мероприятиями. Уточните, какие зоны работают, и проверьте программу.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 26 888002."
+        },
+        "ar": {
+          "name": "Antasia Beach Club",
+          "locality": "بافوس",
+          "district": "dystrykt Pafos",
+          "kind": "نادٍ شاطئي وبار",
+          "description": "نادٍ شاطئي على الواجهة البحرية في بافوس يضم باراً وكوكتيلات وإطلالات بحرية وموسيقى دي جي وفعاليات. تأكد من المرافق العاملة والبرنامج الحالي.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 26 888002."
+        },
+        "pl": {
+          "name": "Antasia Beach Club",
+          "locality": "Pafos",
+          "district": "帕福斯区",
+          "kind": "Beach club i bar",
+          "description": "Beach club przy promenadzie w Pafos z barem, koktajlami, widokiem na morze, muzyką DJ-ską i wydarzeniami. Potwierdź działające strefy i aktualny program.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 26 888002."
+        },
+        "zh": {
+          "name": "Antasia Beach Club",
+          "locality": "帕福斯",
+          "kind": "海滩俱乐部与酒吧",
+          "description": "位于帕福斯海滨的海滩俱乐部，设有酒吧、鸡尾酒、海景、DJ音乐和特别活动。请确认开放设施并查看活动安排。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 26 888002."
+        }
+      },
+      "address": "Λεωφόρος Ποσειδώνος 28, 8042, Πάφος, Κύπρος",
+      "phone": "+357 26 888002"
+    },
+    {
+      "id": "kaliva-beach-club-ayia-napa",
+      "category": "nightlife",
+      "name": "Kaliva On The Beach",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Beach club & lounge",
+      "description": "Παραθαλάσσιος χώρος στην Αγία Νάπα με beach club, bar, μουσική και parties δίπλα στη θάλασσα. Η εμπειρία και το πρόγραμμα μπορεί να διαφέρουν ανά εποχή· έλεγξε τις επίσημες ανακοινώσεις.",
+      "source_url": "https://kaliva.com.cy/",
+      "source_type": "official_venue_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Kaliva On The Beach, Sklavos Road, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. Τηλέφωνο: +357 70 004535.",
+      "english": {
+        "name": "Kaliva On The Beach",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Beach club & lounge",
+        "description": "A seafront venue in Ayia Napa combining a beach club, bar, music and beachside parties. The experience and programme may vary by season; check official updates.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. Phone: +357 70 004535.",
+        "address": "Sklavos Road, 5330, Ayia Napa, Cyprus",
+        "phone": "+357 70 004535"
+      },
+      "translations": {
+        "el": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "Bezirk Famagusta",
+          "kind": "Beach club & lounge",
+          "description": "A seafront venue in Ayia Napa combining a beach club, bar, music and beachside parties. The experience and programme may vary by season; check official updates.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη. · Phone: +357 70 004535."
+        },
+        "de": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "district de Famagouste",
+          "kind": "Beachclub & Lounge",
+          "description": "Ein Veranstaltungsort am Meer in Ayia Napa mit Beachclub, Bar, Musik und Strandpartys. Angebot und Programm können saisonal variieren; bitte offizielle Informationen prüfen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen. · Phone: +357 70 004535."
+        },
+        "fr": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "distrito de Famagusta",
+          "kind": "Beach club et lounge",
+          "description": "Un établissement en bord de mer à Ayia Napa réunissant beach club, bar, musique et fêtes sur la plage. L'expérience et le programme peuvent varier selon la saison ; consultez les annonces officielles.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite. · Phone: +357 70 004535."
+        },
+        "es": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "distretto di Famagosta",
+          "kind": "Beach club y lounge",
+          "description": "Un local junto al mar en Ayia Napa que combina beach club, bar, música y fiestas en la playa. La programación puede variar según la temporada; consulte los avisos oficiales.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo. · Phone: +357 70 004535."
+        },
+        "it": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "район Фамагуста",
+          "kind": "Beach club e lounge",
+          "description": "Un locale sul mare ad Ayia Napa che combina beach club, bar, musica e feste in spiaggia. Il programma può variare in base alla stagione; controlla gli aggiornamenti ufficiali.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita. · Phone: +357 70 004535."
+        },
+        "ru": {
+          "name": "Kaliva On The Beach",
+          "locality": "Айя-Напа",
+          "district": "منطقة فاماغوستا",
+          "kind": "Пляжный клуб и лаунж",
+          "description": "Прибрежное заведение в Айя-Напе с пляжным клубом, баром, музыкой и вечеринками у моря. Программа может меняться по сезонам; проверяйте официальные объявления.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения. · Phone: +357 70 004535."
+        },
+        "ar": {
+          "name": "Kaliva On The Beach",
+          "locality": "أيا نابا",
+          "district": "dystrykt Famagusta",
+          "kind": "نادٍ شاطئي وصالة",
+          "description": "مكان على الواجهة البحرية في أيا نابا يجمع بين النادي الشاطئي والبار والموسيقى والحفلات. قد تختلف الفعاليات حسب الموسم؛ راجع الإعلانات الرسمية.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة. · Phone: +357 70 004535."
+        },
+        "pl": {
+          "name": "Kaliva On The Beach",
+          "locality": "Ayia Napa",
+          "district": "法马古斯塔区",
+          "kind": "Beach club i lounge",
+          "description": "Nadmorski lokal w Ayia Napa łączący beach club, bar, muzykę i imprezy na plaży. Program może się różnić w zależności od sezonu; sprawdź oficjalne komunikaty.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu. · Phone: +357 70 004535."
+        },
+        "zh": {
+          "name": "Kaliva On The Beach",
+          "locality": "阿依纳帕",
+          "kind": "海滩俱乐部与休闲酒廊",
+          "description": "位于阿依纳帕海滨的场所，结合海滩俱乐部、酒吧、音乐及海边派对。活动安排可能随季节变化；请查看官方公告。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。 · Phone: +357 70 004535."
+        }
+      },
+      "address": "Οδός Σκλάβου, 5330, Αγία Νάπα, Κύπρος",
+      "phone": "+357 70 004535"
+    },
+    {
+      "id": "aqua-club-ayia-napa",
+      "category": "nightlife",
+      "name": "Aqua Club",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Nightclub",
+      "description": "Nightclub μέσα στο ξενοδοχείο Pambos Napa Rocks, με εσωτερική πισίνα και θεματικές βραδιές όπως foam και white parties. Η επίσημη σελίδα αναφέρει λειτουργία από τις 02:00 έως την ανατολή· επιβεβαίωσε το πρόγραμμα.",
+      "source_url": "https://themagichotels.com/venues/aqua-club/",
+      "source_type": "official_venue_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Aqua Club, Pambos Napa Rocks Hotel, Katalymata 14, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη.",
+      "english": {
+        "name": "Aqua Club",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Nightclub",
+        "description": "A nightclub inside Pambos Napa Rocks Hotel, featuring an indoor pool and themed nights such as foam and white parties. The official page lists opening from 02:00 until sunrise; confirm the event schedule.",
+        "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen.",
+        "address": "Pambos Napa Rocks Hotel, Katalymata 14, 5330, Ayia Napa, Cyprus"
+      },
+      "translations": {
+        "el": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "Bezirk Famagusta",
+          "kind": "Nightclub",
+          "description": "A nightclub inside Pambos Napa Rocks Hotel, featuring an indoor pool and themed nights such as foam and white parties. The official page lists opening from 02:00 until sunrise; confirm the event schedule.",
+          "notes": "Τα ωράρια, οι εκδηλώσεις και η εποχική λειτουργία μπορεί να αλλάζουν. Επιβεβαίωσε απευθείας με τον χώρο πριν από την επίσκεψη."
+        },
+        "de": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "district de Famagouste",
+          "kind": "Nachtclub",
+          "description": "Ein Nachtclub im Pambos Napa Rocks Hotel mit Innenpool und Themenabenden wie Foam- und White-Partys. Laut offizieller Seite ist er von 02:00 Uhr bis Sonnenaufgang geöffnet; bitte das Programm bestätigen.",
+          "notes": "Öffnungszeiten, Veranstaltungen und saisonaler Betrieb können sich ändern. Bitte vor dem Besuch direkt beim Veranstaltungsort nachfragen."
+        },
+        "fr": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "distrito de Famagusta",
+          "kind": "Boîte de nuit",
+          "description": "Une discothèque dans l'hôtel Pambos Napa Rocks, avec piscine intérieure et soirées à thème comme les foam parties et white parties. Le site officiel indique une ouverture de 02 h jusqu'au lever du soleil ; vérifiez le programme.",
+          "notes": "Les horaires, les événements et l'ouverture saisonnière peuvent changer. Vérifiez directement auprès de l'établissement avant votre visite."
+        },
+        "es": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "distretto di Famagosta",
+          "kind": "Discoteca",
+          "description": "Una discoteca dentro del hotel Pambos Napa Rocks, con piscina cubierta y fiestas temáticas como foam parties y white parties. La web oficial indica apertura desde las 02:00 hasta el amanecer; confirme el programa.",
+          "notes": "Los horarios, eventos y periodos de apertura estacional pueden cambiar. Confirme directamente con el establecimiento antes de visitarlo."
+        },
+        "it": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "район Фамагуста",
+          "kind": "Nightclub",
+          "description": "Una discoteca all'interno del Pambos Napa Rocks Hotel, con piscina coperta e serate a tema come foam party e white party. Il sito ufficiale indica l'apertura dalle 02:00 all'alba; verifica il programma.",
+          "notes": "Orari, eventi e aperture stagionali possono cambiare. Verifica direttamente con il locale prima della visita."
+        },
+        "ru": {
+          "name": "Aqua Club",
+          "locality": "Айя-Напа",
+          "district": "منطقة فاماغوستا",
+          "kind": "Ночной клуб",
+          "description": "Ночной клуб в отеле Pambos Napa Rocks с крытым бассейном и тематическими вечеринками. На официальной странице указано время работы с 02:00 до рассвета; уточните расписание.",
+          "notes": "Часы работы, мероприятия и сезонный график могут меняться. Перед посещением уточните информацию непосредственно у заведения."
+        },
+        "ar": {
+          "name": "Aqua Club",
+          "locality": "أيا نابا",
+          "district": "dystrykt Famagusta",
+          "kind": "نادٍ ليلي",
+          "description": "نادٍ ليلي داخل فندق Pambos Napa Rocks يضم مسبحاً داخلياً وأمسيات ذات طابع خاص. تشير الصفحة الرسمية إلى العمل من 02:00 حتى شروق الشمس؛ تأكد من البرنامج.",
+          "notes": "قد تتغير ساعات العمل والفعاليات ومواعيد التشغيل الموسمية. يُرجى التأكد مباشرة من المكان قبل الزيارة."
+        },
+        "pl": {
+          "name": "Aqua Club",
+          "locality": "Ayia Napa",
+          "district": "法马古斯塔区",
+          "kind": "Klub nocny",
+          "description": "Klub nocny w hotelu Pambos Napa Rocks z krytym basenem i imprezami tematycznymi. Oficjalna strona podaje godziny od 02:00 do wschodu słońca; potwierdź program.",
+          "notes": "Godziny otwarcia, wydarzenia i działalność sezonowa mogą się zmieniać. Przed wizytą potwierdź informacje bezpośrednio w lokalu."
+        },
+        "zh": {
+          "name": "Aqua Club",
+          "locality": "阿依纳帕",
+          "kind": "夜总会",
+          "description": "位于Pambos Napa Rocks酒店内的夜总会，设有室内泳池并举办主题派对。官方网站列出的营业时间为凌晨02:00至日出；请确认活动安排。",
+          "notes": "营业时间、活动和季节性开放安排可能变化。到访前请直接向场所确认。"
+        }
+      },
+      "address": "Ξενοδοχείο Pambos Napa Rocks, Καταλυμάτων 14, 5330, Αγία Νάπα, Κύπρος"
     }
   ]
 }
