@@ -4416,7 +4416,8 @@
           "notes": "营业时间、活动安排和服务情况可能变化。到访前请查看官方渠道。 · 地址: Themistokli Dervi 27K, 1066 Nicosia, Nicosia, Cyprus · 电话: +357 96 208186 · 来源: https://www.gov.cy/media/sites/26/2026/01/GASTRONOMY_LEFKOSIA_29.1.2026_EN.pdf"
         }
       },
-      "address": "Themistokli Dervi 27K, 1066 Λευκωσία"
+      "address": "Themistokli Dervi 27K, 1066 Λευκωσία",
+      "phone": "+357 96 208186"
     },
     {
       "id": "patio-cocktail-bar-nicosia",
@@ -8104,7 +8105,8 @@
           "notes": "营业时间、活动和季节性开放安排可能变化。到访前请查看官方渠道。 · 地址: Saripolou 75, Limassol 3041, Cyprus · 电话: +357 97 788664 · 来源: https://www.instagram.com/tikitiki.limassol/"
         }
       },
-      "address": "Σαριπόλου 75, 3041, Λεμεσός, Κύπρος"
+      "address": "Σαριπόλου 75, 3041, Λεμεσός, Κύπρος",
+      "phone": "+357 99 388093"
     },
     {
       "id": "savino-rock-bar-larnaca",
@@ -9717,7 +9719,8 @@
           "description": "位于Ayia Napa的夜间娱乐场所。请查看官方网站，了解营业时间、活动安排及季节性开放信息。",
           "notes": "营业时间和季节性开放安排可能变化。到访前请查看官方信息。 · 地址: Grigoriou Afxentiou Street, Ayia Napa 5330, Cyprus · 来源: https://thebellbarayianapa.com/"
         }
-      }
+      },
+      "address": "Grigori Afxentiou Street, Ayia Napa 5330, Cyprus"
     },
     {
       "id": "cosmos-cocktail-bar-protaras",
