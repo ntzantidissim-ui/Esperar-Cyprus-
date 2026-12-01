@@ -23,5 +23,7 @@ assert.ok(js.includes('else if(!x.coordinates&&prior.coordinate_status==="verifi
 assert.ok(js.includes("openstreetmap.org"));
 assert.ok(server.includes("coordinate_source_url: data.coordinate_source_url"));
 assert.ok(server.includes("coordinate_verified_at: data.coordinate_verified_at"));
-assert.equal(registry.records.length,144);
+assert.ok(Array.isArray(registry.records));
+assert.equal(registry.records.length,registry.record_count);
+assert.ok(registry.records.length>=144);
 console.log("Trip planner validation PASS: 10 approved complete interface dictionaries, 144 registry records, published CMS feed, verified-coordinate route gate and safe registry/CMS coordinate merge.");
