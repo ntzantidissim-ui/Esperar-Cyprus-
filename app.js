@@ -224,7 +224,7 @@ Object.assign(i18n.fil,{navBusinessDirectory:'Direktoryo ng Negosyo',navAttracti
 Object.assign(i18n.en,{navPartner:'Become a partner',navCityAreas:'Cities & areas',navTraditionalVillages:'Traditional villages',navCyprusMap:'Cyprus map',navAttractions:'Attractions',navBeaches:'Beaches',navActivities:'Activities',navAccommodation:'Accommodation',navRestaurants:'Restaurants',navMap:'Map',heroSubtitle:'Beaches · Culture · Nature · Food · Experiences',featureNature:'Nature & Mountains',featureCulture:'Culture',experienceShowcaseTitle:'Experience Cyprus your way',featureFood:'Food & Flavours',touristInformationOffice:'Tourist Information Office',cityCategories:'City categories'});
 Object.assign(i18n.el,{navPartner:'Γίνε συνεργάτης',navCityAreas:'Πόλεις & περιοχές',navTraditionalVillages:'Παραδοσιακά χωριά',navCyprusMap:'Χάρτης Κύπρου',navAttractions:'Αξιοθέατα',navBeaches:'Παραλίες',navActivities:'Δραστηριότητες',navAccommodation:'Διαμονή',navRestaurants:'Εστιατόρια',navMap:'Χάρτης',heroSubtitle:'Παραλίες · Πολιτισμός · Φύση · Γεύσεις · Εμπειρίες',featureNature:'Φύση & Βουνά',featureCulture:'Πολιτισμός',experienceShowcaseTitle:'Ζήσε την Κύπρο με τον δικό σου τρόπο',featureFood:'Γεύσεις',touristInformationOffice:'Γραφείο Τουριστικών Πληροφοριών',cityCategories:'Κατηγορίες πόλης'});
 function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};document.documentElement.lang=lang;document.body.dir=lang==='ar'?'rtl':'ltr';try{localStorage.setItem('belovedCyprusLanguage',lang)}catch(e){}document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k])el.textContent=t[k]});document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{const k=el.dataset.i18nPlaceholder;if(t[k])el.placeholder=t[k]})}
-function doSearch(){const input=document.querySelector('#searchInput');const q=input.value.trim().toLowerCase();const cards=[...document.querySelectorAll('.city-card')];if(!q){cards.forEach(card=>card.classList.remove('hidden-search'));document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});return}let found=false;cards.forEach(card=>{const c=cities.find(x=>x.id===card.dataset.city);const ok=!!c&&(c.name+' '+c.type+' '+c.intro+' '+(c.locality||'')+' '+(c.district||'')).toLowerCase().includes(q);card.classList.toggle('hidden-search',!ok);if(ok)found=true});document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});if(!found)alert('Δεν βρέθηκε προορισμός. Δοκίμασε Λευκωσία, Λεμεσό, Λάρνακα, Πάφο, Αγία Νάπα, Κερύνεια ή Τρόοδος.');}
+function doSearch(){const input=document.querySelector('#searchInput');const q=input.value.trim().toLowerCase();const cards=[...document.querySelectorAll('.city-card')];if(!q){cards.forEach(card=>card.classList.remove('hidden-search'));document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});return}let found=false;cards.forEach(card=>{const c=cities.find(x=>x.id===card.dataset.city);const ok=!!c&&(c.name+' '+c.type+' '+c.intro+' '+(c.locality||'')+' '+(c.district||'')).toLowerCase().includes(q);card.classList.toggle('hidden-search',!ok);if(ok)found=true});document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});if(!found)alert(document.documentElement.lang==='el'?'Δεν βρέθηκε προορισμός. Δοκίμασε Λευκωσία, Λεμεσό, Λάρνακα, Πάφο, Αγία Νάπα, Κερύνεια ή Τρόοδος.':'No destination found. Try Nicosia, Limassol, Larnaca, Paphos, Ayia Napa, Kyrenia or Troodos.');}
 renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();loadBelovedCityDirectory();
 document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS()};document.querySelector('#searchBtn').onclick=doSearch;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
 
@@ -326,7 +326,8 @@ renderEmergencyHospital();
   const send=async(value)=>{
     const q=value.trim();if(!q)return;
     add(q,'user');
-    const waiting=add('Ετοιμάζω την απάντησή σου…','assistant');
+    const english=document.documentElement.lang!=='el';
+    const waiting=add(english?'Preparing your answer…':'Ετοιμάζω την απάντησή σου…','assistant');
     const submit=form.querySelector('button[type="submit"]');if(submit)submit.disabled=true;
     try{
       const response=await fetch('/api/chat',{
@@ -334,11 +335,11 @@ renderEmergencyHospital();
         body:JSON.stringify({message:q,language:document.documentElement.lang||'auto'})
       });
       const data=await response.json().catch(()=>({}));
-      if(!response.ok)throw new Error(data.error||'Η υπηρεσία δεν είναι διαθέσιμη αυτή τη στιγμή.');
-      waiting.textContent=data.answer||'Δεν υπήρξε διαθέσιμη απάντηση.';
-      if(data.escalated)waiting.textContent+='\n\nΤο αίτημά σου καταχωρίστηκε για έλεγχο. Κωδικός: '+(data.ticketId||'σε εκκρεμότητα')+'.';
+      if(!response.ok)throw new Error(data.error||(english?'The service is not available right now.':'Η υπηρεσία δεν είναι διαθέσιμη αυτή τη στιγμή.'));
+      waiting.textContent=data.answer||(english?'No answer was available.':'Δεν υπήρξε διαθέσιμη απάντηση.');
+      if(data.escalated)waiting.textContent+='\\n\\n'+(english?'Your request has been submitted for review. Reference: ':'Το αίτημά σου καταχωρίστηκε για έλεγχο. Κωδικός: ')+(data.ticketId||(english?'pending':'σε εκκρεμότητα'))+'.';
     }catch(err){
-      waiting.textContent='Ο ESPERAR AI δεν είναι ακόμη συνδεδεμένος ή δεν είναι προσωρινά διαθέσιμος. Δεν καταχωρίστηκε κράτηση ή αίτημα. Μπορείς να δοκιμάσεις ξανά αργότερα.';
+      waiting.textContent=english?'ESPERAR AI is not connected yet or is temporarily unavailable. No booking or request was submitted. Please try again later.':'Ο ESPERAR AI δεν είναι ακόμη συνδεδεμένος ή δεν είναι προσωρινά διαθέσιμος. Δεν καταχωρίστηκε κράτηση ή αίτημα. Μπορείς να δοκιμάσεις ξανά αργότερα.';
     }finally{if(submit)submit.disabled=false;}
   };
   form.addEventListener('submit',e=>{e.preventDefault();const q=input.value;input.value='';send(q);});
