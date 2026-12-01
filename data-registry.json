@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 234,
+  "record_count": 239,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -5961,6 +5961,131 @@
         "kind": "Homemade food and local produce",
         "description": "A food and local-produce venue in Kallepeia, Paphos district, listed in the official tavern directory.",
         "notes": "Address: 17 Theodorou Kolokotroni Street, Kallepeia 8541, Paphos, Cyprus. No phone number is shown in the official Paphos tavern directory dated 8 April 2026. No opening hours or phone number are added without confirmation."
+      }
+    },
+    {
+      "id": "mesogi-arms-tavern",
+      "category": "restaurant",
+      "name": "Mesogi Arms Tavern",
+      "locality": "Μέσογη",
+      "district": "Πάφος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Αγίας Φανερωμένης στη Μέσογη της επαρχίας Πάφου.",
+      "source_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/mesogi-arms-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Mesogi Arms Tavern, 29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus. Τηλέφωνο: +357 26 654144. Η επωνυμία, η διεύθυνση και τα στοιχεία επικοινωνίας περιλαμβάνονται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus / Υφυπουργείου Τουρισμού της 08/04/2026. Η καταχώριση δεν επιβεβαιώνει τη σημερινή λειτουργία.",
+      "english": {
+        "name": "Mesogi Arms Tavern",
+        "locality": "Mesogi",
+        "district": "Paphos",
+        "kind": "Tavern",
+        "description": "A traditional tavern on Agias Faneromenis Street in Mesogi, Paphos district.",
+        "notes": "Address: 29 Agias Faneromenis Street, Mesogi 8280, Paphos, Cyprus. Phone: +357 26 654144. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "neromylos-watermill-steni",
+      "category": "restaurant",
+      "name": "Neromylos Watermill Steni",
+      "locality": "Στενή",
+      "district": "Πάφος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην κεντρική πλατεία του χωριού Στενή στην επαρχία Πάφου.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/neromylos-watermill-steni/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Neromylos Watermill Steni, Steni Village Main Square, Steni 8884, Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Steni Village Main Square, Steni 8884, Paphos, Cyprus. Τηλέφωνο: +357 26 352059. Η επωνυμία, η διεύθυνση και τα στοιχεία επικοινωνίας περιλαμβάνονται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus / Υφυπουργείου Τουρισμού της 08/04/2026. Η καταχώριση δεν επιβεβαιώνει τη σημερινή λειτουργία.",
+      "english": {
+        "name": "Neromylos Watermill Steni",
+        "locality": "Steni",
+        "district": "Paphos",
+        "kind": "Tavern",
+        "description": "A tavern at the main square of Steni village in Paphos district.",
+        "notes": "Address: Steni Village Main Square, Steni 8884, Paphos, Cyprus. Phone: +357 26 352059. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "ollies-tavern-tremithousa",
+      "category": "restaurant",
+      "name": "Ollie's Tavern (Tremithousa)",
+      "locality": "Τρεμιθούσα",
+      "district": "Πάφος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Αθηνών στην Τρεμιθούσα της επαρχίας Πάφου.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/ollies-tavern-tremithousa/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Ollie's Tavern (Tremithousa), 24A Athinon Street, Tremithousa 8270, Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 24A Athinon Street, Tremithousa 8270, Paphos, Cyprus. Τηλέφωνο: +357 26 654060. Η επωνυμία, η διεύθυνση και τα στοιχεία επικοινωνίας περιλαμβάνονται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus / Υφυπουργείου Τουρισμού της 08/04/2026. Η καταχώριση δεν επιβεβαιώνει τη σημερινή λειτουργία.",
+      "english": {
+        "name": "Ollie's Tavern (Tremithousa)",
+        "locality": "Tremithousa",
+        "district": "Paphos",
+        "kind": "Tavern",
+        "description": "A tavern on Athinon Street in Tremithousa, Paphos district.",
+        "notes": "Address: 24A Athinon Street, Tremithousa 8270, Paphos, Cyprus. Phone: +357 26 654060. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "out-of-africa-tavern-paphos",
+      "category": "restaurant",
+      "name": "Out of Africa Tavern",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στην οδό Αγίου Αντωνίου στην Πάφο.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/out-of-africa-tavern/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Out of Africa Tavern, 10 Agiou Antoniou Street, Paphos 8041, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 10 Agiou Antoniou Street, Paphos 8041, Cyprus. Τηλέφωνο: +357 70 000500 / +357 99 078722. Η επωνυμία, η διεύθυνση και τα στοιχεία επικοινωνίας περιλαμβάνονται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus / Υφυπουργείου Τουρισμού της 08/04/2026. Η καταχώριση δεν επιβεβαιώνει τη σημερινή λειτουργία.",
+      "english": {
+        "name": "Out of Africa Tavern",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "Tavern",
+        "description": "A tavern on Agiou Antoniou Street in Paphos.",
+        "notes": "Address: 10 Agiou Antoniou Street, Paphos 8041, Cyprus. Phone: +357 70 000500 / +357 99 078722. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
+      }
+    },
+    {
+      "id": "phinikas-tavern-drousia",
+      "category": "restaurant",
+      "name": "Phinikas Tavern (Drousia)",
+      "locality": "Δρούσεια",
+      "district": "Πάφος",
+      "kind": "Ταβέρνα",
+      "description": "Ταβέρνα στο χωριό Δρούσεια της επαρχίας Πάφου.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/gastronomy/phinikas-tavern-drousia/",
+      "source_type": "official_tourism_directory",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "Phinikas Tavern (Drousia), Drousia 8700, Paphos, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Drousia 8700, Paphos, Cyprus. Τηλέφωνο: +357 26 332336. Η επωνυμία, η διεύθυνση και τα στοιχεία επικοινωνίας περιλαμβάνονται στον επίσημο κατάλογο κέντρων εστίασης Visit Cyprus / Υφυπουργείου Τουρισμού της 08/04/2026. Η καταχώριση δεν επιβεβαιώνει τη σημερινή λειτουργία.",
+      "english": {
+        "name": "Phinikas Tavern (Drousia)",
+        "locality": "Drousia",
+        "district": "Paphos",
+        "kind": "Tavern",
+        "description": "A tavern in the village of Drousia in Paphos district.",
+        "notes": "Address: Drousia 8700, Paphos, Cyprus. Phone: +357 26 332336. Name, address and contact details are listed in the official Visit Cyprus / Deputy Ministry of Tourism catering directory dated 8 April 2026. This listing does not confirm current operation."
       }
     }
   ]
