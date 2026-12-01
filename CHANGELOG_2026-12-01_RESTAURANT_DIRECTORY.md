@@ -38,3 +38,7 @@
 
 - Added six more restaurant/tavern records from official Visit Cyprus business listings: Aigaion Tavern, Aes Giorkis Family Tavern (Kakopetria) and The Novel Yard Events (Agia Varvara) in Nicosia district; Vavatsinia Tavern, Apostolos Andreas Tavern and Stou Roushia Tavern in Larnaca district.
 - Added only source-listed addresses and available phone numbers; did not infer hours, prices, coordinates or accessibility. All six remain source-linked and not operationally verified.
+
+
+- Added eight more official tourism-directory tavern listings: Platanos tis Lanias, Polydentri Tavern, Proavlio Taverna and Pyrkos Tavern in Limassol; Savvas Tavern, The Vinery Restaurant, To Dihoron Taverna and Psarotaverna Potamos in Famagusta.
+- Added source-listed addresses and available phone numbers only. No unverified opening hours, prices, coordinates or accessibility claims were added; all entries remain source-linked and not operationally verified.
