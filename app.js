@@ -62,7 +62,7 @@ const cityDirectoryCategories=[
  {id:'beach',label:'Παραλίες',en:'Beaches',fr:'Plages',icon:'🏖️'},
  {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',fr:'Restaurants',icon:'🍽️'},
  {id:'cafe',label:'Καφετέριες',en:'Cafés',fr:'Cafés',icon:'☕'},
- {id:'bar',label:'Μπαρ',en:'Bars',fr:'Bars',icon:'🍸'},
+ {id:'bar',label:'Νυχτερινή ζωή',en:'Nightlife',de:'Nachtleben',fr:'Vie nocturne',es:'Vida nocturna',it:'Vita notturna',ru:'Ночная жизнь',ar:'الحياة الليلية',pl:'Życie nocne',zh:'夜生活',icon:'🌙'},
  {id:'shop',label:'Καταστήματα',en:'Shops',fr:'Boutiques',icon:'🛍️'},
  {id:'accommodation',label:'Διαμονή',en:'Accommodation',fr:'Hébergement',icon:'🏨'},
  {id:'transport',label:'Μεταφορές',en:'Transport',fr:'Transports',icon:'🚕'},
