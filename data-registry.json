@@ -2979,7 +2979,8 @@
         "name": "52 marked nature trails",
         "kind": "Nature & hiking",
         "coverage_scope": "Across Cyprus",
-        "description": "The Deputy Ministry of Tourism lists 52 marked trails. Before hiking, check distance, difficulty, trail conditions and weather using the official source."
+        "description": "The Deputy Ministry of Tourism lists 52 marked trails. Before hiking, check distance, difficulty, trail conditions and weather using the official source.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3002,7 +3003,8 @@
         "name": "Seven official wine routes",
         "kind": "Wine tourism",
         "coverage_scope": "Limassol · Paphos · Larnaca · Nicosia · Troodos",
-        "description": "The routes connect wine-growing regions, villages, wineries and wine museums. Confirm opening hours and reservations with each winery."
+        "description": "The routes connect wine-growing regions, villages, wineries and wine museums. Confirm opening hours and reservations with each winery.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3025,7 +3027,8 @@
         "name": "Religious routes",
         "kind": "Culture & religion",
         "coverage_scope": "Across Cyprus",
-        "description": "Explore religious monuments, monasteries, churches and sites connected with the history of Christianity and other faith communities on the island."
+        "description": "Explore religious monuments, monasteries, churches and sites connected with the history of Christianity and other faith communities on the island.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3048,7 +3051,8 @@
         "name": "Cultural routes and guided tours",
         "kind": "Culture & religion",
         "coverage_scope": "By district and theme",
-        "description": "Discover routes covering antiquity, Byzantine heritage, western and eastern Cyprus, and city walks."
+        "description": "Discover routes covering antiquity, Byzantine heritage, western and eastern Cyprus, and city walks.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3071,7 +3075,8 @@
         "name": "Dive sites and shipwrecks",
         "kind": "Sport & sea",
         "coverage_scope": "Protaras · Larnaca · Limassol · Paphos · Akamas",
-        "description": "The official guide provides coordinates, maximum depth, visibility, access and minimum certification for each site. Diving requires suitable certification and a check of sea conditions."
+        "description": "The official guide provides coordinates, maximum depth, visibility, access and minimum certification for each site. Diving requires suitable certification and a check of sea conditions.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3094,7 +3099,8 @@
         "name": "Safe diving and certified operators",
         "kind": "Sport & sea",
         "coverage_scope": "Across Cyprus",
-        "description": "Before booking, check safety guidance and the official list of certified diving operators. Do not rely on an advertisement alone."
+        "description": "Before booking, check safety guidance and the official list of certified diving operators. Do not rely on an advertisement alone.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3117,7 +3123,8 @@
         "name": "Cycling routes and outdoor sports",
         "kind": "Sport & sea",
         "coverage_scope": "Across Cyprus",
-        "description": "Find cycling, water sports, sailing, golf, running and other outdoor activities. Check routes and services for seasonal restrictions."
+        "description": "Find cycling, water sports, sailing, golf, running and other outdoor activities. Check routes and services for seasonal restrictions.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3140,7 +3147,8 @@
         "name": "Family activities",
         "kind": "Family",
         "coverage_scope": "By town and area",
-        "description": "Explore parks, playgrounds, water parks, zoos, adventure activities and places for children. Older listings may change, so confirm operation and opening hours."
+        "description": "Explore parks, playgrounds, water parks, zoos, adventure activities and places for children. Older listings may change, so confirm operation and opening hours.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3163,7 +3171,8 @@
         "name": "Accessible places and facilities",
         "kind": "Accessibility",
         "coverage_scope": "By district",
-        "description": "The official search covers accessible parking, signage, ramps, lifts, accessible toilets, communication systems and tactile or Braille information."
+        "description": "The official search covers accessible parking, signage, ramps, lifts, accessible toilets, communication systems and tactile or Braille information.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3186,7 +3195,8 @@
         "name": "Official accommodation directory",
         "kind": "Practical information",
         "coverage_scope": "By district",
-        "description": "Use the official directory as a starting point when searching for accommodation. Check each property’s current licence and details before booking."
+        "description": "Use the official directory as a starting point when searching for accommodation. Check each property’s current licence and details before booking.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3209,7 +3219,8 @@
         "name": "Licensed tourist guides",
         "kind": "Practical information",
         "coverage_scope": "By district and language",
-        "description": "Search the official guide directory by district and language. Confirm the guide’s professional status and contact details directly."
+        "description": "Search the official guide directory by district and language. Confirm the guide’s professional status and contact details directly.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3232,7 +3243,8 @@
         "name": "Travel agencies and tour operators",
         "kind": "Practical information",
         "coverage_scope": "Cyprus and abroad",
-        "description": "Use official lists and search tools for travel agencies and tour operators. Check licences and terms before making any payment."
+        "description": "Use official lists and search tools for travel agencies and tour operators. Check licences and terms before making any payment.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3255,7 +3267,8 @@
         "name": "Events calendar",
         "kind": "Events & quality",
         "coverage_scope": "Across Cyprus · by date",
-        "description": "The official calendar covers cultural, music, sports and community events. Check that the event date is in the future and that the official listing is still active."
+        "description": "The official calendar covers cultural, music, sports and community events. Check that the event date is in the future and that the official listing is still active.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3278,7 +3291,8 @@
         "name": "Quality labels and themed experiences",
         "kind": "Events & quality",
         "coverage_scope": "Across Cyprus",
-        "description": "Explore Blue Flag beaches, nature trails, Troodos Geopark, Heartland of Legends, Colourful Villages, Cypriot Breakfast, Taste Cyprus, Commandaria, wine routes and seasonal villages."
+        "description": "Explore Blue Flag beaches, nature trails, Troodos Geopark, Heartland of Legends, Colourful Villages, Cypriot Breakfast, Taste Cyprus, Commandaria, wine routes and seasonal villages.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
@@ -3301,7 +3315,8 @@
         "name": "Tourist information offices",
         "kind": "Practical information",
         "coverage_scope": "Nicosia · Limassol · Platres · Larnaca · Paphos · Polis · Ayia Napa · Protaras",
-        "description": "Visitor information offices operated by the Deputy Ministry of Tourism. Addresses and phone numbers are listed below."
+        "description": "Visitor information offices operated by the Deputy Ministry of Tourism. Addresses and phone numbers are listed below.",
+        "district": "Across Cyprus / by area"
       }
     },
     {
