@@ -133,7 +133,7 @@ async function loadBelovedCityDirectory(){
 }
 function cityAliases(id){
  const map={
-  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol'],larnaca:['Λάρνακα','Larnaca'],
+  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla'],
   paphos:['Πάφος','Paphos'], 'ayia-napa':['Αγία Νάπα','Ayia Napa'],paralimni:['Παραλίμνι','Paralimni'],
   protaras:['Πρωταράς','Protaras'],troodos:['Τρόοδος','Troodos']
  };
