@@ -238,3 +238,9 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .tourist-information-actions a{color:#14817f;font-size:18px;font-weight:800}
 .tourist-information-actions .tourist-information-phone{color:#123c50;font-size:16px}
 @media(max-width:700px){.tourist-information-results{grid-template-columns:1fr}.tourist-information-card{padding:19px}.tourist-information-card h4{font-size:26px}.tourist-information-card p{font-size:15px}}
+
+
+/* Keep long multilingual Nightlife verification labels readable on narrow cards. */
+.city-directory-card-top{align-items:flex-start;flex-wrap:wrap}
+.city-directory-card-top small{min-width:0;max-width:100%;line-height:1.4;overflow-wrap:anywhere}
+@media(max-width:700px){.city-directory-card-top small{flex:1 1 100%;text-align:left}}
