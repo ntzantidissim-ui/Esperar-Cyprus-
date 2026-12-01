@@ -1,11 +1,50 @@
 {
-  "record_count": 144,
+  "checked_at": "2026-12-02",
+  "record_count": 273,
   "categories": {
     "attraction": 52,
     "beach": 64,
     "experience": 20,
-    "tourist_information_office": 8
+    "tourist_information_office": 8,
+    "nightlife": 38,
+    "restaurant": 91
   },
   "duplicate_ids": false,
+  "nightlife": {
+    "total": 38,
+    "outside_nicosia": 20,
+    "approved_non_english_languages": [
+      "el",
+      "de",
+      "fr",
+      "es",
+      "it",
+      "ru",
+      "ar",
+      "pl",
+      "zh"
+    ],
+    "all_nine_language_fields_complete": true,
+    "required_translation_fields": [
+      "name",
+      "locality",
+      "district",
+      "kind",
+      "description",
+      "notes"
+    ],
+    "records_with_structured_address": 38,
+    "records_with_english_address": 38,
+    "records_with_map_search": 38,
+    "records_with_source_url": 38,
+    "records_with_phone": 34,
+    "records_without_phone": 4,
+    "verified_coordinates": 0,
+    "operational_status_note": "Source linkage and published details do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
+    "csv_rows": 273,
+    "csv_nightlife_rows": 38,
+    "json_csv_field_mismatches": 0,
+    "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter"
+  },
   "errors": []
 }
