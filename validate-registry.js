@@ -13,7 +13,16 @@ for (const r of data.records) {
   if (['attraction','beach','restaurant','tourist_information_office'].includes(r.category) && !r.locality) errors.push(`${r.id}: missing physical locality`);
   if (r.category === 'experience' && !r.coverage_scope) errors.push(`${r.id}: missing coverage_scope`);
   if (r.category === 'nightlife' && /(?:ωράριο|opening hours|published hours)/i.test(r.address || '')) errors.push(`${r.id}: structured address contains opening-hours text`);
+  if (r.category === 'nightlife' && !r.address) errors.push(`${r.id}: missing structured address`);
   if (r.category === 'nightlife' && !r.english?.address) errors.push(`${r.id}: missing reviewed English address`);
+  if (r.category === 'nightlife' && !r.map_search) errors.push(`${r.id}: missing map search query`);
+  if (r.category === 'nightlife') {
+    for (const language of ['el','de','fr','es','it','ru','ar','pl','zh']) {
+      for (const field of ['name','locality','district','kind','description','notes']) {
+        if (!r.translations?.[language]?.[field]) errors.push(`${r.id}: missing Nightlife translation ${language}.${field}`);
+      }
+    }
+  }
   if (r.category === 'restaurant') {
     const sourceNotes = `${r.notes || ''} ${r.english?.notes || ''}`;
     const hasAddressSource = /(?:Διεύθυνση|Τοποθεσία|Address|Location)\\s*:/i.test(sourceNotes);
