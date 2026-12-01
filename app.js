@@ -56,16 +56,16 @@ fil:{navHome:'Home',navCities:'Mga Lungsod',navVillages:'Mga Nakatagong Hiyas',n
 const escapeHTML=value=>String(value??'').replace(/[&<>\"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}[ch]));
 
 const cityDirectoryCategories=[
- {id:'all',label:'Όλα',en:'All',icon:'✦'},
- {id:'attraction',label:'Αξιοθέατα',en:'Attractions',icon:'🏛️'},
- {id:'beach',label:'Παραλίες',en:'Beaches',icon:'🏖️'},
- {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',icon:'🍽️'},
- {id:'cafe',label:'Καφετέριες',en:'Cafés',icon:'☕'},
- {id:'bar',label:'Μπαρ',en:'Bars',icon:'🍸'},
- {id:'shop',label:'Καταστήματα',en:'Shops',icon:'🛍️'},
- {id:'accommodation',label:'Διαμονή',en:'Accommodation',icon:'🏨'},
- {id:'transport',label:'Μεταφορές',en:'Transport',icon:'🚕'},
- {id:'experience',label:'Εμπειρίες',en:'Experiences',icon:'🌿'}
+ {id:'all',label:'Όλα',en:'All',fr:'Tout',icon:'✦'},
+ {id:'attraction',label:'Αξιοθέατα',en:'Attractions',fr:'Sites touristiques',icon:'🏛️'},
+ {id:'beach',label:'Παραλίες',en:'Beaches',fr:'Plages',icon:'🏖️'},
+ {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',fr:'Restaurants',icon:'🍽️'},
+ {id:'cafe',label:'Καφετέριες',en:'Cafés',fr:'Cafés',icon:'☕'},
+ {id:'bar',label:'Μπαρ',en:'Bars',fr:'Bars',icon:'🍸'},
+ {id:'shop',label:'Καταστήματα',en:'Shops',fr:'Boutiques',icon:'🛍️'},
+ {id:'accommodation',label:'Διαμονή',en:'Accommodation',fr:'Hébergement',icon:'🏨'},
+ {id:'transport',label:'Μεταφορές',en:'Transport',fr:'Transports',icon:'🚕'},
+ {id:'experience',label:'Εμπειρίες',en:'Experiences',fr:'Expériences',icon:'🌿'}
 ];
 let belovedRegistryRecords=[];
 let belovedPartnerListings=[];
@@ -174,7 +174,7 @@ function renderTouristInformation(id){
   const address=r.address||[r.locality,r.district].filter(Boolean).join(' · ');
   const phone=r.phone?'<a class="tourist-information-phone" href="tel:'+escapeHTML(String(r.phone).replace(/[^+0-9]/g,''))+'">☎ '+escapeHTML(r.phone)+'</a>':'';
   const mapQuery=r.map_search||address||r.name||'';
-  const english=document.documentElement.lang==='en';return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>'+(english?'Information':'Πληροφορία')+'</span><small>'+(english?'Source to verify':'Πηγή προς επιβεβαίωση')+'</small></div><h4>'+escapeHTML(r.name||'')+'</h4><p>'+escapeHTML(r.description||'')+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">'+(english?'Map ↗':'Χάρτης ↗')+'</a>'+phone+'</div></article>';
+  const lang=document.documentElement.lang||'en';const words={fr:{info:'Informations',source:'Source à vérifier',map:'Carte'},en:{info:'Information',source:'Source to verify',map:'Map'}}[lang]||{info:'Information',source:'Source to verify',map:'Map'};const hasGreek=value=>/[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));const reviewed=r.english||{};const officeName=(lang!=='el'&&hasGreek(r.name)&&reviewed.name)?reviewed.name:r.name||'';const officeDescription=(lang!=='el'&&hasGreek(r.description)&&reviewed.description)?reviewed.description:r.description||'';return '<article class="tourist-information-card"><div class="tourist-information-card-top"><span>'+words.info+'</span><small>'+words.source+'</small></div><h4>'+escapeHTML(officeName)+'</h4><p>'+escapeHTML(officeDescription)+'</p>'+(address?'<p class="tourist-information-location">📍 '+escapeHTML(address)+'</p>':'')+'<div class="tourist-information-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">'+words.map+' ↗</a>'+phone+'</div></article>';
  }).join('');
 }
 function renderCityDirectory(id){
@@ -185,11 +185,11 @@ function renderCityDirectory(id){
  const all=[...records,...partners].map(r=>({...r,_category:cityCategoryFor(r)}));
  let active='all';
  function draw(){
-  const english=document.documentElement.lang==='en';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${english?c.en:c.label}</button>`).join('');
+  const lang=document.documentElement.lang||'en';const english=lang==='en';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${c[lang]||c.en}</button>`).join('');
   filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.category;draw()}));
   const visible=all.filter(r=>active==='all'||r._category===active);
   if(!visible.length){
-   results.innerHTML=english?`<div class="city-directory-empty"><strong>More listings are on the way</strong><p>There are no published listings in this category for this area yet. Explore the map or check back later.</p></div>`:`<div class="city-directory-empty"><strong>Η κατηγορία εμπλουτίζεται</strong><p>Δεν υπάρχουν ακόμη δημοσιευμένες καταχωρίσεις αυτής της κατηγορίας για την περιοχή. Μπορείς να δεις τον χάρτη ή να επιστρέψεις αργότερα.</p></div>`;
+   const empty=lang==='fr'?{title:'De nouvelles adresses arrivent bientôt',body:'Aucune adresse publiée dans cette catégorie pour le moment. Consultez la carte ou revenez plus tard.'}:{title:'More listings are on the way',body:'There are no published listings in this category for this area yet. Explore the map or check back later.'};results.innerHTML=`<div class="city-directory-empty"><strong>${empty.title}</strong><p>${empty.body}</p></div>`;
    return;
   }
   results.innerHTML=visible.map(r=>{
@@ -198,19 +198,19 @@ function renderCityDirectory(id){
    // Curated registry records carry reviewed English fields. Read those fields
    // directly at render time so a CMS/base-language value cannot replace them.
    const reviewed=r.english||{};
-   const rawName=(english&&reviewed.name)||r.name||r.title||'';
-   const rawDescription=(english&&reviewed.description)||r.description||r.kind||r.listing_type||'';
-   const locality=(english&&reviewed.locality)||r.locality;
-   const district=(english&&reviewed.district)||r.district;
+   const rawName=(lang!=='el'&&hasGreek(r.name||r.title)&&reviewed.name)||((english&&reviewed.name)||r.name||r.title||'');
+   const rawDescription=(lang!=='el'&&hasGreek(r.description||r.kind||r.listing_type)&&reviewed.description)||((english&&reviewed.description)||r.description||r.kind||r.listing_type||'');
+   const locality=(lang!=='el'&&hasGreek(r.locality)&&reviewed.locality)?reviewed.locality:((english&&reviewed.locality)||r.locality);
+   const district=(lang!=='el'&&hasGreek(r.district)&&reviewed.district)?reviewed.district:((english&&reviewed.district)||r.district);
    const rawLocation=[locality,r.area,district].filter(Boolean).join(' · ');
    // Only use a neutral fallback for partner entries that genuinely lack
    // an English version; curated attractions and places use reviewed copy above.
    const displayName=english&&hasGreek(rawName)?'Local listing':rawName;
-   const desc=english&&hasGreek(rawDescription)?'English description coming soon. Please contact the provider for details.':(rawDescription||(english?'Local listing':'Τοπική καταχώριση'));
-   const loc=english&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
+   const desc=english&&hasGreek(rawDescription)?'English description coming soon. Please contact the provider for details.':(rawDescription||(lang!=='el'?'Local listing':'Τοπική καταχώριση'));
+   const loc=lang!=='el'&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
    const mapQuery=r.map_search||[rawName,locality,district,'Cyprus'].filter(Boolean).join(' ');
-   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[english?'en':'label']||((english&&reviewed.kind)||r.kind)||(english?'Information':'Πληροφορία');
-   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(english?'Partner':'Συνεργάτης'):(english?'Source to verify':'Πηγή προς επιβεβαίωση')}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${english?'Map ↗':'Χάρτης ↗'}</a></div></article>`;
+   const category=cityDirectoryCategories.find(c=>c.id===r._category)?.[lang]||cityDirectoryCategories.find(c=>c.id===r._category)?.en||((english&&reviewed.kind)||r.kind)||(lang!=='el'?'Information':'Πληροφορία');const words=lang==='fr'?{partner:'Partenaire',source:'Source à vérifier',map:'Carte'}:{partner:'Partner',source:'Source to verify',map:'Map'};
+   return `<article class="city-directory-card"><div class="city-directory-card-top"><span>${category}</span><small>${status==='published'?(lang==='el'?'Συνεργάτης':words.partner):(lang==='el'?'Πηγή προς επιβεβαίωση':words.source)}</small></div><h4>${escapeHTML(displayName)}</h4><p>${escapeHTML(desc)}</p>${loc?`<p class="city-record-location">📍 ${escapeHTML(loc)}</p>`:''}<div class="city-record-links"><a href="https://www.openstreetmap.org/search?query=${encodeURIComponent(mapQuery)}" target="_blank" rel="noopener noreferrer">${lang==='el'?'Χάρτης':words.map} ↗</a></div></article>`;
   }).join('');
  }
  draw();
