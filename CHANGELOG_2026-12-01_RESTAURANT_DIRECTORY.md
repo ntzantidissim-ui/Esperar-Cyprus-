@@ -21,3 +21,7 @@
 
 - Added five taverns in Ayia Napa, Deryneia and Paralimni (Asylum Bar & Grill, Napa Tavern, The New Inn Tavern, To Liodendro Tavern and Tselingas Tavern) from the official Visit Cyprus / Deputy Ministry of Tourism Famagusta directory dated 16 February 2026.
 - Added the Deryneia locality aliases to the Paralimni destination matching so these district listings can be found from the nearest supported eastern-area guide; kept all five records explicitly not operationally verified.
+
+- Added 14 curated restaurant and tavern listings across all five districts: Anemomylos tis Aglantzias, Gia Souvlaki Opos Palia, Faros Tavern (Kaimakli), Demiourgiki Taverna To Patriko, Eftychia Tavern, Agios Amvrosios Tavern (Kofinou), Costas Koloni Tavern, Cousins Tavern (Pegeia), Letymbou Tavern, Foinikas Restaurant (Polis Chrysochous), Karatello Tavern, 7 Linoi Restaurant, Fresh House Restaurant and Pinch Restaurant, plus Passaggio Restaurant in Ayia Napa.
+- Used official Visit Cyprus business records, Deputy Ministry of Tourism district directories and official business websites; no unverified coordinates or accessibility claims were added.
+- All additions remain source-linked and not operationally verified.
