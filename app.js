@@ -97,7 +97,7 @@ async function loadBelovedCityDirectory(){
   // page limit cannot silently hide listings in less-popular towns.
   const areaNames=[...new Set(cities.flatMap(c=>[c.name,...cityAliases(c.id)]))];
   const responses=await Promise.all(areaNames.map(async area=>{
-   try{const url=new URL('/api/public/listings',location.origin);url.searchParams.set('area',area);url.searchParams.set('limit','60');
+   try{const url=new URL('/api/public/listings',location.origin);url.searchParams.set('area',area);url.searchParams.set('limit','60');url.searchParams.set('lang',document.documentElement.lang||'en');
     const res=await fetch(url,{headers:{Accept:'application/json'}});if(!res.ok)return [];
     const data=await res.json();return Array.isArray(data.listings)?data.listings:[];
    }catch{return [];}
