@@ -28,7 +28,7 @@ jobs:
 
       - name: Check JavaScript syntax
         run: |
-          for file in app.js attractions.js beaches.js experiences.js catalog.js listings.js dashboard.js server.js validate-languages.js validate-registry.js; do
+          for file in app.js language.js consent.js attractions.js beaches.js experiences.js catalog.js trip-planner.js partner.js portal.js listings.js dashboard.js server.js validate-languages.js validate-registry.js; do
             node --check "$file"
           done
 
