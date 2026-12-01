@@ -164,7 +164,7 @@ const BEACH_ENGLISH = {
  'paramali':{name:'Paramali Beach',locality:'Paramali – Akrotiri area',district:'Limassol',summary:'A coastal area also used for water sports when conditions permit. Check local access rules and restrictions.'},
  'white-river':{name:'White River Beach',locality:'Pegeia – Akamas',district:'Paphos',summary:'A natural beach in the Pegeia area. Access may be difficult and facilities are limited.'},
  'polys-latchi-cove':{name:'Polis Chrysochous Coastline',locality:'Polis Chrysochous',district:'Paphos',summary:'The wider coastal area of Polis Chrysochous. Confirm the exact location before setting out.'}};
-const hasGreekBeachText = value => /[\\u0370-\\u03FF\\u1F00-\\u1FFF]/.test(String(value||''));
+const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
  const t=BEACH_ENGLISH[b.id]||{},out={...b};
