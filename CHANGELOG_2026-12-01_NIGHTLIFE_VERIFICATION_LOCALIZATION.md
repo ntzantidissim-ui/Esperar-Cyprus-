@@ -17,3 +17,18 @@
 - Rewrote 17 Nightlife descriptions that had been incorrectly left in English in the Greek language field; the Greek source description and `translations.el.description` now match.
 - Synchronized the 17 corrected descriptions in `data-registry.csv` with `data-registry.json`.
 - Strengthened `validate-languages.js` so future Nightlife entries fail validation if their Greek description is not actually written in Greek.
+
+
+## 2 December 2026 — Nightlife final quality assurance
+
+- Completed a focused QA pass across all 38 Nightlife records (20 outside Nicosia).
+- Confirmed that every Nightlife record has a structured address, reviewed English address, map-search query and source URL.
+- Confirmed that all 38 records contain name, locality, district, kind, description and notes in all nine approved non-English languages: Greek, German, French, Spanish, Italian, Russian, Arabic, Polish and Chinese.
+- Confirmed that the 273-row JSON registry and CSV registry match across the checked source fields, including all 38 Nightlife records.
+- Confirmed that the existing city-directory UI maps the `nightlife` registry category to the existing `bar` / Nightlife filter. No additional top-level section was introduced.
+- Confirmed that 34 of 38 records have a sourced phone number; no unsupported phone numbers were added.
+- No coordinates were invented. All 38 records retain a map-search query; verified coordinates remain empty until supported by a reliable geospatial source.
+- Strengthened `validate-registry.js` to fail if a Nightlife record lacks its structured address, map-search query or any of the six required fields in one of the nine approved languages.
+- Refreshed `DATA_REGISTRY_QA_REPORT.json` and `DATA_REGISTRY_GUIDE_EL.md` to reflect the 273-record registry and current Nightlife QA results.
+- Official licensing cross-reference: the Deputy Ministry of Tourism's Catering and Entertainment Establishments List, published 22/06/2026, with the referenced district PDFs dated 19/06/2026: https://www.gov.cy/tourism/en/documents/catering-and-entertainment-establishments-list/
+- Operational caveat retained: source-linked information and licensing-directory inclusion do not independently confirm that a venue is currently open. Opening hours, seasonal operation and availability must be confirmed directly.
