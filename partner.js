@@ -31,7 +31,8 @@ form.addEventListener("submit",async event=>{
   const response=await fetch("/api/partners/apply",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(data)});
   const result=await response.json(); if(!response.ok) throw new Error(result.error||(document.documentElement.lang==="el"?"Η υποβολή απέτυχε.":"Submission failed."));
   const isGreek=document.documentElement.lang==="el";
-  const safeMessage=isGreek?(result.message||"Η αίτηση υποβλήθηκε."):"Your application was submitted.";
+  const englishSuccessMessages={"Η αίτησή σου καταχωρίστηκε για έλεγχο. Η υποβολή δεν σημαίνει αυτόματη έγκριση.":"Your application has been submitted for review. Submission does not mean automatic approval."};
+  const safeMessage=isGreek?(result.message||"Η αίτηση υποβλήθηκε."):(englishSuccessMessages[result.message]||"Your application has been submitted for review. Submission does not mean automatic approval.");
   statusEl.textContent=isGreek?safeMessage+" Κωδικός αίτησης: "+result.applicationId:safeMessage+" Application reference: "+result.applicationId; statusEl.style.color="#147b73"; form.reset();
  }catch(error){
   const isGreek=document.documentElement.lang==="el";
