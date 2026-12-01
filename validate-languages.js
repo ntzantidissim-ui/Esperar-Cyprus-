@@ -4,7 +4,7 @@ const root = __dirname;
 const languages = ['en','el','es','it','zh','ja','ar','tr','de','fr','pt','hi','fi','sv','da','pl','ro','bg','fil'];
 const requiredKeys = ['loading','attractionCount','beachCount','noAttractions','noBeaches','searching','listingOne','listingMany','noListings','serverError','map','source','official','access','full','partial','notListed','award','notAwarded','accommodation','restaurant','transport','tour','activity','other'];
 const ui = fs.readFileSync(path.join(root,'language-ui.js'),'utf8');
-const server = fs.readFileSync(path.join(root,'server/src/server.js'),'utf8');
+const server = fs.readFileSync(path.join(root,'server.js'),'utf8');
 const errors=[];
 for (const code of languages) {
   const marker = new RegExp(`${code}:\\{`);
