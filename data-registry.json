@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-01",
-  "record_count": 168,
+  "record_count": 169,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -4311,6 +4311,31 @@
         "kind": "Traditional Cypriot tavern",
         "description": "A traditional Cypriot tavern in Egkomi, serving Cypriot meze, individual portions and live music. The website states that its history began in 1970.",
         "notes": "Address: 6–8 Archiepiskopou Makariou III Square, Egkomi, Nicosia, Cyprus. Phone: +357 22 352898. Email: info@plakataverncy.com. Opening hours: Monday closed; Tuesday–Thursday 19:30–00:00; Friday–Saturday 19:30–01:00; Sunday closed."
+      }
+    },
+    {
+      "id": "to-anamma-nicosia",
+      "category": "restaurant",
+      "name": "To Anamma",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Ελληνική και κυπριακή κουζίνα",
+      "description": "Εστιατόριο στην καρδιά της οδού Λήδρας, με ελληνική και κυπριακή κουζίνα. Η επίσημη ιστοσελίδα περιγράφει εσωτερικό χώρο εστιατορίου και εσωτερική αυλή.",
+      "source_url": "https://toanamma.com/",
+      "source_type": "official_website",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-01",
+      "map_search": "To Anamma, Ledra Street, Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Η επίσημη ιστοσελίδα αναφέρει ελληνική και κυπριακή κουζίνα στην καρδιά της οδού Λήδρας. Διαθέτει online παραγγελίες delivery/takeaway και online κρατήσεις. Η ακριβής διεύθυνση, το τηλέφωνο και το ωράριο δεν εμφανίζονται στο αναγνώσιμο περιεχόμενο της ιστοσελίδας.",
+      "english": {
+        "name": "To Anamma",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Greek and Cypriot cuisine",
+        "description": "A restaurant in the heart of Ledra Street serving Greek and Cypriot cuisine. The official website describes an indoor restaurant and an inner courtyard.",
+        "notes": "The official website describes Greek and Cypriot cuisine in the heart of Ledra Street. Online delivery/takeaway orders and table reservations are available. The exact street address, phone number and opening hours are not shown in the readable website content."
       }
     }
   ]
