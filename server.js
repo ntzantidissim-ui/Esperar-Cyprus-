@@ -416,7 +416,7 @@ app.patch("/api/admin/content/:id", requireAdmin, (req, res) => {
    const language = String(req.body.language || "");
    if (!CONTENT_LANGUAGES.has(language)) return res.status(400).json({ error: "Unsupported translation language." });
    const input = req.body.translation || {}, translated = {};
-   for (const [field, max] of Object.entries({ name: 180, locality: 120, kind: 120, description: 5000 })) if (Object.hasOwn(input, field)) translated[field] = cleanContentText(input[field], max, `translation.${field}`);
+   for (const [field, max] of Object.entries({ name: 180, locality: 120, kind: 120, description: 5000, address: 300 })) if (Object.hasOwn(input, field)) translated[field] = cleanContentText(input[field], max, `translation.${field}`);
    translations[language] = { ...(translations[language] || {}), ...translated, updated_at: new Date().toISOString() };
   }
   const status = req.body.status === undefined ? current.status : String(req.body.status);
@@ -494,7 +494,7 @@ app.get("/api/public/content", (req, res) => {
    source_url: data.source_url || "", map_search: data.map_search || "",
    award: data.award || "", accessibility: data.accessibility || "Δεν αναφέρεται",
    accessibility_status: data.accessibility_status || "not_assessed",
-   address: data.address || "", phone: data.phone || "", coverage_scope: data.coverage_scope || "",
+   address: translated.address || data.address || "", phone: data.phone || "", coverage_scope: data.coverage_scope || "",
    coordinates: publicCoordinates(data),
    coordinate_status: data.coordinate_status || "unverified",
    coordinate_source_url: data.coordinate_source_url || "", coordinate_verified_at: data.coordinate_verified_at || ""
