@@ -39,7 +39,7 @@ jobs:
 
       - name: Validate English city directory content
         run: |
-          node -e 'const d=JSON.parse(require("fs").readFileSync("data-registry.json","utf8")); if (!Array.isArray(d.records) || d.records.length !== 144 || d.records.some(r => !r.english || !r.english.name || !r.english.description)) { console.error("English directory coverage check failed"); process.exit(1); } console.log("English content verified for " + d.records.length + " curated records.");'
+          node -e 'const d=JSON.parse(require("fs").readFileSync("data-registry.json","utf8")); if (!Array.isArray(d.records) || d.records.length !== d.record_count || d.records.length < 144 || d.records.some(r => !r.english || !r.english.name || !r.english.description)) { console.error("English directory coverage check failed"); process.exit(1); } console.log("English content verified for " + d.records.length + " curated records.");'
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
