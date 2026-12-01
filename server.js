@@ -490,6 +490,7 @@ app.get("/api/public/content", (req, res) => {
    id: row.id, category: row.category,
    name: translated.name || data.name || "",
    base_name: data.name || "",
+   translated_fields: Object.keys(translated),
    locality: translated.locality || data.locality || "",
    district: data.district || "",
    kind: translated.kind || data.kind || "",
