@@ -222,3 +222,18 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
     font-size:13px;
   }
 }
+
+/* Prominent tourist-information office panel directly below Food & Nightlife. */
+.tourist-information-section{margin:28px 0 22px;padding:24px 0 8px;border-top:1px solid #e7e5df}
+.tourist-information-head h3{font:700 27px Georgia,serif;margin:7px 0 16px;color:#123c50}
+.tourist-information-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tourist-information-card{background:#fff;border:1px solid #e7e5df;border-radius:22px;padding:22px;box-shadow:0 6px 20px rgba(23,58,75,.06)}
+.tourist-information-card-top{display:flex;justify-content:space-between;gap:12px;color:#987744;font-size:14px;font-weight:800}
+.tourist-information-card-top small{color:#7a858a;font-size:13px;font-weight:500}
+.tourist-information-card h4{font:700 30px Georgia,serif;margin:18px 0;color:#123c50}
+.tourist-information-card p{font-size:17px;color:#5b6d76;line-height:1.6;margin:10px 0}
+.tourist-information-location{margin-top:16px!important}
+.tourist-information-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:18px}
+.tourist-information-actions a{color:#14817f;font-size:18px;font-weight:800}
+.tourist-information-actions .tourist-information-phone{color:#123c50;font-size:16px}
+@media(max-width:700px){.tourist-information-results{grid-template-columns:1fr}.tourist-information-card{padding:19px}.tourist-information-card h4{font-size:26px}.tourist-information-card p{font-size:15px}}
