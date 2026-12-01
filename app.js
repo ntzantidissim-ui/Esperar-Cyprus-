@@ -5,7 +5,7 @@ const IMG={
  paphos:'IMG_9222.JPG',
  'ayia-napa':'IMG_9223.JPG',
  troodos:'IMG_9232(1).jpeg',
- paralimni:'IMG_9231.JPG',
+ paralimni:'',
  protaras:'IMG_9231.JPG',
  kyrenia:''
 };
