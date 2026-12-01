@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = path.dirname(fileURLToPath(import.meta.url));
-const languages = ['en','el','es','it','zh','ja','ar','tr','de','fr','pt','hi','fi','sv','da','pl','ro','bg','fil'];
+const languages = ['en','el','de','fr','es','it','ru','ar','pl','zh'];
 const requiredKeys = ['loading','attractionCount','beachCount','noAttractions','noBeaches','searching','listingOne','listingMany','noListings','serverError','map','source','official','access','full','partial','notListed','award','notAwarded','accommodation','restaurant','transport','tour','activity','other'];
 const ui = fs.readFileSync(path.join(root,'language-ui.js'),'utf8');
 const server = fs.readFileSync(path.join(root,'server.js'),'utf8');
@@ -28,7 +28,7 @@ for (const page of ['attractions.html','beaches.html','catalog.html','experience
   if (!html.includes('language-ui.js')) errors.push(`${page}: missing shared language runtime`);
   const matches=[...html.matchAll(/<option value="([a-z]+)">/g)].map(m=>m[1]);
   const found=languages.filter(code=>matches.includes(code));
-  if (found.length !== 19) errors.push(`${page}: expected 19 language options, found ${found.length}`);
+  if (found.length !== languages.length) errors.push(`${page}: expected ${languages.length} approved language options, found ${found.length}`);
 }
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log(JSON.stringify({languages:languages.length,requiredDynamicKeys:requiredKeys.length,pagesChecked:7,status:'PASS'},null,2));
