@@ -699,7 +699,7 @@ app.get("/api/public/listings", (req,res) => {
 app.get("/api/partner/listings", requirePartner, (req,res) => {
  const rows=db.prepare("SELECT * FROM partner_listings WHERE application_id=? ORDER BY updated_at DESC").all(req.partnerAccount.application_id);
  const images=db.prepare("SELECT id, listing_id, filename, original_name, thumb_filename, display_filename, large_filename FROM partner_listing_images WHERE listing_id IN (SELECT id FROM partner_listings WHERE application_id=?)").all(req.partnerAccount.application_id);
- res.json({listings:rows.map(row=>({...row,images:images.filter(img=>img.listing_id===row.id).map(img=>({...img,
+ res.json({listings:rows.map(row=>({...row,translations:JSON.parse(row.translations_json||"{}"),images:images.filter(img=>img.listing_id===row.id).map(img=>({...img,
   url:`/media/partner/${img.display_filename || img.filename}`,
   thumbUrl:img.thumb_filename?`/media/partner/derived/${img.thumb_filename}`:null,
   largeUrl:img.large_filename?`/media/partner/derived/${img.large_filename}`:`/media/partner/${img.filename}`,
@@ -711,12 +711,15 @@ app.post("/api/partner/listings", requirePartner, (req,res,next) => {
  const title=cleanText(req.body?.title,120), listingType=cleanText(req.body?.listingType,40);
  const area=cleanText(req.body?.area,120), description=cleanText(req.body?.description,2000);
  const priceNote=cleanText(req.body?.priceNote,160);
+ const translations={en:{title:cleanText(req.body?.title_en,120),area:cleanText(req.body?.area_en,120),description:cleanText(req.body?.description_en,2000),price_note:cleanText(req.body?.price_note_en,160)}};
+ for(const key of Object.keys(translations.en))if(!translations.en[key])delete translations.en[key];
+ if(!Object.keys(translations.en).length)delete translations.en;
  const allowed=["accommodation","restaurant","transport","tour","activity","other"];
  if(!title || !area || !description || !allowed.includes(listingType)) return res.status(400).json({error:"Συμπλήρωσε τίτλο, κατηγορία, περιοχή και περιγραφή."});
  const id=crypto.randomUUID(), now=new Date().toISOString(), saved=[];
  try {
-  db.prepare("INSERT INTO partner_listings (id,application_id,title,listing_type,area,description,price_note,status,created_at,updated_at) VALUES (?,?,?,?,?,?,?,'pending_review',?,?)")
-   .run(id,req.partnerAccount.application_id,title,listingType,area,description,priceNote,now,now);
+  db.prepare("INSERT INTO partner_listings (id,application_id,title,listing_type,area,description,price_note,translations_json,status,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?,'pending_review',?,?)")
+   .run(id,req.partnerAccount.application_id,title,listingType,area,description,priceNote,JSON.stringify(translations),now,now);
   for(const file of (req.files||[])) {
    const detected=imageType(file.buffer);
    if(!detected) throw new Error("Ένα αρχείο δεν είναι έγκυρη εικόνα JPG, PNG ή WebP.");
@@ -741,11 +744,18 @@ app.patch("/api/partner/listings/:id", requirePartner, (req,res) => {
  const listing=listingForPartner(req.params.id,req.partnerAccount.application_id);
  if(!listing) return res.status(404).json({error:"Δεν βρέθηκε η καταχώριση."});
  const limits={title:120,area:120,description:2000,price_note:160};
- const updates={};
+ const updates={};let translationChanged=false;
  for(const [key,max] of Object.entries(limits)) if(req.body?.[key]!==undefined) {
   if(typeof req.body[key]!=="string" || req.body[key].trim().length>max) return res.status(400).json({error:"Έλεγξε τα πεδία και τα όρια χαρακτήρων."});
   updates[key]=req.body[key].trim();
  }
+ const translationFields={title_en:"title",area_en:"area",description_en:"description",price_note_en:"price_note"};
+ const translations=JSON.parse(listing.translations_json||"{}"),english={...(translations.en||{})};
+ for(const [input,field] of Object.entries(translationFields))if(req.body?.[input]!==undefined){
+  if(typeof req.body[input]!=="string"||req.body[input].trim().length>limits[field])return res.status(400).json({error:"Check the English translation fields and their length limits."});
+  const value=req.body[input].trim();if(value)english[field]=value;else delete english[field];translationChanged=true;
+ }
+ if(translationChanged){if(Object.keys(english).length)translations.en=english;else delete translations.en;updates.translations_json=JSON.stringify(translations);}
  if(!Object.keys(updates).length) return res.status(400).json({error:"Δεν υπάρχουν αλλαγές."});
  updates.status="pending_review"; updates.updated_at=new Date().toISOString();
  const sets=Object.keys(updates).map(k=>`${k}=?`).join(", ");
