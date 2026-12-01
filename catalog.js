@@ -7,6 +7,9 @@ function card(item){const image=item.images?.[0];return `<article class="listing
 async function load(){const params=new URLSearchParams();params.set("lang",document.documentElement.lang||"en");if($("q").value.trim())params.set("q",$("q").value.trim());if($("type").value)params.set("type",$("type").value);if($("area").value)params.set("area",$("area").value);$("results").innerHTML=`<p class="empty">${ui('searching')}</p>`;
  try{const response=await fetch(`/api/public/listings?${params}`,{headers:{Accept:"application/json"}});if(!response.ok)throw new Error(ui("serverError"));const data=await response.json();$("resultCount").textContent=`${data.count} ${ui(data.count===1?"listingOne":"listingMany")}`;$("results").innerHTML=data.listings.length?data.listings.map(card).join(""):`<p class="empty">${ui('noListings')}</p>`;}
  catch(error){$("resultCount").textContent="";$("results").innerHTML=`<p class="empty">${escapeHtml(error.message)}</p>`;}}
+const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos"};
+function applyCatalogAreaLabels(){const english=document.documentElement.lang!=="el";[...$("area").options].forEach(option=>{if(catalogAreaLabels[option.value])option.textContent=english?catalogAreaLabels[option.value]:option.value;});}
+applyCatalogAreaLabels();
 function delayedLoad(){clearTimeout(timer);timer=setTimeout(load,250);}
 $("q").addEventListener("input",delayedLoad);$("type").addEventListener("change",load);$("area").addEventListener("change",load);$("clear").addEventListener("click",()=>{$("q").value="";$("type").value="";$("area").value="";load();});load();
-document.addEventListener('beloved:languagechange',load);
+document.addEventListener('beloved:languagechange',()=>{applyCatalogAreaLabels();load();});
