@@ -671,22 +671,28 @@ app.get("/api/public/listings", (req,res) => {
  const type=allowed.includes(String(req.query.type||""))?String(req.query.type):"";
  const area=String(req.query.area||"").trim().slice(0,80);
  const search=String(req.query.q||"").trim().slice(0,100);
+ const language=normalizeLanguage(req.query.lang);
  const limit=Math.min(60,Math.max(1,Number.parseInt(req.query.limit,10)||48));
  const where=["l.status='published'"]; const params=[];
  if(type){where.push("l.listing_type=?");params.push(type);}
  if(area){where.push("l.area LIKE ?");params.push(`%${area}%`);}
  if(search){where.push("(l.title LIKE ? OR l.description LIKE ? OR l.area LIKE ?)");const q=`%${search}%`;params.push(q,q,q);}
- const rows=db.prepare(`SELECT l.id,l.title,l.listing_type,l.area,l.description,l.price_note,l.updated_at
+ const rows=db.prepare(`SELECT l.id,l.title,l.listing_type,l.area,l.description,l.price_note,l.translations_json,l.updated_at
   FROM partner_listings l WHERE ${where.join(" AND ")} ORDER BY l.updated_at DESC LIMIT ?`).all(...params,limit);
- if(!rows.length) return res.json({listings:[],count:0});
+ if(!rows.length) return res.json({listings:[],count:0,language});
  const ids=rows.map(x=>x.id); const marks=ids.map(()=>"?").join(",");
  const images=db.prepare(`SELECT id,listing_id,filename,thumb_filename,display_filename,large_filename FROM partner_listing_images WHERE listing_id IN (${marks}) ORDER BY created_at ASC`).all(...ids);
  res.setHeader("Cache-Control","public, max-age=60, stale-while-revalidate=300");
- res.json({count:rows.length,listings:rows.map(row=>({...row,images:images.filter(img=>img.listing_id===row.id).map(img=>({
-  thumbUrl:img.thumb_filename?`/media/partner/derived/${img.thumb_filename}`:`/media/partner/${img.filename}`,
-  imageUrl:img.display_filename?`/media/partner/derived/${img.display_filename}`:`/media/partner/${img.filename}`,
-  largeUrl:img.large_filename?`/media/partner/derived/${img.large_filename}`:`/media/partner/${img.filename}`
- }))}))});
+ res.setHeader("Vary","Accept-Language");
+ res.json({count:rows.length,language,listings:rows.map(row=>{
+  const translations=JSON.parse(row.translations_json||"{}"),translated=language!=="auto"?(translations[language]||{}):{};
+  const {translations_json,...base}=row;
+  return {...base,title:translated.title||row.title,area:translated.area||row.area,description:translated.description||row.description,price_note:translated.price_note||row.price_note,images:images.filter(img=>img.listing_id===row.id).map(img=>({
+   thumbUrl:img.thumb_filename?`/media/partner/derived/${img.thumb_filename}`:`/media/partner/${img.filename}`,
+   imageUrl:img.display_filename?`/media/partner/derived/${img.display_filename}`:`/media/partner/${img.filename}`,
+   largeUrl:img.large_filename?`/media/partner/derived/${img.large_filename}`:`/media/partner/${img.filename}`
+  }))};
+ })});
 });
 
 // Partner-owned listings. New or edited listings remain pending_review until owner approval.
