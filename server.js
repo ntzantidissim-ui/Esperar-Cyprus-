@@ -100,7 +100,8 @@ CREATE TABLE IF NOT EXISTS partner_sessions (
 db.exec(`CREATE TABLE IF NOT EXISTS partner_listings (
  id TEXT PRIMARY KEY, application_id TEXT NOT NULL, title TEXT NOT NULL,
  listing_type TEXT NOT NULL, area TEXT NOT NULL, description TEXT NOT NULL,
- price_note TEXT NOT NULL DEFAULT '', status TEXT NOT NULL DEFAULT 'pending_review',
+ price_note TEXT NOT NULL DEFAULT '', translations_json TEXT NOT NULL DEFAULT '{}',
+ status TEXT NOT NULL DEFAULT 'pending_review',
  created_at TEXT NOT NULL, updated_at TEXT NOT NULL
 );
 CREATE TABLE IF NOT EXISTS partner_listing_images (
@@ -136,6 +137,8 @@ if (fs.existsSync(registryPath)) {
  const seedMany = db.transaction(rows => { for (const row of rows) seedContent.run(row.id, row.category, JSON.stringify(row), now, now); });
  seedMany(Array.isArray(registry.records) ? registry.records : []);
 }
+const listingColumns = new Set(db.prepare("PRAGMA table_info(partner_listings)").all().map(c => c.name));
+if (!listingColumns.has("translations_json")) db.exec("ALTER TABLE partner_listings ADD COLUMN translations_json TEXT NOT NULL DEFAULT '{}'");
 // Backward-compatible migration for databases created by earlier ZIP versions.
 const imageColumns = new Set(db.prepare("PRAGMA table_info(partner_listing_images)").all().map(c => c.name));
 for (const column of ["thumb_filename", "display_filename", "large_filename"]) {
