@@ -25,9 +25,9 @@
   <a class="brand" href="#home" aria-label="Cyprus home"><span class="heart">♡</span><span><b>Cyprus</b><small>DISCOVER THE ISLAND OF LOVE</small></span></a>
   <nav class="nav" aria-label="Main navigation">
     <a href="#home" data-i18n="navHome">Αρχική</a>
-    <details class="nav-dropdown"><summary data-i18n="navCities">Προορισμοί</summary><div class="nav-menu"><a href="#cities">Πόλεις & περιοχές</a><a href="#villages">Παραδοσιακά χωριά</a><a href="#belovedCyprusMap">Χάρτης Κύπρου</a></div></details>
-    <details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html">Αξιοθέατα</a><a href="beaches.html">Παραλίες</a><a href="experiences.html">Δραστηριότητες</a></div></details>
-    <a href="catalog.html">Διαμονή</a><a href="catalog.html">Εστιατόρια</a><a href="#belovedCyprusMap">Χάρτης</a>
+    <details class="nav-dropdown"><summary data-i18n="navCities">Προορισμοί</summary><div class="nav-menu"><a href="#cities" data-i18n="navCityAreas">Cities & areas</a><a href="#villages" data-i18n="navTraditionalVillages">Traditional villages</a><a href="#belovedCyprusMap" data-i18n="navCyprusMap">Cyprus map</a></div></details>
+    <details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html" data-i18n="navAttractions">Attractions</a><a href="beaches.html" data-i18n="navBeaches">Beaches</a><a href="experiences.html" data-i18n="navActivities">Activities</a></div></details>
+    <a href="catalog.html" data-i18n="navAccommodation">Accommodation</a><a href="catalog.html" data-i18n="navRestaurants">Restaurants</a><a href="#belovedCyprusMap" data-i18n="navMap">Map</a>
   </nav>
   
   <select id="lang" aria-label="Language">
@@ -45,18 +45,18 @@
     <h1>Cyprus</h1>
     <div class="hero-brandline"><span></span>DISCOVER THE ISLAND OF LOVE<span></span></div>
     <p data-i18n="heroText">Ανακάλυψε την αυθεντική Κύπρο</p>
-    <div class="hero-subtitle">Παραλίες · Πολιτισμός · Φύση · Γεύσεις · Εμπειρίες</div>
+    <div class="hero-subtitle" data-i18n="heroSubtitle">Beaches · Culture · Nature · Food · Experiences</div>
     <div class="searchbar"><input id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Πού θα ήθελες να ταξιδέψεις στην Κύπρο;"/><button id="searchBtn" data-i18n="search">Ανακάλυψε <span>→</span></button></div>
   </div>
 </section>
 
 <section class="feature-strip" aria-label="Explore Cyprus categories">
-  <a href="catalog.html"><span class="feature-icon">♧</span><b>Διαμονή</b></a>
-  <a href="catalog.html"><span class="feature-icon">♜</span><b>Εστιατόρια</b></a>
-  <a href="beaches.html"><span class="feature-icon">☂</span><b>Παραλίες</b></a>
-  <a href="experiences.html"><span class="feature-icon">♧</span><b>Φύση & Βουνά</b></a>
-  <a href="attractions.html"><span class="feature-icon">♙</span><b>Πολιτισμός</b></a>
-  <a href="experiences.html"><span class="feature-icon">☆</span><b>Εμπειρίες</b></a>
+  <a href="catalog.html"><span class="feature-icon">♧</span><b data-i18n="navAccommodation">Accommodation</b></a>
+  <a href="catalog.html"><span class="feature-icon">♜</span><b data-i18n="navRestaurants">Restaurants</b></a>
+  <a href="beaches.html"><span class="feature-icon">☂</span><b data-i18n="navBeaches">Beaches</b></a>
+  <a href="experiences.html"><span class="feature-icon">♧</span><b data-i18n="featureNature">Nature & Mountains</b></a>
+  <a href="attractions.html"><span class="feature-icon">♙</span><b data-i18n="featureCulture">Culture</b></a>
+  <a href="experiences.html"><span class="feature-icon">☆</span><b data-i18n="navActivities">Activities</b></a>
 </section>
 
 <section id="cities" class="section wrap">
@@ -64,12 +64,12 @@
   <div id="cityGrid" class="card-grid"></div>
 </section>
 <section class="experience-showcase">
-  <div class="wrap"><h2>Ζήσε την Κύπρο με τον δικό σου τρόπο</h2>
+  <div class="wrap"><h2 data-i18n="experienceShowcaseTitle">Experience Cyprus your way</h2>
     <div class="experience-cards">
-      <a class="experience-card exp-beaches" href="beaches.html"><span>Παραλίες <b>→</b></span></a>
-      <a class="experience-card exp-sights" href="attractions.html"><span>Αξιοθέατα <b>→</b></span></a>
-      <a class="experience-card exp-food" href="catalog.html"><span>Γεύσεις <b>→</b></span></a>
-      <a class="experience-card exp-activities" href="experiences.html"><span>Δραστηριότητες <b>→</b></span></a>
+      <a class="experience-card exp-beaches" href="beaches.html"><span><span data-i18n="navBeaches">Beaches</span> <b>→</b></span></a>
+      <a class="experience-card exp-sights" href="attractions.html"><span><span data-i18n="navAttractions">Attractions</span> <b>→</b></span></a>
+      <a class="experience-card exp-food" href="catalog.html"><span><span data-i18n="featureFood">Food & Flavours</span> <b>→</b></span></a>
+      <a class="experience-card exp-activities" href="experiences.html"><span><span data-i18n="navActivities">Activities</span> <b>→</b></span></a>
     </div>
   </div>
 </section>
@@ -171,12 +171,12 @@
       <article><h3>🍽️ <span data-i18n="foodNightlife">Food & Nightlife</span></h3><p id="destFood"></p></article>
     </div>
     <section class="tourist-information-section" id="touristInformationSection" hidden>
-      <div class="tourist-information-head"><span class="eyebrow">VISITOR INFORMATION</span><h3>Γραφείο Τουριστικών Πληροφοριών</h3></div>
+      <div class="tourist-information-head"><span class="eyebrow">VISITOR INFORMATION</span><h3 data-i18n="touristInformationOffice">Tourist Information Office</h3></div>
       <div class="tourist-information-results" id="touristInformationResults" aria-live="polite"></div>
     </section>
     <section class="city-directory-section" id="cityDirectorySection">
       <div class="city-directory-head"><span class="eyebrow">DISCOVER THE CITY</span><h3 data-i18n="cityDirectoryTitle">Explore places & local services</h3><p data-i18n="cityDirectoryIntro">Discover attractions, beaches and useful local services in the area.</p></div>
-      <div class="city-directory-filters" id="cityDirectoryFilters" role="group" aria-label="Κατηγορίες πόλης"></div>
+      <div class="city-directory-filters" id="cityDirectoryFilters" role="group" aria-label="City categories" data-i18n-aria-label="cityCategories"></div>
       <div class="city-directory-results" id="cityDirectoryResults" aria-live="polite"></div>
       <p class="city-directory-disclaimer" data-i18n="cityDirectoryDisclaimer">Listings come from the content registry or published partner listings. A listed source does not guarantee current operation, opening hours or availability. Please confirm directly before visiting.</p>
     </section>
