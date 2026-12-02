@@ -86,6 +86,7 @@ const cityDirectoryCategories=[
 ];
 let belovedRegistryRecords=[];
 let belovedPartnerListings=[];
+let belovedDirectoryReady=Promise.resolve();
 async function loadBelovedCityDirectory(){
  try{
   const registryRes=await fetch('/data-registry.json',{headers:{Accept:'application/json'}});
@@ -604,52 +605,78 @@ function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};doc
  ['consularCity','emergencyCity'].forEach(id=>{const select=document.getElementById(id);if(select)[...select.options].forEach(option=>{if(cityLabels[option.value])option.textContent=cityLabels[option.value]})});
   document.dispatchEvent(new CustomEvent('beloved:languagechange',{detail:{language:lang}}));
 }
-function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
+function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();}
+function searchCategoryLabel(record,lang){
+ const raw=String(record.category||record.kind||'').toLowerCase();
+ const labels={en:{accommodation:'Accommodation',restaurant:'Restaurant',cafe:'Cafe & brunch',nightlife:'Nightlife',beach:'Beach',attraction:'Attraction',experience:'Experience',village:'Village',shop:'Shop',tourist_information_office:'Tourist information',consulate:'Consulate',embassy:'Embassy'},el:{accommodation:'Κατάλυμα',restaurant:'Εστιατόριο',cafe:'Καφέ & brunch',nightlife:'Νυχτερινή ζωή',beach:'Παραλία',attraction:'Αξιοθέατο',experience:'Εμπειρία',village:'Χωριό',shop:'Κατάστημα',tourist_information_office:'Τουριστικές πληροφορίες',consulate:'Προξενείο',embassy:'Πρεσβεία'}};
+ const d=labels[lang]||labels.en;
+ if(raw.includes('hotel')||raw.includes('accommodation')||raw.includes('lodging'))return d.accommodation;
+ if(raw.includes('restaurant'))return d.restaurant;if(raw.includes('cafe')||raw.includes('coffee'))return d.cafe;
+ if(raw.includes('nightlife')||raw.includes('bar')||raw.includes('club'))return d.nightlife;
+ if(raw.includes('beach'))return d.beach;if(raw.includes('attraction')||raw.includes('archaeological')||raw.includes('museum'))return d.attraction;
+ if(raw.includes('experience')||raw.includes('activity'))return d.experience;if(raw.includes('village'))return d.village;
+ if(raw.includes('shop')||raw.includes('store'))return d.shop;if(raw.includes('tourist_information'))return d.tourist_information_office;
+ if(raw.includes('consul'))return d.consulate;if(raw.includes('embass'))return d.embassy;
+ return raw?raw.replace(/_/g,' '):(lang==='el'?'Καταχώριση':'Listing');
+}
 function doSearch(){
  const input=document.querySelector('#searchInput'),q=String(input?.value||'').trim();
- const host=document.getElementById('searchResults');
- const hero=document.querySelector('.hero');
- const cards=[...document.querySelectorAll('.city-card')];
- cards.forEach(card=>card.classList.remove('hidden-search'));
- if(!q){if(host){host.hidden=true;host.innerHTML='';}hero?.classList.remove('search-open');return;}
- const query=normalizeSearchText(q);
- if(!query)return;
- const cityMatches=cities.filter(c=>normalizeSearchText([c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id)].join(' ')).includes(query));
- const searchableRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[])];
- const seen=new Set();
- const matches=searchableRecords.filter(r=>{
-  const id=String(r.id||r.listing_id||'');if(id&&seen.has(id))return false;if(id)seen.add(id);
-  const fields=[r.name,r.title,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.english?.name,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>[t.name,t.description,t.locality])];
-  const searchable=normalizeSearchText(fields.filter(Boolean).join(' '));
-  return searchable.includes(query);
+ const host=document.getElementById('searchResults'),hero=document.querySelector('.hero'),cards=[...document.querySelectorAll('.city-card')];
+ if(!q){if(host){host.hidden=true;host.innerHTML='';}hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));return;}
+ const query=normalizeSearchText(q),terms=query.split(' ').filter(Boolean);if(!query)return;
+ const lang=document.documentElement.lang||'en',isGreek=lang==='el';
+ const tokensMatch=value=>{const hay=normalizeSearchText(value);return terms.every(term=>hay.includes(term));};
+ const cityMatches=cities.filter(c=>tokensMatch([c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id)].join(' ')));
+ const allRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[])],seen=new Set();
+ const matches=allRecords.filter(r=>{
+  const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));
+  if(seen.has(key))return false;seen.add(key);
+  const fields=[r.name,r.title,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.phone,r.email,r.website,r.map_search,r.english?.name,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>Object.values(t||{}))];
+  return tokensMatch(fields.filter(Boolean).join(' '));
  }).sort((a,b)=>{
-  const nameA=normalizeSearchText(a.name||a.title||''),nameB=normalizeSearchText(b.name||b.title||'');
-  return Number(nameB.startsWith(query))-Number(nameA.startsWith(query));
- }).slice(0,8);
- if(cityMatches.length){
-  const matchIds=new Set(cityMatches.map(c=>c.id));
-  cards.forEach(card=>card.classList.toggle('hidden-search',!matchIds.has(card.dataset.city)));
- }else cards.forEach(card=>card.classList.add('hidden-search'));
+  const na=normalizeSearchText(a.name||a.title||''),nb=normalizeSearchText(b.name||b.title||'');
+  const rank=n=>(n===query?3:n.startsWith(query)?2:terms.every(t=>n.includes(t))?1:0);
+  return rank(nb)-rank(na);
+ }).slice(0,20);
+ const staticMatches=[];
+ document.querySelectorAll('main section[id], section[id]').forEach(section=>{
+  if(section.id==='consular'&&section.querySelector('#consularContent')?.hidden)return;
+  const heading=section.querySelector('h1,h2,h3')?.textContent||section.id;
+  if(tokensMatch([heading,section.innerText].join(' ')))staticMatches.push({name:heading,sectionId:section.id});
+ });
+ const cityIds=new Set(cityMatches.map(c=>c.id));
+ cards.forEach(card=>card.classList.toggle('hidden-search',cityIds.size>0&&!cityIds.has(card.dataset.city)));
+ if(!cityIds.size)cards.forEach(card=>card.classList.add('hidden-search'));
+ const recordItems=matches.map(r=>{
+  const name=r.name||r.title||'Place',place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
+  const category=searchCategoryLabel(r,lang),mapQuery=[name,r.address,place,'Cyprus'].filter(Boolean).join(', ');
+  const url=String(r.website||r.url||''),hasUrl=url.startsWith('https://')||url.startsWith('http://');
+  const action=hasUrl?url:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery);
+  const actionLabel=hasUrl?(isGreek?'Ιστότοπος ↗':'Website ↗'):'Google Maps ↗';
+  return '<a class="search-result-item" href="'+escapeHTML(action)+'" target="_blank" rel="noopener noreferrer"><strong>'+escapeHTML(name)+'</strong><span>'+escapeHTML([category,place].filter(Boolean).join(' · '))+'</span><b>'+actionLabel+'</b></a>';
+ }).join('');
+ const cityItems=cityMatches.map(c=>'<button type="button" class="search-result-item search-city-result" data-search-city="'+escapeHTML(c.id)+'"><strong>'+escapeHTML(cityText(c,'name'))+'</strong><span>'+escapeHTML(c.type||'Destination')+'</span><b>'+(isGreek?'Άνοιγμα οδηγού':'Open guide')+' ↗</b></button>').join('');
+ const staticItems=staticMatches.map(r=>'<a class="search-result-item" href="#'+escapeHTML(r.sectionId)+'"><strong>'+escapeHTML(r.name)+'</strong><span>'+(isGreek?'Ενότητα οδηγού':'Guide section')+'</span><b>'+(isGreek?'Μετάβαση στην ενότητα':'Go to section')+' ↗</b></a>').join('');
  if(host){
-  const isGreek=document.documentElement.lang==='el';
-  const title=isGreek?'Αποτελέσματα αναζήτησης':'Search results';
-  const mapLabel=isGreek?'Περισσότερα αποτελέσματα στο Google Maps':'More results on Google Maps';
-  const localItems=matches.map(r=>{
-   const name=r.name||r.title||'Place';const place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
-   const category=r.kind||r.category||'Listing';const mapQuery=[name,r.address,place,'Cyprus'].filter(Boolean).join(', ');
-   return '<a class="search-result-item" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer"><strong>'+escapeHTML(name)+'</strong><span>'+escapeHTML([category,place].filter(Boolean).join(' · '))+'</span><b>Google Maps ↗</b></a>';
-  }).join('');
-  const cityItems=cityMatches.map(c=>'<button type="button" class="search-result-item search-city-result" data-search-city="'+escapeHTML(c.id)+'"><strong>'+escapeHTML(cityText(c,'name'))+'</strong><span>'+escapeHTML(c.type||'Destination')+'</span><b>'+(isGreek?'Άνοιγμα οδηγού':'Open guide')+' ↗</b></button>').join('');
+  const title=isGreek?'Αποτελέσματα αναζήτησης':'Search results',mapLabel=isGreek?'Αναζήτηση στο Google Maps':'Search on Google Maps';
   const google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+mapLabel+' ↗</a>';
-  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(cityItems+localItems||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε αντίστοιχη καταχώριση στον οδηγό.':'No matching listing was found in the guide.')+'</p>')+google;
+  const results=cityItems+recordItems+staticItems;
+  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(results||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε αντίστοιχη καταχώριση στον οδηγό.':'No matching listing was found in the guide.')+'</p>')+google;
   host.hidden=false;hero?.classList.add('search-open');
   host.querySelectorAll('[data-search-city]').forEach(button=>button.addEventListener('click',()=>{openCity(button.dataset.searchCity);host.hidden=true;hero?.classList.remove('search-open');}));
   host.querySelector('#closeSearchResults')?.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));});
+  host.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');}));
   host.scrollIntoView({behavior:'smooth',block:'nearest'});
  }
 }
-renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();loadBelovedCityDirectory();
-document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=doSearch;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
+async function runSearchWhenReady(){
+ const host=document.getElementById('searchResults');
+ if(host){host.hidden=false;host.innerHTML='<p class="search-no-local">'+(document.documentElement.lang==='el'?'Φορτώνω τις καταχωρίσεις…':'Loading directory listings…')+'</p>';}
+ try{await belovedDirectoryReady;}catch(e){console.warn('Search directory load failed',e);}
+ doSearch();
+}
+renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();belovedDirectoryReady=loadBelovedCityDirectory();
+document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=runSearchWhenReady;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')runSearchWhenReady()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
 
 
 
