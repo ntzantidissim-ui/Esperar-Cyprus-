@@ -273,7 +273,28 @@ function renderCities(){
  grid.querySelectorAll('[data-city]').forEach(el=>{el.addEventListener('click',()=>openCity(el.dataset.city));el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openCity(el.dataset.city)}})});
 
 }
-function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;const panel=document.querySelector('#destination');panel.dataset.cityId=id;const cityMap=document.querySelector('#destGoogleMap');if(cityMap)cityMap.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(cityText(c,'name')+', Cyprus');renderTouristInformation(id);renderCityDirectory(id);panel.hidden=false;document.body.style.overflow='hidden';const hero=document.querySelector('#destHero');hero.style.background=c.img?`center/cover url('${c.img}')`:c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}document.querySelector('#destType').textContent=cityText(c,'type')||'Destination';document.querySelector('#destName').textContent=cityText(c,'name');document.querySelector('#destIntro').textContent=cityText(c,'intro');const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}document.querySelector('#destHistory').textContent=cityText(c,'history');document.querySelector('#destHighlights').replaceChildren(...(cityText(c,'highlights')||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destBeaches').replaceChildren(...(cityText(c,'beaches')||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));document.querySelector('#destFood').textContent=cityText(c,'food')}
+function openCity(id){
+ const c=cities.find(x=>x.id===id);if(!c)return;
+ const panel=document.querySelector('#destination');panel.dataset.viewType='city';panel.dataset.cityId=id;delete panel.dataset.villageId;
+ const columns=document.querySelector('.destination-columns');columns?.querySelectorAll(':scope > article').forEach(article=>article.hidden=false);
+ const first=columns?.querySelector(':scope > article');const heading=first?.querySelector('h3');if(heading)heading.innerHTML='📜 <span data-i18n="history">History</span>';
+ const tourist=document.querySelector('#touristInformationSection');if(tourist)tourist.hidden=false;
+ const directory=document.querySelector('#cityDirectorySection');if(directory)directory.hidden=false;
+ document.querySelectorAll('.dest-actions a').forEach(link=>link.hidden=false);
+ const cityMap=document.querySelector('#destGoogleMap');if(cityMap)cityMap.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(cityText(c,'name')+', Cyprus');
+ renderTouristInformation(id);renderCityDirectory(id);
+ panel.hidden=false;document.body.style.overflow='hidden';panel.scrollTop=0;
+ const hero=document.querySelector('#destHero');hero.style.background=c.img?('center/cover url("'+c.img+'")'):c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';
+ const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}
+ document.querySelector('#destType').textContent=cityText(c,'type')||'Destination';
+ document.querySelector('#destName').textContent=cityText(c,'name');
+ document.querySelector('#destIntro').textContent=cityText(c,'intro');
+ const source=document.querySelector('#destSource');if(source){source.hidden=!c.source_url;if(c.source_url)source.href=c.source_url;}
+ document.querySelector('#destHistory').textContent=cityText(c,'history');
+ document.querySelector('#destHighlights').replaceChildren(...(cityText(c,'highlights')||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+ document.querySelector('#destBeaches').replaceChildren(...(cityText(c,'beaches')||[]).map(x=>{const li=document.createElement('li');li.textContent=x;return li}));
+ document.querySelector('#destFood').textContent=cityText(c,'food');
+}
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (1).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(1).jpg'},
@@ -377,82 +398,86 @@ function renderVillages(records){
   {id:'Larnaca',names:{en:'Larnaca District',el:'Επαρχία Λάρνακας',de:'Bezirk Larnaka',fr:'District de Larnaca',es:'Distrito de Lárnaca',it:'Distretto di Larnaca',ru:'Район Ларнаки',ar:'منطقة لارنكا',pl:'Dystrykt Larnaka',zh:'拉纳卡区'}},
   {id:'Limassol',names:{en:'Limassol District',el:'Επαρχία Λεμεσού',de:'Bezirk Limassol',fr:'District de Limassol',es:'Distrito de Limassol',it:'Distretto di Limassol',ru:'Район Лимассола',ar:'منطقة ليماسول',pl:'Dystrykt Limassol',zh:'利马索尔区'}},
   {id:'Nicosia',names:{en:'Nicosia District',el:'Επαρχία Λευκωσίας',de:'Bezirk Nikosia',fr:'District de Nicosie',es:'Distrito de Nicosia',it:'Distretto di Nicosia',ru:'Район Никосии',ar:'منطقة نيقوسيا',pl:'Dystrykt Nikozja',zh:'尼科西亚区'}},
-  {id:'Famagusta',names:{en:'Famagusta District · Ayia Napa · Protaras',el:'Επαρχία Αμμοχώστου · Αγία Νάπα · Πρωταράς',de:'Bezirk Famagusta · Ayia Napa · Protaras',fr:'District de Famagouste · Ayia Napa · Protaras',es:'Distrito de Famagusta · Ayia Napa · Protaras',it:'Distretto di Famagosta · Ayia Napa · Protaras',ru:'Район Фамагусты · Айя-Напа · Протарас',ar:'منطقة فاماغوستا · أيا نابا · بروتاراس',pl:'Dystrykt Famagusta · Ayia Napa · Protaras',zh:'法马古斯塔区 · 阿依纳帕 · 普罗塔拉斯'}},
+  {id:'Famagusta',names:{en:'Famagusta District · Ayia Napa · Protaras',el:'Επαρχία Αμμοχώστου · Αγία Νάπα · Πρωταράς',de:'Bezirk Famagusta · Ayia Napa · Protaras',fr:'District de Famagouste · Ayia Napa · Protaras',es:'Distrito de Famagusta · Ayia Napa · Protaras',it:'Distretto di Famagosta · Ayia Napa · Protaras',ru:'Район Фамагусты · Айя-Напа · Протарас',ar:'منطقة فاماغوستا · أيا نابا · بروταράς',pl:'Dystrykt Famagusta · Ayia Napa · Protaras',zh:'法马古斯塔区 · 阿依纳帕 · 普罗塔拉斯'}},
   {id:'Paphos',names:{en:'Paphos District',el:'Επαρχία Πάφου',de:'Bezirk Paphos',fr:'District de Paphos',es:'Distrito de Pafos',it:'Distretto di Paphos',ru:'Район Пафоса',ar:'منطقة بافوس',pl:'Dystrykt Pafos',zh:'帕福斯区'}}
  ];
- const labels={
-  en:{choose:'Choose a district to explore its hidden gems',all:'Choose a district'},
-  el:{choose:'Επίλεξε επαρχία για να ανακαλύψεις τους κρυμμένους θησαυρούς της',all:'Επίλεξε επαρχία'},
-  de:{choose:'Wähle einen Bezirk und entdecke seine verborgenen Schätze',all:'Bezirk auswählen'},
-  fr:{choose:'Choisissez un district pour découvrir ses trésors cachés',all:'Choisir un district'},
-  es:{choose:'Elige un distrito para descubrir sus tesoros ocultos',all:'Elegir distrito'},
-  it:{choose:'Scegli un distretto per scoprirne i tesori nascosti',all:'Scegli un distretto'},
-  ru:{choose:'Выберите район, чтобы открыть его скрытые сокровища',all:'Выберите район'},
-  ar:{choose:'اختر منطقة لاكتشاف كنوزها المخفية',all:'اختر المنطقة'},
-  pl:{choose:'Wybierz dystrykt i odkryj jego ukryte skarby',all:'Wybierz dystrykt'},
-  zh:{choose:'选择一个区，探索当地隐藏的瑰宝',all:'选择地区'}
- };
- const language=labels[lang]?lang:'en';
- const regionLabel=(region)=>region.names[language]||region.names.en;
+ const labels={en:{choose:'Choose a district to explore its hidden gems',all:'Choose a district',close:'Close'},el:{choose:'Επίλεξε επαρχία για να ανακαλύψεις τους κρυμμένους θησαυρούς της',all:'Επίλεξε επαρχία',close:'Κλείσιμο'},de:{choose:'Wähle einen Bezirk und entdecke seine verborgenen Schätze',all:'Bezirk auswählen',close:'Schließen'},fr:{choose:'Choisissez un district pour découvrir ses trésors cachés',all:'Choisir un district',close:'Fermer'},es:{choose:'Elige un distrito para descubrir sus tesoros ocultos',all:'Elegir distrito',close:'Cerrar'},it:{choose:'Scegli un distretto per scoprirne i tesori nascosti',all:'Scegli un distretto',close:'Chiudi'},ru:{choose:'Выберите район, чтобы открыть его скрытые сокровища',all:'Выберите район',close:'Закрыть'},ar:{choose:'اختر منطقة لاكتشاف كنوزها المخفية',all:'اختر المنطقة',close:'إغلاق'},pl:{choose:'Wybierz dystrykt i odkryj jego ukryte skarby',all:'Wybierz dystrykt',close:'Zamknij'},zh:{choose:'选择一个区，探索当地隐藏的瑰宝',all:'选择地区',close:'关闭'}};
+ const language=labels[lang]?lang:'en',copy=labels[language];
+ const regionLabel=region=>region.names[language]||region.names.en;
  const districtAliases={larnaka:'Larnaca',larnaca:'Larnaca',λαρνακα:'Larnaca',λαρνακας:'Larnaca',λαρνακασ:'Larnaca',lefkosia:'Nicosia',nicosia:'Nicosia',λευκωσια:'Nicosia',λευκωσιας:'Nicosia',lemesos:'Limassol',limassol:'Limassol',λεμεσος:'Limassol',λεμεσου:'Limassol',pafos:'Paphos',paphos:'Paphos',παφος:'Paphos',παφου:'Paphos',ammoxostos:'Famagusta',ammochostos:'Famagusta',famagusta:'Famagusta',αμμοχωστος:'Famagusta',αμμοχωστου:'Famagusta','ayia napa':'Famagusta','αγια ναπα':'Famagusta',protaras:'Famagusta',πρωταρας:'Famagusta'};
- const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(district|province|region|eparchia)\b/g,' ').replace(/επαρχια/g,' ').replace(/[·,()]/g,' ').replace(/\s+/g,' ').trim();
+ const normalizeDistrict=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(district|province|region|eparchia)\b/g,' ').replace(/επαρχια/g,' ').replace(/[·,()]/g,' ').replace(/\s+/g,' ').trim();
  const cardsByRegion={};
  visible.forEach(r=>{
-  const rawDistrict=r.english?.district||r.translations?.en?.district||r.district||r.translations?.el?.district||'';
-  const normalized=normalizeDistrict(rawDistrict);
-  const regionId=districtAliases[normalized]||Object.entries(districtAliases).find(([alias])=>alias.length>=5&&normalized.includes(alias))?.[1]||rawDistrict;
+  const raw=r.english?.district||r.translations?.en?.district||r.district||r.translations?.el?.district||'';
+  const normalized=normalizeDistrict(raw);
+  const regionId=districtAliases[normalized]||Object.entries(districtAliases).find(([alias])=>alias.length>=5&&normalized.includes(alias))?.[1]||raw;
   const region=regions.find(x=>x.id.toLowerCase()===String(regionId).toLowerCase());
   if(region)(cardsByRegion[region.id]||(cardsByRegion[region.id]=[])).push(r);
  });
- regions.forEach(region=>{(cardsByRegion[region.id]||[]).sort((a,b)=>String(a.english?.name||a.name||'').localeCompare(String(b.english?.name||b.name||''),'en'));});
+ regions.forEach(region=>(cardsByRegion[region.id]||[]).sort((a,b)=>String(a.english?.name||a.name||'').localeCompare(String(b.english?.name||b.name||''),'en')));
  const valueFor=(r,field)=>{
-  const translated=r.translations?.[lang]||{},english=r.english||{};
-  if(language==='en')return english[field]||r[field]||r.translations?.en?.[field]||'';
-  return translated[field]||english[field]||r[field]||'';
+  const english=r.english||{},translated=r.translations?.[lang]||{};
+  return lang==='en'?(english[field]||r[field]||r.translations?.en?.[field]||''):(translated[field]||english[field]||r[field]||'');
  };
- const cardHTML=(r)=>{
-  const name=valueFor(r,'name');
-  const description=valueFor(r,'description')||[valueFor(r,'locality'),valueFor(r,'district')].filter(Boolean).join(' · ');
-  const locality=valueFor(r,'locality');
-  const district=valueFor(r,'district');
-  const slug=String(r.id||r.slug||name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  const photo=VILLAGE_PHOTOS[r.id]||VILLAGE_PHOTOS[slug];
-  const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
-  const photoAttrs=photo?'':' data-village-photo-id="'+escapeHTML(r.id)+'" data-village-photo-name="'+escapeHTML(r.english?.name||name)+'"';
-  const credit=photo?(()=>{const parts=String(photo.credit||'').split('·').map(x=>x.trim());const author=parts[0]||'Photo credit';const license=parts[1]||photo.license||'See file page';const licenseUrl=commonsLicenseUrl(license)||photo.licenseUrl||photo.url||'https://commons.wikimedia.org/';return '<span class="village-photo-credit-wrap"><a class="village-photo-credit" href="'+escapeHTML(photo.url||'https://commons.wikimedia.org/')+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(author)+' · Wikimedia Commons</a><a class="village-photo-license" href="'+escapeHTML(licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(license)+'</a></span>';})():'';
-  const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
-  const mapQuery=r.map_search||[r.english?.name||name,r.english?.district||district,'Cyprus'].filter(Boolean).join(', ');
-  const mapLink=mapQuery?'<a class="village-map-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>':'';
-  return '<article class="cms-village-card"><button type="button" class="cms-village-toggle" aria-expanded="false"><span>'+escapeHTML(name)+'</span><span class="cms-village-toggle-icon" aria-hidden="true">+</span></button><div class="cms-village-details" hidden><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+mapLink+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</div></article>';
+ const photoFor=r=>VILLAGE_PHOTOS[r.id]||VILLAGE_PHOTOS[String(r.id||'').replace(/^village-/,'')]||VILLAGE_PHOTOS[String(r.id||'').replace(/-village$/,'')];
+ const getModal=()=>{
+  let modal=document.getElementById('hiddenGemDistrictModal');
+  if(modal)return modal;
+  modal=document.createElement('div');modal.id='hiddenGemDistrictModal';modal.className='hidden-gem-modal';modal.hidden=true;
+  modal.innerHTML='<div class="hidden-gem-modal-backdrop" data-close-district></div><section class="hidden-gem-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="hiddenGemModalTitle"><button type="button" class="hidden-gem-modal-close" aria-label="'+copy.close+'">×</button><p class="eyebrow">ESPERAR CYPRUS · HIDDEN GEMS</p><h2 id="hiddenGemModalTitle"></h2><div class="hidden-gem-modal-villages"></div></section>';
+  document.body.appendChild(modal);
+  modal.addEventListener('click',event=>{if(event.target.closest('[data-close-district]')||event.target.closest('.hidden-gem-modal-close')){modal.hidden=true;document.body.style.overflow='';}});
+  modal.addEventListener('keydown',event=>{if(event.key==='Escape'){modal.hidden=true;document.body.style.overflow='';}});
+  return modal;
  };
- const buttons=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<button type="button" class="hidden-gem-region-btn" data-village-region="'+region.id+'" aria-pressed="false">'+regionLabel(region)+' <span>'+cardsByRegion[region.id].length+'</span></button>').join('');
- const panels=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<div class="hidden-gem-region-panel" data-village-panel="'+region.id+'" hidden><h3>'+regionLabel(region)+'</h3><div class="mini-grid">'+cardsByRegion[region.id].map(cardHTML).join('')+'</div></div>').join('');
- const chooseText=labels[language].choose;
- host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+labels[language].all+'">'+buttons+'</div></div>'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">'+labels[language].all+'</p>';
- const activateRegion=(selected)=>{
-  const button=host.querySelector('[data-village-region="'+selected+'"]');
-  if(!button)return;
-  host.querySelectorAll('[data-village-region]').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));});
-  host.querySelectorAll('[data-village-panel]').forEach(panel=>{panel.hidden=panel.dataset.villagePanel!==selected;});
-  const empty=host.querySelector('.hidden-gem-region-empty');if(empty)empty.hidden=true;
-  loadVillagePhotos(host);
+ const openVillage=(r)=>{
+  const name=valueFor(r,'name'),description=valueFor(r,'description'),locality=valueFor(r,'locality'),district=valueFor(r,'district');
+  const photo=photoFor(r),panel=document.querySelector('#destination');
+  if(!panel)return;
+  panel.dataset.viewType='village';panel.dataset.villageId=String(r.id||'');
+  const hero=document.querySelector('#destHero');
+  hero.style.background=photo?('center/cover url("'+photo.image+'")'):fallback('#547c70','#c2d6c4');
+  hero.style.backgroundColor='#547c70';
+  const credit=document.querySelector('#destPhotoCredit');
+  if(credit){credit.hidden=!photo;credit.textContent=photo?(photo.credit||'Photo: Wikimedia Commons'):'';if(photo){credit.href=photo.url||'https://commons.wikimedia.org/';credit.target='_blank';credit.rel='noopener noreferrer';}}
+  document.querySelector('#destType').textContent='HIDDEN GEM · '+(district||'CYPRUS');
+  document.querySelector('#destName').textContent=name;
+  document.querySelector('#destIntro').textContent=[locality,district].filter(Boolean).join(' · ')+' · Cyprus';
+  const source=document.querySelector('#destSource');if(source){source.hidden=!r.source_url;if(r.source_url)source.href=r.source_url;}
+  const columns=document.querySelector('.destination-columns');
+  const articles=columns?[...columns.querySelectorAll(':scope > article')]:[];
+  articles.forEach((article,index)=>{article.hidden=index!==0;});
+  const first=articles[0];if(first){const heading=first.querySelector('h3');if(heading)heading.textContent='✦ About the village';}
+  document.querySelector('#destHistory').textContent=description;
+  document.querySelector('#destHighlights').replaceChildren();
+  document.querySelector('#destBeaches').replaceChildren();
+  document.querySelector('#destFood').textContent='';
+  const tourist=document.querySelector('#touristInformationSection');if(tourist)tourist.hidden=true;
+  const directory=document.querySelector('#cityDirectorySection');if(directory)directory.hidden=true;
+  document.querySelectorAll('.dest-actions a').forEach((link,index)=>{link.hidden=index!==0;});
+  const map=document.querySelector('#destGoogleMap');
+  if(map){const query=r.map_search||[name,district,'Cyprus'].filter(Boolean).join(', ');map.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(query);}
+  panel.hidden=false;document.body.style.overflow='hidden';panel.scrollTop=0;
  };
- host.onclick=(event)=>{
-  const villageToggle=event.target.closest('.cms-village-toggle');
-  if(villageToggle){
-   const card=villageToggle.closest('.cms-village-card');
-   const details=card?.querySelector('.cms-village-details');
-   if(!details)return;
-   const expanded=villageToggle.getAttribute('aria-expanded')==='true';
-   villageToggle.setAttribute('aria-expanded',String(!expanded));
-   details.hidden=expanded;
-   const icon=villageToggle.querySelector('.cms-village-toggle-icon');if(icon)icon.textContent=expanded?'+':'−';
-   return;
-  }
+ const modal=getModal();
+ modal.querySelector('.hidden-gem-modal-villages').onclick=event=>{
+  const button=event.target.closest('[data-village-index]');if(!button)return;
+  const record=visible[Number(button.dataset.villageIndex)];if(!record)return;
+  modal.hidden=true;openVillage(record);
+ };
+ const buttons=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<button type="button" class="hidden-gem-region-btn" data-village-region="'+region.id+'" aria-haspopup="dialog">'+regionLabel(region)+' <span>'+(cardsByRegion[region.id]||[]).length+'</span></button>').join('');
+ host.innerHTML='<div class="hidden-gem-region-picker"><p>'+copy.choose+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+copy.all+'">'+buttons+'</div></div>';
+ host.onclick=event=>{
   const button=event.target.closest('[data-village-region]');if(!button)return;
-  activateRegion(button.dataset.villageRegion);
+  const region=regions.find(item=>item.id===button.dataset.villageRegion);if(!region)return;
+  const records=cardsByRegion[region.id]||[],dialog=getModal();
+  dialog.querySelector('#hiddenGemModalTitle').textContent=regionLabel(region);
+  dialog.querySelector('.hidden-gem-modal-villages').innerHTML=records.map(record=>{
+   const index=visible.indexOf(record);
+   return '<button type="button" class="cms-village-toggle" data-village-index="'+index+'"><span>'+escapeHTML(valueFor(record,'name'))+'</span><span class="cms-village-toggle-icon" aria-hidden="true">→</span></button>';
+  }).join('');
+  dialog.hidden=false;document.body.style.overflow='hidden';
  };
- loadVillagePhotos(host);
 }
 function commonsLicenseUrl(label){
  const value=String(label||'').toUpperCase().replace(/\\s+/g,' ').trim();
@@ -548,7 +573,7 @@ async function loadHomepageCMS(){
   }catch(fallbackError){/* Keep the page usable when both feeds are unavailable. */}
  }
 }
-function closeCity(){document.querySelector('#destination').hidden=true;document.body.style.overflow=''}
+function closeCity(){const panel=document.querySelector('#destination');panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';const districtModal=document.getElementById('hiddenGemDistrictModal');if(districtModal)districtModal.hidden=true;}
 // Keep the primary navigation complete in every language offered by the homepage.
 Object.assign(i18n.el,{navCities:'Προορισμοί',navExperiences:'Εμπειρίες'});
 Object.assign(i18n.es,{navBusinessDirectory:'Directorio de empresas',navAttractions:'Lugares de interés',navBeaches:'Playas',navExperiences:'Experiencias e información'});
