@@ -359,7 +359,7 @@ const VILLAGE_PHOTOS={
  'village-stroumbi':{image:commonsFile('Church of Saint George – Stoumpi.jpg'),credit:'Photo: Viaggiamocela · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Church_of_Saint_George_–_Stoumpi.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
- 'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
+ 'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'},
  'village-agios-pavlos-limassol':{image:commonsFile('View of Agios Pavlos, Cyprus (1).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agios_Pavlos,_Cyprus_(1).jpg'},
  'village-souni-zanakia':{image:commonsFile('View of Souni (3).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Souni_(3).jpg'},
 };
