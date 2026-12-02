@@ -7539,5 +7539,81 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "1-star hotel",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 41 rooms · 78 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-spitiko-damianou",
+    "listing_type": "accommodation",
+    "title": "To Spitiko Damianou",
+    "area": "Odou, Larnaca District",
+    "description": "Small traditional village accommodation in Odou, listed in the official hill resorts register with one apartment and two beds.",
+    "translations": {
+      "el": {
+        "title": "To Spitiko Damianou",
+        "area": "Οδού, Επαρχία Λάρνακας",
+        "description": "Μικρό παραδοσιακό κατάλυμα στο χωριό Οδού, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με ένα διαμέρισμα και δύο κλίνες."
+      }
+    },
+    "address": "7718 Odou, Larnaca, Cyprus",
+    "phone": "+357 99 433 709",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 2 beds · Status P"
+  },
+  {
+    "id": "limassol-casa-oliva",
+    "listing_type": "accommodation",
+    "title": "Casa Oliva",
+    "area": "Limassol",
+    "description": "Traditional apartment accommodation in Limassol, officially listed with three apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "Casa Oliva",
+        "area": "Λεμεσός",
+        "description": "Παραδοσιακό κατάλυμα διαμερισμάτων στη Λεμεσό, καταχωρισμένο με τρία διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "12 Titsiano Street, 3081 Limassol, Cyprus",
+    "phone": "+357 25 566 999",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 3 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "troodos-omodos-elite",
+    "listing_type": "accommodation",
+    "title": "Elite",
+    "area": "Omodos, Limassol District (Troodos)",
+    "description": "Licensed traditional apartment accommodation in Omodos, listed in the official hill resorts register with three apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "Elite",
+        "area": "Όμοδος, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Αδειοδοτημένο παραδοσιακό κατάλυμα διαμερισμάτων στο Όμοδος, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με τρία διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "2 Linou Street, 3110 Omodos, Limassol, Cyprus",
+    "phone": "+357 99 595 777, +357 96 551 147",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 3 apartments · 8 beds · Status L"
+  },
+  {
+    "id": "larnaca-edem",
+    "listing_type": "accommodation",
+    "title": "Edem",
+    "area": "Larnaca",
+    "description": "Traditional-building hotel in central Larnaca, listed in the official register with ten rooms and twenty beds.",
+    "translations": {
+      "el": {
+        "title": "Edem",
+        "area": "Λάρνακα",
+        "description": "Ξενοδοχείο σε παραδοσιακό κτίριο στο κέντρο της Λάρνακας, καταχωρισμένο στον επίσημο κατάλογο με δέκα δωμάτια και είκοσι κλίνες."
+      }
+    },
+    "address": "8 Karaoli & Demetriou Street, 6021 Larnaca, Cyprus",
+    "phone": "+357 97 714 793",
+    "classification": "Traditional house hotel",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 10 rooms · 20 beds · Status P"
   }
 ];
