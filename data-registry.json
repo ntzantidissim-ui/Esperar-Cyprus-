@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 386,
+  "record_count": 387,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -14208,6 +14208,35 @@
         "address": "Barış Sokak No:6, Beylerbeyi, Girne 99320, Cyprus",
         "phone": "+90 533 822 03 13",
         "notes": "Address: Barış Sokak No:6, Beylerbeyi, Girne 99320, Cyprus. Phone: +90 533 822 03 13. Source: https://www.bellapaiscafe.com/. Confirm current opening hours before visiting."
+      }
+    },
+    {
+      "id": "hobo-cafe-restaurant-finikoudes-larnaca",
+      "category": "cafe",
+      "name": "Hobo Cafe & Restaurant",
+      "locality": "Φοινικούδες",
+      "district": "Λάρνακα",
+      "kind": "Seafront café-restaurant με πρωινό και brunch",
+      "description": "Γνωστό all-day café-restaurant στην παραλιακή των Φοινικούδων, απέναντι από τη θάλασσα. Προσφέρει καφέ, πρωινό και brunch, σαλάτες, sandwiches, burgers, κρέπες, waffles και γλυκά, με εξωτερικά τραπέζια δίπλα στον παραλιακό πεζόδρομο.",
+      "source_url": "https://www.tripadvisor.com.gr/Restaurant_Review-g190379-d3474223-Reviews-Hobo_Cafe_Restaurant_Larnaca-Larnaca_Larnaka_District.html",
+      "source_type": "official_government_license_and_claimed_venue_listing",
+      "verification_status": "current_government_license_and_claimed_venue_brunch_menu_address_linked",
+      "last_checked": "2026-12-02",
+      "map_search": "Hobo Cafe & Restaurant, 14 Athinon Avenue, Finikoudes, Larnaca 6022, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 14 Athinon Avenue, ισόγειο, Φοινικούδες, Λάρνακα 6022, Cyprus. Τηλέφωνο: +357 24 000004. Η επίσημη κρατική λίστα Κέντρων Αναψυχής Λάρνακας (13/05/2026) καταγράφει το Hobo's Restaurant στη Λεωφόρο Αθηνών 14, με άδεια έως 08/10/2028. Η καταχώριση του Hobo Cafe & Restaurant στο TripAdvisor αναφέρει πρωινό και brunch. Πηγές: https://www.gov.cy/media/sites/26/2026/05/GASTRONOMY_LARNAKA_13.5.2026.pdf και https://www.tripadvisor.com.gr/Restaurant_Review-g190379-d3474223-Reviews-Hobo_Cafe_Restaurant_Larnaca-Larnaca_Larnaka_District.html. Υπάρχει ξεχωριστό Hobos Steak House στον επάνω όροφο· δεν συγχωνεύτηκαν οι δύο χώροι. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "14 Athinon Avenue, Ground Floor, Finikoudes, Larnaca 6022, Cyprus",
+      "phone": "+357 24 000004",
+      "english": {
+        "name": "Hobo Cafe & Restaurant",
+        "locality": "Finikoudes",
+        "district": "Larnaca",
+        "kind": "Seafront café-restaurant with breakfast and brunch",
+        "description": "A well-known all-day café-restaurant on the Finikoudes seafront, facing the beach. It serves coffee, breakfast and brunch, salads, sandwiches, burgers, crepes, waffles and desserts, with outdoor seating beside the promenade.",
+        "address": "14 Athinon Avenue, Ground Floor, Finikoudes, Larnaca 6022, Cyprus",
+        "phone": "+357 24 000004",
+        "notes": "Address: 14 Athinon Avenue, ground floor, Finikoudes, Larnaca 6022, Cyprus. Phone: +357 24 000004. The official Cyprus government list of Larnaca catering establishments (13 May 2026) records Hobo's Restaurant at 14 Athinon Avenue, with licence expiry 8 October 2028. The claimed Hobo Cafe & Restaurant Tripadvisor listing describes breakfast and brunch. Sources: https://www.gov.cy/media/sites/26/2026/05/GASTRONOMY_LARNAKA_13.5.2026.pdf and https://www.tripadvisor.com/Restaurant_Review-g190379-d3474223-Reviews-Hobo_Cafe_Restaurant_Larnaca-Larnaca_Larnaka_District.html. Hobos Steak House is a separate venue upstairs; the two venues have not been merged. Check current opening hours before visiting."
       }
     }
   ]
