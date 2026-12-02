@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 313,
+  "record_count": 316,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -12104,6 +12104,93 @@
         "phone": "+357 26 221081"
       },
       "phone": "+357 26 221081"
+    },
+    {
+      "id": "giraffe-deli-brunch-espresso-egkomi",
+      "category": "cafe",
+      "name": "Giraffe Deli Brunch & Espresso",
+      "locality": "Έγκωμη",
+      "district": "Λευκωσία",
+      "kind": "Specialty coffee και brunch café",
+      "description": "Brunch café και deli στην Έγκωμη με γλυκές και αλμυρές επιλογές, pancakes, croissants και πιάτα πρωινού. Ξεχωρίζει για το δημιουργικό μενού και τον σύγχρονο χώρο του.",
+      "source_url": "https://visitnicosia.com.cy/10-1-brunch-places-to-visit-in-nicosia/",
+      "source_type": "official_tourism_board_listing",
+      "verification_status": "tourism_board_brunch_details_and_address_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Giraffe Deli Brunch & Espresso, 49A Archangel Michael Avenue, Nicosia 2057, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 49A Archangel Michael Avenue, Nicosia 2057, Cyprus. Τηλέφωνο: +357 22 264898. Επίσημο Instagram: https://www.instagram.com/giraffe_cy/. Πηγή περιγραφής brunch και διεύθυνσης: Visit Nicosia. Επιβεβαίωσε τη λειτουργία και το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "49A Archangel Michael Avenue, Nicosia 2057, Cyprus",
+      "phone": "+357 22 264898",
+      "english": {
+        "name": "Giraffe Deli Brunch & Espresso",
+        "locality": "Egkomi",
+        "district": "Nicosia",
+        "kind": "Specialty coffee and brunch café",
+        "description": "A brunch café and deli in Egkomi serving sweet and savoury options, pancakes, croissants and breakfast plates. It stands out for its creative menu and contemporary setting.",
+        "address": "49A Archangel Michael Avenue, Nicosia 2057, Cyprus",
+        "phone": "+357 22 264898",
+        "notes": "Address: 49A Archangel Michael Avenue, Nicosia 2057, Cyprus. Phone: +357 22 264898. Official Instagram: https://www.instagram.com/giraffe_cy/. Brunch details and address source: Visit Nicosia. Confirm current operation and hours before visiting."
+      }
+    },
+    {
+      "id": "smoothie-factory-central-nicosia",
+      "category": "cafe",
+      "name": "Smoothie Factory Central",
+      "locality": "Λευκωσία",
+      "district": "Λευκωσία",
+      "kind": "Healthy brunch και smoothie café",
+      "description": "Café με πλήρες μενού brunch που περιλαμβάνει pancakes, avocado toast, bowls, sandwiches και smoothies. Βρίσκεται στο κέντρο της Λευκωσίας και διαθέτει επιλογές για takeaway και delivery.",
+      "source_url": "https://smoothiefactory.com.cy/smoothie-factory-nicosia/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_brunch_menu_address_and_contact_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Smoothie Factory Central, Arnaldas 3, 1060 Nicosia, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Arnaldas 3, 1060 Nicosia, Cyprus. Τηλέφωνο: +357 22 818808. Πηγή: επίσημη σελίδα καταστήματος και μενού brunch. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "Arnaldas 3, 1060 Nicosia, Cyprus",
+      "phone": "+357 22 818808",
+      "english": {
+        "name": "Smoothie Factory Central",
+        "locality": "Nicosia",
+        "district": "Nicosia",
+        "kind": "Healthy brunch and smoothie café",
+        "description": "A café with a full brunch menu including pancakes, avocado toast, bowls, sandwiches and smoothies. Located in central Nicosia, it also offers takeaway and delivery.",
+        "address": "Arnaldas 3, 1060 Nicosia, Cyprus",
+        "phone": "+357 22 818808",
+        "notes": "Address: Arnaldas 3, 1060 Nicosia, Cyprus. Phone: +357 22 818808. Source: official venue location page and brunch menu. Check current opening hours before visiting."
+      }
+    },
+    {
+      "id": "smoothie-factory-larnaca",
+      "category": "cafe",
+      "name": "Smoothie Factory Larnaca",
+      "locality": "Λάρνακα",
+      "district": "Λάρνακα",
+      "kind": "Healthy brunch και smoothie café",
+      "description": "Καφέ με μενού brunch, smoothies, bowls, pancakes και ελαφριές επιλογές. Κατάλληλο για πρωινό και brunch στο κέντρο της Λάρνακας, με δυνατότητα takeaway και delivery.",
+      "source_url": "https://smoothiefactory.com.cy/locations/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_location_and_brunch_menu_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Smoothie Factory + Kitchen Larnaca, Vasileos Evagorou 1, Larnaca 6022, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: Vasileos Evagorou 1, Larnaca 6022, Cyprus. Τηλέφωνο: +357 24 333405. Πηγή: επίσημη σελίδα καταστημάτων και μενού brunch. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "Vasileos Evagorou 1, Larnaca 6022, Cyprus",
+      "phone": "+357 24 333405",
+      "english": {
+        "name": "Smoothie Factory Larnaca",
+        "locality": "Larnaca",
+        "district": "Larnaca",
+        "kind": "Healthy brunch and smoothie café",
+        "description": "A café serving a brunch menu, smoothies, bowls, pancakes and lighter options. A convenient breakfast and brunch stop in central Larnaca, with takeaway and delivery available.",
+        "address": "Vasileos Evagorou 1, Larnaca 6022, Cyprus",
+        "phone": "+357 24 333405",
+        "notes": "Address: Vasileos Evagorou 1, Larnaca 6022, Cyprus. Phone: +357 24 333405. Source: official store locations and brunch menu. Check current opening hours before visiting."
+      }
     }
   ]
 }
