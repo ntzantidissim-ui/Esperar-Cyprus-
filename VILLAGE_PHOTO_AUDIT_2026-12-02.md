@@ -201,3 +201,10 @@ The static fallback CSS images are separately credited in the HTML. The runtime 
 ### Still requiring direct source-page verification
 
 The exact Commons file pages for all remaining curated mappings have not yet been individually checked. In particular, category listings confirm that `Lempa 0.jpg` and `Rathaus von Avgorou.jpg` exist in the relevant Commons village categories, but the searches used in this pass did not surface their individual file pages with complete author/license details. Keep those and all other unchecked mappings as `pending_verification` rather than treating the presence of a credit string in code as proof of the underlying license.
+
+
+### Further verified photo replacements and checks
+
+- **Avgorou:** the runtime mapping was aligned with the static fallback and changed from the town-hall image to `Saint Peter and Paul Church (Avgorou).jpg`. Commons identifies the church as being in Avgorou, credits dimitrisvetsikas1969, lists CC0 1.0 and provides a 3,136 × 2,579 original. The church is a recognisable village landmark and the source is suitable for reuse. The new mapping and attribution are now consistent.
+- **Agros:** `View of Agros, Cyprus 01.jpg` is confirmed by its Commons page as a view of Agros, by Xaris333, CC BY-SA 4.0, 4,128 × 3,096; its camera coordinates are in Agros.
+- **Foini:** the Commons category confirms `View of Foini 01.jpg` exists at 4,128 × 3,096. A separate photo-credit index identifies Xaris333 and CC BY-SA 4.0 for that exact file. Since this pass did not retrieve the individual Commons file page, keep its direct source-page verification as pending.
