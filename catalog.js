@@ -41,7 +41,7 @@ function areaMatches(itemArea,selected){
 }
 function card(raw){
  const item=localized(raw),image=item.images?.[0];
- const photo=image?'<img src="'+escapeHtml(image.thumbUrl)+'" srcset="'+escapeHtml(image.thumbUrl)+' 480w, '+escapeHtml(image.imageUrl)+' 1200w" sizes="(max-width:540px) 100vw, (max-width:800px) 50vw, 33vw" alt="'+escapeHtml(item.title)+'" loading="lazy" decoding="async">':(item.listing_type==="accommodation"&&item.website_url?'<div class="no-photo accommodation-photo-pending" data-photo-query="'+escapeHtml(item.title)+'" aria-label="Photo pending verification">ESPERAR</div>':'<div class="no-photo" aria-label="No verified photo available">ESPERAR</div>');
+ const photo=image?'<img src="'+escapeHtml(image.thumbUrl)+'" srcset="'+escapeHtml(image.thumbUrl)+' 480w, '+escapeHtml(image.imageUrl)+' 1200w" sizes="(max-width:540px) 100vw, (max-width:800px) 50vw, 33vw" alt="'+escapeHtml(item.title)+'" loading="lazy" decoding="async">':(item.listing_type==="accommodation"&&item.website_url?'<div class="no-photo accommodation-photo-pending" data-photo-query="'+escapeHtml(raw.title||item.title)+'" aria-label="Photo pending verification">ESPERAR</div>':'<div class="no-photo" aria-label="No verified photo available">ESPERAR</div>');
  const website=item.website_url?'<p class="source-link"><a href="'+escapeHtml(item.website_url)+'" target="_blank" rel="noopener noreferrer">Official website ↗</a></p>':"";
  const phone=item.phone?'<p class="contact">'+escapeHtml(item.phone)+'</p>':"";
  const address=item.address?'<p class="contact">'+escapeHtml(item.address)+'</p>':"";
