@@ -53,3 +53,10 @@
 - Added five further local favourites identified in the Ayia Napa and Protaras/Paralimni cross-check: Zoumpoulias Coffee Roasters, Φusis Coffee Shop, Alya All Day Concept, COFFEEHOUSE TasteHabitat (Ayia Napa) and The Loop (Paralimni).
 - Prioritised established coffee specialists and clearly identified breakfast/brunch venues; included addresses, contact numbers where available, map searches and source notes.
 - Registry record count: 348; Coffee & Brunch records: 65.
+
+
+# Additional top-rated independent coffee venues — 2026-12-02
+
+- Added five further venues from current city coffee rankings and local business listings: Pieto, Green Colibri Specialty Coffee and Two Chimp. Coffee & Cake (Nicosia); SOL Coffee Club and The Shopkeeper & Co (Limassol).
+- Selected for strong local reputation, specialty-coffee focus or established brunch identity; included structured addresses, map searches and source notes.
+- Registry record count: 353; Coffee & Brunch records: 70.
