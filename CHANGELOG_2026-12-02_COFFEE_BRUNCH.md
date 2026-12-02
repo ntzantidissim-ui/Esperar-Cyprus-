@@ -60,3 +60,10 @@
 - Added five further venues from current city coffee rankings and local business listings: Pieto, Green Colibri Specialty Coffee and Two Chimp. Coffee & Cake (Nicosia); SOL Coffee Club and The Shopkeeper & Co (Limassol).
 - Selected for strong local reputation, specialty-coffee focus or established brunch identity; included structured addresses, map searches and source notes.
 - Registry record count: 353; Coffee & Brunch records: 70.
+
+
+# Limassol local favourites — 2026-12-02
+
+- Added Natives Limassol and Food Factory after cross-checking current Limassol coffee and brunch guides against venue and contact information.
+- Both entries include structured addresses, phone numbers, map searches and source notes.
+- Registry record count: 355; Coffee & Brunch records: 72.
