@@ -6,7 +6,7 @@ const verified = records.filter(r => publicCoordinates(r));
 const today = new Date().toISOString().slice(0, 10);
 const valid = normalizeCoordinateFields({ latitude: '34.987654', longitude: '33.123456', coordinate_status: 'verified', coordinate_source_url: 'https://example.org/map-data', coordinate_verified_at: today });
 const tests = {
-  registryCount144: records.length === 144,
+  registryCountMatchesDeclaredCount: records.length === registry.record_count && records.length >= 144,
   verifiedCoordinatesHaveEvidence: verified.every(r => r.coordinates && r.coordinate_source_url && /^https:\/\//i.test(r.coordinate_source_url) && /^\d{4}-\d{2}-\d{2}$/.test(r.coordinate_verified_at)),
   ninePriorityPinsVerified: verified.length === 9,
   keyLocalitiesPreserved: ['kato-paphos-park','tombs-kings','hala-sultan','choirokoitia','fig-tree-bay','baths-aphrodite','avakas-gorge','nissi-beach','kourion-beach'].every(id => records.some(r => r.id === id && r.coordinate_status === 'verified' && r.coordinates)),
