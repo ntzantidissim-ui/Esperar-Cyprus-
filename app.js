@@ -69,6 +69,7 @@ const escapeHTML=value=>String(value??'').replace(/[&<>\"']/g,ch=>({'&':'&amp;',
 
 const cityDirectoryCategories=[
  {id:'all',label:'Όλα',en:'All',fr:'Tout',icon:'✦'},
+ {id:'village',label:'Χωριά & Ορεινοί Προορισμοί',en:'Villages & Mountain Destinations',de:'Dörfer & Bergziele',fr:'Villages et destinations de montagne',es:'Pueblos y destinos de montaña',it:'Villaggi e destinazioni montane',ru:'Деревни и горные направления',ar:'القرى والوجهات الجبلية',pl:'Wsie i górskie destynacje',zh:'村庄与山区目的地',icon:'🏡'},
  {id:'attraction',label:'Αξιοθέατα',en:'Attractions',fr:'Sites touristiques',icon:'🏛️'},
  {id:'beach',label:'Παραλίες',en:'Beaches',fr:'Plages',icon:'🏖️'},
  {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',de:'Restaurants',fr:'Restaurants',es:'Restaurantes',it:'Ristoranti',ru:'Рестораны',ar:'مطاعم',pl:'Restauracje',zh:'餐厅',icon:'🍽️'},
@@ -148,7 +149,7 @@ async function loadBelovedCityDirectory(){
 }
 function cityAliases(id){
  const map={
-  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios','Πεντάκωμο','Pentakomo','Γερμασόγεια','Germasogeia','Λόφου','Lofou'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla','Ζύγι','Zygi','Περβόλια','Pervolia'],
+  nicosia:['Λευκωσία','Nicosia'],limassol:['Λεμεσός','Limassol','Φασούλα','Fasoula','Άγιος Αθανάσιος','Agios Athanasios','Πεντάκωμο','Pentakomo','Γερμασόγεια','Germasogeia','Λόφου','Lofou'],larnaca:['Λάρνακα','Larnaca','Πύλα','Pyla','Ζύγι','Zygi','Περβόλια','Pervolia','Πάνω Λεύκαρα','Pano Lefkara','Κάτω Λεύκαρα','Kato Lefkara','Κάτω Δρυς','Kato Drys','Βάβλα','Vavla','Οδού','Odou','Σκαρίνου','Skarinou','Καλαβασός','Kalavasos','Τόχνη','Tochni','Χοιροκοιτία','Choirokoitia','Βαβατσινιά','Vavatsinia','Άγιοι Βαβατσινιάς','Agioi Vavatsinias','Κοφίνου','Kofinou','Κόρνος','Kornos','Λάγεια','Lageia','Μελίνη','Melini','Ορά','Ora','Δελίκηπος','Delikipos','Άγιος Θεόδωρος','Agios Theodoros'],
   paphos:['Πάφος','Paphos'], kyrenia:['Κερύνεια','Kyrenia','Girne','Girne/Kyrenia','Ζεϊτινλίκ','Zeytinlik','Ντογάνκιοϊ','Dogankoy','Μπελαπάις','Bellapais'], 'ayia-napa':['Αγία Νάπα','Ayia Napa'],paralimni:['Παραλίμνι','Paralimni','Δερύνεια','Deryneia','Derynia','Σωτήρα','Sotira','Αυγόρου','Avgorou','Λιοπέτρι','Liopetri'],
   protaras:['Πρωταράς','Protaras'],troodos:['Τρόοδος','Troodos']
  };
