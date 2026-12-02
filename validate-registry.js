@@ -25,8 +25,8 @@ for (const r of data.records) {
   }
   if (r.category === 'restaurant') {
     const sourceNotes = `${r.notes || ''} ${r.english?.notes || ''}`;
-    const hasAddressSource = /(?:Διεύθυνση|Τοποθεσία|Address|Location)\\s*:/i.test(sourceNotes);
-    const hasPhoneSource = /(?<!\\d)(?:\\+?357[\\s().-]*)?(?:(?:[2-9]\\d|7\\d)[\\s().-]*\\d{6}|7\\d{3}[\\s().-]*\\d{4})(?!\\d)/.test(sourceNotes);
+    const hasAddressSource = /(?:Διεύθυνση|Τοποθεσία|Address|Location)\s*:/i.test(sourceNotes);
+    const hasPhoneSource = /(?<!\d)(?:\+?357[\s().-]*)?(?:(?:[2-9]\d|7\d)[\s().-]*\d{6}|7\d{3}[\s().-]*\d{4})(?!\d)/.test(sourceNotes);
     if (hasAddressSource && (!r.address || !r.english?.address)) errors.push(`${r.id}: restaurant address from notes must be structured in Greek and English fields`);
     if (hasPhoneSource && (!r.phone || !r.english?.phone)) errors.push(`${r.id}: restaurant phone from notes must be structured in Greek and English fields`);
   }
@@ -36,7 +36,7 @@ for (const r of data.records) {
     if (!r.english?.name || !r.english?.description) errors.push(`${r.id}: café missing reviewed English name or description`);
     if (!r.map_search) errors.push(`${r.id}: café missing map search query`);
     const sourceNotes = `${r.notes || ''} ${r.english?.notes || ''}`;
-    const hasPhoneSource = /(?<!\\d)(?:\\+?357[\\s().-]*)?(?:(?:[2-9]\\d|7\\d)[\\s().-]*\\d{6}|7\\d{3}[\\s().-]*\\d{4})(?!\\d)/.test(sourceNotes);
+    const hasPhoneSource = /(?<!\d)(?:\+?357[\s().-]*)?(?:(?:[2-9]\d|7\d)[\s().-]*\d{6}|7\d{3}[\s().-]*\d{4})(?!\d)/.test(sourceNotes);
     if (hasPhoneSource && (!r.phone || !r.english?.phone)) errors.push(`${r.id}: café phone from notes must be structured in Greek and English fields`);
   }
   if (r.contact_method && !['phone','whatsapp'].includes(r.contact_method)) errors.push(`${r.id}: invalid contact_method`);
