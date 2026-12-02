@@ -16,7 +16,7 @@ function parseCsvRows(text) {
       else field += ch;
     } else if (ch === '"') quoted = true;
     else if (ch === ',') { row.push(field); field = ''; }
-    else if (ch === '\\n') { row.push(field.replace(/\\r$/, '')); if (row.some(value => value !== '')) rows.push(row); row = []; field = ''; }
+    else if (ch === '\n') { row.push(field.replace(/\r$/, '')); if (row.some(value => value !== '')) rows.push(row); row = []; field = ''; }
     else field += ch;
   }
   if (field || row.length) { row.push(field.replace(/\\r$/, '')); if (row.some(value => value !== '')) rows.push(row); }
