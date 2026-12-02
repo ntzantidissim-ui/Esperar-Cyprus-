@@ -232,3 +232,15 @@ Additional Commons file-page checks:
 - Delikipos: `Delikipos1.JPG` remains pending individual file-page verification; it has not been marked as approved by this audit.
 
 This batch adds source-page checks only; it is not a visual browser inspection of all village cards.
+
+
+## Village photo source checks — next verified set — 02/12/2026
+
+- Kathikas: `Panagia Evangelistria Church, Kathikas (3).jpg` is the exact church in Kathikas; Commons file page identifies Chris06, CC BY-SA 4.0, original 3,562 × 2,970. Retain the current mapping. The dedicated Commons category confirms the church's location in Kathikas, Paphos District.
+- Pano Arodes: `Pano arodes agios kalandionas.jpg` is explicitly described as the church of Agios Kalandionas in Pano Arodes; Mboesch, CC BY-SA 4.0, original 3,200 × 2,133. Retain the current mapping.
+- Pomos: `Pomos-harbour-and-cape-pomos.jpg` identifies Pomos harbour and Cape Pomos; Mboesch, CC BY-SA 4.0, original 3,200 × 2,133. Retain the current mapping as a recognizable coastal landmark for Pomos.
+- Ineia: the Commons category confirms `Inia Panoramic View.jpg` belongs to Inia, Paphos, but it is only 1,000 × 650. Keep it flagged for a higher-resolution replacement; the individual file-page author/license record was not independently retrieved in this pass.
+- Delikipos: Wikidata's Delikipos item (Q747896) explicitly uses `Delikipos1.JPG` as its image, and the file appears in Commons' Churches in Cyprus category at 1,656 × 1,242. This independently supports the place association, but the individual Commons file page and its license/author details remain pending; do not mark it fully cleared.
+- Kritou Terra: Commons' village category confirms the current image's location category and lists multiple landscape/waterfall images at 4,000 × 3,000 or larger. The current image's individual author/license page still needs a direct check before final clearance.
+
+The source-page checks above do not substitute for visual review of the rendered site cards.
