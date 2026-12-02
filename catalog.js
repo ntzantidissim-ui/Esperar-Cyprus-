@@ -129,6 +129,7 @@ async function load(){
  if(area)results=results.filter(raw=>areaMatches(localized(raw).area,area));
  $("resultCount").textContent=results.length+" "+ui(results.length===1?"listingOne":"listingMany");
  $("results").innerHTML=results.length?results.map(card).join(""):'<p class="empty">'+ui("noListings")+'</p>';
+ loadAccommodationPhotos();
 }
 function applyCatalogAreaLabels(){const english=document.documentElement.lang!=="el";[...$("area").options].forEach(option=>{if(catalogAreaLabels[option.value])option.textContent=english?catalogAreaLabels[option.value]:option.value;});}
 function delayedLoad(){clearTimeout(timer);timer=setTimeout(load,250);}
