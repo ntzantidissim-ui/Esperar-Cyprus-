@@ -304,3 +304,17 @@ No photo mapping changes were needed in this pass; all existing images in this s
 - Koilani: upgraded from `Koilani1.jpg` to `View of Koilani 04.jpg`, an explicitly captioned photograph of Koilani by Xaris333, CC BY-SA 4.0, original 4,320 × 3,240. Commons file page supplies camera coordinates at 34.833167, 32.868867.
 - Lofou: upgraded from `Lofou.jpg` to `View of Lofou 04.jpg`, explicitly captioned as Lofou village in Cyprus, by Xaris333, CC BY-SA 4.0, original 4,320 × 3,240. Commons file page supplies camera coordinates at 34.816990, 32.872770.
 - Dierona: a matching Commons photograph `View of Dierona 15.jpg` exists at 4,320 × 3,240, Xaris333, CC BY-SA 4.0, and is explicitly captioned as Dierona. The village is not present in the current 124-village registry, so no mapping was added. This is a potential registry-scope candidate only.
+
+
+## New missing-village mapping — Souni-Zanakia — 02/12/2026
+
+Added a curated runtime photo mapping for the existing registry entry `village-souni-zanakia`:
+- File: `View of Souni (3).jpg`
+- Exact caption: “View of Souni (Souni–Zanatzia)”
+- Author: Xaris333
+- License: CC BY-SA 4.0
+- Original resolution: 4,320 × 3,240
+- Camera coordinates: 34.732615, 32.886005
+- Commons category: Souni, which is identified as part of Souni-Zanakia, Limassol District.
+
+The exact Commons file page supplies author, coordinates, resolution and the full license deed. This is a new curated mapping for a village that previously had no explicit VILLAGE_PHOTOS entry.
