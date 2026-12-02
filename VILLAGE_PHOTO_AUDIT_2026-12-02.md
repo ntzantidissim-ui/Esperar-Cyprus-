@@ -277,3 +277,16 @@ No Google-discovered image was added to runtime mappings in this pass because no
 - The previous Kritou Terra panorama remains documented as a potential option only if its individual source/license page can be verified later.
 
 Google Images and other web image discovery are being used to find candidates, but only exact-location, reusable images are promoted into the website.
+
+
+## Additional Commons file-page checks — 02/12/2026
+
+- Agios Mamas (Limassol): `View of Agios Mamas, Limassol 1.jpg` confirmed as a photograph of the village, Xaris333, CC BY-SA 4.0, 4,320 × 3,240; camera coordinates and Commons category both place it in Agios Mamas. Retain the current mapping. A second older panoramic option `Aymamasvillage.jpg` is public domain but lower resolution (2,395 × 960), so it is not a quality upgrade.
+- Agios Amvrosios (Limassol): `View of Agios Amvrosios, Limassol 1.jpg` confirmed, Xaris333, CC BY-SA 4.0, 4,128 × 3,096; camera coordinates and category match the village. Retain.
+- Avdimou: `View of Avdimou 01.jpg` confirmed, Xaris333, CC BY-SA 4.0, 3,688 × 2,096; caption and camera coordinates identify the village. Retain.
+- Pano Kivides: `View from Pano Kivides (6).jpg` confirmed, Xaris333, CC BY-SA 4.0, 4,320 × 3,240; camera coordinates place the view in Pano Kivides. Retain.
+- Anogyra: `Anogyra, Cyprus - panoramio (2).jpg` confirmed, Steve Parker, CC BY 3.0, 2,048 × 1,536; source tags the village name and camera coordinates fall within Anogyra. Retain.
+- Vouni: current `Vouni, Cyprus (3).jpg` confirmed as Vouni, Mercy, CC BY-SA 4.0, 4,272 × 2,848. A public-domain alternative `Vouni.jpg` exists at 4,320 × 2,160, but the current image has greater pixel area and a clearly documented license; no replacement warranted.
+- Kormakitis: a strong Commons panorama exists (`Kormakitis general.jpg`, muffinn, CC BY 2.0, 3,648 × 1,786), but Kormakitis is not one of the 124 villages in the current Republic of Cyprus directory registry. It was not added to the existing village-photo mappings; any future inclusion requires a separate geographic/scope decision.
+
+No photo mapping changes were needed in this pass; all existing images in this set had sufficient place and rights evidence and were not improved by the alternatives found.
