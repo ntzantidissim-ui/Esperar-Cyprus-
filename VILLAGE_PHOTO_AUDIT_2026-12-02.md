@@ -254,3 +254,16 @@ The source-page checks above do not substitute for visual review of the rendered
 - Delikipos: the image remains associated with the village via Wikidata and the Churches in Cyprus category, but the direct Commons file-page metadata and license still require confirmation.
 
 No image mapping was changed in this pass because the available alternatives are specific archaeological/nature landmarks rather than a clearly superior general village view, and the remaining direct file-page checks were not retrievable.
+
+
+## Google Images discovery pass — 02/12/2026
+
+Google Images/web image discovery was used as an additional source-finding route. Search previews are treated only as leads; no image is copied into the site until the original host page and commercial reuse rights are checked. Google's own guidance says the Usage Rights filter relies on license information supplied by hosts/providers and that the exact license must still be confirmed with both the provider and host.
+
+Candidates found:
+- Delikipos: Film in Cyprus / Cyprus Investment Promotion Agency location page contains a set of location photographs, including `_MG_9274.jpg` (the same scene surfaced in image results as a village-road view). The page is an excellent location-verification lead, but its footer says Copyright Film in Cyprus 2026 and no reuse license was found. Do not copy without permission.
+- Foini: Through My Eyes article has several exact Foini village photographs, including a strong village panorama. Its Terms of Use state all images belong to the site unless otherwise credited and may not be republished without written permission. Do not reuse without written permission. A Getty Images result for Foini is also a commercial/editorial stock lead, not a free image.
+- Kritou Terra: Paphos Life has a series of exact village-street and village-centre photographs; the site footer identifies copyright held by Alexandra Lloyd. No reuse license was found. Do not copy without permission. A Cyprus Sotheby's property listing also surfaced a village panorama, but no image reuse permission was established.
+- Lempa: Platonas Stylianou & Associates has a photograph illustrating its Cultural Village Centre project and confirms the cultural context/location. No image reuse license was found; do not copy without permission.
+
+No Google-discovered image was added to runtime mappings in this pass because no new candidate had sufficiently verified reuse permission. Keep the existing Commons mappings and pending flags until permission or a suitable openly licensed source is confirmed.
