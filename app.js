@@ -286,7 +286,7 @@ const VILLAGE_PHOTOS={
  'village-kalopanagiotis':{image:commonsFile('Kalopanagiotis Dorf Kalopanagiotis 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg'},
  'village-tochni-village':{image:commonsFile('Panoramic View of Tochni Village.jpg'),credit:'Photo: Viaggiamocela · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Tochni_Village.jpg'},
  'village-pedoulas':{image:commonsFile('Pedoulas panorama.JPG'),credit:'Photo: Aliosha Bielenberg · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Pedoulas_panorama.JPG'},
- 'village-vouni':{image:commonsFile('Vouni.jpg'),credit:'Photo: Kaktus999 · Public domain',url:'https://commons.wikimedia.org/wiki/File:Vouni.jpg'},
+ 'village-vouni':{image:commonsFile('Vouni, Cyprus (3).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Vouni,_Cyprus_(3).jpg'},
  'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'},
  'village-pelendri':{image:commonsFile('View of Pelendri 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Pelendri_01.jpg'},
  'village-kato-drys-village':{image:commonsFile('Kato-drys-view-b.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kato-drys-view-b.jpg'},
