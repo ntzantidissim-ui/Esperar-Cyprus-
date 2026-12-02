@@ -27,7 +27,7 @@
     <details class="nav-dropdown"><summary data-i18n="navCities">Προορισμοί</summary><div class="nav-menu"><a href="#cities" data-i18n="navCityAreas">Cities & areas</a><a href="#villages" data-i18n="navTraditionalVillages">Traditional villages</a><a href="#belovedCyprusMap" data-i18n="navCyprusMap">Cyprus map</a></div></details>
     <details class="nav-dropdown"><summary data-i18n="navExperiences">Εμπειρίες</summary><div class="nav-menu"><a href="attractions.html" data-i18n="navAttractions">Attractions</a><a href="beaches.html" data-i18n="navBeaches">Beaches</a><a href="experiences.html" data-i18n="navActivities">Activities</a></div></details>
     <a href="catalog.html" data-i18n="navAccommodation">Accommodation</a><a href="catalog.html" data-i18n="navRestaurants">Restaurants</a><a href="trip-planner.html" data-i18n="navPlanner">Trip Planner</a><a href="#transport">Travel Essentials</a><a href="#belovedCyprusMap" data-i18n="navMap">Map</a>
-  </nav>
+  <a href="favorites.html">Saved Places ♡</a></nav>
   
   <select id="lang" aria-label="Language">
     <option value="en" selected>EN</option><option value="el">ΕΛ</option><option value="de">DE</option><option value="fr">FR</option><option value="es">ES</option><option value="it">IT</option><option value="ru">RU</option><option value="ar">العربية</option><option value="pl">PL</option><option value="zh">中文</option>
@@ -72,6 +72,7 @@
   </div>
 </section>
 
+<section id="nearbyPlaces" class="section wrap nearby-section"><div class="nearby-card"><div><span class="eyebrow">DISCOVER AROUND YOU</span><h2>Explore places near you</h2><p>Allow location access on your device to find attractions, restaurants and experiences around your current position. Your location is used only to open Google Maps and is not stored by ESPERAR.</p></div><button id="nearbyPlacesButton" type="button" class="primary">Find places near me ↗</button><p id="nearbyPlacesStatus" class="nearby-status" aria-live="polite"></p></div></section>
 <section class="map-section wrap">
   <div class="map-card">
     <div><span class="eyebrow">INTERACTIVE GUIDE</span><h2 data-i18n="mapTitle">Explore Cyprus Map</h2><p data-i18n="mapText">Explore Cyprus with Google Maps. Choose a city below or open any place directly for navigation.</p></div>
@@ -325,7 +326,9 @@
     <p class="ai-disclosure">You are interacting with an assistant preview, not a live AI service. Please do not enter personal or payment information.</p>
   </section>
 </div>
-<script src="app.js"></script>
+<script src="favorites.js"></script><script src="app.js"></script><script>
+(()=>{const button=document.getElementById("nearbyPlacesButton"),status=document.getElementById("nearbyPlacesStatus");if(!button)return;button.addEventListener("click",()=>{if(!navigator.geolocation){status.textContent="Location is not supported by this browser. You can still search in Google Maps.";return;}status.textContent="Requesting your location…";button.disabled=true;navigator.geolocation.getCurrentPosition(pos=>{const {latitude,longitude}=pos.coords;const url="https://www.google.com/maps/search/tourist+attractions+restaurants+experiences/@"+latitude+","+longitude+",13z";status.textContent="Google Maps is opening nearby places.";window.open(url,"_blank","noopener");button.disabled=false;},err=>{status.textContent=err.code===1?"Location permission was not granted. You can search manually in Google Maps.":"Your location could not be determined. Please try again or search manually.";button.disabled=false;},{enableHighAccuracy:false,timeout:10000,maximumAge:300000});});})();
+</script>
 <script>
 /* Independent, defensive setup so the return-to-top control works even if another script fails. */
 (()=>{const b=document.getElementById('backToTop');if(!b)return;const refresh=()=>{const visible=window.scrollY>250;b.classList.toggle('is-visible',visible);b.setAttribute('aria-hidden',String(!visible));};window.addEventListener('scroll',refresh,{passive:true});window.addEventListener('pageshow',refresh);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));refresh();})();
