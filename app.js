@@ -293,6 +293,7 @@ const VILLAGE_PHOTOS={
  'village-alona':{image:commonsFile('A@a alona village 1 cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_alona_village_1_cyprus_-_panoramio.jpg'},
  'village-askas':{image:commonsFile('A@a panoramic view Askas cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_panoramic_view_Askas_cy_-_panoramio.jpg'},
  'village-laneia':{image:commonsFile('View of Laneia 3.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Laneia_3.jpg'},
+ 'village-lysos':{image:commonsFile('Square with Fountain of Lysos in Lysos, Cyprus.jpg'),credit:'Photo: Michal Klajban · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Square_with_Fountain_of_Lysos_in_Lysos,_Cyprus.jpg'},
  'village-choirokoitia-village':{image:commonsFile('Choirokoitia, Cyprus - panoramio.jpg'),credit:'Photo: Максим Улитин · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Choirokoitia,_Cyprus_-_panoramio.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
