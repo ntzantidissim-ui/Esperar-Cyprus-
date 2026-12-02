@@ -303,3 +303,9 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .village-laneia{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/View_of_Laneia_1.jpg/960px-View_of_Laneia_1.jpg");}
 .village-photo-credit-link{display:block;margin:4px 16px 0;color:#64748b;font-size:10px;line-height:1.35;text-decoration:underline;}
 .village-photo-credit-link:hover{color:#0b5ea8;}
+
+/* Location-verified village photography from Wikimedia Commons. */
+.village-fikardou{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fikarodou.jpg/960px-Fikarodou.jpg");}
+.village-deryneia{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Virgin_Mary_Nativity_Church%2C_Deryneia.jpg/960px-Virgin_Mary_Nativity_Church%2C_Deryneia.jpg");}
+.village-lemba{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lempa_Prehistoric_Village.jpg/960px-Lempa_Prehistoric_Village.jpg");}
+.village-avgorou{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Saint_Peter_and_Paul_Church_%28Avgorou%29.jpg/960px-Saint_Peter_and_Paul_Church_%28Avgorou%29.jpg");}
