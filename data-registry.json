@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 586,
+  "record_count": 561,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -16347,52 +16347,6 @@
       "phone": "+357 23 721425"
     },
     {
-      "id": "village-agoi-vavatsinia",
-      "category": "village",
-      "name": "Άγιοι Βαβατσινιάς",
-      "locality": "Άγιοι Βαβατσινιάς",
-      "district": "Λάρνακα",
-      "kind": "Traditional mountain village",
-      "description": "Ορεινό χωριό της ενδοχώρας της Λάρνακας, για ήρεμη περιήγηση στο τοπίο και γνωριμία με την αυθεντική αγροτική Κύπρο.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Agioi Vavatsinias, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Agioi Vavatsinias",
-        "locality": "Agioi Vavatsinias",
-        "district": "Larnaka",
-        "kind": "Traditional mountain village",
-        "description": "A traditional mountain village in inland Larnaka, suited to quiet countryside exploration and discovering rural Cypriot life."
-      }
-    },
-    {
-      "id": "village-agios-theodoros-larnaka",
-      "category": "village",
-      "name": "Άγιος Θεόδωρος",
-      "locality": "Άγιος Θεόδωρος",
-      "district": "Λάρνακα",
-      "kind": "Traditional village",
-      "description": "Παραδοσιακό χωριό της υπαίθρου της Λάρνακας, που μπορεί να συνδυαστεί με διαδρομές ανάμεσα σε ιστορικούς οικισμούς, τοπικές γεύσεις και την κοντινή ακτογραμμή.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Agios Theodoros, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Agios Theodoros",
-        "locality": "Agios Theodoros",
-        "district": "Larnaka",
-        "kind": "Traditional village",
-        "description": "A traditional Larnaka countryside village that can be combined with drives between historic settlements, local food and the nearby coast."
-      }
-    },
-    {
       "id": "village-choirokoitia-village",
       "category": "village",
       "name": "Χοιροκοιτία",
@@ -16554,98 +16508,6 @@
       }
     },
     {
-      "id": "village-lageia",
-      "category": "village",
-      "name": "Λάγεια",
-      "locality": "Λάγεια",
-      "district": "Λάρνακα",
-      "kind": "Traditional mountain village",
-      "description": "Ήσυχο ορεινό χωριό της Λάρνακας, ενταγμένο στη διαδρομή των Μελισσοχωριών και κατάλληλο για χαλαρή περιήγηση στην αγροτική ενδοχώρα.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Lageia, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Lageia",
-        "locality": "Lageia",
-        "district": "Larnaka",
-        "kind": "Traditional mountain village",
-        "description": "A quiet mountain village in Larnaka, included in the Honey Villages route and suited to a relaxed countryside visit."
-      }
-    },
-    {
-      "id": "village-melini-village",
-      "category": "village",
-      "name": "Μελίνη",
-      "locality": "Μελίνη",
-      "district": "Λάρνακα",
-      "kind": "Honey and countryside village",
-      "description": "Παραδοσιακό χωριό της ορεινής Λάρνακας, μέρος της διαδρομής των Μελισσοχωριών, με έμφαση στην αγροτική παράδοση και τα τοπικά προϊόντα.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Melini, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Melini",
-        "locality": "Melini",
-        "district": "Larnaka",
-        "kind": "Honey and countryside village",
-        "description": "A traditional village in mountainous Larnaka and part of the Honey Villages route, with a focus on rural heritage and local produce."
-      }
-    },
-    {
-      "id": "village-odou-village",
-      "category": "village",
-      "name": "Οδού",
-      "locality": "Οδού",
-      "district": "Λάρνακα",
-      "kind": "Honey and mountain village",
-      "description": "Ορεινό χωριό γνωστό για τη μελισσοκομική παράδοση και το μέλι. Προσφέρεται για ήρεμη εκδρομή, επαφή με την ύπαιθρο και γνωριμία με τα τοπικά προϊόντα.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Odou, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Odou",
-        "locality": "Odou",
-        "district": "Larnaka",
-        "kind": "Honey and mountain village",
-        "description": "A mountain village associated with beekeeping and honey. A good choice for a peaceful countryside excursion and discovering local produce."
-      }
-    },
-    {
-      "id": "village-ora-village",
-      "category": "village",
-      "name": "Ορά",
-      "locality": "Ορά",
-      "district": "Λάρνακα",
-      "kind": "Traditional mountain village",
-      "description": "Παραδοσιακό χωριό της ορεινής Λάρνακας και ένα από τα Μελισσοχώρια. Προσφέρεται για ήρεμη βόλτα, αγροτικό τοπίο και γνωριμία με την τοπική παραγωγή.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Ora, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Ora",
-        "locality": "Ora",
-        "district": "Larnaka",
-        "kind": "Traditional mountain village",
-        "description": "A traditional village in mountainous Larnaka and one of the Honey Villages, suited to a peaceful stroll, rural scenery and local produce."
-      }
-    },
-    {
       "id": "village-pano-lefkara-village",
       "category": "village",
       "name": "Πάνω Λεύκαρα",
@@ -16712,29 +16574,6 @@
         "district": "Larnaka",
         "kind": "Agrotourism and heritage village",
         "description": "A well-known agrotourism village with traditional stone houses, narrow lanes and local tavernas. A useful base for visiting Choirokoitia, Vavla and nearby villages."
-      }
-    },
-    {
-      "id": "village-vavatsinia-village",
-      "category": "village",
-      "name": "Βαβατσινιά",
-      "locality": "Βαβατσινιά",
-      "district": "Λάρνακα",
-      "kind": "Mountain village",
-      "description": "Ορεινό χωριό μέσα στο φυσικό τοπίο της Λάρνακας, ιδανικό για δροσερές εξορμήσεις, οδήγηση σε ορεινές διαδρομές και χαλαρή στάση σε τοπικό περιβάλλον.",
-      "source_url": "https://www.larnakaregion.com/en/villages-orini-mountainous",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Vavatsinia, Larnaca District, Cyprus",
-      "coordinates": null,
-      "notes": "Featured among Larnaka's 18 EDEN cultural-tourism rural communities. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Vavatsinia",
-        "locality": "Vavatsinia",
-        "district": "Larnaka",
-        "kind": "Mountain village",
-        "description": "A mountain village set in Larnaka’s countryside, suited to cooler escapes, scenic mountain drives and a relaxed rural stop."
       }
     },
     {
@@ -17290,29 +17129,6 @@
       }
     },
     {
-      "id": "village-kourdali",
-      "category": "village",
-      "name": "Κουρδάλι",
-      "locality": "Κουρδάλι",
-      "district": "Λευκωσία",
-      "kind": "UNESCO church and forest village",
-      "description": "Μικρός ορεινός οικισμός της Σολέας, γνωστός για την εκκλησία της Παναγίας Χρυσοκουρδαλιώτισσας και το δασικό τοπίο της περιοχής.",
-      "source_url": "https://www.visitcyprus.com/places-to-go/villages/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Kourdali, Λευκωσία, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile curated from official Cyprus tourism and regional heritage sources. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Kourdali",
-        "locality": "Kourdali",
-        "district": "Nicosia",
-        "kind": "UNESCO church and forest village",
-        "description": "A small Solea mountain settlement known for the Church of Panagia Chrysokourdaliotissa and its forest setting."
-      }
-    },
-    {
       "id": "village-nikitari",
       "category": "village",
       "name": "Νικητάρι",
@@ -17333,29 +17149,6 @@
         "district": "Nicosia",
         "kind": "UNESCO church of Asinou",
         "description": "A village in the Solea area providing access to Panagia Forviotissa (Asinou), one of Cyprus’s most important UNESCO-listed painted churches."
-      }
-    },
-    {
-      "id": "village-oikos",
-      "category": "village",
-      "name": "Οίκος",
-      "locality": "Οίκος",
-      "district": "Λευκωσία",
-      "kind": "Marathasa village and wine culture",
-      "description": "Παραδοσιακό χωριό της Μαραθάσας με ορεινό τοπίο, τοπική γαστρονομία και γειτνίαση με αμπελώνες και οινοτουριστικές εμπειρίες της κοιλάδας.",
-      "source_url": "https://www.visitcyprus.com/places-to-go/villages/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Oikos, Λευκωσία, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile curated from official Cyprus tourism and regional heritage sources. Check individual venue opening times before visiting.",
-      "english": {
-        "name": "Oikos",
-        "locality": "Oikos",
-        "district": "Nicosia",
-        "kind": "Marathasa village and wine culture",
-        "description": "A traditional Marathasa village with mountain scenery, local food and nearby vineyards and wine tourism experiences."
       }
     },
     {
@@ -17727,29 +17520,6 @@
       }
     },
     {
-      "id": "village-kantou",
-      "category": "village",
-      "name": "Καντού",
-      "locality": "Καντού",
-      "district": "Limassol",
-      "kind": "Krasochoria wine village",
-      "description": "A village on the western approach to the Limassol wine region, included in the official Krasochoria route.",
-      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/wine-routes-rural/krasochoria-of-lemesos-limassol-wine-route-2/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Kantou, Limassol, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile based on official Cyprus tourism route guides. Individual venue opening times and services should be checked before visiting.",
-      "english": {
-        "name": "Kantou",
-        "locality": "Kantou",
-        "district": "Limassol",
-        "kind": "Krasochoria wine village",
-        "description": "Χωριό στη δυτική είσοδο της οινικής περιοχής Λεμεσού, το οποίο περιλαμβάνεται στην επίσημη διαδρομή των Κρασοχωρίων."
-      }
-    },
-    {
       "id": "village-monagri",
       "category": "village",
       "name": "Μονάγρι",
@@ -17770,29 +17540,6 @@
         "district": "Limassol",
         "kind": "Commandaria wine-route village",
         "description": "Παραδοσιακό χωριό στη διαδρομή της Κουμανδαρίας, με μακρά σύνδεση με το ιστορικό γλυκό κρασί της περιοχής."
-      }
-    },
-    {
-      "id": "village-agios-georgios-sylikou",
-      "category": "village",
-      "name": "Άγιος Γεώργιος",
-      "locality": "Άγιος Γεώργιος",
-      "district": "Limassol",
-      "kind": "Commandaria wine-route village",
-      "description": "A small community listed on the official Commandaria route, within the historic wine-producing countryside of Limassol.",
-      "source_url": "https://www.visitcyprus.com/el/commandaria-route/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Agios Georgios, Limassol, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile based on official Cyprus tourism route guides. Individual venue opening times and services should be checked before visiting.",
-      "english": {
-        "name": "Agios Georgios",
-        "locality": "Agios Georgios",
-        "district": "Limassol",
-        "kind": "Commandaria wine-route village",
-        "description": "Μικρή κοινότητα που περιλαμβάνεται στην επίσημη διαδρομή της Κουμανδαρίας, στην ιστορική οινοπαραγωγική ύπαιθρο της Λεμεσού."
       }
     },
     {
@@ -18187,29 +17934,6 @@
       }
     },
     {
-      "id": "village-kato-arodes",
-      "category": "village",
-      "name": "Κάτω Αρόδες",
-      "locality": "Κάτω Αρόδες",
-      "district": "Paphos",
-      "kind": "Laona-Akamas village",
-      "description": "A small plateau village near Pano Arodes, with a rural setting and access to the landscapes of the Akamas region.",
-      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/wine-routes-rural/laona-akamas-wine-route-2/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Kato Arodes, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile based on official Cyprus tourism route guides. Individual venue opening times and services should be checked before visiting.",
-      "english": {
-        "name": "Kato Arodes",
-        "locality": "Kato Arodes",
-        "district": "Paphos",
-        "kind": "Laona-Akamas village",
-        "description": "Μικρό χωριό στο οροπέδιο κοντά στις Πάνω Αρόδες, με αγροτικό χαρακτήρα και πρόσβαση στα τοπία της περιοχής Ακάμα."
-      }
-    },
-    {
       "id": "village-neo-chorio-paphos",
       "category": "village",
       "name": "Νέο Χωριό",
@@ -18302,29 +18026,6 @@
       }
     },
     {
-      "id": "village-giolou",
-      "category": "village",
-      "name": "Γιόλου",
-      "locality": "Γιόλου",
-      "district": "Paphos",
-      "kind": "Traditional village",
-      "description": "A traditional village on the inland route between Paphos and Polis, surrounded by agricultural land and low hills.",
-      "source_url": "https://www.csti-cyprus.org/projects/village-routes/village-route-six-north-paphos-and-akamas/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Giolou, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile based on official Cyprus tourism route guides. Individual venue opening times and services should be checked before visiting.",
-      "english": {
-        "name": "Giolou",
-        "locality": "Giolou",
-        "district": "Paphos",
-        "kind": "Traditional village",
-        "description": "Παραδοσιακό χωριό στην ενδοχώρα, στη διαδρομή μεταξύ Πάφου και Πόλης Χρυσοχούς, με καλλιεργήσιμες εκτάσεις και χαμηλούς λόφους."
-      }
-    },
-    {
       "id": "village-stroumbi",
       "category": "village",
       "name": "Στρουμπί",
@@ -18414,29 +18115,6 @@
         "district": "Paphos",
         "kind": "Traditional village",
         "description": "Αγροτικό χωριό στην ενδοχώρα της Πόλης Χρυσοχούς, γνωστό για το παραδοσιακό περιβάλλον του νερόμυλου και την πρόσβαση στη βόρεια ύπαιθρο της Πάφου."
-      }
-    },
-    {
-      "id": "village-akourdaleia",
-      "category": "village",
-      "name": "Ακουρδάλεια",
-      "locality": "Ακουρδάλεια",
-      "district": "Paphos",
-      "kind": "Laona-Akamas village",
-      "description": "A pair of small traditional villages on the Laona-Akamas route, surrounded by rural hills and vineyards.",
-      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/wine-routes-rural/laona-akamas-wine-route-2/",
-      "source_type": "official_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Akourdaleia, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Village profile based on official Cyprus tourism route guides. Individual venue opening times and services should be checked before visiting.",
-      "english": {
-        "name": "Akourdaleia",
-        "locality": "Akourdaleia",
-        "district": "Paphos",
-        "kind": "Laona-Akamas village",
-        "description": "Μικρός παραδοσιακός οικισμός στη διαδρομή Λαόνα-Ακάμας, περιτριγυρισμένος από αγροτικούς λόφους και αμπελώνες."
       }
     },
     {
@@ -18578,29 +18256,6 @@
       }
     },
     {
-      "id": "village-vrysoulles",
-      "category": "village",
-      "name": "Βρυσούλλες",
-      "locality": "Βρυσούλλες",
-      "district": "Famagusta",
-      "kind": "Red-soil countryside village",
-      "description": "A countryside village in the eastern Famagusta district, part of the rural network of traditional communities and local agricultural life.",
-      "source_url": "https://visitfamagusta.com.cy/countryside/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Vrysoulles, Famagusta, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Vrysoulles",
-        "locality": "Vrysoulles",
-        "district": "Famagusta",
-        "kind": "Red-soil countryside village",
-        "description": "Χωριό της υπαίθρου στην ανατολική επαρχία Αμμοχώστου, μέρος του δικτύου παραδοσιακών κοινοτήτων και της τοπικής αγροτικής ζωής."
-      }
-    },
-    {
       "id": "village-fikardou",
       "category": "village",
       "name": "Φικάρδου",
@@ -18670,29 +18325,6 @@
       }
     },
     {
-      "id": "village-kampi-tou-farmaka",
-      "category": "village",
-      "name": "Καμπί του Φαρμακά",
-      "locality": "Καμπί του Φαρμακά",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A small rural community in the Farmakas area, offering a quiet countryside stop among the hills and agricultural landscapes.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Kampi tou Farmaka, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Kampi tou Farmaka",
-        "locality": "Kampi tou Farmaka",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Μικρή αγροτική κοινότητα στην περιοχή του Φαρμακά, για ήρεμη στάση στην ύπαιθρο, ανάμεσα σε λόφους και καλλιεργήσιμες εκτάσεις."
-      }
-    },
-    {
       "id": "village-kalo-chorio-oreinis",
       "category": "village",
       "name": "Καλό Χωριό Ορεινής",
@@ -18739,52 +18371,6 @@
       }
     },
     {
-      "id": "village-shia",
-      "category": "village",
-      "name": "Σιά",
-      "locality": "Σιά",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A traditional rural community south of Nicosia, associated with agriculture and local production in the island's central countryside.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Shia, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Shia",
-        "locality": "Shia",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Παραδοσιακή αγροτική κοινότητα νότια της Λευκωσίας, συνδεδεμένη με τη γεωργία και την τοπική παραγωγή της κεντρικής κυπριακής υπαίθρου."
-      }
-    },
-    {
-      "id": "village-agia-varvara-nicosia",
-      "category": "village",
-      "name": "Αγία Βαρβάρα",
-      "locality": "Αγία Βαρβάρα",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A rural village in the Nicosia district with agricultural traditions and a quiet village setting.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Agia Varvara, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Agia Varvara",
-        "locality": "Agia Varvara",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Αγροτικό χωριό της επαρχίας Λευκωσίας με γεωργικές παραδόσεις και ήρεμο παραδοσιακό περιβάλλον."
-      }
-    },
-    {
       "id": "village-lythrodontas",
       "category": "village",
       "name": "Λυθροδόντας",
@@ -18805,98 +18391,6 @@
         "district": "Nicosia",
         "kind": "Rural Nicosia village",
         "description": "Χωριό γνωστό για την ελαιοπαραγωγική παράδοση και την ιστορική εκκλησία του Αγίου Μάμα, στους αγροτικούς λόφους νότια της Λευκωσίας."
-      }
-    },
-    {
-      "id": "village-kampia",
-      "category": "village",
-      "name": "Καμπιά",
-      "locality": "Καμπιά",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A traditional village in the countryside east of Nicosia, associated with farming, local produce and routes towards the Machairas region.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Kampia, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Kampia",
-        "locality": "Kampia",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Παραδοσιακό χωριό στην ύπαιθρο ανατολικά της Λευκωσίας, συνδεδεμένο με τη γεωργία, τα τοπικά προϊόντα και διαδρομές προς την περιοχή Μαχαιρά."
-      }
-    },
-    {
-      "id": "village-flasou",
-      "category": "village",
-      "name": "Φλάσου",
-      "locality": "Φλάσου",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A village in the Solea Valley, surrounded by the landscapes of the Karkotis river basin and the traditional mountain communities.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Flasou, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Flasou",
-        "locality": "Flasou",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Χωριό στην κοιλάδα της Σολέας, μέσα στο τοπίο της λεκάνης του ποταμού Καρκώτη και των παραδοσιακών ορεινών κοινοτήτων."
-      }
-    },
-    {
-      "id": "village-korakou",
-      "category": "village",
-      "name": "Κοράκου",
-      "locality": "Κοράκου",
-      "district": "Nicosia",
-      "kind": "Rural Nicosia village",
-      "description": "A traditional village of the Solea Valley, set among orchards and mountain scenery along the Nicosia–Troodos corridor.",
-      "source_url": "https://visitnicosia.com.cy/rural-nicosia/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Korakou, Nicosia, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Korakou",
-        "locality": "Korakou",
-        "district": "Nicosia",
-        "kind": "Rural Nicosia village",
-        "description": "Παραδοσιακό χωριό της κοιλάδας Σολέας, ανάμεσα σε οπωρώνες και ορεινό τοπίο στον άξονα Λευκωσίας–Τροόδους."
-      }
-    },
-    {
-      "id": "village-mesogi",
-      "category": "village",
-      "name": "Μεσόγη",
-      "locality": "Μεσόγη",
-      "district": "Paphos",
-      "kind": "North Paphos countryside village",
-      "description": "A village on the inland approach to Paphos, offering a rural setting close to the city and the Laona–Akamas wine route.",
-      "source_url": "https://csti-cyprus.org/projects/village-routes/village-route-six-north-paphos-and-akamas/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Mesogi, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Mesogi",
-        "locality": "Mesogi",
-        "district": "Paphos",
-        "kind": "North Paphos countryside village",
-        "description": "Χωριό στην ενδοχώρα της Πάφου, με αγροτικό περιβάλλον κοντά στην πόλη και στη διαδρομή κρασιού Λαόνα–Ακάμας."
       }
     },
     {
@@ -18992,29 +18486,6 @@
       }
     },
     {
-      "id": "village-koili",
-      "category": "village",
-      "name": "Κοίλη",
-      "locality": "Κοίλη",
-      "district": "Paphos",
-      "kind": "North Paphos countryside village",
-      "description": "A small rural village on the inland route north of Paphos, surrounded by agricultural land and low hills.",
-      "source_url": "https://csti-cyprus.org/projects/village-routes/village-route-six-north-paphos-and-akamas/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Koili, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Koili",
-        "locality": "Koili",
-        "district": "Paphos",
-        "kind": "North Paphos countryside village",
-        "description": "Μικρό αγροτικό χωριό στη διαδρομή βόρεια της Πάφου, περιτριγυρισμένο από καλλιεργήσιμες εκτάσεις και χαμηλούς λόφους."
-      }
-    },
-    {
       "id": "village-choli",
       "category": "village",
       "name": "Χόλη",
@@ -19061,29 +18532,6 @@
       }
     },
     {
-      "id": "village-androlikou",
-      "category": "village",
-      "name": "Ανδρολίκου",
-      "locality": "Ανδρολίκου",
-      "district": "Paphos",
-      "kind": "North Paphos countryside village",
-      "description": "A remote settlement in the Akamas hinterland, with a distinctive landscape and a history as a former Turkish Cypriot village; visit respectfully.",
-      "source_url": "https://csti-cyprus.org/projects/village-routes/village-route-six-north-paphos-and-akamas/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Androlikou, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Androlikou",
-        "locality": "Androlikou",
-        "district": "Paphos",
-        "kind": "North Paphos countryside village",
-        "description": "Απομακρυσμένος οικισμός στην ενδοχώρα του Ακάμα, με ιδιαίτερο τοπίο και ιστορία ως πρώην τουρκοκυπριακό χωριό· η επίσκεψη χρειάζεται σεβασμό."
-      }
-    },
-    {
       "id": "village-pachyammos",
       "category": "village",
       "name": "Παχύαμμος",
@@ -19104,29 +18552,6 @@
         "district": "Paphos",
         "kind": "North Paphos countryside village",
         "description": "Μικρό παραθαλάσσιο χωριό στην περιοχή Τηλλυρίας, με αλιευτικό και θαλασσινό χαρακτήρα και πρόσβαση στη βραχώδη βορειοδυτική ακτή."
-      }
-    },
-    {
-      "id": "village-pygos-paphos",
-      "category": "village",
-      "name": "Πύργος Τηλλυρίας",
-      "locality": "Πύργος Τηλλυρίας",
-      "district": "Paphos",
-      "kind": "North Paphos countryside village",
-      "description": "A coastal village in the Tylliria region, known for its remote setting, traditional community life and rugged coastline.",
-      "source_url": "https://csti-cyprus.org/projects/village-routes/village-route-six-north-paphos-and-akamas/",
-      "source_type": "official_regional_destination_guide",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Pyrgos Tyllirias, Paphos, Cyprus",
-      "coordinates": null,
-      "notes": "Profile based on regional destination and village-route guides. Confirm individual venue opening times before visiting.",
-      "english": {
-        "name": "Pyrgos Tyllirias",
-        "locality": "Pyrgos Tyllirias",
-        "district": "Paphos",
-        "kind": "North Paphos countryside village",
-        "description": "Παραθαλάσσιο χωριό της περιοχής Τηλλυρίας, γνωστό για την απομονωμένη θέση, την παραδοσιακή κοινοτική ζωή και τη βραχώδη ακτογραμμή."
       }
     },
     {
