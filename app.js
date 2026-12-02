@@ -405,7 +405,7 @@ function commonsLicenseUrl(label){
  };
  return licenses[value]||'';
 }
-const VILLAGE_PHOTO_CACHE_KEY='esperar-village-photo-cache-v2';
+const VILLAGE_PHOTO_CACHE_KEY='esperar-village-photo-cache-v3';
 let villagePhotoCache={};
 try{villagePhotoCache=JSON.parse(localStorage.getItem(VILLAGE_PHOTO_CACHE_KEY)||'{}')||{};}catch(e){}
 const villagePhotoPending=new Map(),villagePhotoQueue=[];
