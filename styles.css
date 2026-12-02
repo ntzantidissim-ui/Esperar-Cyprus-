@@ -382,3 +382,7 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .village-back-button{display:inline-flex;align-items:center;gap:8px;margin:0 0 22px;padding:11px 18px;border:1px solid #d8e2e8;border-radius:999px;background:#f4f7f8;color:#123b50;font:700 15px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 3px 12px rgba(16,42,67,.06)}
 .village-back-button:hover,.village-back-button:focus-visible{background:#e8f0f3;border-color:#a9c2ce;outline:none}
 .village-back-button[hidden]{display:none!important}
+
+
+.hidden-gem-modal-back{display:inline-flex;align-items:center;margin:0 0 16px;padding:10px 15px;border:1px solid #d8e2e8;border-radius:999px;background:#f4f7f8;color:#123b50;font:700 14px 'DM Sans',sans-serif;cursor:pointer}
+.hidden-gem-modal-back:hover,.hidden-gem-modal-back:focus-visible{background:#e8f0f3;border-color:#a9c2ce;outline:none}
