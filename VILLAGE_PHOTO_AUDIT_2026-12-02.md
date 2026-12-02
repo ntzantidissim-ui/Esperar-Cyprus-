@@ -218,3 +218,17 @@ This improves the attribution presentation but does not mean all 85 curated imag
 
 
 The browser-side village photo cache key was advanced to version 3 with this change. This prevents previously cached dynamically discovered images (which did not include a separate license URL) from bypassing the updated Commons metadata and license-link rendering.
+
+
+## Village photo source checks — next batch — 02/12/2026
+
+Additional Commons file-page checks:
+- Trimiklini: `A@a Trimiklini village limassol cyprus - panoramio.jpg`, An. Antoniou, CC BY-SA 3.0; file metadata tags the place as Trimiklini and provides camera coordinates in the village. Original is 1,024 × 689, so image sharpness/size is flagged for possible upgrade.
+- Lysos: `Square with Fountain of Lysos in Lysos, Cyprus.jpg`, Michal Klajban, CC BY-SA 4.0; the file page gives depicted-place coordinates in Lysos and marks it as a Commons Quality image.
+- Kofinou: `Kofinou, Cyprus - panoramio (1).jpg`, Максим Улитин, CC BY 3.0; description and camera coordinates identify Kofinou.
+- Skarinou: `A@a skarinou village from limassol to nicosia Cyprus - panoramio.jpg`, An. Antoniou, CC BY-SA 3.0; tags and camera coordinates identify Skarinou. Original is 1,024 × 525 and is flagged for a higher-resolution replacement if a better exact village view is found.
+- Choirokoitia: `Choirokoitia, Cyprus - panoramio.jpg`, Максим Улитин, CC BY 3.0; the Commons category identifies it as Choirokoitia village. Original is 5,184 × 3,456.
+- Vavla: changed the curated runtime mapping from `Cyprus-3109949.jpg` to `Architecture-3084943.jpg`. The latter file page explicitly describes a church in Vavla, credits dimitrisvetsikas1969 and confirms CC0 1.0; original is 6,000 × 4,000. The former filename was present in the Vavla category, but its individual file page could not be independently retrieved in this check, so the verified replacement is preferred.
+- Delikipos: `Delikipos1.JPG` remains pending individual file-page verification; it has not been marked as approved by this audit.
+
+This batch adds source-page checks only; it is not a visual browser inspection of all village cards.
