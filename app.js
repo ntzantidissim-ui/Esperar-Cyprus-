@@ -428,14 +428,20 @@ function renderVillages(records){
  const panels=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<div class="hidden-gem-region-panel" data-village-panel="'+region.id+'" hidden><h3>'+regionLabel(region)+'</h3><div class="mini-grid">'+cardsByRegion[region.id].map(cardHTML).join('')+'</div></div>').join('');
  const chooseText=labels[language].choose;
  host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+labels[language].all+'">'+buttons+'</div></div>'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">'+labels[language].all+'</p>';
- host.onclick=(event)=>{
-  const button=event.target.closest('[data-village-region]');if(!button)return;
-  const selected=button.dataset.villageRegion;
+ const activateRegion=(selected)=>{
+  const button=host.querySelector('[data-village-region="'+selected+'"]');
+  if(!button)return;
   host.querySelectorAll('[data-village-region]').forEach(item=>{const active=item===button;item.classList.toggle('active',active);item.setAttribute('aria-pressed',String(active));});
   host.querySelectorAll('[data-village-panel]').forEach(panel=>{panel.hidden=panel.dataset.villagePanel!==selected;});
   const empty=host.querySelector('.hidden-gem-region-empty');if(empty)empty.hidden=true;
   loadVillagePhotos(host);
  };
+ host.onclick=(event)=>{
+  const button=event.target.closest('[data-village-region]');if(!button)return;
+  activateRegion(button.dataset.villageRegion);
+ };
+ const firstRegion=regions.find(region=>(cardsByRegion[region.id]||[]).length);
+ if(firstRegion)activateRegion(firstRegion.id);
  loadVillagePhotos(host);
 }
 function commonsLicenseUrl(label){
