@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 383,
+  "record_count": 382,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -14092,35 +14092,6 @@
         "description": "A seaside coffee-and-bites spot in the Nission area of Protaras, with outdoor seating and strong local reviews.",
         "address": "2328+4C5, Nission, Protaras 5297, Cyprus",
         "notes": "Address: 2328+4C5, Nission, Protaras 5297, Cyprus. Source: https://worldcafemap.com/en/cyprus/protaras/coffee-shops. Confirm current opening hours before visiting."
-      }
-    },
-    {
-      "id": "coffeehouse-ayia-napa",
-      "category": "cafe",
-      "name": "COFFEEHOUSE TasteHabitat – Ayia Napa",
-      "locality": "Αγία Νάπα",
-      "district": "Αμμόχωστος",
-      "kind": "Coffee shop και breakfast café",
-      "description": "Κατάστημα της κυπριακής αλυσίδας COFFEEHOUSE TasteHabitat στη λεωφόρο Νissi, με καφέ και επιλογές για πρωινό και ελαφρύ γεύμα.",
-      "source_url": "https://coffeehouse.com.cy/locations/",
-      "source_type": "official_venue_website",
-      "verification_status": "official_website_branch_address_and_contact_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "COFFEEHOUSE TasteHabitat Ayia Napa, 37 Nissi Avenue, Ayia Napa 5330, Cyprus",
-      "accessibility_status": "not_assessed",
-      "coordinates": null,
-      "notes": "Διεύθυνση: 37 Nissi Avenue, Ayia Napa 5330, Cyprus. Τηλέφωνο: +357 23 811005. Πηγή: https://coffeehouse.com.cy/locations/. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
-      "address": "37 Nissi Avenue, Ayia Napa 5330, Cyprus",
-      "phone": "+357 23 811005",
-      "english": {
-        "name": "COFFEEHOUSE TasteHabitat – Ayia Napa",
-        "locality": "Ayia Napa",
-        "district": "Famagusta",
-        "kind": "Coffee shop and breakfast café",
-        "description": "A branch of the Cypriot COFFEEHOUSE TasteHabitat chain on Nissi Avenue, serving coffee and breakfast and light-meal options.",
-        "address": "37 Nissi Avenue, Ayia Napa 5330, Cyprus",
-        "phone": "+357 23 811005",
-        "notes": "Address: 37 Nissi Avenue, Ayia Napa 5330, Cyprus. Phone: +357 23 811005. Source: https://coffeehouse.com.cy/locations/. Confirm current opening hours before visiting."
       }
     }
   ]
