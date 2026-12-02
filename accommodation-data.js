@@ -1276,12 +1276,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "Lefkarama Hotel",
     "area": "Pano Lefkara (Larnaca District)",
-    "description": "Small family-run agro-hotel in the heart of Pano Lefkara, with ten rooms in a historic building, a restaurant and a small herb garden.",
+    "description": "Small family-run agro-hotel in the heart of Pano Lefkara, with ten rooms in a historic building, a restaurant and a small herb garden.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "Lefkarama Hotel",
         "area": "Πάνω Λεύκαρα (Επαρχία Λάρνακας)",
-        "description": "Μικρό οικογενειακό αγροτουριστικό ξενοδοχείο στην καρδιά των Πάνω Λευκάρων, με δέκα δωμάτια σε ιστορικό κτίριο, εστιατόριο και μικρό κήπο με βότανα."
+        "description": "Μικρό οικογενειακό αγροτουριστικό ξενοδοχείο στην καρδιά των Πάνω Λευκάρων, με δέκα δωμάτια σε ιστορικό κτίριο, εστιατόριο και μικρό κήπο με βότανα.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "42 Timiou Stavrou Street, 7700 Pano Lefkara, Larnaca District, Cyprus",
@@ -5949,12 +5949,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "Aunt Maria's",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Traditional accommodation in the historic village of Pano Lefkara, close to its stone lanes, craft shops and village square.",
+    "description": "Traditional accommodation in the historic village of Pano Lefkara, close to its stone lanes, craft shops and village square.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "Aunt Maria's",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Traditional accommodation in the historic village of Pano Lefkara, close to its stone lanes, craft shops and village square."
+        "description": "Traditional accommodation in the historic village of Pano Lefkara, close to its stone lanes, craft shops and village square.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "Pano Lefkara, 7700 Larnaca, Cyprus",
@@ -7796,12 +7796,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "The Agora Hotel",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Boutique hotel in the heart of Pano Lefkara, close to the village’s traditional lace and silversmithing workshops, museums, cafés and historic lanes.",
+    "description": "Boutique hotel in the heart of Pano Lefkara, close to the village’s traditional lace and silversmithing workshops, museums, cafés and historic lanes.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "The Agora Hotel",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Ξενοδοχείο boutique στην καρδιά των Πάνω Λευκάρων, κοντά στα εργαστήρια λευκαρίτικων και αργυροχοΐας, τα μουσεία, τα καφέ και τα παραδοσιακά σοκάκια."
+        "description": "Ξενοδοχείο boutique στην καρδιά των Πάνω Λευκάρων, κοντά στα εργαστήρια λευκαρίτικων και αργυροχοΐας, τα μουσεία, τα καφέ και τα παραδοσιακά σοκάκια.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "25 Timiou Stavrou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7816,12 +7816,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "Archontiko Kiverniti",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Licensed hotel apartments in a traditional village setting, within walking distance of Pano Lefkara’s historic centre and craft shops.",
+    "description": "Licensed hotel apartments in a traditional village setting, within walking distance of Pano Lefkara’s historic centre and craft shops.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "Αρχοντικό Κιβερνήτη",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Αδειοδοτημένα ξενοδοχειακά διαμερίσματα σε παραδοσιακό περιβάλλον, σε κοντινή απόσταση με τα πόδια από το ιστορικό κέντρο και τα εργαστήρια των Πάνω Λευκάρων."
+        "description": "Αδειοδοτημένα ξενοδοχειακά διαμερίσματα σε παραδοσιακό περιβάλλον, σε κοντινή απόσταση με τα πόδια από το ιστορικό κέντρο και τα εργαστήρια των Πάνω Λευκάρων.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "10 Agias Anastasias Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7836,12 +7836,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "7 Kamares",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Traditional self-catering apartments in Pano Lefkara, suited to visitors exploring the village’s lace-making heritage, silver workshops and stone-built streets.",
+    "description": "Traditional self-catering apartments in Pano Lefkara, suited to visitors exploring the village’s lace-making heritage, silver workshops and stone-built streets.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "7 Kamares",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Παραδοσιακά διαμερίσματα αυτοεξυπηρέτησης στα Πάνω Λεύκαρα, για επισκέπτες που θέλουν να γνωρίσουν την παράδοση των λευκαρίτικων, τα εργαστήρια αργυροχοΐας και τα πέτρινα σοκάκια."
+        "description": "Παραδοσιακά διαμερίσματα αυτοεξυπηρέτησης στα Πάνω Λεύκαρα, για επισκέπτες που θέλουν να γνωρίσουν την παράδοση των λευκαρίτικων, τα εργαστήρια αργυροχοΐας και τα πέτρινα σοκάκια.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "4 Hadjiharalambous Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7855,12 +7855,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "Blue Arches",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Traditional village apartments in Pano Lefkara, close to the historic centre and the village’s embroidery and silversmithing attractions.",
+    "description": "Traditional village apartments in Pano Lefkara, close to the historic centre and the village’s embroidery and silversmithing attractions.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "Blue Arches",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, κοντά στο ιστορικό κέντρο και στα αξιοθέατα της παραδοσιακής κεντητικής και αργυροχοΐας."
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, κοντά στο ιστορικό κέντρο και στα αξιοθέατα της παραδοσιακής κεντητικής και αργυροχοΐας.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "2 Yianni Ritsou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7879,7 +7879,7 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
       "el": {
         "title": "Lefkara View",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, χωριό γνωστό για την παράδοση των λευκαρίτικων, την αργυροχοΐα και τα γραφικά παλιά σοκάκια."
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, χωριό γνωστό για την παράδοση των λευκαρίτικων, την αργυροχοΐα και τα γραφικά παλιά σοκάκια.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "8 Pigis Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7893,12 +7893,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "L. Lazaros Silver Stonehouse",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Traditional stone-built guest accommodation in Pano Lefkara, close to the village’s renowned lace and silver craftsmanship.",
+    "description": "Traditional stone-built guest accommodation in Pano Lefkara, close to the village’s renowned lace and silver craftsmanship.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "L. Lazaros Silver Stonehouse",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Παραδοσιακό πέτρινο κατάλυμα στα Πάνω Λεύκαρα, κοντά στα γνωστά εργαστήρια λευκαρίτικων και αργυροχοΐας του χωριού."
+        "description": "Παραδοσιακό πέτρινο κατάλυμα στα Πάνω Λεύκαρα, κοντά στα γνωστά εργαστήρια λευκαρίτικων και αργυροχοΐας του χωριού.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "13 Loizou Loizou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
@@ -7913,12 +7913,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "listing_type": "accommodation",
     "title": "RedBlueDoor",
     "area": "Pano Lefkara, Larnaca District",
-    "description": "Traditional apartments in Pano Lefkara, a cultural mountain village celebrated for handmade lace, filigree silver and its preserved stone architecture.",
+    "description": "Traditional apartments in Pano Lefkara, a cultural mountain village celebrated for handmade lace, filigree silver and its preserved stone architecture.  The village is renowned for Lefkaritika lace, inscribed in 2009 on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
     "translations": {
       "el": {
         "title": "RedBlueDoor",
         "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
-        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, πολιτιστικό ορεινό χωριό γνωστό για τα χειροποίητα λευκαρίτικα, το φιλιγκράν ασήμι και την παραδοσιακή πέτρινη αρχιτεκτονική."
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, πολιτιστικό ορεινό χωριό γνωστό για τα χειροποίητα λευκαρίτικα, το φιλιγκράν ασήμι και την παραδοσιακή πέτρινη αρχιτεκτονική.  Το χωριό είναι γνωστό για τα λευκαρίτικα κεντήματα, τα οποία εντάχθηκαν το 2009 στον Αντιπροσωπευτικό Κατάλογο Άυλης Πολιτιστικής Κληρονομιάς της Ανθρωπότητας της UNESCO."
       }
     },
     "address": "Pano Lefkara, 7700 Larnaca, Cyprus",
