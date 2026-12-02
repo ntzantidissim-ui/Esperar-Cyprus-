@@ -19,7 +19,7 @@ function parseCsvRows(text) {
     else if (ch === '\n') { row.push(field.replace(/\r$/, '')); if (row.some(value => value !== '')) rows.push(row); row = []; field = ''; }
     else field += ch;
   }
-  if (field || row.length) { row.push(field.replace(/\\r$/, '')); if (row.some(value => value !== '')) rows.push(row); }
+  if (field || row.length) { row.push(field.replace(/\r$/, '')); if (row.some(value => value !== '')) rows.push(row); }
   return rows;
 }
 const csvRows = parseCsvRows(csvText);
