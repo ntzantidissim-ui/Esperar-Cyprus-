@@ -106,3 +106,11 @@
 - Added four source-verified venues in the Kyrenia area: 3rd Generation, REST Coffee & Roastery, Verigo Breakfast & Brunch and Bellapais Coffee House.
 - Added Greek, English and local place-name aliases to the Kyrenia city-directory matcher so these venues can be found from the Kyrenia page.
 - Registry record count: 386; Coffee & Brunch records: 103.
+
+
+# Hobo Cafe & Restaurant — Finikoudes, Larnaca — 2026-12-02
+
+- Added Hobo Cafe & Restaurant as a separate Coffee & Brunch listing at 14 Athinon Avenue, Finikoudes, Larnaca.
+- Cross-checked the address and restaurant licence against the Cyprus government Larnaca catering-establishment list dated 13 May 2026; breakfast/brunch offering is described in the claimed venue Tripadvisor listing.
+- Recorded the ground-floor café-restaurant separately from Hobos Steak House upstairs to avoid merging two distinct venues.
+- Added structured address, phone, map search, English fallback and source notes; no hours or prices are asserted.
