@@ -297,3 +297,9 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
   .destination-panel .city-directory-results,
   .destination-panel .tourist-information-results{grid-template-columns:minmax(0,1fr)}
 }
+
+/* Verified village photographs from Wikimedia Commons; attribution is shown on each card. */
+.village-vouni{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vouni.jpg/960px-Vouni.jpg");}
+.village-laneia{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/View_of_Laneia_1.jpg/960px-View_of_Laneia_1.jpg");}
+.village-photo-credit-link{display:block;margin:4px 16px 0;color:#64748b;font-size:10px;line-height:1.35;text-decoration:underline;}
+.village-photo-credit-link:hover{color:#0b5ea8;}
