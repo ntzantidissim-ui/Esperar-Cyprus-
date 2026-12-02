@@ -46,3 +46,10 @@
 - Protaras: Fabricca Coffee n' Bites and Patisserie Amelie. Rural/mountain destination: boúkkoma in Xyliatos.
 - Entries include structured addresses, map searches, English fallback details and source/verification notes. No unverified opening hours, ratings or prices were added.
 - Registry record count: 343; Coffee & Brunch records: 60.
+
+
+# Ayia Napa and Paralimni coverage — 2026-12-02
+
+- Added five further local favourites identified in the Ayia Napa and Protaras/Paralimni cross-check: Zoumpoulias Coffee Roasters, Φusis Coffee Shop, Alya All Day Concept, COFFEEHOUSE TasteHabitat (Ayia Napa) and The Loop (Paralimni).
+- Prioritised established coffee specialists and clearly identified breakfast/brunch venues; included addresses, contact numbers where available, map searches and source notes.
+- Registry record count: 348; Coffee & Brunch records: 65.
