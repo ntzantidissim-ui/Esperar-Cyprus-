@@ -302,7 +302,9 @@ const VILLAGE_PHOTOS={
  'village-vavla-village':{image:commonsFile('Cyprus-3109949.jpg'),credit:'Photo: dimitrisvetsikas1969 · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Cyprus-3109949.jpg'},
  'village-skarinou-village':{image:commonsFile('A@a skarinou village from limassol to nicosia Cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_skarinou_village_from_limassol_to_nicosia_Cyprus_-_panoramio.jpg'},
  'village-choirokoitia-village':{image:commonsFile('Choirokoitia, Cyprus - panoramio.jpg'),credit:'Photo: Максим Улитин · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Choirokoitia,_Cyprus_-_panoramio.jpg'},
- 'village-ineia':{image:commonsFile('Inia Panoramic View.jpg'),credit:'Photo: David Bull Liverpool · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Inia_Panoramic_View.jpg'}
+ 'village-ineia':{image:commonsFile('Inia Panoramic View.jpg'),credit:'Photo: David Bull Liverpool · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Inia_Panoramic_View.jpg'},
+ 'village-kathikas':{image:commonsFile('Panagia Evangelistria Church, Kathikas (3).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panagia_Evangelistria_Church,_Kathikas_(3).jpg'},
+ 'village-pano-arodes':{image:commonsFile('Pano arodes agios kalandionas.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pano_arodes_agios_kalandionas.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
