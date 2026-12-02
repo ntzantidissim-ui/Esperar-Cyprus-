@@ -7927,5 +7927,24 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional apartments",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-garden-kamara-house",
+    "listing_type": "accommodation",
+    "title": "Garden Kamara House",
+    "area": "Kato Drys, Larnaca District",
+    "description": "Traditional restored village house surrounded by an orchard, with an on-site Bee and Embroidery Museum and opportunities to experience local agricultural and beekeeping traditions. A cultural countryside stay near Lefkara.",
+    "translations": {
+      "el": {
+        "title": "Garden Kamara House",
+        "area": "Κάτω Δρυς, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακή αναπαλαιωμένη κατοικία μέσα σε περιβόλι, με Μουσείο Μέλισσας και Κεντήματος στον ίδιο χώρο και δυνατότητες γνωριμίας με τοπικές αγροτικές και μελισσοκομικές παραδόσεις. Πολιτιστική εμπειρία στην ύπαιθρο, κοντά στα Λεύκαρα."
+      }
+    },
+    "address": "Kato Drys, 7714 Larnaca, Cyprus",
+    "phone": "+357 99 419 491",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 1 apartment · 4 beds · Status P"
   }
 ];
