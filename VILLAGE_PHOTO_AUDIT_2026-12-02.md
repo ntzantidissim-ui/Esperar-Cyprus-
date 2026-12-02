@@ -346,3 +346,53 @@ Checked additional Commons candidates against the current registry and existing 
 - **Kato Lefkara:** its Commons category currently contains only a district locator map; no suitable village photograph surfaced in this pass.
 
 This review produced no runtime image change. The decision was to preserve correct existing photos rather than replace them with same-resolution, unverified or non-representative alternatives.
+
+
+## Curated village directory reduction — 02/12/2026
+
+At the user's request, the village directory was narrowed to remove low-priority rural settlements that had no distinctive visitor attraction or sufficiently strong standalone tourism reason for inclusion. This is a directory-scope decision, not a judgment on the communities themselves.
+
+**Removed 25 village records and their static homepage cards:**
+- Agioi Vavatsinias (`village-agoi-vavatsinia`)
+- Agios Theodoros (`village-agios-theodoros-larnaka`)
+- Lageia (`village-lageia`)
+- Melini (`village-melini-village`)
+- Odou (`village-odou-village`)
+- Ora (`village-ora-village`)
+- Vavatsinia (`village-vavatsinia-village`)
+- Kourdali (`village-kourdali`)
+- Oikos (`village-oikos`)
+- Kantou (`village-kantou`)
+- Agios Georgios (`village-agios-georgios-sylikou`)
+- Kato Arodes (`village-kato-arodes`)
+- Giolou (`village-giolou`)
+- Akourdaleia (`village-akourdaleia`)
+- Vrysoulles (`village-vrysoulles`)
+- Kampi tou Farmaka (`village-kampi-tou-farmaka`)
+- Shia (`village-shia`)
+- Agia Varvara (`village-agia-varvara-nicosia`)
+- Kampia (`village-kampia`)
+- Flasou (`village-flasou`)
+- Korakou (`village-korakou`)
+- Mesogi (`village-mesogi`)
+- Koili (`village-koili`)
+- Androlikou (`village-androlikou`)
+- Pyrgos Tyllirias (`village-pygos-paphos`)
+
+**Retained 16 of the previously uncurated-photo group because they have clear visitor value:**
+- Kalavasos — nearby Tenta Neolithic archaeological site.
+- Kato Lefkara and Pano Lefkara — Lefkara craft heritage, historic churches and museums.
+- Kornos — traditional pottery and beekeeping heritage.
+- Platanistasa — nearby UNESCO-listed Stavros tou Agiasmati church.
+- Galata — UNESCO-listed Panagia Podithou church and painted-church heritage.
+- Pera Pedi and Vasa Koilaniou — wine-country visitor interest; Vasa also has local museums and wine heritage.
+- Drouseia — traditional Laona village and Akamas-area visitor base.
+- Miliou — visitor interest linked to the local spa/wellness destination.
+- Steni — rural-life museum and North Paphos visitor route.
+- Xyliatos — nearby dam and nature/picnic setting.
+- Pachyammos — distinctive Tylliria coastal destination.
+- Omodos, Kakopetria and Platres — major established mountain destinations; their runtime photo aliases remain in place.
+
+The 16 retained records remain in the data registry. The 25 removed records were deleted from both JSON and CSV and their static homepage cards were removed. All other village records with existing curated photo mappings remain untouched.
+
+Official tourism references used to preserve high-value heritage destinations include Visit Cyprus pages for Lefkara, Kornos and Kalavasos, and the UNESCO church pages for Galata and Platanistasa. The directory now contains 99 village records and 561 total records. This is a content-scope update; it does not by itself confirm live-site rendering or deployment.
