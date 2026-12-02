@@ -300,7 +300,7 @@ function renderVillages(records){
   const photo=VILLAGE_PHOTOS[r.id]||VILLAGE_PHOTOS[slug];
   const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
   const photoAttrs=photo?'':' data-village-photo-id="'+escapeHTML(r.id)+'" data-village-photo-name="'+escapeHTML(english.name||name)+'"';
-  const credit=photo?'<span class="village-photo-credit">'+photo.credit+'</span>':'';
+  const credit=photo?'<a class="village-photo-credit" href="'+escapeHTML(photo.url||'https://commons.wikimedia.org/')+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(photo.credit)+' · Wikimedia Commons</a>':'';
   const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
   const mapQuery=r.map_search||[english.name||name,english.district||district,'Cyprus'].filter(Boolean).join(', ');
   const mapLink=mapQuery?'<a class="village-map-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>':'';
@@ -337,7 +337,7 @@ function pumpVillagePhotoQueue(){
   Promise.resolve(record?findVillagePhoto(record):null).then(photo=>{
    if(!photo||!document.body.contains(card))return;const safeUrl=String(photo.image||'');if(!safeUrl.startsWith('https://'))return;
    card.style.backgroundImage='url("'+safeUrl.replace(/["\\]/g,'')+'")';card.classList.add('has-village-photo');
-   const credit=document.createElement('span');credit.className='village-photo-credit';credit.textContent='Photo: '+photo.artist+' · '+photo.license;credit.title=photo.title||'Wikimedia Commons';card.appendChild(credit);
+   const credit=document.createElement('a');credit.className='village-photo-credit';credit.textContent='Photo: '+photo.artist+' · '+photo.license;credit.title=photo.title||'Wikimedia Commons';credit.href=String(photo.page||'https://commons.wikimedia.org/');credit.target='_blank';credit.rel='noopener noreferrer';card.appendChild(credit);
   }).finally(()=>{villagePhotoActive--;pumpVillagePhotoQueue();});
  }
 }
