@@ -282,6 +282,7 @@ const VILLAGE_PHOTOS={
  'village-agros':{image:commonsFile('View of Agros, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agros,_Cyprus_01.jpg'},
  'village-lofou':{image:commonsFile('Lofou.jpg'),credit:'Photo: George Groutas · CC BY 2.0',url:'https://commons.wikimedia.org/wiki/File:Lofou.jpg'},
  'village-kalopanagiotis':{image:commonsFile('Kalopanagiotis Dorf Kalopanagiotis 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg'},
+ 'village-tochni-village':{image:commonsFile('Panoramic View of Tochni Village.jpg'),credit:'Photo: Viaggiamocela · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Tochni_Village.jpg'},
  'village-pedoulas':{image:commonsFile('Pedoulas panorama.JPG'),credit:'Photo: Aliosha Bielenberg · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Pedoulas_panorama.JPG'},
  'village-vouni':{image:commonsFile('Vouni.jpg'),credit:'Photo: Kaktus999 · Public domain',url:'https://commons.wikimedia.org/wiki/File:Vouni.jpg'},
  'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'}
