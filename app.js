@@ -72,7 +72,7 @@ const cityDirectoryCategories=[
  {id:'attraction',label:'Αξιοθέατα',en:'Attractions',fr:'Sites touristiques',icon:'🏛️'},
  {id:'beach',label:'Παραλίες',en:'Beaches',fr:'Plages',icon:'🏖️'},
  {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',de:'Restaurants',fr:'Restaurants',es:'Restaurantes',it:'Ristoranti',ru:'Рестораны',ar:'مطاعم',pl:'Restauracje',zh:'餐厅',icon:'🍽️'},
- {id:'cafe',label:'Καφετέριες',en:'Cafés',fr:'Cafés',icon:'☕'},
+ {id:'cafe',label:'Coffee & Brunch',en:'Coffee & Brunch',de:'Café & Brunch',fr:'Cafés & Brunch',es:'Café y brunch',it:'Caffè e brunch',ru:'Кофе и бранч',ar:'قهوة وبرنش',pl:'Kawa i brunch',zh:'咖啡与早午餐',icon:'☕'},
  {id:'bar',label:'Νυχτερινή ζωή',en:'Nightlife',de:'Nachtleben',fr:'Vie nocturne',es:'Vida nocturna',it:'Vita notturna',ru:'Ночная жизнь',ar:'الحياة الليلية',pl:'Życie nocne',zh:'夜生活',icon:'🌙'},
  {id:'shop',label:'Καταστήματα',en:'Shops',fr:'Boutiques',icon:'🛍️'},
  {id:'accommodation',label:'Διαμονή',en:'Accommodation',fr:'Hébergement',icon:'🏨'},
