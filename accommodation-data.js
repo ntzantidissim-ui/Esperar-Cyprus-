@@ -7753,5 +7753,42 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Tourist villa",
     "register_status": "L — licensed accommodation establishment",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 1 villa · 10 beds · Status L"
+  },
+  {
+    "id": "troodos-cyperus-rotundus",
+    "listing_type": "accommodation",
+    "title": "Cyperus Rotundus",
+    "area": "Kyperounta, Troodos",
+    "description": "Traditional apartment accommodation in Kyperounta, a well-known Pitsilia mountain village with nature trails, local food and mountain activities.",
+    "translations": {
+      "el": {
+        "title": "Cyperus Rotundus",
+        "area": "Κυπερούντα, Τρόοδος",
+        "description": "Παραδοσιακά διαμερίσματα στην Κυπερούντα, γνωστό ορεινό χωριό της Πιτσιλιάς με μονοπάτια της φύσης, τοπική γαστρονομία και δραστηριότητες στο βουνό."
+      }
+    },
+    "address": "Kyperounta, Limassol, Cyprus",
+    "phone": "+357 99 435 489",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "troodos-glyko-harama",
+    "listing_type": "accommodation",
+    "title": "Glyko Harama",
+    "area": "Moutoullas, Troodos",
+    "description": "Traditional apartment accommodation listed in Moutoullas, a Marathasa mountain village known for its heritage architecture, UNESCO-listed painted church and walking routes.",
+    "translations": {
+      "el": {
+        "title": "Glyko Harama",
+        "area": "Μουτουλλάς, Τρόοδος",
+        "description": "Παραδοσιακά διαμερίσματα στον Μουτουλλά, ορεινό χωριό της Μαραθάσας, γνωστό για την παραδοσιακή αρχιτεκτονική, την εκκλησία που ανήκει στα Μνημεία Παγκόσμιας Κληρονομιάς της UNESCO και τις διαδρομές περιπάτου."
+      }
+    },
+    "address": "5A Archeon Solon Street, 2866 Moutoullas, Nicosia, Cyprus",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 6 beds · Status P"
   }
 ];
