@@ -345,6 +345,7 @@ const VILLAGE_PHOTOS={
  'village-avdimou':{image:commonsFile('View of Avdimou 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Avdimou_01.jpg'},
  'village-pano-kivides':{image:commonsFile('View from Pano Kivides (6).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_from_Pano_Kivides_(6).jpg'},
  'village-kapileio':{image:commonsFile('View of Kapilio 1.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Kapilio_1.jpg'},
+ 'village-kalo-chorio-limassol':{image:commonsFile('View of Kalo Chorio, Limassol (1).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Kalo_Chorio,_Limassol_(1).jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
