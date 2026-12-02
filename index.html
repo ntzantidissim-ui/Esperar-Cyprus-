@@ -74,20 +74,40 @@
 
 <section id="nearbyPlaces" class="section wrap nearby-section"><div class="nearby-card"><div><span class="eyebrow">DISCOVER AROUND YOU</span><h2>Explore places near you</h2><p>Choose a category to find nearby places in the Republic of Cyprus. Allow location access for more accurate results.</p></div><div class="nearby-category-list" aria-label="Nearby place categories"><a class="nearby-category" data-nearby-category="Tourist attractions" href="https://www.google.com/maps/search/?api=1&query=Tourist%20attractions%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Attractions ↗</a><a class="nearby-category" data-nearby-category="Restaurants" href="https://www.google.com/maps/search/?api=1&query=Restaurants%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Restaurants ↗</a><a class="nearby-category" data-nearby-category="Cafes" href="https://www.google.com/maps/search/?api=1&query=Cafes%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Cafés ↗</a><a class="nearby-category" data-nearby-category="Beaches" href="https://www.google.com/maps/search/?api=1&query=Beaches%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Beaches ↗</a><a class="nearby-category" data-nearby-category="Pharmacies" href="https://www.google.com/maps/search/?api=1&query=Pharmacies%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Pharmacies ↗</a><a class="nearby-category" data-nearby-category="Hospitals" href="https://www.google.com/maps/search/?api=1&query=Hospitals%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Hospitals ↗</a><a class="nearby-category" data-nearby-category="Shopping" href="https://www.google.com/maps/search/?api=1&query=Shopping%20in%20the%20Republic%20of%20Cyprus" target="_blank" rel="noopener noreferrer">Shopping ↗</a></div></div></section>
 <script>
-/* Keep nearby searches focused on the Republic of Cyprus and anchor them to the visitor's GPS position. */
-(()=>{document.querySelectorAll("[data-nearby-category]").forEach(link=>link.addEventListener("click",event=>{
- event.preventDefault();
- const fallback=link.href;
- const tab=window.open("about:blank","_blank");
- if(!tab){window.location.href=fallback;return;}
- const openSearch=url=>{try{tab.location.href=url;}catch{window.location.href=fallback;}};
- if(!navigator.geolocation){openSearch(fallback);return;}
- navigator.geolocation.getCurrentPosition(pos=>{
-  const category=link.dataset.nearbyCategory;
-  const query=category+" near "+pos.coords.latitude+","+pos.coords.longitude+" in the Republic of Cyprus";
-  openSearch("https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query));
- },()=>openSearch(fallback),{enableHighAccuracy:true,timeout:10000,maximumAge:120000});
-}));})();
+/* Resolve the visitor to the nearest city in the Republic of Cyprus before searching. */
+(()=> {
+ const cities=[
+  ["Nicosia",35.1856,33.3823],
+  ["Limassol",34.7071,33.0226],
+  ["Larnaca",34.9229,33.6233],
+  ["Paphos",34.7754,32.4218],
+  ["Ayia Napa",34.9823,33.9960],
+  ["Protaras",35.0125,34.0583],
+  ["Polis",35.0350,32.4260]
+ ];
+ document.querySelectorAll("[data-nearby-category]").forEach(link=>link.addEventListener("click",event=>{
+  event.preventDefault();
+  if(!navigator.geolocation){
+   alert("Please enable location access to search places in the Republic of Cyprus.");
+   return;
+  }
+  const tab=window.open("about:blank","_blank");
+  if(!tab){alert("Please allow pop-ups to open Google Maps.");return;}
+  navigator.geolocation.getCurrentPosition(pos=>{
+   const lat=pos.coords.latitude,lon=pos.coords.longitude;
+   const nearest=cities.reduce((best,city)=>{
+    const d=(city[1]-lat)**2*Math.cos(lat*Math.PI/180)**2+(city[2]-lon)**2;
+    return !best||d<best.d?{city,d}:best;
+   },null).city[0];
+   const category=link.dataset.nearbyCategory;
+   const query=category+" in "+nearest+", Cyprus";
+   tab.location.href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(query);
+  },()=>{
+   tab.close();
+   alert("Location access is needed for accurate nearby results. Please enable it in your browser settings and try again.");
+  },{enableHighAccuracy:true,timeout:12000,maximumAge:60000});
+ }));
+})();
 </script>
 <section class="map-section wrap">
   <div class="map-card">
