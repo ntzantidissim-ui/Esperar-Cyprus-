@@ -386,3 +386,18 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 
 .hidden-gem-modal-back{display:inline-flex;align-items:center;margin:0 0 16px;padding:10px 15px;border:1px solid #d8e2e8;border-radius:999px;background:#f4f7f8;color:#123b50;font:700 14px 'DM Sans',sans-serif;cursor:pointer}
 .hidden-gem-modal-back:hover,.hidden-gem-modal-back:focus-visible{background:#e8f0f3;border-color:#a9c2ce;outline:none}
+
+/* Compact entry point for Embassies & Consulates */
+.consular-section>.section-head{margin-bottom:20px}
+.consular-open-card{width:100%;display:flex;align-items:center;gap:16px;text-align:left;border:1px solid #dce6ed;border-radius:18px;padding:20px 22px;background:linear-gradient(135deg,#f7fbfd,#eef6fa);color:var(--ink);cursor:pointer;box-shadow:0 8px 26px rgba(16,42,67,.07);transition:transform .2s,box-shadow .2s,border-color .2s}
+.consular-open-card:hover{transform:translateY(-2px);border-color:#b8cfdd;box-shadow:var(--shadow)}
+.consular-open-icon{width:54px;height:54px;display:grid;place-items:center;flex:none;border-radius:15px;background:#fff;font-size:27px}
+.consular-open-copy{display:block;flex:1;min-width:0}
+.consular-open-copy strong,.consular-open-copy small{display:block}
+.consular-open-copy strong{font:700 19px 'Playfair Display',serif}
+.consular-open-copy small{margin-top:5px;color:var(--muted);font-size:13px;line-height:1.45}
+.consular-open-arrow{font-size:24px;color:var(--blue);transition:transform .2s}
+.consular-open-card[aria-expanded="true"] .consular-open-arrow{transform:rotate(90deg)}
+.consular-content{padding-top:24px;scroll-margin-top:95px}
+.consular-content[hidden]{display:none}
+@media(max-width:600px){.consular-open-card{padding:16px;gap:12px}.consular-open-icon{width:46px;height:46px}.consular-open-copy strong{font-size:17px}.consular-open-copy small{font-size:12px}}
