@@ -25,3 +25,12 @@
 - Prioritised explicit brunch menus and traceable addresses; used the Nicosia tourism board for Giraffe and official venue pages for both Smoothie Factory locations.
 - Added structured addresses, map searches, source and verification notes; did not add unverified opening hours or prices.
 - Registry record count: 316; Coffee & Brunch records: 33.
+
+
+# PAUL French café & restaurant locations — 2026-12-02
+
+- Added five distinct PAUL French boulangerie–pâtisserie–restaurant–café branches to Coffee & Brunch: Zenas Kanther (Nicosia), Mall of Cyprus (Strovolos), Metropolis Mall (Larnaca), Limassol Marina and Famagusta Gate (Old Nicosia).
+- Used PAUL Cyprus official branch/contact pages for the four established listings; the Famagusta Gate opening is cross-checked against local business press and the PAUL contact page.
+- Kept PAUL branches separate from the unrelated Paul’s Coffee Roasters in Larnaca.
+- Added structured address, phone, map search and source notes; no hours or prices are asserted in registry descriptions.
+- Registry record count: 321; Coffee & Brunch records: 38.
