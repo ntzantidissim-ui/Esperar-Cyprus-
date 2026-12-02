@@ -7639,4 +7639,25 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "checked_date": "2 Dec 2026",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 5 apartments · 10 beds · Status P · Booking.com 8.8/10 (21 reviews; 2 Dec 2026)"
   }
+  ,
+{
+    "id": "troodos-pine-view-boutique",
+    "listing_type": "accommodation",
+    "title": "Pine View Boutique Hotel",
+    "area": "Saittas, Troodos",
+    "description": "Licensed boutique mountain hotel in Saittas, set among pine forests and offering a quiet base for exploring the Troodos region.",
+    "translations": {
+      "el": {
+        "title": "Pine View Boutique Hotel",
+        "area": "Σαϊττάς, Τρόοδος",
+        "description": "Αδειοδοτημένο boutique ξενοδοχείο στον Σαϊττά, μέσα σε πευκοδάσος, με ήσυχη τοποθεσία για εξερεύνηση της περιοχής του Τροόδους."
+      }
+    },
+    "address": "46 Zoodochou Pigis Street, 4748 Saittas, Limassol, Cyprus",
+    "phone": "+357 25 583 134",
+    "website_url": "https://www.pineviewbh.com/",
+    "classification": "Traditional house hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 11 rooms · 22 beds · Status L"
+  }
 ];
