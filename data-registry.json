@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 459,
+  "record_count": 462,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -16254,6 +16254,93 @@
         "address": "86, Nissi Avenue, Ayia Napa 5330"
       },
       "address": "86, Nissi Avenue, Ayia Napa 5330"
+    },
+    {
+      "id": "blueberries-restaurant-ayia-napa",
+      "category": "restaurant",
+      "name": "Blueberries Restaurant & Bar",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Μεσογειακό εστιατόριο και bar",
+      "description": "Οικογενειακό εστιατόριο στην οδό Giouri Gagarin, γνωστό για τη μεσογειακή κουζίνα, τα steaks και τη μακρόχρονη παρουσία του στην Αγία Νάπα.",
+      "source_url": "https://blueberriesrestaurant.com/",
+      "source_type": "official_website_and_tourism_directory",
+      "verification_status": "official_website_and_current_business_listing_linked_seasonal_hours_to_confirm",
+      "last_checked": "2026-12-02",
+      "map_search": "Blueberries Restaurant, 5 Yuri Gagarin Street, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 5 Giouri Gagarin Street, Αγία Νάπα 5330. Τηλέφωνο: +357 23 722024. Επίσημη ιστοσελίδα αναφέρει λειτουργία από Πέμπτη έως Σάββατο από 17:30· το ωράριο είναι εποχικό και χρειάζεται επιβεβαίωση πριν από επίσκεψη. Tripadvisor: 4,8/5 από περίπου 1.064 αξιολογήσεις και Travelers' Choice 2026. Η επωνυμία και τα στοιχεία διασταυρώνονται με Visit Cyprus 08/04/2026.",
+      "english": {
+        "name": "Blueberries Restaurant & Bar",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Mediterranean restaurant and bar",
+        "description": "A family-run restaurant on Giouri Gagarin Street, known for Mediterranean food, steaks and its long-standing presence in Ayia Napa.",
+        "notes": "Address: 5 Giouri Gagarin Street, Ayia Napa 5330, Cyprus. Phone: +357 23 722024. The official website currently lists opening Thursday to Saturday from 17:30; seasonal hours should be confirmed before visiting. Tripadvisor: 4.8/5 from approximately 1,064 reviews and Travelers' Choice 2026. Name and details cross-checked against Visit Cyprus 8 April 2026.",
+        "address": "5 Giouri Gagarin Street, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 722024"
+      },
+      "address": "Οδός Giouri Gagarin 5, Αγία Νάπα 5330",
+      "phone": "+357 23 722024"
+    },
+    {
+      "id": "hokkaido-japanese-restaurant-ayia-napa",
+      "category": "restaurant",
+      "name": "Hokkaido Japanese Restaurant",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Ιαπωνικό εστιατόριο, sushi και teppanyaki",
+      "description": "Ιαπωνικό εστιατόριο με sushi και ζωντανή εμπειρία teppanyaki στην οδό Αγίας Μαύρης.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/04/GASTRONOMY_AMMOCHOSTOS_8.4.2026_EN.pdf",
+      "source_type": "official_tourism_directory_plus_current_business_listing",
+      "verification_status": "official_directory_and_current_business_listing_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Hokkaido Japanese Restaurant, 35 Agias Mavris Street, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 35 Αγίας Μαύρης, Αγία Νάπα 5330. Τηλέφωνο: +357 23 721505. Τρέχουσα τοπική καταχώριση: 4,5/5 από 980 αξιολογήσεις. Περιλαμβάνεται στον επίσημο κατάλογο Visit Cyprus / Υφυπουργείου Τουρισμού 08/04/2026. Η καταχώριση δεν αποτελεί ανεξάρτητη επιβεβαίωση εποχικού ωραρίου.",
+      "english": {
+        "name": "Hokkaido Japanese Restaurant",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Japanese restaurant, sushi and teppanyaki",
+        "description": "A Japanese restaurant serving sushi and offering a live teppanyaki dining experience on Agias Mavris Street.",
+        "notes": "Address: 35 Agias Mavris Street, Ayia Napa 5330, Cyprus. Phone: +357 23 721505. Current local listing: 4.5/5 from 980 reviews. Listed in the official Visit Cyprus / Deputy Ministry of Tourism directory dated 8 April 2026. Seasonal opening hours are not independently confirmed.",
+        "address": "35 Agias Mavris Street, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 721505"
+      },
+      "address": "Οδός Αγίας Μαύρης 35, Αγία Νάπα 5330",
+      "phone": "+357 23 721505"
+    },
+    {
+      "id": "al-ritrovo-italian-touch-ayia-napa",
+      "category": "restaurant",
+      "name": "Al Ritrovo Italian Touch",
+      "locality": "Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "kind": "Ιταλικό εστιατόριο και pizzeria",
+      "description": "Ιταλικό εστιατόριο στην οδό Μελίσση με πίτσα, pasta και ιταλικές επιλογές· διαθέτει και takeaway/delivery.",
+      "source_url": "https://www.visitcyprus.com/wp-content/uploads/2026/04/GASTRONOMY_AMMOCHOSTOS_8.4.2026_EN.pdf",
+      "source_type": "official_tourism_directory_plus_current_business_listing",
+      "verification_status": "official_directory_and_current_business_listing_linked_seasonal_hours_to_confirm",
+      "last_checked": "2026-12-02",
+      "map_search": "Al Ritrovo Italian Touch, 1 Melissi Street, Ayia Napa 5330, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 1 Melissi Street, Αγία Νάπα 5330. Τηλέφωνο: +357 23 721425. Τρέχουσα τοπική καταχώριση: 4,6/5 από 516 αξιολογήσεις. Αναφέρεται στον επίσημο κατάλογο Visit Cyprus / Υφυπουργείου Τουρισμού 08/04/2026. Αναφορές επισκεπτών υποδεικνύουν εποχική λειτουργία· ωράριο να επιβεβαιώνεται πριν από επίσκεψη. Takeaway και delivery εμφανίζονται στις διαθέσιμες καταχωρίσεις.",
+      "english": {
+        "name": "Al Ritrovo Italian Touch",
+        "locality": "Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Italian restaurant and pizzeria",
+        "description": "An Italian restaurant on Melissi Street serving pizza, pasta and Italian dishes, with takeaway and delivery options.",
+        "notes": "Address: 1 Melissi Street, Ayia Napa 5330, Cyprus. Phone: +357 23 721425. Current local listing: 4.6/5 from 516 reviews. Listed in the official Visit Cyprus / Deputy Ministry of Tourism directory dated 8 April 2026. Visitor listings indicate seasonal operation; opening hours should be confirmed before visiting. Takeaway and delivery are listed.",
+        "address": "1 Melissi Street, Ayia Napa 5330, Cyprus",
+        "phone": "+357 23 721425"
+      },
+      "address": "Οδός Μελίσση 1, Αγία Νάπα 5330",
+      "phone": "+357 23 721425"
     }
   ]
 }
