@@ -309,3 +309,10 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .village-deryneia{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Virgin_Mary_Nativity_Church%2C_Deryneia.jpg/960px-Virgin_Mary_Nativity_Church%2C_Deryneia.jpg");}
 .village-lemba{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lempa_Prehistoric_Village.jpg/960px-Lempa_Prehistoric_Village.jpg");}
 .village-avgorou{background-image:url("https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Saint_Peter_and_Paul_Church_%28Avgorou%29.jpg/960px-Saint_Peter_and_Paul_Church_%28Avgorou%29.jpg");}
+
+.google-map-frame{display:block;height:500px;min-height:360px;background:#eef3f6}
+.google-map-city-links{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0}
+.google-map-city-links a,.map-link a{display:inline-flex;align-items:center;padding:9px 13px;border:1px solid #d8e2e8;border-radius:999px;background:#fff;color:#0b5ea8;font-size:12px;font-weight:700}
+.google-map-city-links a:hover,.map-link a:hover{background:#edf6fb}
+.map-link{margin:12px 0 0}
+@media(max-width:700px){.google-map-frame{height:390px;min-height:320px}}
