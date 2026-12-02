@@ -17,3 +17,11 @@
 - Sources include official venue websites and local tourism/editorial or business directories. Editorial linkage is not represented as proof of current operation.
 - No opening hours or prices have been invented.
 - Registry record count: 313; Coffee & Brunch records: 30.
+
+
+# Coffee & Brunch quality expansion — 2026-12-02
+
+- Added three further curated venues: Giraffe Deli Brunch & Espresso (Egkomi), Smoothie Factory Central (Nicosia) and Smoothie Factory Larnaca.
+- Prioritised explicit brunch menus and traceable addresses; used the Nicosia tourism board for Giraffe and official venue pages for both Smoothie Factory locations.
+- Added structured addresses, map searches, source and verification notes; did not add unverified opening hours or prices.
+- Registry record count: 316; Coffee & Brunch records: 33.
