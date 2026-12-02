@@ -2,3 +2,5 @@
 
 /* Every beach card reserves a consistent photo area while its image loads. */
 .beach-art.photo-pending{height:170px;background:linear-gradient(135deg,#cce7e8,#8fc4c8 52%,#e5d6b9)}.beach-art.photo-pending>img{opacity:0}.beach-art.has-photo>img{opacity:1;transition:opacity .2s ease}.photo-credits{max-width:1180px;margin:18px auto;padding:12px 24px;color:#667570;font-size:11px}.photo-credits summary{cursor:pointer;font-weight:700;color:#42534e}.photo-credits ul{margin:10px 0;padding-left:18px;display:grid;gap:6px}.photo-credits a{color:#245f58;text-decoration:underline}
+
+.esperar-save-button{border:1px solid #d8c49f;border-radius:999px;background:#fffaf1;color:#765a2c;padding:9px 14px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}.esperar-save-button[aria-pressed="true"]{background:#123f4e;border-color:#123f4e;color:#fff}.save-action{margin-top:12px}.esperar-save-button:focus-visible{outline:3px solid #d9b66f;outline-offset:2px}
