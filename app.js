@@ -300,7 +300,9 @@ function renderVillages(records){
   const photoAttrs=photo?'':' data-village-photo-id="'+escapeHTML(r.id)+'" data-village-photo-name="'+escapeHTML(english.name||name)+'"';
   const credit=photo?'<span class="village-photo-credit">'+photo.credit+'</span>':'';
   const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
-  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div><h3>'+escapeHTML(name)+'</h3>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
+  const mapQuery=r.map_search||[english.name||name,english.district||district,'Cyprus'].filter(Boolean).join(', ');
+  const mapLink=mapQuery?'<a class="village-map-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>':'';
+  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div><h3>'+escapeHTML(name)+'</h3>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+mapLink+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
  }).join('');
  loadVillagePhotos(host);
 }
