@@ -7615,9 +7615,8 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional house hotel",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 10 rooms · 20 beds · Status P"
-  }
-  ,
-{
+  },
+  {
     "id": "nicosia-district-ktima-pantsio",
     "listing_type": "accommodation",
     "title": "Limeria (Ktima Pantsio)",
@@ -7638,9 +7637,8 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "booking_reviews": 21,
     "checked_date": "2 Dec 2026",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 5 apartments · 10 beds · Status P · Booking.com 8.8/10 (21 reviews; 2 Dec 2026)"
-  }
-  ,
-{
+  },
+  {
     "id": "troodos-pine-view-boutique",
     "listing_type": "accommodation",
     "title": "Pine View Boutique Hotel",
@@ -7659,9 +7657,8 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional house hotel",
     "register_status": "L — licensed accommodation establishment",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 11 rooms · 22 beds · Status L"
-  }
-  ,
-{
+  },
+  {
     "id": "troodos-thymises-boutique",
     "listing_type": "accommodation",
     "title": "Thymises Boutique Hotel",
@@ -7718,5 +7715,43 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional apartments",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "troodos-isminis-petroktisto",
+    "listing_type": "accommodation",
+    "title": "Isminis Petroktisto",
+    "area": "Palaichori, Troodos",
+    "description": "Traditional stone-built holiday house in Palaichori, a historic mountain village in the Pitsilia region, suited to visitors exploring the village and the wider Troodos area.",
+    "translations": {
+      "el": {
+        "title": "Isminis Petroktisto",
+        "area": "Παλαιχώρι, Τρόοδος",
+        "description": "Παραδοσιακή πέτρινη κατοικία στο Παλαιχώρι, ιστορικό ορεινό χωριό της Πιτσιλιάς, κατάλληλη για επισκέπτες που θέλουν να γνωρίσουν το χωριό και την ευρύτερη περιοχή του Τροόδους."
+      }
+    },
+    "address": "9 Olimpu Street, 2745 Palaichori, Nicosia, Cyprus",
+    "phone": "+357 99 438 681",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "troodos-stou-savvide",
+    "listing_type": "accommodation",
+    "title": "Stou Savvide – Pera Pedi Stone Manor",
+    "area": "Pera Pedi, Troodos",
+    "description": "Restored stone manor house in Pera Pedi, a green mountain village near the Platres area, suitable for a countryside stay and exploring the nearby nature trails and Troodos villages.",
+    "translations": {
+      "el": {
+        "title": "Stou Savvide – Pera Pedi Stone Manor",
+        "area": "Πέρα Πεδί, Τρόοδος",
+        "description": "Αναπαλαιωμένο πέτρινο αρχοντικό στο Πέρα Πεδί, ένα καταπράσινο ορεινό χωριό κοντά στις Πλάτρες, ιδανικό για διαμονή στην ύπαιθρο και εξερεύνηση των κοντινών μονοπατιών και χωριών του Τροόδους."
+      }
+    },
+    "address": "Savva Savvide & Anexartisias Street, 4779 Pera Pedi, Limassol, Cyprus",
+    "phone": "+357 99 444 238",
+    "classification": "Tourist villa",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 1 villa · 10 beds · Status L"
   }
 ];
