@@ -103,3 +103,32 @@ Booking.com Cyprus: https://www.booking.com/country/cy.html
 3. Do not call an apartment complex a hotel unless the official classification supports that label.
 4. Do not describe a property as licensed solely because it appears on an online travel agency. Check the latest government register and its L/P status.
 5. The shortlist is research-only. It has **not** been inserted into the public Accommodation / Stays CMS. Publication still requires the approved accommodation-listing workflow.
+
+
+## Official-register cross-check — 2 December 2026
+The latest government register is dated 19 November 2026. Its status legend is explicit: **L = licensed accommodation establishment; P = licensing and classification process in progress**.
+
+Verified examples from the register:
+- **Four Seasons, Limassol — P** in the 19 Nov 2026 register (page 81).
+- **Parklane Resort & Spa, Limassol — L** (page 81).
+- **St Raphael, Limassol — L** (page 81).
+- **Amavi, Paphos — P** (page 94).
+- **Annabelle, Paphos — P** (page 94).
+- **Aphrodite Hills, Kouklia — P** (page 94).
+- **Asimina Hotel and Suites, Paphos — P** (page 94).
+- **Azia Beach, Chloraka — P** (page 94).
+- **Amyth of Nicosia Boutique — L** (page 1).
+- **Hilton Nicosia — L** (page 1).
+- **Leonardo Venetian - Nicosia — P** (page 1).
+- **Centrum Hotel, Nicosia — L** in the previous 8 Oct register (page 2); re-check the 19 Nov register before final live publication.
+- **Sunrise Emerald, Protaras — P** in the 11 Nov 2026 Paralimni-area register.
+- **Vangelis, Protaras/Paralimni — P** in the 11 Nov 2026 Paralimni-area register.
+- **Kokkinos - A Red World, Paralimni/Protaras Avenue — L** in the 24 Feb 2025 register; this older entry must be checked against the November 2026 Paralimni PDF before publication.
+
+Do not infer the status of an entire chain, district or price tier from another hotel's entry.
+
+## Public-policy context
+On 17 November 2026, the Deputy Tourism Minister told Parliament that 25.62% of hotels held an operating licence at that time; a proposed extension to the end of June 2027 was under discussion. This is not a reason to exclude all properties marked P, but it is a reason to disclose the register status accurately and to avoid implying that P means L. News report: https://knews.kathimerini.com.cy/en/business/only-one-in-four-cyprus-hotels-has-a-license-a-bill-would-give-them-until-june-to-act
+
+## Awards and guest reputation
+The Cyprus Hospitality Awards 2026 official announcement identifies the 2025 online-reputation award for **Amavi Made For Two** under hotel accommodation, and recognises staff from Alion Beach Hotel, Capo Bay, Cavo Zoe and Four Seasons. These are reputation/guest-experience indicators, not proof of licensing status or Michelin restaurant stars. Official announcement: https://www.gov.cy/tourismos/ekdilosi-tou-yfypourgeiou-tourismou-gia-tin-pagkosmia-imeras-tourismou-2026-aponomi-ton-cyprus-hospitality-awards-2026/
