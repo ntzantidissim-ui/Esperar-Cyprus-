@@ -280,6 +280,7 @@ const VILLAGE_PHOTOS={
  kakopetria:{image:commonsFile('Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg'),credit:'Photo: Petros3 · CC BY-SA',url:'https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg'},
  platres:{image:commonsFile('Platres village (Cyprus).JPG'),credit:'Photo: AlekosCY · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Platres_village_(Cyprus).JPG'}
 };
+VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
  const host=document.querySelector('#villageGrid');if(!host)return;
  const lang=document.documentElement.lang||'en';
