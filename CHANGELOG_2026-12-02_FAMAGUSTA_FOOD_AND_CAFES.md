@@ -1,0 +1,8 @@
+# Changelog — Famagusta restaurants, cafés and takeaway — 2026-12-02
+
+- Added six curated restaurant records in Ayia Napa, Paralimni/Kapparis and Protaras: Ocean Basket Ayia Napa, Hungry Horse Taverna & Mageirion, Sesoula Kalamaki, Just Italian Ristorante, Poseidonio Tavern and Yiasemi Meze and Grill House.
+- Cross-checked the restaurant names, addresses and available phone numbers against the official Visit Cyprus / Deputy Ministry of Tourism Famagusta catering directory dated 8 April 2026. Current local business listings and review counts were also checked on 2 December 2026.
+- Added four café / bakery / takeaway records: 365 Coffee Shop (Paralimni), To Glykatzidiko (Protaras), Sigma Bakeries Ayia Napa and Zorbas Bakery Ayia Napa.
+- Existing records such as The Loop, Pinch Restaurant, Fabricca Coffee n' Bites, Alya All Day Concept, COFFEEHOUSE TasteHabitat, Zoumpoulias Coffee Roasters and Fusis Coffee Shop were retained without duplication.
+- No coordinates, accessibility claims, or seasonal opening-hour guarantees were added. New records are source-linked and are not marked as independently operationally verified; seasonal operation should be checked before visitor-facing hours are shown.
+- Total data-registry records after this update: 459 (97 restaurants, 120 cafés, 48 nightlife, 50 shops, 52 attractions, 64 beaches, 20 experiences, 8 tourist information offices).
