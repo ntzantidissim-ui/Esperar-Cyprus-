@@ -3,13 +3,14 @@ const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<
 const categoryNames={accommodation:"accommodation",restaurant:"restaurant",transport:"transport",tour:"tour",activity:"activity",other:"other"};
 const ui=(key,vars={})=>window.BelovedCyprusI18n?.t(key,vars)||key;
 let timer;
-const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos","Επαρχία Λάρνακας":"Larnaca District"};
+const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos","Επαρχία Λάρνακας":"Larnaca District","Επαρχία Πάφου":"Paphos District"};
 const cityChoices=[
  {value:"Λευκωσία",en:"Nicosia",el:"Λευκωσία"},
  {value:"Λεμεσός",en:"Limassol",el:"Λεμεσός"},
  {value:"Λάρνακα",en:"Larnaca",el:"Λάρνακα"},
  {value:"Επαρχία Λάρνακας",en:"Larnaca District",el:"Επαρχία Λάρνακας"},
  {value:"Πάφος",en:"Paphos",el:"Πάφος"},
+ {value:"Επαρχία Πάφου",en:"Paphos District",el:"Επαρχία Πάφου"},
  {value:"Αγία Νάπα",en:"Ayia Napa",el:"Αγία Νάπα"},
  {value:"Παραλίμνι",en:"Paralimni",el:"Παραλίμνι"},
  {value:"Πρωταράς",en:"Protaras",el:"Πρωταράς"},
@@ -24,10 +25,12 @@ function areaMatches(itemArea,selected){
  if(!selected)return true;
  const area=String(itemArea||"").toLocaleLowerCase();
  if(selected==="Επαρχία Λάρνακας")return area.includes("larnaca district")||area.includes("επαρχία λάρνακας");
+ if(selected==="Επαρχία Πάφου")return area.includes("paphos district")||area.includes("επαρχία πάφου");
  const english=(catalogAreaLabels[selected]||selected).toLocaleLowerCase();
  const greekStems={"Λευκωσία":"λευκωσ","Λεμεσός":"λεμεσ","Λάρνακα":"λάρνακ","Πάφος":"πάφ","Αγία Νάπα":"αγία νάπα","Παραλίμνι":"παραλίμν","Πρωταράς":"πρωταρά","Τρόοδος":"τρόοδο"};
  const matches=area.includes(english)||area.includes(selected.toLocaleLowerCase())||(greekStems[selected]&&area.includes(greekStems[selected]));
  if(selected==="Λάρνακα")return matches&&!area.includes("district")&&!area.includes("επαρχία");
+ if(selected==="Πάφος")return matches&&!area.includes("district")&&!area.includes("επαρχία");
  return matches;
 }
 function card(raw){
