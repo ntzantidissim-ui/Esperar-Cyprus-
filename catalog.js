@@ -23,13 +23,12 @@ function localized(item){
 function areaMatches(itemArea,selected){
  if(!selected)return true;
  const area=String(itemArea||"").toLocaleLowerCase();
- const isDistrict=selected==="Επαρχία Λάρνακας";
- if(isDistrict)return area.includes("larnaca district")||area.includes("επαρχία λάρνακας");
- const en=(catalogAreaLabels[selected]||selected).toLocaleLowerCase();
- const el=selected.toLocaleLowerCase();
- const contains=area.includes(en)||area.includes(el);
- if(selected==="Λάρνακα")return contains&&!area.includes("district")&&!area.includes("επαρχία");
- return contains;
+ if(selected==="Επαρχία Λάρνακας")return area.includes("larnaca district")||area.includes("επαρχία λάρνακας");
+ const english=(catalogAreaLabels[selected]||selected).toLocaleLowerCase();
+ const greekStems={"Λευκωσία":"λευκωσ","Λεμεσός":"λεμεσ","Λάρνακα":"λάρνακ","Πάφος":"πάφ","Αγία Νάπα":"αγία νάπα","Παραλίμνι":"παραλίμν","Πρωταράς":"πρωταρά","Τρόοδος":"τρόοδο"};
+ const matches=area.includes(english)||area.includes(selected.toLocaleLowerCase())||(greekStems[selected]&&area.includes(greekStems[selected]));
+ if(selected==="Λάρνακα")return matches&&!area.includes("district")&&!area.includes("επαρχία");
+ return matches;
 }
 function card(raw){
  const item=localized(raw),image=item.images?.[0];
