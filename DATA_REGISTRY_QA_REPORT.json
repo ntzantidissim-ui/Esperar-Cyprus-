@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 382,
+  "record_count": 386,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 99
+    "cafe": 103
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,9 +70,9 @@
     }
   },
   "errors": [],
-  "csv_rows": 382,
+  "csv_rows": 386,
   "coffee_brunch": {
-    "total": 99,
+    "total": 103,
     "by_destination": {
       "Nicosia": 32,
       "Limassol": 17,
@@ -81,7 +81,8 @@
       "AyiaNapa": 4,
       "Protaras": 6,
       "Paralimni": 2,
-      "Troodos": 5
+      "Troodos": 5,
+      "Kyrenia": 4
     },
     "approved_non_english_languages": [
       "de",
@@ -179,7 +180,11 @@
       "Cultivos Coffee (Πάφος)",
       "SALTIES Protaras (Πρωταράς)",
       "The Bay – Bites & Brew (Πρωταράς)",
-      "COFFEEHOUSE TasteHabitat – Ayia Napa (Αγία Νάπα)"
+      "COFFEEHOUSE TasteHabitat – Ayia Napa (Αγία Νάπα)",
+      "3rd Generation (Κερύνεια)",
+      "REST Coffee & Roastery (Ζεϊτινλίκ)",
+      "Verigo Breakfast & Brunch (Ντογάνκιοϊ)",
+      "Bellapais Coffee House (Μπελαπάις)"
     ]
   }
 }
