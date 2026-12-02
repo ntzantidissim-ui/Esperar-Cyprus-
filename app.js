@@ -290,7 +290,46 @@ function renderVillages(records){
   return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+' role="img" aria-label="'+escapeHTML(r.name)+' village photograph"></div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description||[r.locality,r.district].filter(Boolean).join(' · '))+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
  }).join('');
 }
-async function loadHomepageCMS(){const lang=document.documentElement.lang||'en';try{const [destRes,villageRes]=await Promise.all([fetch(`/api/public/content?category=destination&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}}),fetch(`/api/public/content?category=village&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}})]);if(!destRes.ok||!villageRes.ok)throw new Error('CMS feed unavailable');const [destData,villageData]=await Promise.all([destRes.json(),villageRes.json()]);const published=Array.isArray(destData.records)?destData.records:[];for(const record of published){const id=String(record.id||'');if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)||!record.name)continue;const existing=cities.find(c=>c.id===id);const next={id,name:record.name,type:record.kind||'Destination',intro:record.description||'',history:'',highlights:[],beaches:[],food:'',locality:record.locality||'',district:record.district||'',source_url:record.source_url||'',bg:fallback('#477b78','#b8d8ca'),cms:true};if(existing)Object.assign(existing,{name:next.name,type:next.type,intro:next.intro,locality:next.locality,district:next.district,source_url:next.source_url,cms:true});else cities.push(next);const pin=Array.from(document.querySelectorAll('.cyprus-map [data-city]')).find(el=>el.dataset.city===id);if(pin){pin.textContent=record.name;pin.setAttribute('aria-label',`Open ${record.name} destination guide`)}}renderCities();renderVillages(Array.isArray(villageData.records)?villageData.records:[])}catch(error){/* Bundled city and village content remains available when the CMS is offline. */}}
+async function loadHomepageCMS(){
+ const lang=document.documentElement.lang||'en';
+ try{
+  const [destRes,villageRes,registryRes]=await Promise.all([
+   fetch(`/api/public/content?category=destination&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}}),
+   fetch(`/api/public/content?category=village&lang=${encodeURIComponent(lang)}`,{headers:{Accept:'application/json'}}),
+   fetch('/data-registry.json',{headers:{Accept:'application/json'}})
+  ]);
+  const [destData,villageData,registryData]=await Promise.all([
+   destRes.ok?destRes.json():Promise.resolve({records:[]}),
+   villageRes.ok?villageRes.json():Promise.resolve({records:[]}),
+   registryRes.ok?registryRes.json():Promise.resolve({records:[]})
+  ]);
+  const published=Array.isArray(destData.records)?destData.records:[];
+  for(const record of published){
+   const id=String(record.id||'');if(!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id)||!record.name)continue;
+   const existing=cities.find(c=>c.id===id);
+   const next={id,name:record.name,type:record.kind||'Destination',intro:record.description||'',history:'',highlights:[],beaches:[],food:'',locality:record.locality||'',district:record.district||'',source_url:record.source_url||'',bg:fallback('#477b78','#b8d8ca'),cms:true};
+   if(existing)Object.assign(existing,{name:next.name,type:next.type,intro:next.intro,locality:next.locality,district:next.district,source_url:next.source_url,cms:true});else cities.push(next);
+   const pin=Array.from(document.querySelectorAll('.cyprus-map [data-city]')).find(el=>el.dataset.city===id);
+   if(pin){pin.textContent=record.name;pin.setAttribute('aria-label',`Open ${record.name} destination guide`)}
+  }
+  renderCities();
+  // The curated registry is the reliable baseline; reviewed CMS records override it when published.
+  const baseVillages=(Array.isArray(registryData.records)?registryData.records:[]).filter(r=>r.category==='village');
+  const villageById=new Map(baseVillages.map(r=>[String(r.id),r]));
+  for(const record of (Array.isArray(villageData.records)?villageData.records:[])){
+   const id=String(record.id||'');if(!id)continue;
+   const previous=villageById.get(id)||{};
+   villageById.set(id,{...previous,...record,english:previous.english||record.english,translations:{...(previous.translations||{}),...(record.translations||{})}});
+  }
+  renderVillages([...villageById.values()]);
+ }catch(error){
+  // If the CMS is unavailable, the curated registry still supplies the village directory.
+  try{
+   const res=await fetch('/data-registry.json',{headers:{Accept:'application/json'}});
+   if(res.ok){const data=await res.json();renderVillages((data.records||[]).filter(r=>r.category==='village'))}
+  }catch(fallbackError){/* Keep the page usable when both feeds are unavailable. */}
+ }
+}
 function closeCity(){document.querySelector('#destination').hidden=true;document.body.style.overflow=''}
 // Keep the primary navigation complete in every language offered by the homepage.
 Object.assign(i18n.el,{navCities:'Προορισμοί',navExperiences:'Εμπειρίες'});
