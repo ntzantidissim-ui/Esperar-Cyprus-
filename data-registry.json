@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 450,
+  "record_count": 449,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -14666,33 +14666,6 @@
         "kind": "Εμπορικό κέντρο",
         "description": "A shopping centre in Engomi with retail stores and services for everyday shopping.",
         "address": "28th October Avenue, Engomi 2414, Nicosia, Cyprus"
-      }
-    },
-    {
-      "id": "neo-plaza-retail-park",
-      "category": "shop",
-      "shop_subcategory": "mall",
-      "name": "Neo Plaza",
-      "locality": "Κοκκινοτριμιθιά",
-      "district": "Λευκωσία",
-      "kind": "Υπαίθριο outlet και retail park",
-      "address": "Grigori Afxentiou 135, Kokkinotrimithia 2660, Nicosia, Cyprus",
-      "description": "Υπαίθριος εμπορικός και ψυχαγωγικός προορισμός με outlet καταστήματα, γνωστά brands, εστιατόρια και χώρους αναψυχής. Καταγράφεται ξεχωριστά ως retail park και όχι ως κλειστό εμπορικό κέντρο.",
-      "source_url": "https://www.neoplaza.com.cy/about.html",
-      "source_type": "official_business_or_venue_source",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-12-02",
-      "map_search": "Neo Plaza, Grigori Afxentiou 135, Kokkinotrimithia 2660, Nicosia, Cyprus, Cyprus",
-      "accessibility_status": "not_assessed",
-      "coordinates": null,
-      "notes": "Η καταχώριση βασίζεται στην αναφερόμενη πηγή. Επιβεβαίωσε απευθείας με το κατάστημα τυχόν αλλαγές σε διεύθυνση, ωράριο ή λειτουργία.",
-      "english": {
-        "name": "Neo Plaza",
-        "locality": "Κοκκινοτριμιθιά",
-        "district": "Λευκωσία",
-        "kind": "Υπαίθριο outlet και retail park",
-        "description": "An open-air retail and leisure destination with outlet stores, recognised brands, restaurants and entertainment. Listed as a retail park rather than an enclosed mall.",
-        "address": "Grigori Afxentiou 135, Kokkinotrimithia 2660, Nicosia, Cyprus"
       }
     },
     {
