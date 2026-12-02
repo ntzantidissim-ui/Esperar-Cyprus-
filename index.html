@@ -74,7 +74,7 @@
 
 <section class="map-section wrap">
   <div class="map-card">
-    <div><span class="eyebrow">INTERACTIVE GUIDE</span><h2 data-i18n="mapTitle">Explore Cyprus Map</h2><p data-i18n="mapText">Real island coastline, roads and city locations. Select a marker to open its city guide.</p></div>
+    <div><span class="eyebrow">INTERACTIVE GUIDE</span><h2 data-i18n="mapTitle">Explore Cyprus Map</h2><p data-i18n="mapText">Explore Cyprus with Google Maps. Choose a city below or open any place directly for navigation.</p></div>
     <iframe id="belovedCyprusMap" class="beloved-real-map google-map-frame" title="Google Maps – Cyprus" src="https://maps.google.com/maps?q=Cyprus&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     <div class="google-map-city-links" aria-label="Google Maps city searches"><a href="https://www.google.com/maps/search/?api=1&query=Nicosia%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Nicosia</a><a href="https://www.google.com/maps/search/?api=1&query=Limassol%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Limassol</a><a href="https://www.google.com/maps/search/?api=1&query=Larnaca%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Larnaca</a><a href="https://www.google.com/maps/search/?api=1&query=Paphos%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Paphos</a><a href="https://www.google.com/maps/search/?api=1&query=Ayia%20Napa%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Ayia Napa</a><a href="https://www.google.com/maps/search/?api=1&query=Protaras%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Protaras</a><a href="https://www.google.com/maps/search/?api=1&query=Paralimni%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Paralimni</a><a href="https://www.google.com/maps/search/?api=1&query=Troodos%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Troodos</a></div>
     <p class="map-attribution">Powered by Google Maps. Open any destination directly in Google Maps for navigation.</p>
@@ -335,24 +335,7 @@
 <a href="partner-portal.html" class="partner-portal-link" data-i18n="partnerPortal">Partner portal</a>
 
 
-<script>
-document.addEventListener('DOMContentLoaded',function(){
- const el=document.getElementById('belovedCyprusMap');if(!el)return;
- if(!window.L){el.textContent=document.documentElement.lang!=='el'?'The map requires an internet connection.':'Ο χάρτης χρειάζεται σύνδεση στο διαδίκτυο.';return;}
- const points=[
-  {id:'paphos',name:'Πάφος',nameEn:'Paphos',lat:34.7754,lon:32.4218},{id:'limassol',name:'Λεμεσός',nameEn:'Limassol',lat:34.6786,lon:33.0413},
-  {id:'larnaca',name:'Λάρνακα',nameEn:'Larnaca',lat:34.9229,lon:33.6233},{id:'nicosia',name:'Λευκωσία',nameEn:'Nicosia',lat:35.1856,lon:33.3823},
-  {id:'ayia-napa',name:'Αγία Νάπα',nameEn:'Ayia Napa',lat:34.9889,lon:33.9992},{id:'paralimni',name:'Παραλίμνι',nameEn:'Paralimni',lat:35.0394,lon:33.9818},
-  {id:'protaras',name:'Πρωταράς',nameEn:'Protaras',lat:35.0125,lon:34.0580},{id:'troodos',name:'Τρόοδος',nameEn:'Troodos',lat:34.9236,lon:32.8814}
- ];
- const map=L.map(el,{scrollWheelZoom:false}).setView([35.05,33.25],8);
- L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
- const bounds=[];
- points.forEach(p=>{const m=L.circleMarker([p.lat,p.lon],{radius:7,color:'#fff',weight:2,fillColor:'#c68e48',fillOpacity:1}).addTo(map);m.bindPopup(()=>{const en=document.documentElement.lang!=='el';return '<strong>'+(en?p.nameEn:p.name)+'</strong><br><button type="button" class="map-city-open" data-city="'+p.id+'">'+(en?'Open city guide':'Άνοιγμα οδηγού πόλης')+'</button>';});m.on('popupopen',()=>{const b=el.querySelector('.map-city-open');if(b)b.addEventListener('click',()=>{const card=document.querySelector('.city-card[data-city="'+p.id+'"]');if(card)card.click();});});bounds.push([p.lat,p.lon]);});
- map.fitBounds(bounds,{padding:[25,25]});
- window.addEventListener('resize',()=>map.invalidateSize());
-});
-</script>
+
   <script src="consent.js" defer></script>
 </body>
 </html>
