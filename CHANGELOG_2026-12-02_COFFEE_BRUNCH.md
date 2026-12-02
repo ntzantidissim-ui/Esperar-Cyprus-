@@ -67,3 +67,17 @@
 - Added Natives Limassol and Food Factory after cross-checking current Limassol coffee and brunch guides against venue and contact information.
 - Both entries include structured addresses, phone numbers, map searches and source notes.
 - Registry record count: 355; Coffee & Brunch records: 72.
+
+
+# Further island-wide Coffee & Brunch audit — 2026-12-02
+
+- Added 18 additional venues and branches identified in a second cross-check of official venue pages, Visit Cyprus, local press and specialist coffee/brunch guides.
+- Nicosia: The Boys At Number Five, The Gym, Pralina Experience and Amyth Kouzina.
+- Limassol district: Columbia Pier and Little Sins (Germasogeia); existing Natives, SOL Coffee Club, Food Factory and The Shopkeeper & Co were confirmed in the live registry and not duplicated.
+- Larnaca: Coffee Corner (Finikoudes).
+- Paphos district: The Commissary, Art Cafe Kivotos 3000, Emel's, Noma Latchi, Old Town Baristro, speciality coffee., Home Café and Venetico.
+- Famagusta district: added the official Fabricca Paralimni branch separately from its Protaras branch.
+- Troodos villages: Prova Kafenes (Galata) and Jubilee Hotel Café.
+- Corrected the PAUL Famagusta Gate address to 35 Athinas Street and removed an unverified phone number; corrected the locality of Tea for Two at Poseidonos 56.
+- Each entry includes a source, verification note, structured address and map search. No unverified opening hours or prices are included.
+- Registry record count: 373; Coffee & Brunch records: 90.
