@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 353,
+  "record_count": 355,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -13259,6 +13259,64 @@
         "address": "92 Gladstonos Street, Limassol 3040, Cyprus",
         "phone": "+357 25 811146",
         "notes": "Address: 92 Gladstonos Street, Limassol 3040, Cyprus. Phone: +357 25 811146. Source: https://www.thecyguide.com/limassol/cafes/coffee. Check current opening hours before visiting."
+      }
+    },
+    {
+      "id": "natives-limassol",
+      "category": "cafe",
+      "name": "Natives Limassol",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Specialty coffee café, deli και brunch",
+      "description": "All-day specialty coffee café και deli στην παλιά πόλη της Λεμεσού, με καφέ, croissants, πρωινό, μικρά πιάτα και επιλεγμένα προϊόντα από την Ελλάδα και άλλες χώρες.",
+      "source_url": "https://natives.gr/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_or_current_local_guide_address_and_contact_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Natives Limassol, 116 Agiou Andreou Street, Limassol 3036, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 116 Agiou Andreou Street, Limassol 3036, Cyprus. Τηλέφωνο: +357 95 763539. Πηγή: https://natives.gr/. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "116 Agiou Andreou Street, Limassol 3036, Cyprus",
+      "phone": "+357 95 763539",
+      "english": {
+        "name": "Natives Limassol",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Specialty coffee café, deli and brunch",
+        "description": "An all-day specialty coffee café and deli in Limassol Old Town, serving coffee, croissants, breakfast, small plates and curated products from Greece and elsewhere.",
+        "address": "116 Agiou Andreou Street, Limassol 3036, Cyprus",
+        "phone": "+357 95 763539",
+        "notes": "Address: 116 Agiou Andreou Street, Limassol 3036, Cyprus. Phone: +357 95 763539. Source: https://natives.gr/. Check current opening hours before visiting."
+      }
+    },
+    {
+      "id": "food-factory-limassol",
+      "category": "cafe",
+      "name": "Food Factory",
+      "locality": "Λεμεσός",
+      "district": "Λεμεσός",
+      "kind": "Healthy breakfast και brunch café",
+      "description": "All-day café στη Νεάπολη με πρωινό, sandwiches, poke bowls, σαλάτες, φρέσκους χυμούς και καφέ. Δημοφιλής τοπική επιλογή για ποιοτικό γρήγορο γεύμα και brunch.",
+      "source_url": "https://www.thecyguide.com/limassol/cafes/food-factory",
+      "source_type": "curated_local_brunch_guide",
+      "verification_status": "official_or_current_local_guide_address_and_contact_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Food Factory, 22-23 Lord Byron Street, Limassol 3105, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "notes": "Διεύθυνση: 22–23 Lord Byron Street, Limassol 3105, Cyprus. Τηλέφωνο: +357 25 104604. Πηγή: https://www.thecyguide.com/limassol/cafes/food-factory. Επιβεβαίωσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "address": "22–23 Lord Byron Street, Limassol 3105, Cyprus",
+      "phone": "+357 25 104604",
+      "english": {
+        "name": "Food Factory",
+        "locality": "Limassol",
+        "district": "Limassol",
+        "kind": "Healthy breakfast and brunch café",
+        "description": "An all-day café in Neapolis serving breakfast, sandwiches, poke bowls, salads, fresh juices and coffee. A popular local choice for a quality quick meal and brunch.",
+        "address": "22–23 Lord Byron Street, Limassol 3105, Cyprus",
+        "phone": "+357 25 104604",
+        "notes": "Address: 22–23 Lord Byron Street, Limassol 3105, Cyprus. Phone: +357 25 104604. Source: https://www.thecyguide.com/limassol/cafes/food-factory. Check current opening hours before visiting."
       }
     }
   ]
