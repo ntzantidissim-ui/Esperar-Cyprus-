@@ -7660,4 +7660,63 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "register_status": "L — licensed accommodation establishment",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 11 rooms · 22 beds · Status L"
   }
+  ,
+{
+    "id": "troodos-thymises-boutique",
+    "listing_type": "accommodation",
+    "title": "Thymises Boutique Hotel",
+    "area": "Kakopetria, Troodos",
+    "description": "Licensed boutique hotel in Kakopetria, combining contemporary design with traditional village character and offering suites, a café bar and restaurant.",
+    "translations": {
+      "el": {
+        "title": "Thymises Boutique Hotel",
+        "area": "Κακοπετριά, Τρόοδος",
+        "description": "Αδειοδοτημένο boutique ξενοδοχείο στην Κακοπετριά, που συνδυάζει σύγχρονο σχεδιασμό με παραδοσιακά στοιχεία και διαθέτει σουίτες, café bar και εστιατόριο."
+      }
+    },
+    "address": "2 Agias Paraskevis Street, 2827 Kakopetria, Nicosia, Cyprus",
+    "phone": "+357 22 922 222",
+    "website_url": "https://www.thymisesboutiquehotel.com/",
+    "classification": "Traditional house hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 15 rooms · 30 beds · Status L"
+  },
+  {
+    "id": "troodos-arhontiko-kemitzi",
+    "listing_type": "accommodation",
+    "title": "Arhontiko Kemitzi",
+    "area": "Kampi, Nicosia District (Troodos)",
+    "description": "Traditional village guesthouse in Kampi, officially listed in the hill resorts register with three rooms and six beds.",
+    "translations": {
+      "el": {
+        "title": "Αρχοντικό Κεμίτζι",
+        "area": "Καμπί, Επαρχία Λευκωσίας (Τρόοδος)",
+        "description": "Παραδοσιακός ξενώνας στο Καμπί, καταχωρισμένος στον επίσημο κατάλογο ορεινών θερέτρων με τρία δωμάτια και έξι κλίνες."
+      }
+    },
+    "address": "Kampi, 2619 Nicosia, Cyprus",
+    "website_url": "https://www.archontikokemitzi.com/",
+    "classification": "Traditional house hotel",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 rooms · 6 beds · Status P"
+  },
+  {
+    "id": "troodos-spiti-tou-xeni",
+    "listing_type": "accommodation",
+    "title": "To Spiti tou Xeni",
+    "area": "Galata, Nicosia District (Troodos)",
+    "description": "Traditional village apartments in Galata, officially listed in the hill resorts register with three apartments and six beds.",
+    "translations": {
+      "el": {
+        "title": "Το Σπίτι του Ξένη",
+        "area": "Γαλάτα, Επαρχία Λευκωσίας (Τρόοδος)",
+        "description": "Παραδοσιακά διαμερίσματα στη Γαλάτα, καταχωρισμένα στον επίσημο κατάλογο ορεινών θερέτρων με τρία διαμερίσματα και έξι κλίνες."
+      }
+    },
+    "address": "3 Nikou Georgiou Street, 2827 Galata, Nicosia, Cyprus",
+    "phone": "+357 22 922 391",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 apartments · 6 beds · Status P"
+  }
 ];
