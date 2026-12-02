@@ -329,3 +329,8 @@ Reviewed additional candidates for villages still lacking an explicit curated ma
 - **Galata:** Commons lists hotel-room window views, but the individual file details could not be retrieved and the perspective/rights were not sufficiently checked. No mapping was added.
 
 These are deliberate non-additions: a technically reusable image is not automatically suitable as a premium destination photograph. No runtime photo mapping changed in this discovery pass.
+
+
+## Potamitissa photo resolution upgrade — 02/12/2026
+
+Upgraded the existing Potamitissa mapping from `View of Potamitissa 30.jpg` (4,128 × 3,096) to `View of Potamitissa 57.jpg` (4,320 × 3,240). The Commons file record identifies the photograph as a view of Potamitissa, credits Xaris333, records the camera coordinates in the village area, and lists CC BY-SA 4.0 in structured license metadata. The replacement provides a modest increase in source resolution while retaining the same creator and license family.
