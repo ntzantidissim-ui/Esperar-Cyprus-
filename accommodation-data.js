@@ -7462,5 +7462,82 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "B-class hotel apartments",
     "register_status": "L — licensed accommodation establishment",
     "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 10 apartments · 20 beds · Status L"
+  },
+  {
+    "id": "nicosia-district-iphigenia",
+    "listing_type": "accommodation",
+    "title": "Iphigenia Hotel",
+    "area": "Kato Pyrgos, Nicosia District",
+    "description": "Two-star hotel in Kato Pyrgos, on the northwest coast, listed in the official register with thirty rooms and eighty-two beds.",
+    "translations": {
+      "el": {
+        "title": "Iphigenia Hotel",
+        "area": "Κάτω Πύργος, Επαρχία Λευκωσίας",
+        "description": "Ξενοδοχείο δύο αστέρων στον Κάτω Πύργο, στη βορειοδυτική ακτή, καταχωρισμένο στον επίσημο κατάλογο με τριάντα δωμάτια και ογδόντα δύο κλίνες."
+      }
+    },
+    "address": "104 Nicolaou Papageorgiou Avenue, 2940 Kato Pyrgos, Nicosia, Cyprus",
+    "phone": "+357 26 522 218",
+    "classification": "2-star hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 30 rooms · 82 beds · Status L"
+  },
+  {
+    "id": "nicosia-district-pyrgos-bay",
+    "listing_type": "accommodation",
+    "title": "Pyrgos Bay Hotel",
+    "area": "Kato Pyrgos, Nicosia District",
+    "description": "Two-star hotel in Kato Pyrgos, listed in the official tourism register with fifty-two rooms and ninety-eight beds.",
+    "translations": {
+      "el": {
+        "title": "Pyrgos Bay Hotel",
+        "area": "Κάτω Πύργος, Επαρχία Λευκωσίας",
+        "description": "Ξενοδοχείο δύο αστέρων στον Κάτω Πύργο, καταχωρισμένο στον επίσημο τουριστικό κατάλογο με πενήντα δύο δωμάτια και ενενήντα οκτώ κλίνες."
+      }
+    },
+    "address": "2 N. Papageorgiou Street, 2940 Kato Pyrgos, Nicosia, Cyprus",
+    "phone": "+357 26 522 001",
+    "classification": "2-star hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 52 rooms · 98 beds · Status L"
+  },
+  {
+    "id": "nicosia-district-tylos-beach",
+    "listing_type": "accommodation",
+    "title": "Tylos Beach Hotel",
+    "area": "Kato Pyrgos, Nicosia District",
+    "description": "Two-star beachfront hotel in Kato Pyrgos, listed with sixty-two rooms and one hundred twenty-four beds in the official register.",
+    "translations": {
+      "el": {
+        "title": "Tylos Beach Hotel",
+        "area": "Κάτω Πύργος, Επαρχία Λευκωσίας",
+        "description": "Παραθαλάσσιο ξενοδοχείο δύο αστέρων στον Κάτω Πύργο, καταχωρισμένο με εξήντα δύο δωμάτια και εκατόν είκοσι τέσσερις κλίνες."
+      }
+    },
+    "address": "40 N. Papageorgiou Street, 2940 Kato Pyrgos, Nicosia, Cyprus",
+    "phone": "+357 26 522 348",
+    "website_url": "https://www.tyloshotel.com.cy/",
+    "classification": "2-star hotel",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 62 rooms · 124 beds · Status P"
+  },
+  {
+    "id": "nicosia-district-pyrgiana-beach",
+    "listing_type": "accommodation",
+    "title": "Pyrgiana Beach Hotel",
+    "area": "Kato Pyrgos, Nicosia District",
+    "description": "One-star hotel in Kato Pyrgos, listed in the official register with forty-one rooms and seventy-eight beds.",
+    "translations": {
+      "el": {
+        "title": "Pyrgiana Beach Hotel",
+        "area": "Κάτω Πύργος, Επαρχία Λευκωσίας",
+        "description": "Ξενοδοχείο ενός αστέρα στον Κάτω Πύργο, καταχωρισμένο στον επίσημο κατάλογο με σαράντα ένα δωμάτια και εβδομήντα οκτώ κλίνες."
+      }
+    },
+    "address": "34 N. Papageorgiou Street, 2940 Kato Pyrgos, Nicosia, Cyprus",
+    "phone": "+357 26 522 322",
+    "classification": "1-star hotel",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 41 rooms · 78 beds · Status P"
   }
 ];
