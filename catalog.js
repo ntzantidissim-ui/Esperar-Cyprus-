@@ -3,10 +3,33 @@ const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<
 const categoryNames={accommodation:"accommodation",restaurant:"restaurant",transport:"transport",tour:"tour",activity:"activity",other:"other"};
 const ui=(key,vars={})=>window.BelovedCyprusI18n?.t(key,vars)||key;
 let timer;
+const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos","Επαρχία Λάρνακας":"Larnaca District"};
+const cityChoices=[
+ {value:"Λευκωσία",en:"Nicosia",el:"Λευκωσία"},
+ {value:"Λεμεσός",en:"Limassol",el:"Λεμεσός"},
+ {value:"Λάρνακα",en:"Larnaca",el:"Λάρνακα"},
+ {value:"Επαρχία Λάρνακας",en:"Larnaca District",el:"Επαρχία Λάρνακας"},
+ {value:"Πάφος",en:"Paphos",el:"Πάφος"},
+ {value:"Αγία Νάπα",en:"Ayia Napa",el:"Αγία Νάπα"},
+ {value:"Παραλίμνι",en:"Paralimni",el:"Παραλίμνι"},
+ {value:"Πρωταράς",en:"Protaras",el:"Πρωταράς"},
+ {value:"Τρόοδος",en:"Troodos",el:"Τρόοδος"}
+];
 function localized(item){
  const lang=document.documentElement.lang||"en";
  const t=item.translations?.[lang]||(lang==="el"?null:item.translations?.en)||{};
  return {...item,...t,title:t.title||item.title,area:t.area||item.area,description:t.description||item.description,price_note:t.price_note||item.price_note};
+}
+function areaMatches(itemArea,selected){
+ if(!selected)return true;
+ const area=String(itemArea||"").toLocaleLowerCase();
+ const isDistrict=selected==="Επαρχία Λάρνακας";
+ if(isDistrict)return area.includes("larnaca district")||area.includes("επαρχία λάρνακας");
+ const en=(catalogAreaLabels[selected]||selected).toLocaleLowerCase();
+ const el=selected.toLocaleLowerCase();
+ const contains=area.includes(en)||area.includes(el);
+ if(selected==="Λάρνακα")return contains&&!area.includes("district")&&!area.includes("επαρχία");
+ return contains;
 }
 function card(raw){
  const item=localized(raw),image=item.images?.[0];
@@ -21,7 +44,7 @@ function curatedMatches(){
  return (window.ESPERAR_CURATED_ACCOMMODATION||[]).filter(raw=>{
   const item=localized(raw);
   if(type&&item.listing_type!==type)return false;
-  if(area&&item.area!==area&&item.area!==catalogAreaLabels[area])return false;
+  if(area&&!areaMatches(item.area,area))return false;
   if(q&&!([item.title,item.area,item.description,item.address||""].join(" ").toLocaleLowerCase().includes(q)))return false;
   return true;
  });
@@ -35,11 +58,25 @@ function mergeUnique(curated,partner){
  }
  return out;
 }
+function renderCityPicker(){
+ const box=$("accommodationCities"),isAccommodation=$("type").value==="accommodation",lang=document.documentElement.lang||"en";
+ box.hidden=!isAccommodation;
+ if(!isAccommodation)return;
+ const selected=$("area").value;
+ box.innerHTML='<p class="city-picker-title">'+(lang==="el"?"Επίλεξε πόλη ή περιοχή για να δεις μόνο τα αντίστοιχα καταλύματα":"Choose a city or area to see only its accommodation")+'</p><div class="city-buttons">'+cityChoices.map(city=>'<button type="button" class="city-button'+(selected===city.value?' active':'')+'" data-city="'+escapeHtml(city.value)+'" aria-pressed="'+(selected===city.value?'true':'false')+'">'+escapeHtml(lang==="el"?city.el:city.en)+'</button>').join("")+'</div>';
+}
 async function load(){
+ renderCityPicker();
+ const area=$("area").value,type=$("type").value;
+ if(type==="accommodation"&&!area){
+  $("resultCount").textContent="";
+  $("results").innerHTML='<p class="empty">'+((document.documentElement.lang||"en")==="el"?"Επίλεξε πρώτα πόλη ή περιοχή για να εμφανιστούν τα ξενοδοχεία και τα καταλύματα.":"Choose a city or area first to view its hotels and accommodation.")+'</p>';
+  return;
+ }
  const params=new URLSearchParams();params.set("lang",document.documentElement.lang||"en");
  if($("q").value.trim())params.set("q",$("q").value.trim());
- if($("type").value)params.set("type",$("type").value);
- if($("area").value){params.set("area",$("area").value);params.set("area_en",catalogAreaLabels[$("area").value]||$("area").value);}
+ if(type)params.set("type",type);
+ if(area){params.set("area",area);params.set("area_en",catalogAreaLabels[area]||area);}
  $("results").innerHTML='<p class="empty">'+ui("searching")+'</p>';
  const curated=curatedMatches();let partner=[];
  try{
@@ -49,13 +86,17 @@ async function load(){
  }catch(error){
   if(!curated.length){$("resultCount").textContent="";$("results").innerHTML='<p class="empty">'+escapeHtml(error.message)+'</p>';return;}
  }
- const results=mergeUnique(curated,partner);
+ let results=mergeUnique(curated,partner);
+ if(area)results=results.filter(raw=>areaMatches(localized(raw).area,area));
  $("resultCount").textContent=results.length+" "+ui(results.length===1?"listingOne":"listingMany");
  $("results").innerHTML=results.length?results.map(card).join(""):'<p class="empty">'+ui("noListings")+'</p>';
 }
-const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos"};
 function applyCatalogAreaLabels(){const english=document.documentElement.lang!=="el";[...$("area").options].forEach(option=>{if(catalogAreaLabels[option.value])option.textContent=english?catalogAreaLabels[option.value]:option.value;});}
-applyCatalogAreaLabels();
 function delayedLoad(){clearTimeout(timer);timer=setTimeout(load,250);}
-$("q").addEventListener("input",delayedLoad);$("type").addEventListener("change",load);$("area").addEventListener("change",load);$("clear").addEventListener("click",()=>{$("q").value="";$("type").value="";$("area").value="";load();});load();
+$("q").addEventListener("input",delayedLoad);
+$("type").addEventListener("change",load);
+$("area").addEventListener("change",load);
+$("accommodationCities").addEventListener("click",event=>{const button=event.target.closest("[data-city]");if(!button)return;$("area").value=button.dataset.city;load();});
+$("clear").addEventListener("click",()=>{$("q").value="";$("type").value="";$("area").value="";load();});
+applyCatalogAreaLabels();load();
 document.addEventListener("beloved:languagechange",()=>{applyCatalogAreaLabels();load();});
