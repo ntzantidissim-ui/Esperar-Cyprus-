@@ -183,3 +183,22 @@ This is the simple selection pass requested for ESPERAR: choose recognisable hot
 
 ## Simple editorial rule going forward
 Add well-known hotels with strong guest reviews across price levels. Keep review-platform scores and review counts beside the name when available, label adults-only properties, and show nearby localities accurately. The owner can request removals after reviewing the selection.
+
+
+## Nicosia — locally confirmed hotel list supplied by the site owner
+The site owner confirms that the following Nicosia hotels are operating normally and regularly receive guests. Retain them as candidate listings in the Nicosia Accommodation selection:
+- MAP Boutique Hotel
+- Hilton Nicosia
+- The Landmark Nicosia
+- Semeli Hotel
+- Gate Twenty Two
+- Classic Hotel
+- Castelli Hotel
+- Centrum Hotel
+- Hypnos Boutique Hotel
+- Asty Hotel
+- Amyth of Nicosia
+- Cleopatra Hotel
+- Leonardo Boutique Hotel Venetian Nicosia
+
+This is a local operating-status confirmation supplied by the site owner, not a separately measured review score. Add/update guest ratings and review counts only when sourced; do not infer them from this confirmation. Keep all 13 distinct and avoid duplicate records if any already exist in the accommodation CMS.
