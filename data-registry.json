@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 573,
+  "record_count": 578,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -19798,6 +19798,131 @@
         "coverage_scope": "Κάτω Πάφος · Επαρχία Πάφου"
       },
       "image_url": "https://www.aphroditewaterpark.com/storage/app/uploads/public/641/afd/a1f/641afda1f29ca251545121.jpg"
+    },
+    {
+      "id": "zoo-pafos",
+      "category": "experience",
+      "name": "Pafos Zoo",
+      "locality": "Peyia",
+      "district": "Paphos",
+      "kind": "Ζωολογικός κήπος",
+      "description": "A wildlife park near Peyia with mammals, reptiles and birds, including giraffes, lemurs and parrots. The zoo publishes animal-care and conservation information; check current opening times, shows and ticket details before visiting.",
+      "source_url": "https://www.pafoszoo.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_checked_confirm_current_hours_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Pafos Zoo, Xylomantrou Street, Peyia, Paphos, Cyprus",
+      "coordinates": null,
+      "notes": "Confirm current opening hours, admission, available activities and any seasonal changes on the official website before visiting.",
+      "english": {
+        "name": "Pafos Zoo",
+        "locality": "Peyia",
+        "district": "Paphos",
+        "kind": "Zoo",
+        "description": "A wildlife park near Peyia with mammals, reptiles and birds, including giraffes, lemurs and parrots. The zoo publishes animal-care and conservation information; check current opening times, shows and ticket details before visiting.",
+        "coverage_scope": "Peyia · Πάφος District"
+      },
+      "image_url": "https://assets.website-files.com/61ae3347665a452ec681c09a/62b478a4b03ee5f7c1561d65_Giraffe%20Feeding.jpg"
+    },
+    {
+      "id": "zoo-limassol",
+      "category": "experience",
+      "name": "Limassol Zoo",
+      "locality": "Limassol Municipal Gardens",
+      "district": "Limassol",
+      "kind": "Ζωολογικός κήπος",
+      "description": "A compact city zoo inside Limassol Municipal Gardens, with birds, mammals and reptiles, educational activities and a children's area. Seasonal opening hours and admission prices are published by Limassol Municipality; confirm before visiting.",
+      "source_url": "https://www.limassol.org.cy/en/limassool-zoo",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_checked_confirm_current_hours_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Limassol Zoo, Vyronos Avenue, Limassol, Cyprus",
+      "coordinates": null,
+      "notes": "Confirm current opening hours, admission, available activities and any seasonal changes on the official website before visiting.",
+      "english": {
+        "name": "Limassol Zoo",
+        "locality": "Limassol Municipal Gardens",
+        "district": "Limassol",
+        "kind": "Zoo",
+        "description": "A compact city zoo inside Limassol Municipal Gardens, with birds, mammals and reptiles, educational activities and a children's area. Seasonal opening hours and admission prices are published by Limassol Municipality; confirm before visiting.",
+        "coverage_scope": "Limassol Municipal Gardens · Λεμεσός District"
+      },
+      "image_url": "https://www.cypruswebsites.com/images/advertisments/gallery/13336/limassol-zoo-flamingos.jpg"
+    },
+    {
+      "id": "animalpark-camel-park",
+      "category": "experience",
+      "name": "Camel Park",
+      "locality": "Mazotos",
+      "district": "Larnaca",
+      "kind": "Πάρκο ζώων · Οικογενειακή δραστηριότητα",
+      "description": "A family-run animal park in Mazotos where visitors can meet camels and other farm animals. Facilities and activities include animal encounters, rides and family recreation; check seasonal hours and available activities on the official website.",
+      "source_url": "https://camel-park.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_checked_confirm_current_hours_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Camel Park, Kiti to Mazotos Road, Mazotos, Larnaca, Cyprus",
+      "coordinates": null,
+      "notes": "Confirm current opening hours, admission, available activities and any seasonal changes on the official website before visiting.",
+      "english": {
+        "name": "Camel Park",
+        "locality": "Mazotos",
+        "district": "Larnaca",
+        "kind": "Animal Park · Family activity",
+        "description": "A family-run animal park in Mazotos where visitors can meet camels and other farm animals. Facilities and activities include animal encounters, rides and family recreation; check seasonal hours and available activities on the official website.",
+        "coverage_scope": "Mazotos · Λάρνακα District"
+      },
+      "image_url": "https://a.cdn-hotels.com/gdcs/production188/d1417/4dfebeb4-26eb-4239-8494-817fc765e6dd.jpg?h=1066&impolicy=fcrop&q=medium&w=1600"
+    },
+    {
+      "id": "animalpark-petrides-farm",
+      "category": "experience",
+      "name": "Petrides Farm Park",
+      "locality": "Marki",
+      "district": "Nicosia",
+      "kind": "Πάρκο φάρμας · Γνωριμία με ζώα",
+      "description": "A family farm park in Marki, outside Nicosia, with farm animals, indoor and outdoor play areas, food and family activities. The official website says it opens on weekends and public holidays; check its Google Business Profile for current hours.",
+      "source_url": "https://petridesfarmpark.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_checked_confirm_current_hours_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Petrides Farm Park, Marki, Nicosia 2647, Cyprus",
+      "coordinates": null,
+      "notes": "Confirm current opening hours, admission, available activities and any seasonal changes on the official website before visiting.",
+      "english": {
+        "name": "Petrides Farm Park",
+        "locality": "Marki",
+        "district": "Nicosia",
+        "kind": "Farm Park · Animal encounters",
+        "description": "A family farm park in Marki, outside Nicosia, with farm animals, indoor and outdoor play areas, food and family activities. The official website says it opens on weekends and public holidays; check its Google Business Profile for current hours.",
+        "coverage_scope": "Marki · Λευκωσία District"
+      },
+      "image_url": "https://www.cyprusalive.com/img/ckeditor/dsc-0058psjpg.jpg"
+    },
+    {
+      "id": "animalfarm-golden-donkeys",
+      "category": "experience",
+      "name": "Golden Donkeys Farm",
+      "locality": "Skarinou",
+      "district": "Larnaca",
+      "kind": "Φάρμα ζώων · Αγροτουρισμός",
+      "description": "A donkey farm and rural visitor attraction in Skarinou, with animal encounters, traditional exhibits, an olive mill, botanical garden and local products. Open year-round except specified holidays; confirm seasonal hours and activities on the official website.",
+      "source_url": "https://goldendonkeys.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_website_checked_confirm_current_hours_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Golden Donkeys Farm, Skarinou 7731, Larnaca, Cyprus",
+      "coordinates": null,
+      "notes": "Confirm current opening hours, admission, available activities and any seasonal changes on the official website before visiting.",
+      "english": {
+        "name": "Golden Donkeys Farm",
+        "locality": "Skarinou",
+        "district": "Larnaca",
+        "kind": "Animal Farm · Agrotourism",
+        "description": "A donkey farm and rural visitor attraction in Skarinou, with animal encounters, traditional exhibits, an olive mill, botanical garden and local products. Open year-round except specified holidays; confirm seasonal hours and activities on the official website.",
+        "coverage_scope": "Skarinou · Λάρνακα District"
+      },
+      "image_url": "https://www.agrotourism.com.cy/sites/default/files/2021-05/ImageStream%20%287%29_1.jpg"
     }
   ]
 }
