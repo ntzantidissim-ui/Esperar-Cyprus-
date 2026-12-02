@@ -214,5 +214,34 @@
     "verified_coordinates": 0,
     "directory_map_action": "Each village card links to a Google Maps search using its curated map_search query.",
     "photo_action": "Relevant Wikimedia Commons photos are loaded lazily when village cards approach the viewport; results are matched against the village name and display creator/licence credits."
+  },
+  "attraction_beach_quality": {
+    "attraction": {
+      "total": 52,
+      "english_names": 52,
+      "english_descriptions": 52,
+      "source_urls": 52,
+      "map_search_queries": 52,
+      "records_with_coordinates": 8,
+      "verified_coordinates": 8,
+      "embedded_image_urls": 0,
+      "photo_action": "Directory pages search Wikimedia Commons lazily and only accept results whose file title matches at least one distinctive place-name token; photo availability is not guaranteed for every record."
+    },
+    "beach": {
+      "total": 64,
+      "english_names": 64,
+      "english_descriptions": 64,
+      "source_urls": 64,
+      "map_search_queries": 64,
+      "records_with_coordinates": 1,
+      "verified_coordinates": 1,
+      "embedded_image_urls": 0,
+      "photo_action": "Directory pages search Wikimedia Commons lazily and only accept results whose file title matches at least one distinctive place-name token; photo availability is not guaranteed for every record."
+    },
+    "notes": [
+      "A Google Maps search action is available on every attraction and beach card using its curated map_search query.",
+      "Coordinate counts describe registry data only; a Google Maps search link is not a claim of verified GPS coordinates.",
+      "Blue Flag and accessibility labels retain their source-year context in the beach directory."
+    ]
   }
 }
