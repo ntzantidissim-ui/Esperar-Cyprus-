@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 561,
+  "record_count": 570,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -19512,6 +19512,216 @@
           "kind": "Mountain village and hill resort",
           "description": "Ορεινό χωριό και δημοφιλές θέρετρο του Τροόδους στην επαρχία Λεμεσού, γνωστό για τα δασικά μονοπάτια, τα ιστορικά ξενοδοχεία και τους κοντινούς καταρράκτες Καληδονιών και Μιλλομέρη."
         }
+      }
+    },
+    {
+      "id": "kyrenia-castle-shipwreck-museum",
+      "category": "attraction",
+      "name": "Kyrenia Castle & Shipwreck Museum",
+      "locality": "Kyrenia",
+      "district": "Kyrenia",
+      "kind": "History & Archaeology",
+      "description": "A landmark fortress at the harbour entrance, with historic fortifications, a chapel, cistern and the museum displaying the ancient Kyrenia shipwreck.",
+      "source_url": "https://www.visitncy.com/tours-guides/",
+      "source_type": "tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Kyrenia Castle and Shipwreck Museum, Kyrenia",
+      "notes": "Check current access and opening arrangements before visiting.",
+      "english": {
+        "name": "Kyrenia Castle & Shipwreck Museum",
+        "locality": "Kyrenia",
+        "district": "Kyrenia",
+        "kind": "History & Archaeology",
+        "description": "A landmark fortress at the harbour entrance, with historic fortifications, a chapel, cistern and the museum displaying the ancient Kyrenia shipwreck."
+      }
+    },
+    {
+      "id": "bellapais-abbey-kyrenia",
+      "category": "attraction",
+      "name": "Bellapais Abbey",
+      "locality": "Bellapais",
+      "district": "Kyrenia",
+      "kind": "Historic Architecture",
+      "description": "A celebrated Gothic abbey in the hillside village of Bellapais, known for its cloisters, refectory and views over the coast.",
+      "source_url": "https://www.discoverkktc.com/page/girne",
+      "source_type": "tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Bellapais Abbey, Bellapais, Kyrenia",
+      "notes": "Located outside central Kyrenia; allow time for the uphill journey.",
+      "english": {
+        "name": "Bellapais Abbey",
+        "locality": "Bellapais",
+        "district": "Kyrenia",
+        "kind": "Historic Architecture",
+        "description": "A celebrated Gothic abbey in the hillside village of Bellapais, known for its cloisters, refectory and views over the coast."
+      }
+    },
+    {
+      "id": "st-hilarion-castle-kyrenia",
+      "category": "attraction",
+      "name": "St Hilarion Castle",
+      "locality": "Kyrenia Mountains",
+      "district": "Kyrenia",
+      "kind": "Historic Castle",
+      "description": "A dramatic hilltop castle in the Five Finger Mountains, with stepped courtyards, historic ruins and panoramic views over the north coast.",
+      "source_url": "https://www.discoverkktc.com/page/girne",
+      "source_type": "tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "St Hilarion Castle, Kyrenia",
+      "notes": "Steep and uneven paths; wear suitable footwear and check access before travelling.",
+      "english": {
+        "name": "St Hilarion Castle",
+        "locality": "Kyrenia Mountains",
+        "district": "Kyrenia",
+        "kind": "Historic Castle",
+        "description": "A dramatic hilltop castle in the Five Finger Mountains, with stepped courtyards, historic ruins and panoramic views over the north coast."
+      }
+    },
+    {
+      "id": "bandabulya-kyrenia-market",
+      "category": "attraction",
+      "name": "Bandabulya Old Market",
+      "locality": "Kyrenia Old Town",
+      "district": "Kyrenia",
+      "kind": "Historic Market & Crafts",
+      "description": "A restored historic market building in central Kyrenia, now presented as a visitor-oriented market and craft centre with local handmade goods and places to eat.",
+      "source_url": "https://www.visitncy.com/discover/bandabulya-kyrenia/",
+      "source_type": "tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Bandabulya Kyrenia",
+      "notes": "The number of active traders and opening hours may vary.",
+      "english": {
+        "name": "Bandabulya Old Market",
+        "locality": "Kyrenia Old Town",
+        "district": "Kyrenia",
+        "kind": "Historic Market & Crafts",
+        "description": "A restored historic market building in central Kyrenia, now presented as a visitor-oriented market and craft centre with local handmade goods and places to eat."
+      }
+    },
+    {
+      "id": "round-tower-kyrenia",
+      "category": "attraction",
+      "name": "The Round Tower",
+      "locality": "Kyrenia Old Town",
+      "district": "Kyrenia",
+      "kind": "Historic Landmark & Art Gallery",
+      "description": "A restored remnant of Kyrenia’s medieval town fortifications, now used as a small gift shop and art gallery featuring souvenirs and works by local artists.",
+      "source_url": "https://www.visitncy.com/discover/round-tower/",
+      "source_type": "tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "The Round Tower, Ziya Rızkı Street, Kyrenia",
+      "notes": "Combines a short heritage stop with local art and souvenir browsing.",
+      "english": {
+        "name": "The Round Tower",
+        "locality": "Kyrenia Old Town",
+        "district": "Kyrenia",
+        "kind": "Historic Landmark & Art Gallery",
+        "description": "A restored remnant of Kyrenia’s medieval town fortifications, now used as a small gift shop and art gallery featuring souvenirs and works by local artists."
+      }
+    },
+    {
+      "id": "boutique-cyprus-gifts-kyrenia",
+      "category": "shop",
+      "shop_subcategory": "souvenir",
+      "name": "Boutique Cyprus Gifts",
+      "locality": "Kyrenia",
+      "district": "Kyrenia",
+      "kind": "Souvenirs & Local Gifts",
+      "address": "Canbulat Street No. 32/2, Kyrenia, Cyprus",
+      "description": "A curated gift and souvenir shop with Cyprus-themed keepsakes and gift-ready items.",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Boutique+Cyprus+Gifts+Kyrenia",
+      "source_type": "business_listing",
+      "verification_status": "business_listing_found_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Boutique Cyprus Gifts, Canbulat Street, Kyrenia",
+      "notes": "Business listing found; confirm current trading status and stock locally.",
+      "english": {
+        "name": "Boutique Cyprus Gifts",
+        "locality": "Kyrenia",
+        "district": "Kyrenia",
+        "kind": "Souvenirs & Local Gifts",
+        "address": "Canbulat Street No. 32/2, Kyrenia, Cyprus",
+        "description": "A curated gift and souvenir shop with Cyprus-themed keepsakes and gift-ready items."
+      }
+    },
+    {
+      "id": "enya-gift-shop-kyrenia",
+      "category": "shop",
+      "shop_subcategory": "souvenir",
+      "name": "Enya Gift Shop",
+      "locality": "Kyrenia",
+      "district": "Kyrenia",
+      "kind": "Souvenirs & Accessories",
+      "address": "Atatürk Caddesi No. 15, Kyrenia, Cyprus",
+      "description": "A central gift shop listed for locally themed keepsakes, lacework, accessories and small souvenirs.",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Enya+Gift+Shop+Kyrenia",
+      "source_type": "business_listing",
+      "verification_status": "business_listing_found_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Enya Gift Shop, Atatürk Caddesi, Kyrenia",
+      "notes": "Business listing found; confirm current trading status and product range locally.",
+      "english": {
+        "name": "Enya Gift Shop",
+        "locality": "Kyrenia",
+        "district": "Kyrenia",
+        "kind": "Souvenirs & Accessories",
+        "address": "Atatürk Caddesi No. 15, Kyrenia, Cyprus",
+        "description": "A central gift shop listed for locally themed keepsakes, lacework, accessories and small souvenirs."
+      }
+    },
+    {
+      "id": "fanus-gift-carpet-shop-kyrenia",
+      "category": "shop",
+      "shop_subcategory": "souvenir",
+      "name": "Fanus Gift and Oriental Carpet Shop",
+      "locality": "Kyrenia",
+      "district": "Kyrenia",
+      "kind": "Souvenirs, Crafts & Carpets",
+      "address": "Canbulat Street 32, Kyrenia, Cyprus",
+      "description": "A gift and souvenir shop listed for decorative gifts, hand-painted ceramics and oriental carpets near the harbour area.",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Fanus+Gift+and+Oriental+Carpet+Shop+Kyrenia",
+      "source_type": "business_listing",
+      "verification_status": "business_listing_found_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Fanus Gift and Oriental Carpet Shop, Canbulat Street, Kyrenia",
+      "notes": "Business listing found; confirm current trading status and opening hours locally.",
+      "english": {
+        "name": "Fanus Gift and Oriental Carpet Shop",
+        "locality": "Kyrenia",
+        "district": "Kyrenia",
+        "kind": "Souvenirs, Crafts & Carpets",
+        "address": "Canbulat Street 32, Kyrenia, Cyprus",
+        "description": "A gift and souvenir shop listed for decorative gifts, hand-painted ceramics and oriental carpets near the harbour area."
+      }
+    },
+    {
+      "id": "ali-baba-sweety-turkish-delight-kyrenia",
+      "category": "shop",
+      "shop_subcategory": "souvenir",
+      "name": "Ali Baba & Sweety Turkish Delight",
+      "locality": "Kyrenia",
+      "district": "Kyrenia",
+      "kind": "Local Sweets & Edible Gifts",
+      "address": "Canbulat Street 28, Kyrenia, Cyprus",
+      "description": "A central shop listed for Turkish delight in assorted flavours and boxed edible gifts suitable for visitors.",
+      "source_url": "https://www.google.com/maps/search/?api=1&query=Ali+Baba+Sweety+Turkish+Delight+Kyrenia",
+      "source_type": "business_listing",
+      "verification_status": "business_listing_found_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Ali Baba & Sweety Turkish Delight, Canbulat Street, Kyrenia",
+      "notes": "Business listing found; confirm current trading status and available products locally.",
+      "english": {
+        "name": "Ali Baba & Sweety Turkish Delight",
+        "locality": "Kyrenia",
+        "district": "Kyrenia",
+        "kind": "Local Sweets & Edible Gifts",
+        "address": "Canbulat Street 28, Kyrenia, Cyprus",
+        "description": "A central shop listed for Turkish delight in assorted flavours and boxed edible gifts suitable for visitors."
       }
     }
   ]
