@@ -215,3 +215,6 @@ The exact Commons file pages for all remaining curated mappings have not yet bee
 The village photo credit display now separates the file/author attribution link from the license link. Curated mappings with recognised CC BY, CC BY-SA and CC0 labels link directly to the matching Creative Commons license deed. Dynamically discovered Commons files read the `LicenseUrl` field from Wikimedia Commons image metadata and render a separate link to that license when supplied; if Commons does not provide a usable license URL, the file-description page remains the fallback. The four static fallback cards with explicit photo credits now also link directly to their exact licenses.
 
 This improves the attribution presentation but does not mean all 85 curated images have individually passed a full source-page and visual audit. Any mapping whose label is inaccurate must still be corrected against its own Commons file page.
+
+
+The browser-side village photo cache key was advanced to version 3 with this change. This prevents previously cached dynamically discovered images (which did not include a separate license URL) from bypassing the updated Commons metadata and license-link rendering.
