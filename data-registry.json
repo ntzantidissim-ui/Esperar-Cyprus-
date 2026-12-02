@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 398,
+  "record_count": 399,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -14555,6 +14555,35 @@
         "address": "9A Armenias Street, Aglantzia 2003, Nicosia, Cyprus",
         "phone": "+357 99 614114",
         "notes": "The venue's official social-links page lists Armenias 9A, Nicosia. Phone and address listing cross-checked with Bolt Food. Sources: https://linktr.ee/impastonicosia and https://new-food.bolt.eu/en/261-nicosia/restaurant/164597-impasto-nicosia/info. Included in Coffee & Brunch for its café-style street-food character, not as a full brunch restaurant."
+      }
+    },
+    {
+      "id": "zemmer-all-day-brunch-paphos",
+      "category": "cafe",
+      "name": "Zëmmer",
+      "locality": "Πάφος",
+      "district": "Πάφος",
+      "kind": "All-day brunch και σύγχρονο café-restaurant",
+      "description": "Νέος all-day προορισμός brunch στην Πάφο, σε ανακαινισμένο νεοκλασικό κτίριο του 1912. Προσφέρει πρωινό και brunch όλη την ημέρα, avocado toast, pancakes, granola bowls, σπιτικά πιάτα και καφέ, με αυλή και εξωτερική βεράντα.",
+      "source_url": "https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/zemmer/",
+      "source_type": "official_tourism_listing_and_recent_editorial_feature",
+      "verification_status": "visit_cyprus_address_phone_and_recent_brunch_feature_linked",
+      "last_checked": "2026-12-02",
+      "map_search": "Zëmmer, 4 25th of March Street, K. Palama Square, Paphos 8047, Cyprus",
+      "accessibility_status": "not_assessed",
+      "coordinates": null,
+      "address": "4 25th of March Street, K. Palama Square, Paphos 8047, Cyprus",
+      "phone": "+357 99 518592",
+      "notes": "Επίσημη καταχώριση Visit Cyprus: 4 25ης Μαρτίου, Πλατεία Κ. Παλαμά, 8047 Πάφος. Τηλέφωνο: +357 99 518592. Πρόσφατο αφιέρωμα (5 Νοεμβρίου 2026) επιβεβαιώνει το all-day brunch, πρωινό, καφέ και τη λειτουργία του χώρου: https://knews.kathimerini.com.cy/en/life/zemmer-turns-a-historic-paphos-building-into-an-all-day-brunch-destination. Πηγή διεύθυνσης: https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/zemmer/. Επαλήθευσε το τρέχον ωράριο πριν από την επίσκεψη.",
+      "english": {
+        "name": "Zëmmer",
+        "locality": "Paphos",
+        "district": "Paphos",
+        "kind": "All-day brunch and contemporary café-restaurant",
+        "description": "A newer all-day brunch destination in Paphos, set in a restored 1912 neoclassical building. It serves breakfast and brunch throughout the day, including avocado toast, pancakes, granola bowls, homemade dishes and coffee, with a courtyard and outdoor terrace.",
+        "address": "4 25th of March Street, K. Palama Square, Paphos 8047, Cyprus",
+        "phone": "+357 99 518592",
+        "notes": "Official Visit Cyprus listing: 4 25th of March Street, K. Palama Square, 8047 Paphos. Phone: +357 99 518592. A recent feature (5 November 2026) confirms its all-day brunch, breakfast, coffee and venue concept: https://knews.kathimerini.com.cy/en/life/zemmer-turns-a-historic-paphos-building-into-an-all-day-brunch-destination. Address source: https://www.visitcyprus.com/el/el-anakalypste-ten-kypro/el-gastronomy/zemmer/. Check current hours before visiting."
       }
     }
   ]

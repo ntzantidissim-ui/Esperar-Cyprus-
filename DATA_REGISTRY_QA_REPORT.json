@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 398,
+  "record_count": 399,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 115
+    "cafe": 116
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,14 +70,14 @@
     }
   },
   "errors": [],
-  "csv_rows": 398,
+  "csv_rows": 399,
   "coffee_brunch": {
-    "total": 115,
+    "total": 116,
     "by_destination": {
       "Nicosia": 36,
       "Limassol": 22,
       "Larnaca": 13,
-      "Paphos": 23,
+      "Paphos": 24,
       "AyiaNapa": 4,
       "Protaras": 6,
       "Paralimni": 2,
@@ -95,7 +95,7 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Hobo Cafe & Restaurant is supported by the Cyprus government Larnaca catering-establishment list dated 13 May 2026 and a claimed venue Tripadvisor listing describing breakfast and brunch. Its upstairs Hobos Steak House is a distinct venue and has not been merged. Four additional venues/branches were added using official Visit Cyprus or official venue branch pages. Seven additional café/brunch venues or branches were added after a further island-wide check using official venue pages and traceable local delivery/business listings.",
+    "verification_note": "Hobo Cafe & Restaurant is supported by the Cyprus government Larnaca catering-establishment list dated 13 May 2026 and a claimed venue Tripadvisor listing describing breakfast and brunch. Its upstairs Hobos Steak House is a distinct venue and has not been merged. Four additional venues/branches were added using official Visit Cyprus or official venue branch pages. Seven additional café/brunch venues or branches were added after a further island-wide check using official venue pages and traceable local delivery/business listings. Zëmmer was added using its official Visit Cyprus listing and a recent editorial feature confirming its all-day brunch concept.",
     "new_additions": [
       "Elysian Plant Based Kitchen Bar",
       "Zest at Pinakothiki",
@@ -196,7 +196,8 @@
       "Bite me (Λεμεσός)",
       "Elephant Brunch (Πάφος)",
       "La Casa Brunch Bar & Gin Garden (Πέγεια)",
-      "Impasto Nicosia (Αγλαντζιά)"
+      "Impasto Nicosia (Αγλαντζιά)",
+      "Zëmmer (Πάφος)"
     ]
   }
 }
