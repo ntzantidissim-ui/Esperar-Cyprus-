@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 386,
+  "record_count": 387,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 103
+    "cafe": 104
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,13 +70,13 @@
     }
   },
   "errors": [],
-  "csv_rows": 386,
+  "csv_rows": 387,
   "coffee_brunch": {
-    "total": 103,
+    "total": 104,
     "by_destination": {
       "Nicosia": 32,
       "Limassol": 17,
-      "Larnaca": 12,
+      "Larnaca": 13,
       "Paphos": 21,
       "AyiaNapa": 4,
       "Protaras": 6,
@@ -95,7 +95,7 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Records are cross-checked against official venue websites, Visit Cyprus, local tourism boards, established local press and specialist café/brunch directories. Third-party listings are marked as such and do not independently guarantee ongoing operation; confirm current hours and seasonal availability directly before visiting.",
+    "verification_note": "Hobo Cafe & Restaurant is supported by the Cyprus government Larnaca catering-establishment list dated 13 May 2026 and a claimed venue Tripadvisor listing describing breakfast and brunch. Its upstairs Hobos Steak House is a distinct venue and has not been merged.",
     "new_additions": [
       "Elysian Plant Based Kitchen Bar",
       "Zest at Pinakothiki",
@@ -184,7 +184,8 @@
       "3rd Generation (Κερύνεια)",
       "REST Coffee & Roastery (Ζεϊτινλίκ)",
       "Verigo Breakfast & Brunch (Ντογάνκιοϊ)",
-      "Bellapais Coffee House (Μπελαπάις)"
+      "Bellapais Coffee House (Μπελαπάις)",
+      "Hobo Cafe & Restaurant (Finikoudes, Larnaca)"
     ]
   }
 }
