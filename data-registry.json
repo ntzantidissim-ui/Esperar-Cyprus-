@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 570,
+  "record_count": 573,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -19722,6 +19722,78 @@
         "kind": "Local Sweets & Edible Gifts",
         "address": "Canbulat Street 28, Kyrenia, Cyprus",
         "description": "A central shop listed for Turkish delight in assorted flavours and boxed edible gifts suitable for visitors."
+      }
+    },
+    {
+      "id": "waterpark-fasouri-watermania",
+      "category": "experience",
+      "name": "Fasouri Watermania Waterpark",
+      "locality": "Fasouri · Trachoni, Limassol",
+      "district": "Limassol",
+      "kind": "Water Park · Family activity",
+      "description": "A large seasonal water park with slides, a wave pool, a lazy river, children's play areas and food outlets. Seasonal opening days and hours change; check the official website before visiting.",
+      "source_url": "https://www.fasouriwaterpark.com/en/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_source_checked_seasonal_details_recheck_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Fasouri Watermania Waterpark, Limassol, Cyprus",
+      "coordinates": null,
+      "notes": "Official information: https://www.fasouriwaterpark.com/en/information/ · Seasonal operation; check current dates, opening hours, ticket prices and ride restrictions before visiting.",
+      "english": {
+        "name": "Fasouri Watermania Waterpark",
+        "locality": "Fasouri · Trachoni, Limassol",
+        "district": "Limassol",
+        "kind": "Water Park · Family activity",
+        "description": "A large seasonal water park with slides, a wave pool, a lazy river, children's play areas and food outlets. Seasonal opening days and hours change; check the official website before visiting.",
+        "coverage_scope": "Limassol District"
+      }
+    },
+    {
+      "id": "waterpark-waterworld-ayia-napa",
+      "category": "experience",
+      "name": "WaterWorld Themed Waterpark",
+      "locality": "Ayia Thekla Road, Ayia Napa",
+      "district": "Famagusta",
+      "kind": "Water Park · Family activity",
+      "description": "A Greek mythology-themed water park with more than 30 rides and attractions, pools and family facilities. Seasonal opening dates, ticket prices and ride availability should be checked on the official website before visiting.",
+      "source_url": "https://waterworldwaterpark.com/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_source_checked_seasonal_details_recheck_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "WaterWorld Themed Waterpark, Ayia Napa, Cyprus",
+      "coordinates": null,
+      "notes": "Official website advertises the 2027 season opening for 26 March 2027. Confirm dates, hours, prices and restrictions before travelling.",
+      "english": {
+        "name": "WaterWorld Themed Waterpark",
+        "locality": "Ayia Thekla Road, Ayia Napa",
+        "district": "Famagusta",
+        "kind": "Water Park · Family activity",
+        "description": "A Greek mythology-themed water park with more than 30 rides and attractions, pools and family facilities. Seasonal opening dates, ticket prices and ride availability should be checked on the official website before visiting.",
+        "coverage_scope": "Ayia Napa · Famagusta District"
+      }
+    },
+    {
+      "id": "waterpark-aphrodite-paphos",
+      "category": "experience",
+      "name": "Paphos Aphrodite Waterpark",
+      "locality": "Kato Paphos · Poseidonos Avenue",
+      "district": "Paphos",
+      "kind": "Water Park · Family activity",
+      "description": "A water park featuring high-speed slides, a lazy river, a wave pool, swimming areas and a dedicated children's water-play zone. It operates seasonally; check the official website for current opening dates, hours and ticket details.",
+      "source_url": "https://aphroditewaterpark.com/en/",
+      "source_type": "official_venue_website",
+      "verification_status": "official_source_checked_seasonal_details_recheck_before_visit",
+      "last_checked": "2026-12-02",
+      "map_search": "Paphos Aphrodite Waterpark, Kato Paphos, Cyprus",
+      "coordinates": null,
+      "notes": "Official contact page lists Off Poseidonos Avenue, Kato Paphos, 8133 Paphos; Tel. +357 26 913 638. Confirm seasonal dates, prices and opening hours before visiting.",
+      "english": {
+        "name": "Paphos Aphrodite Waterpark",
+        "locality": "Kato Paphos · Poseidonos Avenue",
+        "district": "Paphos",
+        "kind": "Water Park · Family activity",
+        "description": "A water park featuring high-speed slides, a lazy river, a wave pool, swimming areas and a dedicated children's water-play zone. It operates seasonally; check the official website for current opening dates, hours and ticket details.",
+        "coverage_scope": "Paphos District"
       }
     }
   ]
