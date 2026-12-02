@@ -354,6 +354,7 @@ const VILLAGE_PHOTOS={
  'village-fyti':{image:commonsFile('Phyti-gebaeude.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Phyti-gebaeude.jpg'},
  'village-frenaros':{image:commonsFile('Old Archangel Michael church, Frenaros.jpg'),credit:'Photo: Alex Ostrovski · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Old_Archangel_Michael_church,_Frenaros.jpg'},
  'village-choli':{image:commonsFile('Church of Archangel Michael (Choli) (1).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Church_of_Archangel_Michael_(Choli)_(1).jpg'},
+ 'village-stroumbi':{image:commonsFile('Church of Saint George – Stoumpi.jpg'),credit:'Photo: Viaggiamocela · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Church_of_Saint_George_–_Stoumpi.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
