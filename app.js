@@ -306,7 +306,7 @@ const VILLAGE_PHOTOS={
  'village-kathikas':{image:commonsFile('Panagia Evangelistria Church, Kathikas (3).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panagia_Evangelistria_Church,_Kathikas_(3).jpg'},
  'village-pano-arodes':{image:commonsFile('Pano arodes agios kalandionas.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pano_arodes_agios_kalandionas.jpg'},
  'village-pomos':{image:commonsFile('Pomos-harbour-and-cape-pomos.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pomos-harbour-and-cape-pomos.jpg'},
- 'village-kritou-terra':{image:commonsFile('Kritou Tera, Cyprus, view to northeast.jpg'),credit:'Photo: Gerda Arendt · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Kritou_Tera,_Cyprus,_view_to_northeast.jpg'},
+ 'village-kritou-terra':{image:commonsFile('Agia Ekaterini (Kritou Terra) (01).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Agia_Ekaterini_(Kritou_Terra)_(01).jpg'},
  'village-neo-chorio-paphos':{image:commonsFile('View from Neo Chorio - panoramio (1).jpg'),credit:'Photo: Богдан Митронов-Слободской · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:View_from_Neo_Chorio_-_panoramio_(1).jpg'},
  'village-agridia':{image:commonsFile('View of Agridia 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agridia_01.jpg'},
  'village-arsos':{image:commonsFile('View of Arsos, Limassol 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Arsos,_Limassol_01.jpg'},
