@@ -338,6 +338,10 @@ const VILLAGE_PHOTOS={
  'village-evrychou':{image:commonsFile('Evrychou - panoramio.jpg'),credit:'Photo: Georgy Papantoniou · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Evrychou_-_panoramio.jpg'},
  'village-chandria':{image:commonsFile('View of Chandria 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Chandria_01.jpg'},
  'village-dymes':{image:commonsFile('View of Dymes 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Dymes_01.jpg'},
+ 'village-palaiomylos':{image:commonsFile('View of Palaiomylos 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Palaiomylos_01.jpg'},
+ 'village-mandria-limassol':{image:commonsFile('View of Mandria, Limassol 07.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Mandria,_Limassol_07.jpg'},
+ 'village-anogyra':{image:commonsFile('Anogyra, Cyprus - panoramio (2).jpg'),credit:'Photo: Steve Parker · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Anogyra,_Cyprus_-_panoramio_(2).jpg'},
+ 'village-agios-amvrosios-limassol':{image:commonsFile('View of Agios Amvrosios, Limassol 1.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agios_Amvrosios,_Limassol_1.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
