@@ -92,3 +92,10 @@
 - Ayia Napa: COFFEEHOUSE TasteHabitat branch.
 - Entries include structured addresses, map searches, English fallback details and source/verification notes; no unverified hours or prices are included.
 - Registry record count: 383; Coffee & Brunch records: 100.
+
+
+# Directory deduplication and final source check — 2026-12-02
+
+- Consolidated the two duplicate COFFEEHOUSE TasteHabitat – Ayia Napa records into one canonical listing, retaining the official branch page, address and phone.
+- Reconciled registry, CSV and QA counts after deduplication.
+- Registry record count: 382; Coffee & Brunch records: 99.
