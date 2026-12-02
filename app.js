@@ -380,12 +380,28 @@ function renderVillages(records){
   {id:'Paphos',names:{en:'Paphos District',el:'Επαρχία Πάφου'}},
   {id:'Famagusta',names:{en:'Famagusta · Ayia Napa · Protaras',el:'Αμμόχωστος · Αγία Νάπα · Πρωταράς'}}
  ];
- const labels={en:{choose:'Choose a district to explore its hidden gems',all:'Choose a region'},el:{choose:'Επίλεξε επαρχία για να ανακαλύψεις τους κρυμμένους θησαυρούς της',all:'Επίλεξε επαρχία'}};
- const regionLabel=(region)=>region.names[lang]||region.names.en;
+ const labels={
+  en:{choose:'Choose a district to explore its hidden gems',all:'Choose a district'},
+  el:{choose:'Επίλεξε επαρχία για να ανακαλύψεις τους κρυμμένους θησαυρούς της',all:'Επίλεξε επαρχία'},
+  de:{choose:'Wähle einen Bezirk und entdecke seine verborgenen Schätze',all:'Bezirk auswählen'},
+  fr:{choose:'Choisissez un district pour découvrir ses trésors cachés',all:'Choisir un district'},
+  es:{choose:'Elige un distrito para descubrir sus tesoros ocultos',all:'Elegir distrito'},
+  it:{choose:'Scegli un distretto per scoprirne i tesori nascosti',all:'Scegli un distretto'},
+  ru:{choose:'Выберите район, чтобы открыть его скрытые сокровища',all:'Выберите район'},
+  ar:{choose:'اختر منطقة لاكتشاف كنوزها المخفية',all:'اختر المنطقة'},
+  pl:{choose:'Wybierz dystrykt i odkryj jego ukryte skarby',all:'Wybierz dystrykt'},
+  zh:{choose:'选择一个区，探索当地隐藏的瑰宝',all:'选择地区'}
+ };
+ const language=labels[lang]?lang:'en';
+ const regionLabel=(region)=>region.names[language]||region.names.en;
+ const districtAliases={larnaka:'Larnaca',larnaca:'Larnaca',lefkosia:'Nicosia',nicosia:'Nicosia',lemesos:'Limassol',limassol:'Limassol',pafos:'Paphos',paphos:'Paphos',ammoxostos:'Famagusta',ammochostos:'Famagusta',famagusta:'Famagusta'};
+ const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/\\s+district$/,'').trim();
  const cardsByRegion={};
  visible.forEach(r=>{
-  const d=String(r.english?.district||r.district||'').toLowerCase();
-  const region=regions.find(x=>x.id.toLowerCase()===d);
+  const rawDistrict=r.english?.district||r.district||'';
+  const normalized=normalizeDistrict(rawDistrict);
+  const regionId=districtAliases[normalized]||rawDistrict;
+  const region=regions.find(x=>x.id.toLowerCase()===String(regionId).toLowerCase());
   if(region)(cardsByRegion[region.id]||(cardsByRegion[region.id]=[])).push(r);
  });
  const valueFor=(r,field)=>{
@@ -409,8 +425,8 @@ function renderVillages(records){
  };
  const buttons=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<button type="button" class="hidden-gem-region-btn" data-village-region="'+region.id+'" aria-pressed="false">'+regionLabel(region)+' <span>'+cardsByRegion[region.id].length+'</span></button>').join('');
  const panels=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<div class="hidden-gem-region-panel" data-village-panel="'+region.id+'" hidden><h3>'+regionLabel(region)+'</h3><div class="mini-grid">'+cardsByRegion[region.id].map(cardHTML).join('')+'</div></div>').join('');
- const chooseText=labels[lang]?.choose||labels.en.choose;
- host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+(labels[lang]?.all||labels.en.all)+'">'+buttons+'</div></div>'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">'+(labels[lang]?.all||labels.en.all)+'</p>';
+ const chooseText=labels[language].choose;
+ host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+labels[language].all+'">'+buttons+'</div></div>'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">'+(labels[lang]?.all||labels.en.all)+'</p>';
  host.onclick=(event)=>{
   const button=event.target.closest('[data-village-region]');if(!button)return;
   const selected=button.dataset.villageRegion;
