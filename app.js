@@ -321,7 +321,7 @@ const VILLAGE_PHOTOS={
  'village-treis-elies':{image:commonsFile('View of Treis Elies 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Treis_Elies_01.jpg'},
  'village-lemithou':{image:commonsFile('View of Lemithou 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Lemithou_01.jpg'},
  'village-prodromos':{image:commonsFile('View of Prodromos, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Prodromos,_Cyprus_01.jpg'},
- 'village-potamitissa':{image:commonsFile('View of Potamitissa 30.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Potamitissa_30.jpg'},
+ 'village-potamitissa':{image:commonsFile('View of Potamitissa 57.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Potamitissa_57.jpg'},
  'village-pachna':{image:commonsFile('View of Pachna 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Pachna_01.jpg'},
  'village-silikou':{image:commonsFile('View of Silikou 1.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Silikou_1.jpg'},
  'village-zoopigi':{image:commonsFile('View of Zoopigi 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Zoopigi_01.jpg'},
