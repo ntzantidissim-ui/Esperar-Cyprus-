@@ -289,7 +289,7 @@ const VILLAGE_PHOTOS={
  'village-vouni':{image:commonsFile('Vouni.jpg'),credit:'Photo: Kaktus999 · Public domain',url:'https://commons.wikimedia.org/wiki/File:Vouni.jpg'},
  'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'},
  'village-pelendri':{image:commonsFile('View of Pelendri 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Pelendri_01.jpg'},
- 'village-kato-drys-village':{image:commonsFile('Kato-drys-view.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kato-drys-view.jpg'},
+ 'village-kato-drys-village':{image:commonsFile('Kato-drys-view-b.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kato-drys-view-b.jpg'},
  'village-alona':{image:commonsFile('A@a alona village 1 cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_alona_village_1_cyprus_-_panoramio.jpg'},
  'village-askas':{image:commonsFile('A@a panoramic view Askas cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_panoramic_view_Askas_cy_-_panoramio.jpg'},
  'village-laneia':{image:commonsFile('View of Laneia 3.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Laneia_3.jpg'},
