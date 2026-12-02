@@ -2,18 +2,22 @@
 
 ## Scope and caution
 
-This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The original scan identified static village fallback cards in `index.html`, village records in `data-registry.json`, and explicit photo background rules in `styles.css`. A follow-up inspection of `app.js` confirmed that the homepage replaces the static fallback grid with the 121 registry records after the registry loads, merges published CMS records by stable ID, uses curated photo mappings for some villages, and lazily searches Wikimedia Commons for cards without a curated mapping. The dynamic lookup is not proof that a photo was found or that it depicts the correct village. No live rendered visual or complete legal audit has yet been performed.
+This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The original scan identified static village fallback cards in `index.html`, village records in `data-registry.json`, and explicit photo background rules in `styles.css`. A follow-up inspection of `app.js` confirmed that the homepage replaces the static fallback grid with the 124 registry records after the registry loads, merges published CMS records by stable ID, uses curated photo mappings for some villages, and lazily searches Wikimedia Commons for cards without a curated mapping. The dynamic lookup is not proof that a photo was found or that it depicts the correct village. No live rendered visual or complete legal audit has yet been performed.
 
 ## Counts
 
 - Village records in data registry: **121**
 - Static fallback cards in homepage HTML: **124**
-- Canonical village records in the registry: **121**
+- Canonical village records in the registry: **124**
 - Explicit CSS photo background rules in the original static fallback: **10**
 - Photo credits visible in the original static fallback: **6**
 - Dynamic homepage village photo mechanism: **confirmed in app.js** (curated mappings plus lazy Wikimedia Commons lookup)
 
-The 124 static cards are fallback markup, not the final canonical count. On successful registry load, `renderVillages()` replaces that grid with the 121 registry records and merges published CMS entries by stable ID. The three-card difference therefore does not, by itself, indicate three extra live village listings.
+The 124 static cards are fallback markup, not the final canonical count. On successful registry load, `renderVillages()` replaces that grid with the 124 registry records and merges published CMS entries by stable ID. The static fallback and registry now both contain 124 villages. The three missing registry entries were Omodos, Kakopetria and Platres; each was added using an official Visit Cyprus village page, and the existing curated photo mapping was connected to its registry ID.
+
+## Runtime photo mapping clarification
+
+The runtime photo map in `app.js` contains 85 curated image entries/aliases that now match 85 of the 124 registry villages. The remaining 39 cards use the lazy Wikimedia Commons lookup. Three pre-existing photo-map keys (`omodos`, `kakopetria`, `platres`) were previously not reachable from the registry IDs; aliases were added when the missing village records were added. The static CSS fallback count below remains a separate code-level count and is not the full runtime photo coverage.
 
 ## Explicit photo rules found
 
