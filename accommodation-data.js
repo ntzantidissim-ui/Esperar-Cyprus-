@@ -7790,5 +7790,142 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional apartments",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-agora-boutique",
+    "listing_type": "accommodation",
+    "title": "The Agora Hotel",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Boutique hotel in the heart of Pano Lefkara, close to the village’s traditional lace and silversmithing workshops, museums, cafés and historic lanes.",
+    "translations": {
+      "el": {
+        "title": "The Agora Hotel",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Ξενοδοχείο boutique στην καρδιά των Πάνω Λευκάρων, κοντά στα εργαστήρια λευκαρίτικων και αργυροχοΐας, τα μουσεία, τα καφέ και τα παραδοσιακά σοκάκια."
+      }
+    },
+    "address": "25 Timiou Stavrou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 24 726 000",
+    "website_url": "https://www.theagorahotel.com/",
+    "classification": "Hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 18 rooms · 36 beds · Status L"
+  },
+  {
+    "id": "larnaca-district-archontiko-kiverniti",
+    "listing_type": "accommodation",
+    "title": "Archontiko Kiverniti",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Licensed hotel apartments in a traditional village setting, within walking distance of Pano Lefkara’s historic centre and craft shops.",
+    "translations": {
+      "el": {
+        "title": "Αρχοντικό Κιβερνήτη",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Αδειοδοτημένα ξενοδοχειακά διαμερίσματα σε παραδοσιακό περιβάλλον, σε κοντινή απόσταση με τα πόδια από το ιστορικό κέντρο και τα εργαστήρια των Πάνω Λευκάρων."
+      }
+    },
+    "address": "10 Agias Anastasias Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 24 343 434",
+    "website_url": "https://www.archontikokiverniti.com/",
+    "classification": "B' class hotel apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 10 apartments · 20 beds · Status L"
+  },
+  {
+    "id": "larnaca-district-7-kamares",
+    "listing_type": "accommodation",
+    "title": "7 Kamares",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Traditional self-catering apartments in Pano Lefkara, suited to visitors exploring the village’s lace-making heritage, silver workshops and stone-built streets.",
+    "translations": {
+      "el": {
+        "title": "7 Kamares",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακά διαμερίσματα αυτοεξυπηρέτησης στα Πάνω Λεύκαρα, για επισκέπτες που θέλουν να γνωρίσουν την παράδοση των λευκαρίτικων, τα εργαστήρια αργυροχοΐας και τα πέτρινα σοκάκια."
+      }
+    },
+    "address": "4 Hadjiharalambous Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 99 556 476",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 4 beds · Status L"
+  },
+  {
+    "id": "larnaca-district-blue-arches",
+    "listing_type": "accommodation",
+    "title": "Blue Arches",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Traditional village apartments in Pano Lefkara, close to the historic centre and the village’s embroidery and silversmithing attractions.",
+    "translations": {
+      "el": {
+        "title": "Blue Arches",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, κοντά στο ιστορικό κέντρο και στα αξιοθέατα της παραδοσιακής κεντητικής και αργυροχοΐας."
+      }
+    },
+    "address": "2 Yianni Ritsou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 99 680 556",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 4 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-lefkara-view",
+    "listing_type": "accommodation",
+    "title": "Lefkara View",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Traditional apartments in Pano Lefkara, a village destination known for its UNESCO-recognized lace tradition, silverwork and scenic old streets.",
+    "translations": {
+      "el": {
+        "title": "Lefkara View",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, χωριό γνωστό για την παράδοση των λευκαρίτικων, την αργυροχοΐα και τα γραφικά παλιά σοκάκια."
+      }
+    },
+    "address": "8 Pigis Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 96 359 101",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-l-lazaros-silver-stonehouse",
+    "listing_type": "accommodation",
+    "title": "L. Lazaros Silver Stonehouse",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Traditional stone-built guest accommodation in Pano Lefkara, close to the village’s renowned lace and silver craftsmanship.",
+    "translations": {
+      "el": {
+        "title": "L. Lazaros Silver Stonehouse",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό πέτρινο κατάλυμα στα Πάνω Λεύκαρα, κοντά στα γνωστά εργαστήρια λευκαρίτικων και αργυροχοΐας του χωριού."
+      }
+    },
+    "address": "13 Loizou Loizou Street, 7700 Pano Lefkara, Larnaca, Cyprus",
+    "phone": "+357 24 343 455",
+    "website_url": "https://www.lazarosstonehouse.com/",
+    "classification": "Traditional house hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 7 rooms · 14 beds · Status L"
+  },
+  {
+    "id": "larnaca-district-redbluedoor",
+    "listing_type": "accommodation",
+    "title": "RedBlueDoor",
+    "area": "Pano Lefkara, Larnaca District",
+    "description": "Traditional apartments in Pano Lefkara, a cultural mountain village celebrated for handmade lace, filigree silver and its preserved stone architecture.",
+    "translations": {
+      "el": {
+        "title": "RedBlueDoor",
+        "area": "Πάνω Λεύκαρα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακά διαμερίσματα στα Πάνω Λεύκαρα, πολιτιστικό ορεινό χωριό γνωστό για τα χειροποίητα λευκαρίτικα, το φιλιγκράν ασήμι και την παραδοσιακή πέτρινη αρχιτεκτονική."
+      }
+    },
+    "address": "Pano Lefkara, 7700 Larnaca, Cyprus",
+    "phone": "+357 99 420 984",
+    "website_url": "https://www.redbluedoor.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 2 apartments · 8 beds · Status P"
   }
 ];
