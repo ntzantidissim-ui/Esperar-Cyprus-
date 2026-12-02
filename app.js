@@ -604,7 +604,45 @@ function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};doc
  ['consularCity','emergencyCity'].forEach(id=>{const select=document.getElementById(id);if(select)[...select.options].forEach(option=>{if(cityLabels[option.value])option.textContent=cityLabels[option.value]})});
   document.dispatchEvent(new CustomEvent('beloved:languagechange',{detail:{language:lang}}));
 }
-function doSearch(){const input=document.querySelector('#searchInput');const q=input.value.trim().toLowerCase();const cards=[...document.querySelectorAll('.city-card')];if(!q){cards.forEach(card=>card.classList.remove('hidden-search'));document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});return}let found=false;cards.forEach(card=>{const c=cities.find(x=>x.id===card.dataset.city);const searchable=!!c?[c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id),c.type,c.intro,c.locality||'',c.district||''].join(' ').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase():'';const query=q.normalize('NFD').replace(/[\u0300-\u036f]/g,'');const ok=!!c&&searchable.includes(query);card.classList.toggle('hidden-search',!ok);if(ok)found=true});document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});if(!found)alert(document.documentElement.lang==='el'?'Δεν βρέθηκε προορισμός. Δοκίμασε Λευκωσία, Λεμεσό, Λάρνακα, Πάφο, Αγία Νάπα, Κερύνεια ή Τρόοδος.':'No destination found. Try Nicosia, Limassol, Larnaca, Paphos, Ayia Napa, Kyrenia or Troodos.');}
+function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();}
+function doSearch(){
+ const input=document.querySelector('#searchInput'),q=String(input?.value||'').trim();
+ const host=document.getElementById('searchResults');
+ const cards=[...document.querySelectorAll('.city-card')];
+ cards.forEach(card=>card.classList.remove('hidden-search'));
+ if(!q){if(host){host.hidden=true;host.innerHTML='';}document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});return;}
+ const query=normalizeSearchText(q);
+ const cityMatches=cities.filter(c=>normalizeSearchText([c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id),c.type,c.intro,c.locality||'',c.district||''].join(' ')).includes(query));
+ const searchableRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[])];
+ const seen=new Set();
+ const matches=searchableRecords.filter(r=>{
+  const id=String(r.id||r.listing_id||'');if(id&&seen.has(id))return false;if(id)seen.add(id);
+  const fields=[r.name,r.title,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.english?.name,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>[t.name,t.description,t.locality])];
+  return normalizeSearchText(fields.filter(Boolean).join(' ')).includes(query);
+ }).slice(0,12);
+ if(cityMatches.length){
+  const matchIds=new Set(cityMatches.map(c=>c.id));
+  cards.forEach(card=>card.classList.toggle('hidden-search',!matchIds.has(card.dataset.city)));
+  document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});
+ }
+ if(host){
+  const title=document.documentElement.lang==='el'?'Αποτελέσματα αναζήτησης':'Search results';
+  const fallbackLabel=document.documentElement.lang==='el'?'Αναζήτηση στο Google Maps':'Search on Google Maps';
+  const localItems=matches.map(r=>{
+   const name=r.name||r.title||'Place';const place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
+   const category=r.kind||r.category||'Listing';const mapQuery=[name,r.address,place,'Cyprus'].filter(Boolean).join(', ');
+   return '<a class="search-result-item" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer"><strong>'+escapeHTML(name)+'</strong><span>'+escapeHTML([category,place].filter(Boolean).join(' · '))+'</span><b>Google Maps ↗</b></a>';
+  }).join('');
+  const cityItems=cityMatches.map(c=>'<button type="button" class="search-result-item search-city-result" data-search-city="'+escapeHTML(c.id)+'"><strong>'+escapeHTML(cityText(c,'name'))+'</strong><span>'+escapeHTML(c.type||'Destination')+'</span><b>Open guide ↗</b></button>').join('');
+  const google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+fallbackLabel+' ↗</a>';
+  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(cityItems+localItems||'<p class="search-no-local">'+(document.documentElement.lang==='el'?'Δεν υπάρχει ακόμη καταχώριση στον οδηγό για αυτόν τον όρο.':'No matching listing is currently in the guide.')+'</p>')+google;
+  host.hidden=false;
+  host.querySelectorAll('[data-search-city]').forEach(button=>button.addEventListener('click',()=>{openCity(button.dataset.searchCity);host.hidden=true;}));
+  host.querySelector('#closeSearchResults')?.addEventListener('click',()=>{host.hidden=true;});
+ }
+ if(!cityMatches.length&&!matches.length){host?.scrollIntoView({behavior:'smooth',block:'center'});}
+ else if(cityMatches.length)document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});
+}
 renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();loadBelovedCityDirectory();
 document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=doSearch;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')doSearch()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
 
