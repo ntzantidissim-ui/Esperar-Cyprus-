@@ -179,3 +179,25 @@ The four static fallback cards that have CSS background photographs now also dis
 - Platres: Leonid Mamchenkov, CC BY 2.0.
 
 The curated runtime photo mapping for Kakopetria now states the exact CC BY-SA 3.0 version rather than the incomplete generic label. The file-page link is retained alongside each credit so the license terms remain accessible. This is a source-page and metadata check, not a visual review of every one of the 85 curated images.
+
+
+## Additional Commons source checks — 02/12/2026
+
+The following runtime photo mappings were checked against their Wikimedia Commons file pages. These checks confirm the file title, the described village/subject, the listed creator and license metadata; they do not replace a full visual review of the rendered crop on the website.
+
+| Village | File | Source-page finding | Status |
+|---|---|---|---|
+| Pano Lefkara | `2022 03 Pano Lefkara 1.jpg` | Qasinka; CC0 1.0; 3,024 × 4,032; Commons category Pano Lefkara | Source metadata checked |
+| Omodos | `Omodos, Cyprus (1).jpg` | Mercy; CC BY-SA 4.0; 4,272 × 2,848; Commons category Omodos | Source metadata checked |
+| Kakopetria | `Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg` | Petros3; CC BY-SA 3.0; 1,725 × 1,498; title and description match village | Source metadata checked |
+| Platres | `Platres village (Cyprus).JPG` | AlekosCY; CC BY-SA 3.0; Commons file page includes Platres camera location | Source metadata checked |
+| Laneia | `View of Laneia 3.jpg` | Xaris333; CC BY-SA 4.0; 4,320 × 3,240; file description says Laneia and camera location is in the village | Source metadata checked |
+| Deryneia | `Virgin Mary Nativity Church, Deryneia.jpg` | Alex Ostrovski; CC BY-SA 4.0; 4,608 × 3,456; description identifies the church in Deryneia | Source metadata checked |
+| Fikardou | `Fikarodou.jpg` | Edi Weissmann; CC BY-SA 2.0; 2,592 × 1,944; file description identifies Fikardou, Cyprus | Source metadata checked |
+| Tochni | `Panoramic View of Tochni Village.jpg` | Viaggiamocela; CC BY-SA 4.0; 4,640 × 2,088; camera coordinates are in Tochni | Source metadata checked |
+
+The static fallback CSS images are separately credited in the HTML. The runtime and fallback may use different files for the same village, so their attribution records must remain separate.
+
+### Still requiring direct source-page verification
+
+The exact Commons file pages for all remaining curated mappings have not yet been individually checked. In particular, category listings confirm that `Lempa 0.jpg` and `Rathaus von Avgorou.jpg` exist in the relevant Commons village categories, but the searches used in this pass did not surface their individual file pages with complete author/license details. Keep those and all other unchecked mappings as `pending_verification` rather than treating the presence of a credit string in code as proof of the underlying license.
