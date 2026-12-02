@@ -202,3 +202,106 @@ The site owner confirms that the following Nicosia hotels are operating normally
 - Leonardo Boutique Hotel Venetian Nicosia
 
 This is a local operating-status confirmation supplied by the site owner, not a separately measured review score. Add/update guest ratings and review counts only when sourced; do not infer them from this confirmation. Keep all 13 distinct and avoid duplicate records if any already exist in the accommodation CMS.
+
+
+## Booking.com verification pass — guest ratings snapshot
+Checked on 2 December 2026. Scores are Booking.com guest ratings out of 10 and review counts shown on the retrieved Booking pages. Counts can change.
+
+### Nicosia — the locally confirmed hotels checked against Booking
+| Hotel | Booking score | Reviews |
+|---|---:|---:|
+| The Landmark Nicosia | 9.5 | 306 |
+| MAP Boutique Hotel | 9.4 | 662 |
+| Gate Twenty Two | 9.0 | 959 |
+| Centrum Hotel | 8.9 | 896 |
+| Hilton Nicosia | 8.8 | 866 |
+| Semeli Hotel | 8.8 | 625 |
+| The Classic Hotel Nicosia | 8.5 | 65 |
+| Cleopatra Hotel | 8.1 | 514 |
+| Hypnos Boutique Hotel | 9.1 | 321 |
+| Leonardo Boutique Hotel Venetian Nicosia | 9.9 | 88 |
+
+Also surfaced by Booking as strong Nicosia choices:
+- Urban Habitat Suites & Condos — 9.2/10 (1,706 reviews).
+- Almond Business Hotel — 9.1/10 (611 reviews).
+
+The current Booking city/lodging pages did not expose a reliable score in the retrieved page text for **Castelli Hotel, Asty Hotel and Amyth of Nicosia**. Keep all three on the owner-confirmed Nicosia candidate list; do not invent or infer a Booking score. Recheck their individual Booking property pages before showing a score.
+
+Booking source: https://www.booking.com/city/cy/nicosia.html
+Booking accommodation source: https://www.booking.com/lodging/city/cy/nicosia.html
+
+### Limassol — Booking.com
+- Four Seasons Hotel — 9.6/10 (2,120 reviews).
+- AMARA — 9.5/10 (1,786 reviews).
+- Amathus Beach Hotel Limassol — 9.4/10 (1,818 reviews).
+- NYX Hotel Limassol — 8.8/10 (4,939 reviews).
+- Ajax Hotel — 8.7/10 (2,968 reviews).
+- The GrandResort — 8.7/10 (2,683 reviews).
+- Mediterranean Beach Hotel — 8.7/10 (2,305 reviews).
+- Harmony Bay Hotel — 8.4/10 (3,215 reviews).
+- Atlantica Miramare Beach — 8.2/10 (1,464 reviews).
+- Navarria Blue Hotel — 7.7/10 (2,069 reviews).
+Booking sources: https://www.booking.com/city/cy/limassol.html and https://www.booking.com/rooms/city/cy/limassol.html
+
+### Larnaca — Booking.com
+- Leonardo Boutique Hotel Larnaca — 9.2/10 (4,007 reviews).
+- Mercure Larnaca Beach Resort — 9.1/10 (1,599 reviews).
+- Qbic City Hotel — 9.1/10 (1,009 reviews).
+- Sun Hall Hotel — 9.0/10 (5,509 reviews).
+- Sveltos Hotel — 9.0/10 (1,055 reviews).
+- Best Western Plus Larco Hotel — 8.7/10 (3,963 reviews).
+- La Veranda Hotel — 8.7/10 (3,572 reviews).
+- Frangiorgio Hotel — 8.4/10 (3,110 reviews).
+- Les Palmiers Beach Boutique Hotel & Luxury Apartments — 8.4/10 (2,381 reviews).
+- Ibis Styles Larnaca — 9.2/10 (172 reviews).
+Booking source: https://www.booking.com/city/cy/larnaca.html
+
+### Paphos — Booking.com
+- Amavi, MadeForTwo Hotels — 9.5/10 (975 reviews; adults only).
+- King Jason Paphos — 9.4/10 (410 reviews; adults only).
+- Ivi Mare — 9.3/10 (847 reviews).
+- M Boutique Hotel — 9.1/10 (2,414 reviews; adults only).
+- Leonardo Plaza Cypria Maris Beach Hotel & Spa — 9.0/10 (4,074 reviews).
+- Annabelle — 9.0/10 (1,275 reviews).
+- Paphos Hills Resort & Spa — 9.0/10 (378 reviews).
+- Aliathon Ionian — 8.8/10 (962 reviews).
+- Leonardo Cypria Bay — 8.8/10 (2,366 reviews).
+- Theo Sunset Bay Hotel — 8.6/10 (3,574 reviews).
+- Regency Suites — 8.7/10 (1,020 reviews).
+- Pyramos Hotel — 8.2/10 (2,739 reviews).
+- Veronica Hotel — 8.0/10 (3,045 reviews).
+Booking source: https://www.booking.com/city/cy/paphos.html
+
+### Ayia Napa — Booking.com
+- Liquid Hotel Apartments — 9.5/10 (651 reviews).
+- Bellagio Napa Suites — 9.2/10 (561 reviews).
+- NissiBlu Beach Resort — 9.2/10 (2,475 reviews).
+- Nissiana Hotel & Bungalows — 8.9/10 (3,006 reviews).
+- Chrysomare Beach Hotel & Resort — 8.8/10 (4,478 reviews).
+- Zoi Ayia Napa — 8.7/10 (817 reviews).
+- Nelia Gardens — 8.5/10 (1,655 reviews).
+- Mare Ayia Napa — 8.5/10 (536 reviews).
+- Adams Beach Hotel & Spa — 8.3/10 (2,388 reviews).
+- Caramela Luxury Apartments — 9.0/10 (448 reviews).
+Booking sources: https://www.booking.com/city/cy/ayia-napa.html and https://www.booking.com/rooms/city/cy/ayia-napa.html
+
+### Protaras — Booking.com
+- Exotic Sea Boutique Adults Only — 9.7/10 (177 reviews).
+- Cavo Zoe Seaside Hotel — 9.2/10 (1,953 reviews).
+- Kokkinos Boutique Hotel — 9.1/10 (2,957 reviews).
+- Cavo Maris Beach Hotel & Suites — 9.1/10 (1,694 reviews).
+- Mandalena Hotel Apartments — 9.0/10 (414 reviews).
+- Alva Hotel Apartments — 9.0/10 (910 reviews).
+- Louis St. Elias Resort & Waterpark — 8.8/10 (517 reviews).
+- At Herbal Boutique Hotel & Spa — 8.9/10 (954 reviews).
+- Vrissaki Beach Hotel — 8.7/10 (339 reviews).
+- Capo Bay Hotel — 8.7/10 (932 reviews).
+- Livas Hotel Apartments — 8.6/10 (463 reviews).
+- Flisvos Beach Apartments — 8.7/10 (957 reviews).
+- Tsolias Apartments — 8.3/10 (346 reviews).
+- Emerald Suites — 8.2/10 (762 reviews).
+- Constantinos the Great Beach Hotel — 7.8/10 (2,411 reviews).
+Booking source: https://www.booking.com/lodging/city/cy/protaras.html
+
+## Booking-based editorial note
+Use Booking scores and review volumes as the primary quick selection signal requested by the site owner. Include a mix of premium, mid-range and accessible options. Do not remove owner-confirmed properties just because the Booking score is not exposed in a search snippet; check their individual property page or leave the score blank.
