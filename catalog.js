@@ -41,7 +41,7 @@ function areaMatches(itemArea,selected){
 }
 function card(raw){
  const item=localized(raw),image=item.images?.[0];
- const photo=image?'<img src="'+escapeHtml(image.thumbUrl)+'" srcset="'+escapeHtml(image.thumbUrl)+' 480w, '+escapeHtml(image.imageUrl)+' 1200w" sizes="(max-width:540px) 100vw, (max-width:800px) 50vw, 33vw" alt="'+escapeHtml(item.title)+'" loading="lazy" decoding="async">':'<div class="no-photo" aria-label="No photo available">♡</div>';
+ const photo=image?'<img src="'+escapeHtml(image.thumbUrl)+'" srcset="'+escapeHtml(image.thumbUrl)+' 480w, '+escapeHtml(image.imageUrl)+' 1200w" sizes="(max-width:540px) 100vw, (max-width:800px) 50vw, 33vw" alt="'+escapeHtml(item.title)+'" loading="lazy" decoding="async">':(item.listing_type==="accommodation"&&item.website_url?'<div class="no-photo accommodation-photo-pending" data-photo-query="'+escapeHtml(item.title)+'" aria-label="Photo pending verification">ESPERAR</div>':'<div class="no-photo" aria-label="No verified photo available">ESPERAR</div>');
  const website=item.website_url?'<p class="source-link"><a href="'+escapeHtml(item.website_url)+'" target="_blank" rel="noopener noreferrer">Official website ↗</a></p>':"";
  const phone=item.phone?'<p class="contact">'+escapeHtml(item.phone)+'</p>':"";
  const address=item.address?'<p class="contact">'+escapeHtml(item.address)+'</p>':"";
@@ -51,6 +51,32 @@ function card(raw){
  const favId=String(item.id||[item.title,item.area].join("|"));
  const save=window.ESPERAR_Favorites?.button(favId,item.listing_type||"business",item.title,item.area,item.description,mapUrl)||"";
  return '<article class="listing-card"><div class="photo">'+photo+'</div><div class="card-body"><span class="tag">'+escapeHtml(ui(categoryNames[item.listing_type]||"other"))+'</span><h2>'+escapeHtml(item.title)+'</h2><p class="location">📍 '+escapeHtml(item.area)+'</p><p class="desc">'+escapeHtml(item.description)+'</p>'+(item.price_note?'<p class="price">'+escapeHtml(item.price_note)+'</p>':"")+address+phone+mapLink+website+'<div class="save-action">'+save+'</div></div></article>';
+}
+const accommodationPhotoCache=new Map(),accommodationPhotoPending=new Set();
+const photoStopWords=new Set(["the","hotel","hotels","resort","resorts","boutique","deluxe","apartments","apartment","suites","suite","spa","and","by","only","adults","cyprus","larnaca","limassol","paphos","nicosia","ayia","napa","protaras","paralimni"]);
+const photoTokens=value=>String(value||"").toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").split(/\\s+/).filter(x=>x.length>2&&!photoStopWords.has(x));
+async function findAccommodationPhoto(name){
+ if(accommodationPhotoCache.has(name))return accommodationPhotoCache.get(name);
+ if(accommodationPhotoPending.has(name))return null;
+ accommodationPhotoPending.add(name);
+ try{
+  const params=new URLSearchParams({action:"query",generator:"search",gsrsearch:name,gsrnamespace:"6",gsrlimit:"8",prop:"imageinfo",iiprop:"url|extmetadata",iiurlwidth:"1100",format:"json",origin:"*"});
+  const response=await fetch("https://commons.wikimedia.org/w/api.php?"+params.toString(),{headers:{Accept:"application/json"}});
+  if(!response.ok)throw new Error("Commons lookup failed");
+  const data=await response.json(),tokens=photoTokens(name);
+  const candidates=Object.values(data.query?.pages||{}).map(page=>{const title=photoTokens(page.title);const matched=tokens.filter(t=>title.includes(t)).length;return {page,matched,ratio:tokens.length?matched/tokens.length:0};}).filter(x=>x.matched>=Math.min(2,tokens.length)&&x.ratio>=0.6&&x.page.imageinfo?.[0]?.thumburl).sort((a,b)=>b.ratio-a.ratio||b.matched-a.matched);
+  const candidate=candidates[0]?.page,info=candidate?.imageinfo?.[0];
+  const photo=info?{url:info.thumburl,page:info.descriptionurl||"",title:candidate.title,artist:info.extmetadata?.Artist?.value||info.extmetadata?.Credit?.value||"Wikimedia Commons contributor",license:info.extmetadata?.LicenseShortName?.value||"See file page"}:null;
+  accommodationPhotoCache.set(name,photo);return photo;
+ }catch(error){console.warn("Accommodation photo lookup failed",name,error);accommodationPhotoCache.set(name,null);return null;}
+ finally{accommodationPhotoPending.delete(name);}
+}
+function loadAccommodationPhotos(){
+ document.querySelectorAll(".accommodation-photo-pending").forEach(el=>{
+  if(el.dataset.photoObserved)return;el.dataset.photoObserved="1";
+  const run=async()=>{const name=el.dataset.photoQuery,photo=await findAccommodationPhoto(name);if(!photo||!el.isConnected)return;const wrap=el.closest(".photo");if(!wrap)return;const img=document.createElement("img");img.src=photo.url;img.alt=name+" — verified Wikimedia Commons image";img.loading="lazy";img.decoding="async";wrap.replaceChildren(img);if(photo.page){const credit=document.createElement("a");credit.className="photo-credit";credit.href=photo.page;credit.target="_blank";credit.rel="noopener noreferrer";credit.textContent="Photo: "+photo.artist+" · "+photo.license;wrap.appendChild(credit);}};
+  if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting)){observer.disconnect();run();}},{rootMargin:"180px"});observer.observe(el);}else run();
+ });
 }
 function curatedMatches(){
  const q=$("q").value.trim().toLocaleLowerCase(),type=$("type").value,area=$("area").value;
