@@ -310,7 +310,7 @@ try{villagePhotoCache=JSON.parse(localStorage.getItem(VILLAGE_PHOTO_CACHE_KEY)||
 const villagePhotoPending=new Map(),villagePhotoQueue=[];
 let villagePhotoActive=0;
 const villagePhotoText=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim();
-const villagePhotoTokens=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').split(/\\s+/).filter(x=>x.length>2&&!['the','and','village','cyprus','community','of','saint'].includes(x));
+const villagePhotoTokens=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').split(/\s+/).filter(x=>x.length>2&&!['the','and','village','cyprus','community','of','saint'].includes(x));
 async function findVillagePhoto(record){
  const id=String(record.id||'');if(villagePhotoCache[id])return villagePhotoCache[id];if(villagePhotoPending.has(id))return villagePhotoPending.get(id);
  const name=record.english?.name||record.name||'',query=(name+' Cyprus village').trim();
@@ -330,7 +330,7 @@ function pumpVillagePhotoQueue(){
   const card=villagePhotoQueue.shift();villagePhotoActive++;
   const record={id:card.dataset.villagePhotoId,english:{name:card.dataset.villagePhotoName}};
   Promise.resolve(record?findVillagePhoto(record):null).then(photo=>{
-   if(!photo||!document.body.contains(card))return;const safeUrl=String(photo.image||'');if(!/^https:\/\/\//i.test(safeUrl))return;
+   if(!photo||!document.body.contains(card))return;const safeUrl=String(photo.image||'');if(!safeUrl.startsWith('https://'))return;
    card.style.backgroundImage='url("'+safeUrl.replace(/["\\]/g,'')+'")';card.classList.add('has-village-photo');
    const credit=document.createElement('span');credit.className='village-photo-credit';credit.textContent='Photo: '+photo.artist+' · '+photo.license;credit.title=photo.title||'Wikimedia Commons';card.appendChild(credit);
   }).finally(()=>{villagePhotoActive--;pumpVillagePhotoQueue();});
