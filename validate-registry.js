@@ -5,6 +5,27 @@ import { fileURLToPath } from 'node:url';
 const root = path.dirname(fileURLToPath(import.meta.url));
 const data = JSON.parse(fs.readFileSync(path.join(root, 'data-registry.json'), 'utf8'));
 const errors = [];
+const csvText = fs.readFileSync(path.join(root, 'data-registry.csv'), 'utf8');
+function parseCsvRows(text) {
+  const rows = []; let row = []; let field = ''; let quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"' && text[i + 1] === '"') { field += '"'; i++; }
+      else if (ch === '"') quoted = false;
+      else field += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ',') { row.push(field); field = ''; }
+    else if (ch === '\\n') { row.push(field.replace(/\\r$/, '')); if (row.some(value => value !== '')) rows.push(row); row = []; field = ''; }
+    else field += ch;
+  }
+  if (field || row.length) { row.push(field.replace(/\\r$/, '')); if (row.some(value => value !== '')) rows.push(row); }
+  return rows;
+}
+const csvRows = parseCsvRows(csvText);
+const csvIds = csvRows.slice(1).map(row => row[0]);
+if (csvRows.length !== data.records.length + 1) errors.push(`CSV export row count mismatch: expected ${data.records.length}, found ${Math.max(0, csvRows.length - 1)}`);
+if (JSON.stringify(csvIds) !== JSON.stringify(data.records.map(r => r.id))) errors.push('CSV export IDs/order do not match the curated JSON registry');
 const seen = new Set();
 for (const r of data.records) {
   if (!r.id || seen.has(r.id)) errors.push(`Missing or duplicate id: ${r.id || '(empty)'}`);
