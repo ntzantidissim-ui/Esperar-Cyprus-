@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 316,
+  "record_count": 321,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 33
+    "cafe": 38
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,13 +70,13 @@
     }
   },
   "errors": [],
-  "csv_rows": 316,
+  "csv_rows": 321,
   "coffee_brunch": {
-    "total": 33,
+    "total": 38,
     "by_destination": {
-      "Nicosia": 10,
-      "Limassol": 5,
-      "Larnaca": 7,
+      "Nicosia": 13,
+      "Limassol": 6,
+      "Larnaca": 8,
       "Paphos": 7,
       "Protaras": 2,
       "Troodos": 2
@@ -92,7 +92,7 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Entries use official venue websites or the Nicosia tourism board. Source linkage and published menu/address details do not independently confirm current operation, hours or seasonal availability; confirm directly before visiting.",
+    "verification_note": "PAUL branch details use the official PAUL Cyprus restaurant and contact pages; the Famagusta Gate opening is additionally supported by local business press. Operational status, exact current hours and seasonal availability should still be confirmed directly before a visit.",
     "new_additions": [
       "Elysian Plant Based Kitchen Bar",
       "Zest at Pinakothiki",
@@ -110,7 +110,12 @@
       "Estrella Pafos",
       "Giraffe Deli Brunch & Espresso (Egkomi)",
       "Smoothie Factory Central (Nicosia)",
-      "Smoothie Factory Larnaca"
+      "Smoothie Factory Larnaca",
+      "PAUL Zenas Kanther (Λευκωσία)",
+      "PAUL Mall of Cyprus (Στρόβολος)",
+      "PAUL Metropolis Mall (Λάρνακα)",
+      "PAUL Limassol Marina (Λεμεσός)",
+      "PAUL Famagusta Gate (Λευκωσία)"
     ]
   }
 }
