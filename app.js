@@ -293,6 +293,8 @@ const VILLAGE_PHOTOS={
  'village-alona':{image:commonsFile('A@a alona village 1 cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_alona_village_1_cyprus_-_panoramio.jpg'},
  'village-askas':{image:commonsFile('A@a panoramic view Askas cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_panoramic_view_Askas_cy_-_panoramio.jpg'},
  'village-laneia':{image:commonsFile('View of Laneia 3.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Laneia_3.jpg'},
+ 'village-farmakas':{image:commonsFile('A@a farmakas village cyprus - panoramio (3).jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_farmakas_village_cyprus_-_panoramio_(3).jpg'},
+ 'village-doros':{image:commonsFile('View of Doros, Cyprus 1.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Doros,_Cyprus_1.jpg'},
  'village-trimiklini':{image:commonsFile('A@a Trimiklini village limassol cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_Trimiklini_village_limassol_cyprus_-_panoramio.jpg'},
  'village-lysos':{image:commonsFile('Square with Fountain of Lysos in Lysos, Cyprus.jpg'),credit:'Photo: Michal Klajban · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Square_with_Fountain_of_Lysos_in_Lysos,_Cyprus.jpg'},
  'village-kofinou':{image:commonsFile('Kofinou, Cyprus - panoramio (1).jpg'),credit:'Photo: Максим Улитин · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Kofinou,_Cyprus_-_panoramio_(1).jpg'},
