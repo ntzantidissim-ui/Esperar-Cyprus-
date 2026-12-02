@@ -277,7 +277,7 @@ function openCity(id){const c=cities.find(x=>x.id===id);if(!c)return;const panel
 const VILLAGE_PHOTOS={
  lefkara:{image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'},
  omodos:{image:commonsFile('Omodos, Cyprus (1).jpg'),credit:'Photo: Mercy · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(1).jpg'},
- kakopetria:{image:commonsFile('Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg'),credit:'Photo: Petros3 · CC BY-SA',url:'https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg'},
+ kakopetria:{image:commonsFile('Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg'),credit:'Photo: Petros3 · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg'},
  platres:{image:commonsFile('Platres village (Cyprus).JPG'),credit:'Photo: AlekosCY · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Platres_village_(Cyprus).JPG'},
  'village-agros':{image:commonsFile('View of Agros, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agros,_Cyprus_01.jpg'},
  'village-foini':{image:commonsFile('View of Foini 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Foini_01.jpg'},
