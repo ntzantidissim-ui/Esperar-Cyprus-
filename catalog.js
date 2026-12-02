@@ -3,9 +3,10 @@ const escapeHtml=value=>String(value??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<
 const categoryNames={accommodation:"accommodation",restaurant:"restaurant",transport:"transport",tour:"tour",activity:"activity",other:"other"};
 const ui=(key,vars={})=>window.BelovedCyprusI18n?.t(key,vars)||key;
 let timer;
-const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos","Επαρχία Λάρνακας":"Larnaca District","Επαρχία Πάφου":"Paphos District","Επαρχία Λεμεσού":"Limassol District"};
+const catalogAreaLabels={"Λευκωσία":"Nicosia","Λεμεσός":"Limassol","Λάρνακα":"Larnaca","Πάφος":"Paphos","Αγία Νάπα":"Ayia Napa","Παραλίμνι":"Paralimni","Πρωταράς":"Protaras","Τρόοδος":"Troodos","Επαρχία Λάρνακας":"Larnaca District","Επαρχία Πάφου":"Paphos District","Επαρχία Λεμεσού":"Limassol District","Επαρχία Λευκωσίας":"Nicosia District"};
 const cityChoices=[
  {value:"Λευκωσία",en:"Nicosia",el:"Λευκωσία"},
+ {value:"Επαρχία Λευκωσίας",en:"Nicosia District",el:"Επαρχία Λευκωσίας"},
  {value:"Λεμεσός",en:"Limassol",el:"Λεμεσός"},
  {value:"Επαρχία Λεμεσού",en:"Limassol District",el:"Επαρχία Λεμεσού"},
  {value:"Λάρνακα",en:"Larnaca",el:"Λάρνακα"},
@@ -28,12 +29,14 @@ function areaMatches(itemArea,selected){
  if(selected==="Επαρχία Λάρνακας")return area.includes("larnaca district")||area.includes("επαρχία λάρνακας");
  if(selected==="Επαρχία Πάφου")return area.includes("paphos district")||area.includes("επαρχία πάφου");
  if(selected==="Επαρχία Λεμεσού")return area.includes("limassol district")||area.includes("επαρχία λεμεσού");
+ if(selected==="Επαρχία Λευκωσίας")return area.includes("nicosia district")||area.includes("επαρχία λευκωσίας");
  const english=(catalogAreaLabels[selected]||selected).toLocaleLowerCase();
- const greekStems={"Λευκωσία":"λευκωσ","Λεμεσός":"λεμεσ","Λάρνακα":"λάρνακ","Πάφος":"πάφ","Αγία Νάπα":"αγία νάπα","Παραλίμνι":"παραλίμν","Πρωταράς":"πρωταρά","Τρόοδος":"τρόοδο"};
+ const greekStems={"Λευκωσία":"λευκωσ","Επαρχία Λευκωσίας":"επαρχία λευκωσίας","Λεμεσός":"λεμεσ","Λάρνακα":"λάρνακ","Πάφος":"πάφ","Αγία Νάπα":"αγία νάπα","Παραλίμνι":"παραλίμν","Πρωταράς":"πρωταρά","Τρόοδος":"τρόοδο"};
  const matches=area.includes(english)||area.includes(selected.toLocaleLowerCase())||(greekStems[selected]&&area.includes(greekStems[selected]));
  if(selected==="Λάρνακα")return matches&&!area.includes("district")&&!area.includes("επαρχία");
  if(selected==="Πάφος")return matches&&!area.includes("district")&&!area.includes("επαρχία");
  if(selected==="Λεμεσός")return matches&&!area.includes("district")&&!area.includes("επαρχία");
+ if(selected==="Λευκωσία")return matches&&!area.includes("district")&&!area.includes("επαρχία");
  return matches;
 }
 function card(raw){
