@@ -318,3 +318,14 @@ Added a curated runtime photo mapping for the existing registry entry `village-s
 - Commons category: Souni, which is identified as part of Souni-Zanakia, Limassol District.
 
 The exact Commons file page supplies author, coordinates, resolution and the full license deed. This is a new curated mapping for a village that previously had no explicit VILLAGE_PHOTOS entry.
+
+
+## Further Commons discovery pass — 02/12/2026
+
+Reviewed additional candidates for villages still lacking an explicit curated mapping:
+- **Kalavasos:** `Kalavasos01.JPG` is a high-resolution CC BY 3.0 DE image, but its own description identifies Anna's Mini-Supermarket, not a representative village panorama. It was rejected for the main village card. Other indexed results are archaeological-site or nature images rather than a clear village view.
+- **Platanistasa:** the Commons category currently exposes only three low-resolution advertising-sign photographs plus a map; another result is a photograph of a historic church painting, not a village view. No candidate meets the main-card standard.
+- **Pera Pedi:** Commons has welcome road-sign photographs and a district map, but no suitable village panorama surfaced in this pass. The road signs were not used as the main village image.
+- **Galata:** Commons lists hotel-room window views, but the individual file details could not be retrieved and the perspective/rights were not sufficiently checked. No mapping was added.
+
+These are deliberate non-additions: a technically reusable image is not automatically suitable as a premium destination photograph. No runtime photo mapping changed in this discovery pass.
