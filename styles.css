@@ -327,3 +327,16 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .nearby-category-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.nearby-category{border:1px solid #d7c6a5;border-radius:999px;background:#fff;color:#234957;padding:11px 17px;font:600 13px 'DM Sans',sans-serif;cursor:pointer;transition:background .18s,color .18s,border-color .18s}.nearby-category:hover,.nearby-category:focus-visible{background:#123f4e;color:#fff;border-color:#123f4e}.nearby-category:disabled{opacity:.55;cursor:wait}.nearby-status{min-height:22px;margin:12px 0 0;color:#526b70;font-size:13px}.nearby-status a{color:#0b6d72;font-weight:700;text-decoration:underline}.saved-language-picker{margin-left:auto;border:1px solid #d8e0e7;border-radius:9px;padding:8px;background:#fff;color:#123c50;font:500 13px 'DM Sans',sans-serif}
 
 .village-photo-credit-wrap{display:flex;flex-wrap:wrap;gap:3px 8px;align-items:center;margin:0 16px}.village-photo-credit-wrap .village-photo-credit{margin:0}.village-photo-license{display:inline-block;color:#718078;font-size:9px;text-decoration:underline;position:relative;z-index:2}.village-photo-license:hover{color:#365b50}
+
+/* Hidden Gems: browse villages by district */
+.hidden-gem-region-picker{margin:0 0 26px}
+.hidden-gem-region-picker>p{margin:0 0 14px;color:var(--muted);font-weight:600;line-height:1.5}
+.hidden-gem-region-buttons{display:flex;flex-wrap:wrap;gap:10px}
+.hidden-gem-region-btn{display:inline-flex;align-items:center;gap:10px;border:1px solid #d9e2e8;background:#fff;color:var(--ink);border-radius:12px;padding:12px 16px;font:700 14px 'DM Sans',sans-serif;cursor:pointer;transition:background .2s,border-color .2s,color .2s}
+.hidden-gem-region-btn span{display:inline-grid;place-items:center;min-width:24px;height:24px;padding:0 6px;border-radius:99px;background:#eef3f6;color:#536879;font-size:11px}
+.hidden-gem-region-btn:hover,.hidden-gem-region-btn.active{background:#103b50;border-color:#103b50;color:#fff}
+.hidden-gem-region-btn.active span{background:rgba(255,255,255,.18);color:#fff}
+.hidden-gem-region-panel[hidden],.hidden-gem-region-empty[hidden]{display:none}
+.hidden-gem-region-panel>h3{font:700 25px 'Playfair Display',serif;margin:24px 0 18px}
+.hidden-gem-region-empty{color:var(--muted);font-size:13px;margin:12px 0}
+@media(max-width:600px){.hidden-gem-region-buttons{display:grid;grid-template-columns:1fr 1fr}.hidden-gem-region-btn{justify-content:space-between;padding:11px 12px;font-size:12px}}
