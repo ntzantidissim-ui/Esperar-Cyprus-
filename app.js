@@ -362,6 +362,7 @@ const VILLAGE_PHOTOS={
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
+VILLAGE_PHOTOS['village-galata']={image:commonsFile('Galata Blick aus unserem Hotelzimmer am Morgen 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Galata_Blick_aus_unserem_Hotelzimmer_am_Morgen_1.jpg'};
 function renderVillages(records){
  const host=document.querySelector('#villageGrid');if(!host)return;
  const lang=document.documentElement.lang||'en';
