@@ -318,6 +318,9 @@ const VILLAGE_PHOTOS={
  'village-deryneia':{image:commonsFile('Virgin Mary Nativity Church, Deryneia.jpg'),credit:'Photo: Alex Ostrovski · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Virgin_Mary_Nativity_Church,_Deryneia.jpg'},
  'village-avgorou':{image:commonsFile('Rathaus von Avgorou.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Rathaus_von_Avgorou.jpg'},
  'village-liopetri':{image:commonsFile('Liopreti von der E309.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Liopreti_von_der_E309.jpg'},
+ 'village-treis-elies':{image:commonsFile('View of Treis Elies 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Treis_Elies_01.jpg'},
+ 'village-lemithou':{image:commonsFile('View of Lemithou 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Lemithou_01.jpg'},
+ 'village-prodromos':{image:commonsFile('View of Prodromos, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Prodromos,_Cyprus_01.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
