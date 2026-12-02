@@ -394,13 +394,13 @@ function renderVillages(records){
  };
  const language=labels[lang]?lang:'en';
  const regionLabel=(region)=>region.names[language]||region.names.en;
- const districtAliases={larnaka:'Larnaca',larnaca:'Larnaca',lefkosia:'Nicosia',nicosia:'Nicosia',lemesos:'Limassol',limassol:'Limassol',pafos:'Paphos',paphos:'Paphos',ammoxostos:'Famagusta',ammochostos:'Famagusta',famagusta:'Famagusta'};
- const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(district|province|region|eparchia)\b/g,' ').replace(/[·,()]/g,' ').replace(/\s+/g,' ').trim();
+ const districtAliases={larnaka:'Larnaca',larnaca:'Larnaca',λαρνακα:'Larnaca',λαρνακας:'Larnaca',λαρνακασ:'Larnaca',lefkosia:'Nicosia',nicosia:'Nicosia',λευκωσια:'Nicosia',λευκωσιας:'Nicosia',lemesos:'Limassol',limassol:'Limassol',λεμεσος:'Limassol',λεμεσου:'Limassol',pafos:'Paphos',paphos:'Paphos',παφος:'Paphos',παφου:'Paphos',ammoxostos:'Famagusta',ammochostos:'Famagusta',famagusta:'Famagusta',αμμοχωστος:'Famagusta',αμμοχωστου:'Famagusta','ayia napa':'Famagusta','αγια ναπα':'Famagusta',protaras:'Famagusta',πρωταρας:'Famagusta'};
+ const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(district|province|region|eparchia)\b/g,' ').replace(/επαρχια/g,' ').replace(/[·,()]/g,' ').replace(/\s+/g,' ').trim();
  const cardsByRegion={};
  visible.forEach(r=>{
   const rawDistrict=r.english?.district||r.translations?.en?.district||r.district||r.translations?.el?.district||'';
   const normalized=normalizeDistrict(rawDistrict);
-  const regionId=districtAliases[normalized]||rawDistrict;
+  const regionId=districtAliases[normalized]||Object.entries(districtAliases).find(([alias])=>alias.length>=5&&normalized.includes(alias))?.[1]||rawDistrict;
   const region=regions.find(x=>x.id.toLowerCase()===String(regionId).toLowerCase());
   if(region)(cardsByRegion[region.id]||(cardsByRegion[region.id]=[])).push(r);
  });
