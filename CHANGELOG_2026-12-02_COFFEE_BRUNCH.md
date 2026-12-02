@@ -34,3 +34,15 @@
 - Kept PAUL branches separate from the unrelated Paul’s Coffee Roasters in Larnaca.
 - Added structured address, phone, map search and source notes; no hours or prices are asserted in registry descriptions.
 - Registry record count: 321; Coffee & Brunch records: 38.
+
+
+# Island-wide Coffee & Brunch quality audit — 2026-12-02
+
+- Added 22 curated venues identified through cross-checking current specialty-coffee guides, brunch guides, official venue pages and government tourism/business listings.
+- Nicosia: NOM (nöm), A κχoffee Project, Swimming Birds, The Daily Roast, Brew Lab, Iheart Coffee Roaster and Kollaborative Coffee Roasters.
+- Limassol: WAGMI Coffee, 1943 Bistrot, Stories, ASTRY and The Melting Pot Concept.
+- Larnaca: Menta Speciality CoffeeShop, Koffea Espresso Room and Nick's Coffee Bike.
+- Paphos: Localito Specialty Coffee and all three Tea for Two locations, listed as distinct branches.
+- Protaras: Fabricca Coffee n' Bites and Patisserie Amelie. Rural/mountain destination: boúkkoma in Xyliatos.
+- Entries include structured addresses, map searches, English fallback details and source/verification notes. No unverified opening hours, ratings or prices were added.
+- Registry record count: 343; Coffee & Brunch records: 60.
