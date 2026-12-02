@@ -74,7 +74,11 @@ const cityDirectoryCategories=[
  {id:'restaurant',label:'Εστιατόρια',en:'Restaurants',de:'Restaurants',fr:'Restaurants',es:'Restaurantes',it:'Ristoranti',ru:'Рестораны',ar:'مطاعم',pl:'Restauracje',zh:'餐厅',icon:'🍽️'},
  {id:'cafe',label:'Coffee & Brunch',en:'Coffee & Brunch',de:'Café & Brunch',fr:'Cafés & Brunch',es:'Café y brunch',it:'Caffè e brunch',ru:'Кофе и бранч',ar:'قهوة وبرنش',pl:'Kawa i brunch',zh:'咖啡与早午餐',icon:'☕'},
  {id:'bar',label:'Νυχτερινή ζωή',en:'Nightlife',de:'Nachtleben',fr:'Vie nocturne',es:'Vida nocturna',it:'Vita notturna',ru:'Ночная жизнь',ar:'الحياة الليلية',pl:'Życie nocne',zh:'夜生活',icon:'🌙'},
- {id:'shop',label:'Καταστήματα',en:'Shops',fr:'Boutiques',icon:'🛍️'},
+ {id:'shop',label:'Καταστήματα',en:'Shops',de:'Geschäfte',fr:'Boutiques',es:'Tiendas',it:'Negozi',ru:'Магазины',ar:'المتاجر',pl:'Sklepy',zh:'商店',icon:'🛍️'},
+ {id:'shop_souvenir',label:'Τουριστικά & Σουβενίρ',en:'Souvenir Shops',de:'Souvenirgeschäfte',fr:'Souvenirs',es:'Tiendas de recuerdos',it:'Souvenir',ru:'Сувенирные магазины',ar:'متاجر الهدايا التذكارية',pl:'Sklepy z pamiątkami',zh:'纪念品商店',icon:'🎁'},
+ {id:'shop_clothing',label:'Ρουχισμός',en:'Clothing Stores',de:'Bekleidungsgeschäfte',fr:'Vêtements',es:'Ropa',it:'Abbigliamento',ru:'Одежда',ar:'ملابس',pl:'Odzież',zh:'服装店',icon:'👕'},
+ {id:'shop_electronics',label:'Ηλεκτρονικά',en:'Electronics Stores',de:'Elektronikgeschäfte',fr:'Électronique',es:'Electrónica',it:'Elettronica',ru:'Электроника',ar:'إلكترونيات',pl:'Elektronika',zh:'电子产品',icon:'💻'},
+ {id:'shop_mall',label:'Εμπορικά Κέντρα',en:'Shopping Malls',de:'Einkaufszentren',fr:'Centres commerciaux',es:'Centros comerciales',it:'Centri commerciali',ru:'Торговые центры',ar:'مراكز التسوق',pl:'Centra handlowe',zh:'购物中心',icon:'🏬'},
  {id:'accommodation',label:'Διαμονή',en:'Accommodation',fr:'Hébergement',icon:'🏨'},
  {id:'transport',label:'Μεταφορές',en:'Transport',fr:'Transports',icon:'🚕'},
  {id:'experience',label:'Εμπειρίες',en:'Experiences',fr:'Expériences',icon:'🌿'}
@@ -172,7 +176,7 @@ function cityCategoryFor(record){
  if(c.includes('restaurant'))return 'restaurant';
  if(c.includes('cafe'))return 'cafe';
  if(c.includes('bar')||c==='nightlife')return 'bar';
- if(c.includes('shop'))return 'shop';
+ if(c.includes('shop')){const sub=String(record.shop_subcategory||'').toLowerCase();return ['souvenir','clothing','electronics','mall'].includes(sub)?'shop_'+sub:'shop';}
  if(c.includes('accommodation'))return 'accommodation';
  if(c.includes('transport'))return 'transport';
  if(c.includes('experience')||c==='tour'||c==='activity'||/μονοπάτι|κατάδυ|οινικ|δραστηρι/.test(k))return 'experience';
@@ -202,7 +206,7 @@ function renderCityDirectory(id){
  function draw(){
   const lang=document.documentElement.lang||'en';const english=lang==='en';filters.innerHTML=cityDirectoryCategories.map(c=>`<button type="button" class="${active===c.id?'active':''}" data-category="${c.id}">${c.icon} ${c[lang]||c.en}</button>`).join('');
   filters.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.category;draw()}));
-  const visible=all.filter(r=>active==='all'||r._category===active);
+  const visible=all.filter(r=>active==='all'||(active==='shop'?['shop','shop_souvenir','shop_clothing','shop_electronics','shop_mall'].includes(r._category):r._category===active));
   if(!visible.length){
    const empty=lang==='fr'?{title:'De nouvelles adresses arrivent bientôt',body:'Aucune adresse publiée dans cette catégorie pour le moment. Consultez la carte ou revenez plus tard.'}:{title:'More listings are on the way',body:'There are no published listings in this category for this area yet. Explore the map or check back later.'};results.innerHTML=`<div class="city-directory-empty"><strong>${empty.title}</strong><p>${empty.body}</p></div>`;
    return;
@@ -226,7 +230,7 @@ function renderCityDirectory(id){
    const loc=lang!=='el'&&hasGreek(rawLocation)?'Contact the provider for location details':rawLocation;
    const rawAddress=localized.address||((lang!=='el'&&hasGreek(r.address))?(reviewed.address&&!hasGreek(reviewed.address)?reviewed.address:''):r.address||'');
    const addressText=rawAddress||(r.category==='nightlife'&&lang!=='el'?'Contact the venue for address details':'');
-   const phoneText=(r.category==='nightlife'||r.category==='restaurant')?(r.phone||''):'';
+   const phoneText=(r.category==='nightlife'||r.category==='restaurant'||r.category==='shop')?(r.phone||''):'';
    const phoneNumber=phoneText.split('/')[0].replace(/[^+0-9]/g,'');
    const contactLabels={en:{address:'Address',phone:'Phone',whatsapp:'WhatsApp'},el:{address:'Διεύθυνση',phone:'Τηλέφωνο',whatsapp:'WhatsApp'},de:{address:'Adresse',phone:'Telefon',whatsapp:'WhatsApp'},fr:{address:'Adresse',phone:'Téléphone',whatsapp:'WhatsApp'},es:{address:'Dirección',phone:'Teléfono',whatsapp:'WhatsApp'},it:{address:'Indirizzo',phone:'Telefono',whatsapp:'WhatsApp'},ru:{address:'Адрес',phone:'Телефон',whatsapp:'WhatsApp'},ar:{address:'العنوان',phone:'الهاتف',whatsapp:'واتساب'},pl:{address:'Adres',phone:'Telefon',whatsapp:'WhatsApp'},zh:{address:'地址',phone:'电话',whatsapp:'WhatsApp'}};
    const contactWords=contactLabels[lang]||contactLabels.en;
