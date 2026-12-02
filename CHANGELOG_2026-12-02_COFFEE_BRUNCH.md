@@ -99,3 +99,10 @@
 - Consolidated the two duplicate COFFEEHOUSE TasteHabitat – Ayia Napa records into one canonical listing, retaining the official branch page, address and phone.
 - Reconciled registry, CSV and QA counts after deduplication.
 - Registry record count: 382; Coffee & Brunch records: 99.
+
+
+# Kyrenia and surrounding villages Coffee & Brunch coverage — 2026-12-02
+
+- Added four source-verified venues in the Kyrenia area: 3rd Generation, REST Coffee & Roastery, Verigo Breakfast & Brunch and Bellapais Coffee House.
+- Added Greek, English and local place-name aliases to the Kyrenia city-directory matcher so these venues can be found from the Kyrenia page.
+- Registry record count: 386; Coffee & Brunch records: 103.
