@@ -44,7 +44,7 @@
     "records_without_phone": 7,
     "verified_coordinates": 0,
     "operational_status_note": "Source linkage, published venue information and directory listings do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
-    "csv_rows": 283,
+    "csv_rows": 583,
     "csv_nightlife_rows": 48,
     "json_csv_field_mismatches": 0,
     "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter",
