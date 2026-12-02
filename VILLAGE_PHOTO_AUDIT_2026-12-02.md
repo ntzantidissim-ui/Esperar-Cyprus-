@@ -2,17 +2,18 @@
 
 ## Scope and caution
 
-This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The audit identifies village cards in `index.html`, village records in `data-registry.json`, and explicit village photo background rules in `styles.css`. It does not yet verify that remote image URLs load, depict the correct village, meet quality standards, or carry valid reuse rights.
+This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The original scan identified static village fallback cards in `index.html`, village records in `data-registry.json`, and explicit photo background rules in `styles.css`. A follow-up inspection of `app.js` confirmed that the homepage replaces the static fallback grid with the 121 registry records after the registry loads, merges published CMS records by stable ID, uses curated photo mappings for some villages, and lazily searches Wikimedia Commons for cards without a curated mapping. The dynamic lookup is not proof that a photo was found or that it depicts the correct village. No live rendered visual or complete legal audit has yet been performed.
 
 ## Counts
 
 - Village records in data registry: **121**
-- Village cards in homepage static HTML: **124**
-- Cards with explicit CSS photo background rules: **10**
-- Cards without an explicit CSS photo background rule: **114**
-- Cards with a visible photo-credit link: **6**
+- Static fallback cards in homepage HTML: **124**
+- Canonical village records in the registry: **121**
+- Explicit CSS photo background rules in the original static fallback: **10**
+- Photo credits visible in the original static fallback: **6**
+- Dynamic homepage village photo mechanism: **confirmed in app.js** (curated mappings plus lazy Wikimedia Commons lookup)
 
-The registry and static homepage counts differ by **3**; reconcile before treating the homepage list as the canonical 121-village set.
+The 124 static cards are fallback markup, not the final canonical count. On successful registry load, `renderVillages()` replaces that grid with the 121 registry records and merges published CMS entries by stable ID. The three-card difference therefore does not, by itself, indicate three extra live village listings.
 
 ## Explicit photo rules found
 
@@ -29,10 +30,10 @@ The registry and static homepage counts differ by **3**; reconcile before treati
 
 ## Required next steps
 
-1. Reconcile the 121 registry records against the 124 homepage cards by stable village identity.
-2. Render the live homepage and inspect each village card; CSS-only inspection cannot rule out dynamically supplied imagery.
+1. Render the live homepage and confirm that the registry replaces the 124 static fallback cards with the 121 canonical records, with no duplicate or missing village IDs.
+2. Scroll through all village cards so the lazy Wikimedia Commons lookups are actually triggered; record which lookups return no image or a questionable match.
 3. For each displayed photo, verify subject/location, resolution/composition, source file page, license, author and required attribution.
-4. Mark each village as `approved`, `replace`, `missing`, or `pending_verification`; never treat a gradient or placeholder as an approved photograph.
+4. Mark each village as `approved`, `replace`, `missing`, or `pending_verification`; never treat a gradient, placeholder, or unreviewed dynamic result as an approved photograph.
 5. Keep this inventory as the single source of truth and update it instead of repeating completed checks.
 
 ## Full homepage card inventory
