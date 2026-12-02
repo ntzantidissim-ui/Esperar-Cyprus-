@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import vm from 'node:vm';
 const app=fs.readFileSync('app.js','utf8');
-const server=fs.readFileSync('server/src/server.js','utf8');
+const server=fs.readFileSync('server.js','utf8');
 const registry=JSON.parse(fs.readFileSync('data-registry.json','utf8'));
 const checks={
  registryIsLoaded:app.includes("fetch('/data-registry.json'"),
