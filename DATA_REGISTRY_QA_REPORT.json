@@ -1,15 +1,16 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 449,
+  "record_count": 583,
   "categories": {
     "attraction": 52,
     "beach": 64,
+    "cafe": 120,
     "experience": 20,
-    "tourist_information_office": 8,
     "nightlife": 48,
-    "restaurant": 91,
-    "cafe": 116,
-    "shop": 50
+    "restaurant": 100,
+    "shop": 50,
+    "tourist_information_office": 8,
+    "village": 121
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -71,7 +72,7 @@
     }
   },
   "errors": [],
-  "csv_rows": 449,
+  "csv_rows": 583,
   "coffee_brunch": {
     "total": 116,
     "by_destination": {
