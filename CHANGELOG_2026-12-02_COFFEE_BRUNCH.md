@@ -7,3 +7,13 @@
 - Selection includes official venue websites, official social pages and reputable local tourism/editorial references; venue details are source-linked and should be rechecked before a visit.
 - No unverified opening hours or prices were added to the public listings.
 - Registry record count: 299 (up from 283).
+
+# Changelog — Coffee & Brunch expansion — 2026-12-02
+
+- Added 14 additional curated brunch venues across Nicosia, Larnaca, Limassol and Paphos.
+- New venues: Elysian Plant Based Kitchen Bar, Zest at Pinakothiki, Madama Residence & Bistrot, Henry's by Columbia, Edem's Yard, Happy Avogato, To Kafe Tis Chrysanthi's, Lazaris BakeryBar, Stoa Urban Kitchen, The Cookhouse, Malu Bistro, Piedra All Day Cafe Lounge Bar, Rum & Jam and Estrella Pafos.
+- Prioritised venues with explicit brunch or breakfast menus over generic coffee-only shops.
+- Each entry includes a map search, structured address and English-language fallback; phone numbers are included only where listed by a source.
+- Sources include official venue websites and local tourism/editorial or business directories. Editorial linkage is not represented as proof of current operation.
+- No opening hours or prices have been invented.
+- Registry record count: 313; Coffee & Brunch records: 30.
