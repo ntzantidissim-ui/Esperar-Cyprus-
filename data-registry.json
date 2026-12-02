@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-02",
-  "record_count": 583,
+  "record_count": 586,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -19127,6 +19127,75 @@
         "district": "Paphos",
         "kind": "North Paphos countryside village",
         "description": "Παραθαλάσσιο χωριό της περιοχής Τηλλυρίας, γνωστό για την απομονωμένη θέση, την παραδοσιακή κοινοτική ζωή και τη βραχώδη ακτογραμμή."
+      }
+    },
+    {
+      "id": "village-omodos-village",
+      "category": "village",
+      "name": "Όμοδος",
+      "locality": "Όμοδος",
+      "district": "Λεμεσός",
+      "kind": "Traditional wine village",
+      "description": "Παραδοσιακό οινοπαραγωγό χωριό της περιοχής Κρασοχωρίων, στις πλαγιές του Τροόδους. Ξεχωρίζει για την πλακόστρωτη πλατεία, τη Μονή Τιμίου Σταυρού, το μεσαιωνικό ληνό, τα τοπικά οινοποιεία και την παράδοση στην υφαντική δαντέλα.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/omodos-village-2/",
+      "source_type": "official_destination_guide",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Omodos, Limassol District, Cyprus",
+      "coordinates": null,
+      "notes": "Official Visit Cyprus village guide. Village identity and district cross-checked against the official destination page; current business opening times are not implied.",
+      "english": {
+        "name": "Omodos",
+        "locality": "Omodos",
+        "district": "Limassol",
+        "kind": "Traditional wine village",
+        "description": "A traditional wine-producing village in the Krasochoria area of the Troodos foothills, known for its cobbled central square, Monastery of the Holy Cross, medieval wine press, local wineries and lace-making."
+      }
+    },
+    {
+      "id": "village-kakopetria-village",
+      "category": "village",
+      "name": "Κακοπετριά",
+      "locality": "Κακοπετριά",
+      "district": "Λευκωσία",
+      "kind": "Mountain village and protected old quarter",
+      "description": "Ορεινό χωριό της κοιλάδας Σολέας στην επαρχία Λευκωσίας, γνωστό για την αναπαλαιωμένη παλιά συνοικία με τα λιθόστρωτα δρομάκια και τα σπίτια με ξύλινα μπαλκόνια. Αποτελεί καλή βάση για επίσκεψη σε σημαντικές βυζαντινές εκκλησίες της περιοχής.",
+      "source_url": "https://www.visitcyprus.com/places-to-go/villages/kakopetria-village-3/",
+      "source_type": "official_destination_guide",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Kakopetria, Nicosia District, Cyprus",
+      "coordinates": null,
+      "notes": "Official Visit Cyprus village guide. The nearby Agios Nikolaos tis Stegis church is outside the village centre; do not imply it is within the village itself.",
+      "english": {
+        "name": "Kakopetria",
+        "locality": "Kakopetria",
+        "district": "Nicosia",
+        "kind": "Mountain village and protected old quarter",
+        "description": "A mountain village in the Solea Valley of the Nicosia region, known for its restored old quarter with stone-paved lanes and timber balconies, and for its proximity to notable Byzantine painted churches."
+      }
+    },
+    {
+      "id": "village-platres-village",
+      "category": "village",
+      "name": "Πλάτρες",
+      "locality": "Πλάτρες",
+      "district": "Λεμεσός",
+      "kind": "Mountain village and hill resort",
+      "description": "Ορεινό χωριό και δημοφιλές θέρετρο του Τροόδους στην επαρχία Λεμεσού, γνωστό για τα δασικά μονοπάτια, τα ιστορικά ξενοδοχεία και τους κοντινούς καταρράκτες Καληδονιών και Μιλλομέρη.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/platres-village-2/",
+      "source_type": "official_destination_guide",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-02",
+      "map_search": "Platres, Limassol District, Cyprus",
+      "coordinates": null,
+      "notes": "Official Visit Cyprus village guide. Waterfalls and trails are nearby area attractions; their conditions and access may vary by season.",
+      "english": {
+        "name": "Platres",
+        "locality": "Platres",
+        "district": "Limassol",
+        "kind": "Mountain village and hill resort",
+        "description": "A mountain village and hill resort in the Troodos range of Limassol District, known for forest trails, historic hill-resort architecture and nearby Caledonia and Millomeris waterfalls."
       }
     }
   ]
