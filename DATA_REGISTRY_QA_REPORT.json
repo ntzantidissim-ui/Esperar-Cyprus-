@@ -74,18 +74,7 @@
   "errors": [],
   "csv_rows": 583,
   "coffee_brunch": {
-    "total": 116,
-    "by_destination": {
-      "Nicosia": 36,
-      "Limassol": 22,
-      "Larnaca": 13,
-      "Paphos": 24,
-      "AyiaNapa": 4,
-      "Protaras": 6,
-      "Paralimni": 2,
-      "Troodos": 5,
-      "Kyrenia": 4
-    },
+    "total": 120,
     "approved_non_english_languages": [
       "de",
       "fr",
@@ -200,7 +189,15 @@
       "La Casa Brunch Bar & Gin Garden (Πέγεια)",
       "Impasto Nicosia (Αγλαντζιά)",
       "Zëmmer (Πάφος)"
-    ]
+    ],
+    "by_district": {
+      "Λευκωσία": 38,
+      "Λεμεσός": 25,
+      "Λάρνακα": 13,
+      "Πάφος": 24,
+      "Αμμόχωστος": 16,
+      "Κερύνεια": 4
+    }
   },
   "shop_subcategories": {
     "mall": 7,
