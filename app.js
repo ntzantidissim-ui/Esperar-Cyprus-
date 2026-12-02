@@ -383,13 +383,27 @@ function renderVillages(records){
   const photo=VILLAGE_PHOTOS[r.id]||VILLAGE_PHOTOS[slug];
   const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
   const photoAttrs=photo?'':' data-village-photo-id="'+escapeHTML(r.id)+'" data-village-photo-name="'+escapeHTML(english.name||name)+'"';
-  const credit=photo?'<a class="village-photo-credit" href="'+escapeHTML(photo.url||'https://commons.wikimedia.org/')+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(photo.credit)+' · Wikimedia Commons</a>':'';
+  const credit=photo?(()=>{const parts=String(photo.credit||'').split('·').map(x=>x.trim());const author=parts[0]||'Photo credit';const license=parts[1]||photo.license||'See file page';const licenseUrl=commonsLicenseUrl(license)||photo.licenseUrl||photo.url||'https://commons.wikimedia.org/';return '<span class="village-photo-credit-wrap"><a class="village-photo-credit" href="'+escapeHTML(photo.url||'https://commons.wikimedia.org/')+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(author)+' · Wikimedia Commons</a><a class="village-photo-license" href="'+escapeHTML(licenseUrl)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(license)+'</a></span>';})():'';
   const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
   const mapQuery=r.map_search||[english.name||name,english.district||district,'Cyprus'].filter(Boolean).join(', ');
   const mapLink=mapQuery?'<a class="village-map-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>':'';
   return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div><h3>'+escapeHTML(name)+'</h3>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+mapLink+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
  }).join('');
  loadVillagePhotos(host);
+}
+function commonsLicenseUrl(label){
+ const value=String(label||'').toUpperCase().replace(/\\s+/g,' ').trim();
+ const licenses={
+  'CC BY-SA 4.0':'https://creativecommons.org/licenses/by-sa/4.0/',
+  'CC BY-SA 3.0':'https://creativecommons.org/licenses/by-sa/3.0/',
+  'CC BY-SA 2.0':'https://creativecommons.org/licenses/by-sa/2.0/',
+  'CC BY 4.0':'https://creativecommons.org/licenses/by/4.0/',
+  'CC BY 3.0':'https://creativecommons.org/licenses/by/3.0/',
+  'CC BY 2.0':'https://creativecommons.org/licenses/by/2.0/',
+  'CC0':'https://creativecommons.org/publicdomain/zero/1.0/',
+  'CC0 1.0':'https://creativecommons.org/publicdomain/zero/1.0/'
+ };
+ return licenses[value]||'';
 }
 const VILLAGE_PHOTO_CACHE_KEY='esperar-village-photo-cache-v2';
 let villagePhotoCache={};
@@ -409,7 +423,7 @@ async function findVillagePhoto(record){
   const candidates=Object.values(data.query?.pages||{}).map(page=>{const info=page.imageinfo?.[0],title=String(page.title||'');if(!info||!(info.thumburl||info.url)||+(info.width||0)<700||+(info.height||0)<450)return null;if(/\b(map|district|locator|road sign|welcome sign|population|flag|logo|school|mine)\b/i.test(title))return null;const titleTokens=new Set(villagePhotoTokens(title));const matches=tokens.filter(token=>titleTokens.has(token)).length;const viewLike=/\b(view|panoramic|panorama|village|town|landscape|street)\b/i.test(title);return {page,matches,ratio:matches/tokens.length,area:(info.width||0)*(info.height||0),viewLike};}).filter(x=>x&&x.viewLike&&x.matches>=tokens.length&&x.ratio>=0.85).sort((a,b)=>b.ratio-a.ratio||b.area-a.area);
   const best=candidates[0];if(!best)return null;
   const info=best.page.imageinfo[0],meta=info.extmetadata||{};
-  return {image:info.thumburl||info.url,page:info.descriptionurl||'',title:best.page.title,artist:villagePhotoText(meta.Artist?.value||meta.Credit?.value||'Wikimedia Commons contributor'),license:villagePhotoText(meta.LicenseShortName?.value||'See file page')};
+  const licenseRaw=String(meta.LicenseUrl?.value||'');const licenseUrl=licenseRaw.match(/href=[\"']([^\"']+)/i)?.[1]||licenseRaw;return {image:info.thumburl||info.url,page:info.descriptionurl||'',title:best.page.title,artist:villagePhotoText(meta.Artist?.value||meta.Credit?.value||'Wikimedia Commons contributor'),license:villagePhotoText(meta.LicenseShortName?.value||'See file page'),licenseUrl:licenseUrl.startsWith('https://')?licenseUrl:''};
  })().then(photo=>{if(photo){villagePhotoCache[id]=photo;try{localStorage.setItem(VILLAGE_PHOTO_CACHE_KEY,JSON.stringify(villagePhotoCache));}catch(e){}}return photo;}).catch(error=>{console.warn('Village photo lookup failed:',id,error);return null;}).finally(()=>villagePhotoPending.delete(id));
  villagePhotoPending.set(id,task);return task;
 }
@@ -420,7 +434,7 @@ function pumpVillagePhotoQueue(){
   Promise.resolve(record?findVillagePhoto(record):null).then(photo=>{
    if(!photo||!document.body.contains(card))return;const safeUrl=String(photo.image||'');if(!safeUrl.startsWith('https://'))return;
    card.style.backgroundImage='url("'+safeUrl.replace(/["\\]/g,'')+'")';card.classList.add('has-village-photo');
-   const credit=document.createElement('a');credit.className='village-photo-credit';credit.textContent='Photo: '+photo.artist+' · '+photo.license;credit.title=photo.title||'Wikimedia Commons';credit.href=String(photo.page||'https://commons.wikimedia.org/');credit.target='_blank';credit.rel='noopener noreferrer';card.appendChild(credit);
+   const creditWrap=document.createElement('span');creditWrap.className='village-photo-credit-wrap';const credit=document.createElement('a');credit.className='village-photo-credit';credit.textContent='Photo: '+photo.artist+' · Wikimedia Commons';credit.title=photo.title||'Wikimedia Commons';credit.href=String(photo.page||'https://commons.wikimedia.org/');credit.target='_blank';credit.rel='noopener noreferrer';creditWrap.appendChild(credit);const license=document.createElement('a');license.className='village-photo-license';license.textContent=photo.license||'See file page';license.href=String(photo.licenseUrl||photo.page||'https://commons.wikimedia.org/');license.target='_blank';license.rel='noopener noreferrer';creditWrap.appendChild(license);card.appendChild(creditWrap);
   }).finally(()=>{villagePhotoActive--;pumpVillagePhotoQueue();});
  }
 }
