@@ -267,3 +267,13 @@ Candidates found:
 - Lempa: Platonas Stylianou & Associates has a photograph illustrating its Cultural Village Centre project and confirms the cultural context/location. No image reuse license was found; do not copy without permission.
 
 No Google-discovered image was added to runtime mappings in this pass because no new candidate had sufficiently verified reuse permission. Keep the existing Commons mappings and pending flags until permission or a suitable openly licensed source is confirmed.
+
+
+## Closure progress — additional exact-place image verification — 02/12/2026
+
+- Foini: the existing mapping `View of Foini 01.jpg` is now supported by an independent, detailed image-credit ledger that names Xaris333, the exact Commons filename and CC BY-SA 4.0. Commons' Foini category independently lists the same image at 4,128 × 3,096. This is sufficient to clear the author/license attribution cross-check, although the Commons individual file page could not be opened directly in the web inspection. Retain the existing mapping.
+- Kritou Terra: replaced the panorama whose individual license page remained unverified with `Agia Ekaterini (Kritou Terra) (01).jpg`. Commons' dedicated category identifies the church's exact location in Kritou Terra; the independent image-credit ledger identifies Chris06 and CC BY-SA 4.0 for the exact filename. Wikidata also uses this exact 2,560 × 1,920 image as the village's image. The visual is a named local landmark rather than a broad panorama, but its place and reuse attribution are much better established.
+- Delikipos: the available file `Delikipos1.JPG` is used as the Wikidata image and appears in the Churches in Cyprus category, but its individual author/license record remains unverified. It remains excluded from the curated runtime mappings until the rights can be established.
+- The previous Kritou Terra panorama remains documented as a potential option only if its individual source/license page can be verified later.
+
+Google Images and other web image discovery are being used to find candidates, but only exact-location, reusable images are promoted into the website.
