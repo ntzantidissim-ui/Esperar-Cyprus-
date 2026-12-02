@@ -74,14 +74,14 @@
   "coffee_brunch": {
     "total": 90,
     "by_destination": {
-      "Nicosia": 27,
-      "Limassol": 17,
+      "Nicosia": 29,
+      "Limassol": 20,
       "Larnaca": 12,
       "Paphos": 19,
-      "Protaras": 5,
-      "Troodos": 5,
-      "AyiaNapa": 5,
-      "Paralimni": 1
+      "AyiaNapa": 4,
+      "Protaras": 4,
+      "Paralimni": 2,
+      "Troodos": 5
     },
     "approved_non_english_languages": [
       "de",
