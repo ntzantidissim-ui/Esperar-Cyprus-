@@ -244,3 +244,13 @@ This batch adds source-page checks only; it is not a visual browser inspection o
 - Kritou Terra: Commons' village category confirms the current image's location category and lists multiple landscape/waterfall images at 4,000 × 3,000 or larger. The current image's individual author/license page still needs a direct check before final clearance.
 
 The source-page checks above do not substitute for visual review of the rendered site cards.
+
+
+## Follow-up verification and replacement candidates — 02/12/2026
+
+- Lempa: the current `Lempa 0.jpg` is confirmed to exist in the Lempa, Cyprus Commons category at 4,160 × 3,120, but the individual file-page author/license record remains unverified. Two better-documented location-specific alternatives were found: `Lempa Prehistoric Village.jpg` (Viaggiamocela, CC BY-SA 4.0, 4,160 × 3,120, camera coordinates in Lempa) and `Chalcolithique Village Lempa, Cyprus (8).jpg` (Chris06, CC BY-SA 4.0, 3,863 × 2,569). These depict the Chalcolithic archaeological reconstruction, not necessarily a general village panorama, so they are retained as alternative landmark candidates and not automatically substituted for the village thumbnail.
+- Kritou Terra: the current panorama `Kritou Tera, Cyprus, view to northeast.jpg` is present in the exact village category at 4,000 × 3,000, but its individual source/license page remains pending. A verified alternative, `Kritou Terra, Cyprus, trail to Kremiotis waterfalls.jpg`, is explicitly captioned as the Kremiotis waterfall trail in Kritou Terra, credited to Gerda Arendt and CC0 1.0, 3,246 × 2,420. This is a nature-trail view rather than a village panorama, so it is recorded as an optional landmark candidate, not an automatic replacement.
+- Foini: the exact village category lists `View of Foini 01.jpg` at 4,128 × 3,096 and identifies Foini as a community in Limassol District. Its individual file-page author/license record is still pending; the existing mapping is not marked fully cleared.
+- Delikipos: the image remains associated with the village via Wikidata and the Churches in Cyprus category, but the direct Commons file-page metadata and license still require confirmation.
+
+No image mapping was changed in this pass because the available alternatives are specific archaeological/nature landmarks rather than a clearly superior general village view, and the remaining direct file-page checks were not retrievable.
