@@ -316,7 +316,7 @@ const VILLAGE_PHOTOS={
  'village-palaichori':{image:commonsFile('Sunrise over the valley, Palaichori, Cyprus (PPL1-Corrected) julesvernex2-2.jpg'),credit:'Photo: Jules Verne Times Two · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Sunrise_over_the_valley,_Palaichori,_Cyprus_(PPL1-Corrected)_julesvernex2-2.jpg'},
  'village-polystypos':{image:commonsFile('ZyPolystypos.jpg'),credit:'Photo: Ziegler175 · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:ZyPolystypos.jpg'},
  'village-deryneia':{image:commonsFile('Virgin Mary Nativity Church, Deryneia.jpg'),credit:'Photo: Alex Ostrovski · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Virgin_Mary_Nativity_Church,_Deryneia.jpg'},
- 'village-avgorou':{image:commonsFile('Rathaus von Avgorou.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Rathaus_von_Avgorou.jpg'},
+ 'village-avgorou':{image:commonsFile('Saint Peter and Paul Church (Avgorou).jpg'),credit:'Photo: dimitrisvetsikas1969 · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Saint_Peter_and_Paul_Church_(Avgorou).jpg'},
  'village-liopetri':{image:commonsFile('Liopreti von der E309.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Liopreti_von_der_E309.jpg'},
  'village-treis-elies':{image:commonsFile('View of Treis Elies 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Treis_Elies_01.jpg'},
  'village-lemithou':{image:commonsFile('View of Lemithou 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Lemithou_01.jpg'},
