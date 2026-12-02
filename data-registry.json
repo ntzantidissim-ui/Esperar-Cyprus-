@@ -19728,33 +19728,34 @@
       "id": "waterpark-fasouri-watermania",
       "category": "experience",
       "name": "Fasouri Watermania Waterpark",
-      "locality": "Fasouri · Trachoni, Limassol",
+      "locality": "Τραχώνι",
       "district": "Limassol",
-      "kind": "Water Park · Family activity",
+      "kind": "Υδροπάρκο · Οικογενειακή δραστηριότητα",
       "description": "A large seasonal water park with slides, a wave pool, a lazy river, children's play areas and food outlets. Seasonal opening days and hours change; check the official website before visiting.",
       "source_url": "https://www.fasouriwaterpark.com/en/",
       "source_type": "official_venue_website",
       "verification_status": "official_source_checked_seasonal_details_recheck_before_visit",
       "last_checked": "2026-12-02",
-      "map_search": "Fasouri Watermania Waterpark, Limassol, Cyprus",
+      "map_search": "Fasouri Watermania Waterpark, Trachoni, Limassol, Cyprus",
       "coordinates": null,
       "notes": "Official information: https://www.fasouriwaterpark.com/en/information/ · Seasonal operation; check current dates, opening hours, ticket prices and ride restrictions before visiting.",
       "english": {
         "name": "Fasouri Watermania Waterpark",
-        "locality": "Fasouri · Trachoni, Limassol",
-        "district": "Limassol",
+        "locality": "Τραχώνι",
+        "district": "Λεμεσού",
         "kind": "Water Park · Family activity",
-        "description": "A large seasonal water park with slides, a wave pool, a lazy river, children's play areas and food outlets. Seasonal opening days and hours change; check the official website before visiting.",
-        "coverage_scope": "Limassol District"
-      }
+        "description": "Μεγάλο υδροπάρκο με νεροτσουλήθρες, πισίνες, τεμπέλικο ποτάμι και ειδικούς χώρους για παιδιά. Η λειτουργία είναι εποχική· έλεγξε τις επίσημες ανακοινώσεις πριν από την επίσκεψη.",
+        "coverage_scope": "Τραχώνι · Επαρχία Λεμεσού"
+      },
+      "image_url": "https://r-xx.bstatic.com/xdata/images/xphoto/max1200/127824694.jpg?k=ef2e9b716d1f082b5b6458d0d4acd9c549e23042a6c7ee61c8c032544b438312&o="
     },
     {
       "id": "waterpark-waterworld-ayia-napa",
       "category": "experience",
       "name": "WaterWorld Themed Waterpark",
-      "locality": "Ayia Thekla Road, Ayia Napa",
+      "locality": "Αγία Νάπα",
       "district": "Famagusta",
-      "kind": "Water Park · Family activity",
+      "kind": "Υδροπάρκο · Οικογενειακή δραστηριότητα",
       "description": "A Greek mythology-themed water park with more than 30 rides and attractions, pools and family facilities. Seasonal opening dates, ticket prices and ride availability should be checked on the official website before visiting.",
       "source_url": "https://waterworldwaterpark.com/",
       "source_type": "official_venue_website",
@@ -19765,20 +19766,21 @@
       "notes": "Official website advertises the 2027 season opening for 26 March 2027. Confirm dates, hours, prices and restrictions before travelling.",
       "english": {
         "name": "WaterWorld Themed Waterpark",
-        "locality": "Ayia Thekla Road, Ayia Napa",
-        "district": "Famagusta",
+        "locality": "Αγία Νάπα",
+        "district": "Αμμοχώστου",
         "kind": "Water Park · Family activity",
-        "description": "A Greek mythology-themed water park with more than 30 rides and attractions, pools and family facilities. Seasonal opening dates, ticket prices and ride availability should be checked on the official website before visiting.",
-        "coverage_scope": "Ayia Napa · Famagusta District"
-      }
+        "description": "Θεματικό υδροπάρκο εμπνευσμένο από την ελληνική μυθολογία, με νεροτσουλήθρες, πισίνες και δραστηριότητες για όλη την οικογένεια. Έλεγξε τις ημερομηνίες λειτουργίας και τα εισιτήρια στην επίσημη ιστοσελίδα.",
+        "coverage_scope": "Αγία Νάπα · Επαρχία Αμμοχώστου"
+      },
+      "image_url": "https://r-xx.bstatic.com/xdata/images/xphoto/max1200/107717986.jpg?k=958849dd2bc829aed65f5ec8142eb4a5a796df5b1c90ebb95be09db4829916ca&o="
     },
     {
       "id": "waterpark-aphrodite-paphos",
       "category": "experience",
       "name": "Paphos Aphrodite Waterpark",
-      "locality": "Kato Paphos · Poseidonos Avenue",
+      "locality": "Κάτω Πάφος",
       "district": "Paphos",
-      "kind": "Water Park · Family activity",
+      "kind": "Υδροπάρκο · Οικογενειακή δραστηριότητα",
       "description": "A water park featuring high-speed slides, a lazy river, a wave pool, swimming areas and a dedicated children's water-play zone. It operates seasonally; check the official website for current opening dates, hours and ticket details.",
       "source_url": "https://aphroditewaterpark.com/en/",
       "source_type": "official_venue_website",
@@ -19789,12 +19791,13 @@
       "notes": "Official contact page lists Off Poseidonos Avenue, Kato Paphos, 8133 Paphos; Tel. +357 26 913 638. Confirm seasonal dates, prices and opening hours before visiting.",
       "english": {
         "name": "Paphos Aphrodite Waterpark",
-        "locality": "Kato Paphos · Poseidonos Avenue",
-        "district": "Paphos",
+        "locality": "Κάτω Πάφος",
+        "district": "Πάφου",
         "kind": "Water Park · Family activity",
-        "description": "A water park featuring high-speed slides, a lazy river, a wave pool, swimming areas and a dedicated children's water-play zone. It operates seasonally; check the official website for current opening dates, hours and ticket details.",
-        "coverage_scope": "Paphos District"
-      }
+        "description": "Υδροπάρκο με νεροτσουλήθρες, πισίνες, τεμπέλικο ποτάμι και παιδική ζώνη παιχνιδιού με νερό. Η λειτουργία είναι εποχική· επιβεβαίωσε ημερομηνίες, ωράριο και εισιτήρια πριν από την επίσκεψη.",
+        "coverage_scope": "Κάτω Πάφος · Επαρχία Πάφου"
+      },
+      "image_url": "https://www.aphroditewaterpark.com/storage/app/uploads/public/641/afd/a1f/641afda1f29ca251545121.jpg"
     }
   ]
 }
