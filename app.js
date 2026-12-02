@@ -334,6 +334,8 @@ const VILLAGE_PHOTOS={
  'village-skouli':{image:commonsFile('Cyprus IMG 9439 - panoramio.jpg'),credit:'Photo: Paul Lakin · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Cyprus_IMG_9439_-_panoramio.jpg'},
  'village-achna':{image:commonsFile('Achna main-street.jpg'),credit:'Photo: ChristosV · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Achna_main-street.jpg'},
  'village-sotira':{image:commonsFile('A@a sotira village famagusta cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_sotira_village_famagusta_cy_-_panoramio.jpg'},
+ 'village-kalo-chorio-oreinis':{image:commonsFile('Kalo Chorio Klirou.jpg'),credit:'Photo: Pavlos1988 · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Kalo_Chorio_Klirou.jpg'},
+ 'village-evrychou':{image:commonsFile('Evrychou - panoramio.jpg'),credit:'Photo: Georgy Papantoniou · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Evrychou_-_panoramio.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
