@@ -162,7 +162,7 @@ function cityRecordMatches(record,id){
  const district=String(record.district||'').toLocaleLowerCase();
  const name=String(record.name||record.title||'').toLocaleLowerCase();
  const matches=(value)=>aliases.some(a=>value===a||value.includes(a));
- if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|κυπερούντ|kyperount|όμοδ|omodos|λόφου|lofou|καλοπαναγιώτ|kalopanag|kalopanay|αγρός|agros|πέδουλ|pedoul/.test([locality,area,district,name].join(' '));
+ if(id==='troodos')return /τροόδ|troodos|πλάτρ|platres|κακοπετρ|kakopetr|κυπερούντ|kyperount|όμοδ|omodos|λόφου|lofou|καλοπαναγιώτ|kalopanag|kalopanay|αγρός|agros|πέδουλ|pedoul|παλαιχώρ|palaichor|λεμύθ|lemith|τρεις ελιές|treis elies|πολύστυπ|polystypos|πελένδρ|pelendri|πλατανιστάσ|platanistasa|λαγουδερά|lagoudera|σπήλια|spilia|γαλάτα|galata|ευρύχου|evrychou|πρόδρομ|prodromos|φοινί|foini|αμίαντ|amiantos|άλωνα|alona|ασκάς|askas|χανδρι|chandria|δύμες|dymes|αγρίδια|agridia|κουρδάλ|kourdali|νικητάρ|nikitari|οίκου|oikos|παλαιόμυλ|palaiomylos|ποταμίτισσ|potamitissa/.test([locality,area,district,name].join(' '));
  // Prefer the actual locality/partner area. District fallback is limited to
  // the major city itself; never spread all Famagusta-district records across
  // Ayia Napa, Paralimni and Protaras.
