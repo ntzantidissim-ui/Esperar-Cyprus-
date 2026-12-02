@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 391,
+  "record_count": 398,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 108
+    "cafe": 115
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,14 +70,14 @@
     }
   },
   "errors": [],
-  "csv_rows": 391,
+  "csv_rows": 398,
   "coffee_brunch": {
-    "total": 108,
+    "total": 115,
     "by_destination": {
-      "Nicosia": 33,
-      "Limassol": 20,
+      "Nicosia": 36,
+      "Limassol": 22,
       "Larnaca": 13,
-      "Paphos": 21,
+      "Paphos": 23,
       "AyiaNapa": 4,
       "Protaras": 6,
       "Paralimni": 2,
@@ -95,7 +95,7 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Hobo Cafe & Restaurant is supported by the Cyprus government Larnaca catering-establishment list dated 13 May 2026 and a claimed venue Tripadvisor listing describing breakfast and brunch. Its upstairs Hobos Steak House is a distinct venue and has not been merged. Four additional venues/branches were added using official Visit Cyprus or official venue branch pages.",
+    "verification_note": "Hobo Cafe & Restaurant is supported by the Cyprus government Larnaca catering-establishment list dated 13 May 2026 and a claimed venue Tripadvisor listing describing breakfast and brunch. Its upstairs Hobos Steak House is a distinct venue and has not been merged. Four additional venues/branches were added using official Visit Cyprus or official venue branch pages. Seven additional café/brunch venues or branches were added after a further island-wide check using official venue pages and traceable local delivery/business listings.",
     "new_additions": [
       "Elysian Plant Based Kitchen Bar",
       "Zest at Pinakothiki",
@@ -189,7 +189,14 @@
       "Cranky Microroastery (Λευκωσία)",
       "Uluwatu Specialty Coffee (Λεμεσός)",
       "Nomad Bread & Coffee – Germasogeia (Λεμεσός)",
-      "Nomad Bread & Coffee – Agias Fylaxeos (Λεμεσός)"
+      "Nomad Bread & Coffee – Agias Fylaxeos (Λεμεσός)",
+      "Nomad Bread & Coffee – Pindarou (Λευκωσία)",
+      "DONDE allday (Λακατάμεια)",
+      "Loca Cafe & Brunch (Λεμεσός)",
+      "Bite me (Λεμεσός)",
+      "Elephant Brunch (Πάφος)",
+      "La Casa Brunch Bar & Gin Garden (Πέγεια)",
+      "Impasto Nicosia (Αγλαντζιά)"
     ]
   }
 }
