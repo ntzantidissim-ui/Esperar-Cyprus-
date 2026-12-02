@@ -132,3 +132,54 @@ On 17 November 2026, the Deputy Tourism Minister told Parliament that 25.62% of 
 
 ## Awards and guest reputation
 The Cyprus Hospitality Awards 2026 official announcement identifies the 2025 online-reputation award for **Amavi Made For Two** under hotel accommodation, and recognises staff from Alion Beach Hotel, Capo Bay, Cavo Zoe and Four Seasons. These are reputation/guest-experience indicators, not proof of licensing status or Michelin restaurant stars. Official announcement: https://www.gov.cy/tourismos/ekdilosi-tou-yfypourgeiou-tourismou-gia-tin-pagkosmia-imeras-tourismou-2026-aponomi-ton-cyprus-hospitality-awards-2026/
+
+
+## Quick curated hotel additions — guest reviews first
+This is the simple selection pass requested for ESPERAR: choose recognisable hotels with strong guest feedback; the owner will review and request removals if needed. No extra licensing screening is used as an exclusion filter. Scores below are Booking.com guest scores where stated; Google business scores are labelled separately and are not directly comparable.
+
+### Nicosia
+- Urban Habitat Suites & Condos — Booking.com 9.2/10 (about 1,745 reviews).
+- MAP Boutique Hotel — Booking.com 9.4/10 (662 reviews).
+- The Landmark Nicosia, Autograph Collection — Booking.com 9.5/10 (306 reviews).
+
+### Limassol
+- Four Seasons Hotel — Booking.com 9.6/10 (about 2,117 reviews).
+- AMARA — Booking.com 9.5/10 (about 1,809 reviews).
+- Royal Apollonia by Louis Hotels — Booking.com 9.0/10 (1,385 reviews).
+- NYX Hotel Limassol — Booking.com 8.8/10 (about 5,013 reviews).
+- Ajax Hotel — Booking.com 8.7/10 (about 3,010 reviews).
+- Alasia Boutique Hotel & Spa — Google 4.7/5 (593 reviews).
+
+### Larnaca
+- Leonardo Boutique Hotel Larnaca — Booking.com 9.2/10 (about 3,990 reviews).
+- Sun Hall Hotel — Booking.com 9.0/10 (about 5,490 reviews).
+- Ibis Styles Larnaca — Booking.com 9.3/10 (67 reviews; smaller review sample).
+- Mercure Larnaca Beach Resort — keep listed as Oroklini/Voroklini, not central Larnaca.
+
+### Paphos and surrounding area
+- Elysium — Booking.com 9.5/10 (about 2,800 reviews).
+- Amavi, MadeForTwo Hotels — Booking.com 9.5/10 (about 975 reviews; adults only).
+- King Jason Paphos — Google 4.8/5 (6,645 reviews).
+- Annabelle — Google 4.8/5 (2,497 reviews).
+- Ivi Mare — Google 4.8/5 (2,747 reviews; Geroskipou/Paphos area).
+- Queens Bay Hotel — Booking.com 9.1/10 (about 3,981 reviews).
+
+### Ayia Napa
+- Amanti, MadeForTwo Hotels — Booking.com 9.5/10 (about 1,029 reviews; adults only).
+- Alion Beach Hotel — Google 4.8/5 (1,627 reviews).
+- Nissi Beach Resort — Google 4.5/5 (2,329 reviews).
+- NissiBlu Beach Resort — Booking.com 9.2/10 (about 2,558 reviews).
+
+### Protaras
+- Cavo Zoe Seaside Hotel — Booking.com 9.2/10 (about 1,955 reviews).
+- Leonardo Crystal Cove Hotel & Spa — Booking.com 9.3/10 (about 1,409 reviews; adults only).
+- The Blue Ivy Hotel & Suites — Google 4.9/5 (2,459 reviews).
+- Sunrise Gardens — Google 4.8/5 (1,496 reviews).
+- Sunrise Beach Hotel — Google 4.7/5 (3,764 reviews).
+
+### Paralimni
+- For ESPERAR, keep the Paralimni town and Protaras resort labels distinct. The Blue Ivy, Sunrise Gardens and Sunrise Beach entries above belong under **Protaras**, even where the postal address says Paralimni.
+- Do not create duplicate Paralimni entries for Protaras hotels. Add a separate Paralimni-town hotel only when the property is genuinely located in Paralimni town and has its own strong review profile.
+
+## Simple editorial rule going forward
+Add well-known hotels with strong guest reviews across price levels. Keep review-platform scores and review counts beside the name when available, label adults-only properties, and show nearby localities accurately. The owner can request removals after reviewing the selection.
