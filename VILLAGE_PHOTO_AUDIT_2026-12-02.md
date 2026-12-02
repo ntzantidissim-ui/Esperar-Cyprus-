@@ -208,3 +208,10 @@ The exact Commons file pages for all remaining curated mappings have not yet bee
 - **Avgorou:** the runtime mapping was aligned with the static fallback and changed from the town-hall image to `Saint Peter and Paul Church (Avgorou).jpg`. Commons identifies the church as being in Avgorou, credits dimitrisvetsikas1969, lists CC0 1.0 and provides a 3,136 × 2,579 original. The church is a recognisable village landmark and the source is suitable for reuse. The new mapping and attribution are now consistent.
 - **Agros:** `View of Agros, Cyprus 01.jpg` is confirmed by its Commons page as a view of Agros, by Xaris333, CC BY-SA 4.0, 4,128 × 3,096; its camera coordinates are in Agros.
 - **Foini:** the Commons category confirms `View of Foini 01.jpg` exists at 4,128 × 3,096. A separate photo-credit index identifies Xaris333 and CC BY-SA 4.0 for that exact file. Since this pass did not retrieve the individual Commons file page, keep its direct source-page verification as pending.
+
+
+## Explicit license-link implementation — 02/12/2026
+
+The village photo credit display now separates the file/author attribution link from the license link. Curated mappings with recognised CC BY, CC BY-SA and CC0 labels link directly to the matching Creative Commons license deed. Dynamically discovered Commons files read the `LicenseUrl` field from Wikimedia Commons image metadata and render a separate link to that license when supplied; if Commons does not provide a usable license URL, the file-description page remains the fallback. The four static fallback cards with explicit photo credits now also link directly to their exact licenses.
+
+This improves the attribution presentation but does not mean all 85 curated images have individually passed a full source-page and visual audit. Any mapping whose label is inaccurate must still be corrected against its own Commons file page.
