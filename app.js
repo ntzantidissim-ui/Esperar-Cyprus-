@@ -377,8 +377,8 @@ function renderVillages(records){
   {id:'Larnaca',names:{en:'Larnaca District',el:'Επαρχία Λάρνακας',de:'Bezirk Larnaka',fr:'District de Larnaca',es:'Distrito de Lárnaca',it:'Distretto di Larnaca',ru:'Район Ларнаки',ar:'منطقة لارنكا',pl:'Dystrykt Larnaka',zh:'拉纳卡区'}},
   {id:'Limassol',names:{en:'Limassol District',el:'Επαρχία Λεμεσού',de:'Bezirk Limassol',fr:'District de Limassol',es:'Distrito de Limassol',it:'Distretto di Limassol',ru:'Район Лимассола',ar:'منطقة ليماسول',pl:'Dystrykt Limassol',zh:'利马索尔区'}},
   {id:'Nicosia',names:{en:'Nicosia District',el:'Επαρχία Λευκωσίας',de:'Bezirk Nikosia',fr:'District de Nicosie',es:'Distrito de Nicosia',it:'Distretto di Nicosia',ru:'Район Никосии',ar:'منطقة نيقوسيا',pl:'Dystrykt Nikozja',zh:'尼科西亚区'}},
-  {id:'Paphos',names:{en:'Paphos District',el:'Επαρχία Πάφου',de:'Bezirk Paphos',fr:'District de Paphos',es:'Distrito de Pafos',it:'Distretto di Paphos',ru:'Район Пафоса',ar:'منطقة بافوس',pl:'Dystrykt Pafos',zh:'帕福斯区'}},
-  {id:'Famagusta',names:{en:'Famagusta District · Ayia Napa · Protaras',el:'Επαρχία Αμμοχώστου · Αγία Νάπα · Πρωταράς',de:'Bezirk Famagusta · Ayia Napa · Protaras',fr:'District de Famagouste · Ayia Napa · Protaras',es:'Distrito de Famagusta · Ayia Napa · Protaras',it:'Distretto di Famagosta · Ayia Napa · Protaras',ru:'Район Фамагусты · Айя-Напа · Протарас',ar:'منطقة فاماغوستا · أيا نابا · بروتاراس',pl:'Dystrykt Famagusta · Ayia Napa · Protaras',zh:'法马古斯塔区 · 阿依纳帕 · 普罗塔拉斯'}}
+  {id:'Famagusta',names:{en:'Famagusta District · Ayia Napa · Protaras',el:'Επαρχία Αμμοχώστου · Αγία Νάπα · Πρωταράς',de:'Bezirk Famagusta · Ayia Napa · Protaras',fr:'District de Famagouste · Ayia Napa · Protaras',es:'Distrito de Famagusta · Ayia Napa · Protaras',it:'Distretto di Famagosta · Ayia Napa · Protaras',ru:'Район Фамагусты · Айя-Напа · Протарас',ar:'منطقة فاماغوستا · أيا نابا · بروتاراس',pl:'Dystrykt Famagusta · Ayia Napa · Protaras',zh:'法马古斯塔区 · 阿依纳帕 · 普罗塔拉斯'}},
+  {id:'Paphos',names:{en:'Paphos District',el:'Επαρχία Πάφου',de:'Bezirk Paphos',fr:'District de Paphos',es:'Distrito de Pafos',it:'Distretto di Paphos',ru:'Район Пафоса',ar:'منطقة بافوس',pl:'Dystrykt Pafos',zh:'帕福斯区'}}
  ];
  const labels={
   en:{choose:'Choose a district to explore its hidden gems',all:'Choose a district'},
@@ -395,15 +395,16 @@ function renderVillages(records){
  const language=labels[lang]?lang:'en';
  const regionLabel=(region)=>region.names[language]||region.names.en;
  const districtAliases={larnaka:'Larnaca',larnaca:'Larnaca',lefkosia:'Nicosia',nicosia:'Nicosia',lemesos:'Limassol',limassol:'Limassol',pafos:'Paphos',paphos:'Paphos',ammoxostos:'Famagusta',ammochostos:'Famagusta',famagusta:'Famagusta'};
- const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+district$/,'').trim();
+ const normalizeDistrict=(value)=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\b(district|province|region|eparchia)\b/g,' ').replace(/[·,()]/g,' ').replace(/\s+/g,' ').trim();
  const cardsByRegion={};
  visible.forEach(r=>{
-  const rawDistrict=r.english?.district||r.district||'';
+  const rawDistrict=r.english?.district||r.translations?.en?.district||r.district||r.translations?.el?.district||'';
   const normalized=normalizeDistrict(rawDistrict);
   const regionId=districtAliases[normalized]||rawDistrict;
   const region=regions.find(x=>x.id.toLowerCase()===String(regionId).toLowerCase());
   if(region)(cardsByRegion[region.id]||(cardsByRegion[region.id]=[])).push(r);
  });
+ regions.forEach(region=>{(cardsByRegion[region.id]||[]).sort((a,b)=>String(a.english?.name||a.name||'').localeCompare(String(b.english?.name||b.name||''),'en'));});
  const valueFor=(r,field)=>{
   const translated=r.translations?.[lang]||{},english=r.english||{};
   return translated[field]||english[field]||r[field]||'';
