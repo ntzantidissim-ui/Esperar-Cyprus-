@@ -7616,4 +7616,27 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 10 rooms · 20 beds · Status P"
   }
+  ,
+{
+    "id": "nicosia-district-ktima-pantsio",
+    "listing_type": "accommodation",
+    "title": "Limeria (Ktima Pantsio)",
+    "area": "Alona, Nicosia District (Troodos)",
+    "description": "Aparthotel in Alona, operating as Limeria at the officially registered Ktima Pantsio property, with apartments, a restaurant, bar and outdoor pool.",
+    "translations": {
+      "el": {
+        "title": "Limeria (Κτήμα Πάντσιο)",
+        "area": "Άλωνα, Επαρχία Λευκωσίας (Τρόοδος)",
+        "description": "Ξενοδοχειακά διαμερίσματα στην Άλωνα, που λειτουργούν ως Limeria στο επίσημα καταχωρισμένο Κτήμα Πάντσιο, με διαμερίσματα, εστιατόριο, μπαρ και εξωτερική πισίνα."
+      }
+    },
+    "address": "Ktima Pantsio, 2751 Alona, Nicosia, Cyprus",
+    "phone": "+357 22 772 340, +357 99 635 637",
+    "classification": "Hotel apartments — unclassified",
+    "register_status": "P — licensing/classification process",
+    "booking_score": "8.8/10",
+    "booking_reviews": 21,
+    "checked_date": "2 Dec 2026",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 5 apartments · 10 beds · Status P · Booking.com 8.8/10 (21 reviews; 2 Dec 2026)"
+  }
 ];
