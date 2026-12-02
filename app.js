@@ -349,6 +349,7 @@ const VILLAGE_PHOTOS={
  'village-gerasa':{image:commonsFile('View of Gerasa, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Gerasa,_Cyprus_01.jpg'},
  'village-agios-konstantinos-limassol':{image:commonsFile('View of Agios Konstantinos, Cyprus (1).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agios_Konstantinos,_Cyprus_(1).jpg'},
  'village-spilia':{image:commonsFile('Spilia-village.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Spilia-village.jpg'},
+ 'village-lythrodontas':{image:commonsFile('View of Lythrodontas village.jpg'),credit:'Photo: Lithrodontiatis · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Lythrodontas_village.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
