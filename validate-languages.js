@@ -20,6 +20,7 @@ for (const record of registryRecords) {
   if (!record.english?.name || !record.english?.description) errors.push(`Registry record ${record.id} is missing reviewed English name/description`);
   if (record.category === 'nightlife' && !hasGreek(record.translations?.el?.description)) errors.push(`Nightlife record ${record.id} is missing a Greek-language description`);
   if (record.category === 'nightlife' && !record.address) errors.push(`Nightlife record ${record.id} is missing a structured address`);
+  if (record.category === 'cafe' && (!record.locality || !record.address || !record.english?.address || !record.map_search)) errors.push(`Coffee & Brunch record ${record.id} is missing locality, structured address, English address, or map search`);
   if (record.category === 'nightlife' && /(?:Τηλέφωνο|Τηλέφωνα|Κρατήσεις|Πληροφορίες|WhatsApp)[^:]{0,45}:\s*[^.]*\+?357[\s-]*\d{2}[\s-]*\d{6}/i.test(record.notes || '') && !record.phone) errors.push(`Nightlife record ${record.id} has a phone number in notes but no structured phone field`);
   for (const field of ['name','locality','district','kind','description','address','coverage_scope']) {
     if (hasGreek(record[field]) && !record.english?.[field] && !languages.every(code => record.translations?.[code]?.[field])) {
@@ -39,6 +40,11 @@ const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*val
 if (!homepage.includes('<script src="app.js"></script>')) errors.push('Homepage is missing its application runtime');
 if (!app.includes('const i18n={') || !app.includes('function translate(lang)') || !app.includes("document.querySelector('#lang').onchange")) errors.push('Homepage is missing its native language selection runtime');
 const homepageI18n = app.slice(app.indexOf('const i18n={'), app.indexOf('function translate(lang)'));
+const cafeCategory = app.match(/\{id:'cafe',[^\n]+/);
+if (!cafeCategory) errors.push('Coffee & Brunch category definition is missing');
+else for (const [code,label] of Object.entries({en:'Coffee & Brunch',de:'Café & Brunch',fr:'Cafés & Brunch',es:'Café y brunch',it:'Caffè e brunch',ru:'Кофе и бранч',ar:'قهوة وبرنش',pl:'Kawa i brunch',zh:'咖啡与早午餐'})) {
+  if (!cafeCategory[0].includes(`${code}:'${label}'`)) errors.push(`Coffee & Brunch category label is missing or incorrect for ${code}`);
+}
 for (const code of expectedCodes) if (!new RegExp(`\\n${code}:\\{`).test(homepageI18n)) errors.push(`Homepage translations are missing the approved language: ${code}`);
 const homepageCoreKeys = ['navHome','navCities','navVillages','navTransport','navTaxi','navConsular','navEmergency','fEmergency','fEmergencySub','emergencyTitle','eyebrow','heroTitle','heroText','searchPlaceholder','search','fMap','fMapSub','fBus','fBusSub','fTaxi','fTaxiSub','fEmb','fEmbSub','fHidden','fHiddenSub','citiesTitle','citiesIntro','mapTitle','mapText','villagesTitle','villagesIntro','transportTitle','transportText','taxiTitle','consularTitle','history','highlights','beaches','foodNightlife','footerText','navPlanner'];
 for (const code of expectedCodes) {
