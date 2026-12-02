@@ -28,7 +28,7 @@ jobs:
 
       - name: Check JavaScript syntax
         run: |
-          for file in app.js language.js consent.js attractions.js beaches.js experiences.js catalog.js trip-planner.js partner.js portal.js listings.js dashboard.js server.js validate-languages.js validate-registry.js validate-trip-planner.js; do
+          for file in app.js language.js consent.js attractions.js beaches.js experiences.js catalog.js trip-planner.js partner.js portal.js listings.js dashboard.js server.js validate-languages.js validate-registry.js validate-trip-planner.js validate-city-directory.js; do
             node --check "$file"
           done
 
@@ -37,6 +37,7 @@ jobs:
           node validate-languages.js
           node validate-registry.js
           node validate-trip-planner.js
+          node validate-city-directory.js
 
       - name: Validate English city directory content
         run: |
