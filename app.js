@@ -305,7 +305,10 @@ const VILLAGE_PHOTOS={
  'village-ineia':{image:commonsFile('Inia Panoramic View.jpg'),credit:'Photo: David Bull Liverpool · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Inia_Panoramic_View.jpg'},
  'village-kathikas':{image:commonsFile('Panagia Evangelistria Church, Kathikas (3).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panagia_Evangelistria_Church,_Kathikas_(3).jpg'},
  'village-pano-arodes':{image:commonsFile('Pano arodes agios kalandionas.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pano_arodes_agios_kalandionas.jpg'},
- 'village-pomos':{image:commonsFile('Pomos-harbour-and-cape-pomos.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pomos-harbour-and-cape-pomos.jpg'}
+ 'village-pomos':{image:commonsFile('Pomos-harbour-and-cape-pomos.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pomos-harbour-and-cape-pomos.jpg'},
+ 'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
+ 'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
+ 'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
