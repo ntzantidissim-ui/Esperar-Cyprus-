@@ -291,7 +291,8 @@ const VILLAGE_PHOTOS={
  'village-pelendri':{image:commonsFile('View of Pelendri 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Pelendri_01.jpg'},
  'village-kato-drys-village':{image:commonsFile('Kato-drys-view.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kato-drys-view.jpg'},
  'village-alona':{image:commonsFile('A@a alona village 1 cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_alona_village_1_cyprus_-_panoramio.jpg'},
- 'village-askas':{image:commonsFile('A@a panoramic view Askas cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_panoramic_view_Askas_cy_-_panoramio.jpg'}
+ 'village-askas':{image:commonsFile('A@a panoramic view Askas cy - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_panoramic_view_Askas_cy_-_panoramio.jpg'},
+ 'village-laneia':{image:commonsFile('View of Laneia 3.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Laneia_3.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
