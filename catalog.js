@@ -54,7 +54,7 @@ function card(raw){
 }
 const accommodationPhotoCache=new Map(),accommodationPhotoPending=new Set();
 const photoStopWords=new Set(["the","hotel","hotels","resort","resorts","boutique","deluxe","apartments","apartment","suites","suite","spa","and","by","only","adults","cyprus","larnaca","limassol","paphos","nicosia","ayia","napa","protaras","paralimni"]);
-const photoTokens=value=>String(value||"").toLocaleLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").split(/\\s+/).filter(x=>x.length>2&&!photoStopWords.has(x));
+const photoTokens=value=>String(value||"").toLocaleLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(x=>x.length>2&&!photoStopWords.has(x));
 async function findAccommodationPhoto(name){
  if(accommodationPhotoCache.has(name))return accommodationPhotoCache.get(name);
  if(accommodationPhotoPending.has(name))return null;
