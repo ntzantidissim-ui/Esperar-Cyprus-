@@ -305,3 +305,64 @@ Booking source: https://www.booking.com/lodging/city/cy/protaras.html
 
 ## Booking-based editorial note
 Use Booking scores and review volumes as the primary quick selection signal requested by the site owner. Include a mix of premium, mid-range and accessible options. Do not remove owner-confirmed properties just because the Booking score is not exposed in a search snippet; check their individual property page or leave the score blank.
+
+
+## Larnaca — expanded Booking.com review-based selection (corrected)
+**This replaces the earlier short Larnaca sample.** Booking's Larnaca pages show dozens of hotel properties and hundreds of all accommodation types. The following selection is deliberately broader and includes city hotels, boutique hotels, beach hotels and hotel apartments. It is not a claim that every property is in Larnaca city proper: Oroklini, Pyla and Dhekelia Road are labelled separately below.
+
+### Larnaca city / Finikoudes / Mackenzie / central districts
+| Property | Booking.com score | Guest reviews | Type / note |
+|---|---:|---:|---|
+| Warner Boutique Hotel – Adults Only | 9.5 | 204 | Boutique, adults only |
+| The Ciao Stelio Deluxe Boutique Hotel – Adults Only | 9.5 | 478 | Boutique, adults only, Mackenzie |
+| Leonardo Boutique Hotel Larnaca | 9.2 | 3,939 | City hotel |
+| Qbic City Hotel | 9.1 | 1,103 | Boutique city hotel |
+| Mercure Larnaca Finikoudes Beach | 9.1 | 737 | City / beachfront |
+| 9 Muses Hotel | 9.0 | 869 | Small boutique hotel |
+| Sun Hall Hotel | 9.0 | 5,497 | Seafront city hotel |
+| Rise Urban Art Hotel | 9.0 | 2,639 | City hotel |
+| Island Boutique Hotel | 8.9 | 889 | Mackenzie beachfront |
+| Lokàl Boutique Hotel | 8.9 | 292 | Boutique city hotel |
+| Hotel Indigo Larnaca by IHG – Adults Only | 8.9 | 598 | Boutique, adults only |
+| La Veranda Hotel | 8.8 | 3,774 | Mackenzie area |
+| Achilleos City Hotel | 8.7 | 1,337 | City hotel |
+| Mikes Kanarium City Hotel | 8.5 | 1,933 | City hotel |
+| Frangiorgio Hotel | 8.4 | 3,179 | City hotel |
+| Les Palmiers Beach Boutique Hotel & Luxury Apartments | 8.4 | 2,455 | Beachfront hotel / apartments |
+| The Josephine Boutique Hotel | 8.4 | 2,024 | Boutique city hotel |
+| The Colonial by M House | 8.3 | 144 | Boutique hotel |
+| Rimon Cyprus Israeli Kosher Rooms | 8.2 | 265 | Specialised accommodation |
+| Roseum Boutique Hotel | 8.1 | 936 | Boutique city hotel |
+| LEONDIANA Boutique Hotel | 9.2 | 209 | Small boutique property |
+| St Elena Boutique Residence | 8.7 | 687 | Residence / serviced accommodation |
+
+### Wider Larnaca district — beach resorts (not central city)
+| Property | Booking.com score | Guest reviews | Locality note |
+|---|---:|---:|---|
+| Mercure Larnaca Beach Resort | 9.1 | 1,690 | Oroklini / Voroklini |
+| Sveltos Hotel | 9.0 | 1,046 | Oroklini area |
+| Sandy Beach Hotel & Spa | 8.8 | 1,679 | Dhekelia Road / Pyla area |
+| Best Western Plus Larco Hotel | 8.6 | 4,147 | Larnaca, near Mackenzie |
+| Radisson Blu Hotel, Larnaca | 8.6 | 1,561 | Larnaca city |
+| Lysithea Hotel | 8.4 | 4,367 | Dhekelia Road / Pyla area |
+| Golden Bay Beach Hotel | Booking score to verify on property page | — | Dhekelia Road / Pyla |
+| Lordos Beach Hotel & Spa | Booking score to verify on property page | — | Dhekelia Road / Pyla |
+| Radisson Beach Resort Larnaca | Booking score to verify on property page | — | Oroklini / Dhekelia Road |
+
+### Additional Larnaca candidates to retain for a property-page check
+- Hai Hotel — Booking 8.9/10 (1,376 reviews).
+- Alkisti City Hotel — Booking 8.6/10 (1,602 reviews).
+- Tuck Inn — Booking 8.3/10 (1,657 reviews); hotel-apartment / guesthouse style.
+- Sun Hall Beach Hotel Apartments — Booking 7.8/10 (2,975 reviews); include only if the owner wants broader budget coverage.
+- Opera Hotel — small historic-centre hotel; confirm current Booking score before publishing.
+- Livadhiotis City Hotel — city hotel; confirm current Booking score before publishing.
+- Radisson Beach Resort Larnaca — confirm exact Booking score and room availability before publishing.
+
+**Do not list San Remo Hotel as a “best-reviewed” recommendation:** Booking currently shows a low guest score around 5.8/10 despite a large review count. It can be omitted from the curated best-reviewed list.
+
+### Booking sources for this expanded pass
+- Larnaca hotels: https://www.booking.com/city/cy/larnaca.html
+- Larnaca city-centre hotels: https://www.booking.com/district/cy/larnaca/larnacacitycentre.html
+- Larnaca places to stay: https://www.booking.com/lodging/city/cy/larnaca.html
+
+The Booking page itself reports 42 hotels in one city search view and 1,097 hotels/places to stay in a broader search view (counts depend on the filter/category). The city-centre district page reports 408 properties, which includes more than conventional hotels. For ESPERAR, keep the taxonomy clear and do not call every apartment/guesthouse a hotel.
