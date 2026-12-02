@@ -315,6 +315,9 @@ const VILLAGE_PHOTOS={
  'village-gourri':{image:commonsFile('2022 03 Gourri 1.jpg'),credit:'Photo: Qasinka · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Gourri_1.jpg'},
  'village-palaichori':{image:commonsFile('Sunrise over the valley, Palaichori, Cyprus (PPL1-Corrected) julesvernex2-2.jpg'),credit:'Photo: Jules Verne Times Two · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Sunrise_over_the_valley,_Palaichori,_Cyprus_(PPL1-Corrected)_julesvernex2-2.jpg'},
  'village-polystypos':{image:commonsFile('ZyPolystypos.jpg'),credit:'Photo: Ziegler175 · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:ZyPolystypos.jpg'},
+ 'village-deryneia':{image:commonsFile('Virgin Mary Nativity Church, Deryneia.jpg'),credit:'Photo: Alex Ostrovski · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Virgin_Mary_Nativity_Church,_Deryneia.jpg'},
+ 'village-avgorou':{image:commonsFile('Rathaus von Avgorou.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Rathaus_von_Avgorou.jpg'},
+ 'village-liopetri':{image:commonsFile('Liopreti von der E309.jpg'),credit:'Photo: Knowledge2need · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Liopreti_von_der_E309.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
