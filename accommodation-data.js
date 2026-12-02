@@ -6938,12 +6938,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "id": "limassol-district-oinoessa",
     "listing_type": "accommodation",
     "title": "Oinoessa Traditional Boutique Guest Houses",
-    "area": "Lofou, Troodos",
+    "area": "Lofou, Limassol District (Troodos)",
     "description": "Collection of restored traditional village houses in Lofou, combining independent stone-built suites with a boutique guesthouse experience.",
     "translations": {
       "el": {
         "title": "Oinoessa Traditional Boutique Guest Houses",
-        "area": "Λόφου, Τρόοδος",
+        "area": "Λόφου, Επαρχία Λεμεσού (Τρόοδος)",
         "description": "Συγκρότημα αναπαλαιωμένων παραδοσιακών σπιτιών στη Λόφου, με ανεξάρτητες πέτρινες σουίτες και εμπειρία boutique ξενώνα."
       }
     },
@@ -6958,12 +6958,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "id": "limassol-district-apokryfo",
     "listing_type": "accommodation",
     "title": "Apokryfo Traditional Guesthouse",
-    "area": "Lofou, Troodos",
+    "area": "Lofou, Limassol District (Troodos)",
     "description": "Boutique traditional guesthouse in Lofou, created from restored stone houses and listed in the official register under four related accommodation entries.",
     "translations": {
       "el": {
         "title": "Apokryfo Traditional Guesthouse",
-        "area": "Λόφου, Τρόοδος",
+        "area": "Λόφου, Επαρχία Λεμεσού (Τρόοδος)",
         "description": "Παραδοσιακός boutique ξενώνας στη Λόφου, σε αναπαλαιωμένα πέτρινα σπίτια, καταχωρισμένος στον επίσημο κατάλογο με τέσσερις σχετικές εγγραφές."
       }
     },
@@ -6978,12 +6978,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "id": "limassol-district-agrovino-lofou",
     "listing_type": "accommodation",
     "title": "Agrovino Lofou",
-    "area": "Lofou, Troodos",
+    "area": "Lofou, Limassol District (Troodos)",
     "description": "Traditional agrotourism accommodation in Lofou, with studio units in the village's historic centre.",
     "translations": {
       "el": {
         "title": "Agrovino Lofou",
-        "area": "Λόφου, Τρόοδος",
+        "area": "Λόφου, Επαρχία Λεμεσού (Τρόοδος)",
         "description": "Παραδοσιακό αγροτουριστικό κατάλυμα στη Λόφου, με στούντιο στο ιστορικό κέντρο του χωριού."
       }
     },
@@ -6998,12 +6998,12 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "id": "limassol-district-apanemia",
     "listing_type": "accommodation",
     "title": "Apanemia",
-    "area": "Lofou, Troodos",
+    "area": "Lofou, Limassol District (Troodos)",
     "description": "Small traditional accommodation in Lofou, listed in the official hill resorts register with one apartment and two beds.",
     "translations": {
       "el": {
         "title": "Apanemia",
-        "area": "Λόφου, Τρόοδος",
+        "area": "Λόφου, Επαρχία Λεμεσού (Τρόοδος)",
         "description": "Μικρό παραδοσιακό κατάλυμα στη Λόφου, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με ένα διαμέρισμα και δύο κλίνες."
       }
     },
@@ -7248,5 +7248,219 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Traditional apartments",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 5 apartments · 10 beds · Status P"
+  },
+  {
+    "id": "limassol-district-apsiou-stone-house",
+    "listing_type": "accommodation",
+    "title": "Apsiou Stone House",
+    "area": "Apsiou, Limassol District (Troodos)",
+    "description": "Traditional stone-house accommodation in Apsiou, listed in the official hill resorts register with one apartment and two beds.",
+    "translations": {
+      "el": {
+        "title": "Apsiou Stone House",
+        "area": "Αψιού, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Παραδοσιακό πέτρινο κατάλυμα στο Αψιού, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με ένα διαμέρισμα και δύο κλίνες."
+      }
+    },
+    "address": "11 Nicolaou Katalanou Street, Apsiou, Limassol, Cyprus",
+    "phone": "+357 25 583 754",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 2 beds · Status P"
+  },
+  {
+    "id": "limassol-district-elenis-cottage",
+    "listing_type": "accommodation",
+    "title": "Eleni's Cottage",
+    "area": "Apsiou, Limassol District (Troodos)",
+    "description": "Licensed traditional cottage accommodation in Apsiou, registered with one apartment and two beds.",
+    "translations": {
+      "el": {
+        "title": "Eleni's Cottage",
+        "area": "Αψιού, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Αδειοδοτημένο παραδοσιακό κατάλυμα στο Αψιού, καταχωρισμένο με ένα διαμέρισμα και δύο κλίνες."
+      }
+    },
+    "address": "Apsiou, 4542 Limassol, Cyprus",
+    "phone": "+357 25 822 670, +357 99 649 331",
+    "website_url": "https://www.agrotourismcy.eu/",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 2 beds · Status L"
+  },
+  {
+    "id": "limassol-district-mble",
+    "listing_type": "accommodation",
+    "title": "Mble",
+    "area": "Apsiou, Limassol District (Troodos)",
+    "description": "Licensed traditional apartment accommodation in Apsiou, officially listed with one apartment and four beds.",
+    "translations": {
+      "el": {
+        "title": "Mble",
+        "area": "Αψιού, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Αδειοδοτημένο παραδοσιακό κατάλυμα διαμερισμάτων στο Αψιού, καταχωρισμένο με ένα διαμέρισμα και τέσσερις κλίνες."
+      }
+    },
+    "address": "Apsiou, 4542 Limassol, Cyprus",
+    "phone": "+357 25 822 670, +357 99 649 331",
+    "website_url": "https://www.agrotourismcy.eu/",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 4 beds · Status L"
+  },
+  {
+    "id": "limassol-district-arsorama",
+    "listing_type": "accommodation",
+    "title": "Arsorama Village Homes",
+    "area": "Arsos, Limassol District (Troodos)",
+    "description": "Traditional village homes in Arsos, registered in the official hill resorts list with four apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "Arsorama Village Homes",
+        "area": "Άρσος, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Παραδοσιακά σπίτια στο χωριό Άρσος, καταχωρισμένα στον επίσημο κατάλογο ορεινών θερέτρων με τέσσερα διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "12 Achaion Street, 4770 Arsos, Limassol, Cyprus",
+    "phone": "+357 25 383 562, +357 97 889 999",
+    "website_url": "https://www.arsorama.com.cy/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 4 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "limassol-district-mariannas-lodge",
+    "listing_type": "accommodation",
+    "title": "Marianna's Lodge",
+    "area": "Vouni, Limassol District (Troodos)",
+    "description": "Traditional village accommodation in Vouni, listed with one apartment and four beds in the official hill resorts register.",
+    "translations": {
+      "el": {
+        "title": "Marianna's Lodge",
+        "area": "Βουνί, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Παραδοσιακό κατάλυμα στο χωριό Βουνί, καταχωρισμένο με ένα διαμέρισμα και τέσσερις κλίνες στον επίσημο κατάλογο ορεινών θερέτρων."
+      }
+    },
+    "address": "27 Platonos Stylianou Street, 4772 Vouni, Limassol, Cyprus",
+    "phone": "+357 99 404 047",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 4 beds · Status P"
+  },
+  {
+    "id": "limassol-district-oinou-strata",
+    "listing_type": "accommodation",
+    "title": "Oinou Strata",
+    "area": "Vouni, Limassol District (Troodos)",
+    "description": "Traditional village accommodation in Vouni, with three apartments and six beds listed in the official hill resorts register.",
+    "translations": {
+      "el": {
+        "title": "Oinou Strata",
+        "area": "Βουνί, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Παραδοσιακό κατάλυμα στο Βουνί, με τρία διαμερίσματα και έξι κλίνες στον επίσημο κατάλογο ορεινών θερέτρων."
+      }
+    },
+    "address": "5 Ellados Street, 4772 Vouni, Limassol, Cyprus",
+    "phone": "+357 25 944 244",
+    "website_url": "https://www.oinoustrata.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 3 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "limassol-district-vouni-hideaway",
+    "listing_type": "accommodation",
+    "title": "Vouni Hideaway",
+    "area": "Vouni, Limassol District (Troodos)",
+    "description": "Small traditional village apartment in Vouni, registered with one apartment and two beds.",
+    "translations": {
+      "el": {
+        "title": "Vouni Hideaway",
+        "area": "Βουνί, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Μικρό παραδοσιακό διαμέρισμα στο Βουνί, καταχωρισμένο με ένα διαμέρισμα και δύο κλίνες."
+      }
+    },
+    "address": "10 Mesologiou Street, 4772 Vouni, Limassol, Cyprus",
+    "phone": "+357 99 615 790, +357 99 834 719",
+    "website_url": "https://www.vounihideaway.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 2 beds · Status P"
+  },
+  {
+    "id": "limassol-district-vouni-lodge",
+    "listing_type": "accommodation",
+    "title": "Vouni Lodge",
+    "area": "Vouni, Limassol District (Troodos)",
+    "description": "Traditional village lodge in Vouni, officially listed with three apartments and six beds.",
+    "translations": {
+      "el": {
+        "title": "Vouni Lodge",
+        "area": "Βουνί, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Παραδοσιακός ξενώνας στο Βουνί, καταχωρισμένος με τρία διαμερίσματα και έξι κλίνες."
+      }
+    },
+    "address": "26 Makariou Street, 4772 Vouni, Limassol, Cyprus",
+    "phone": "+357 22 323 385, +357 99 685 395",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 3 apartments · 6 beds · Status P"
+  },
+  {
+    "id": "limassol-district-cecilias-courtyard",
+    "listing_type": "accommodation",
+    "title": "Cecilias Courtyard",
+    "area": "Malia, Limassol District (Troodos)",
+    "description": "Licensed traditional apartment accommodation in Malia, listed in the official hill resorts register with three apartments and six beds.",
+    "translations": {
+      "el": {
+        "title": "Cecilias Courtyard",
+        "area": "Μαλιά, Επαρχία Λεμεσού (Τρόοδος)",
+        "description": "Αδειοδοτημένο παραδοσιακό κατάλυμα στη Μαλιά, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με τρία διαμερίσματα και έξι κλίνες."
+      }
+    },
+    "address": "4777 Malia, Limassol, Cyprus",
+    "phone": "+357 99 665 200",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 3 apartments · 6 beds · Status L"
+  },
+  {
+    "id": "paphos-district-katerinas-sweet-place",
+    "listing_type": "accommodation",
+    "title": "Katerinas Sweet Place",
+    "area": "Tsada, Paphos District",
+    "description": "Licensed traditional apartment accommodation in Tsada, registered in the hill resorts list with two apartments and four beds.",
+    "translations": {
+      "el": {
+        "title": "Katerinas Sweet Place",
+        "area": "Τσάδα, Επαρχία Πάφου",
+        "description": "Αδειοδοτημένο παραδοσιακό κατάλυμα διαμερισμάτων στην Τσάδα, καταχωρισμένο στον κατάλογο ορεινών θερέτρων με δύο διαμερίσματα και τέσσερις κλίνες."
+      }
+    },
+    "address": "40 Grigori Afxentiou Street, 8540 Tsada, Paphos, Cyprus",
+    "phone": "+357 26 642 845",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 2 apartments · 4 beds · Status L"
+  },
+  {
+    "id": "paphos-district-daniels",
+    "listing_type": "accommodation",
+    "title": "Daniel's",
+    "area": "Koili, Paphos District",
+    "description": "Licensed hotel apartments in Koili, registered in the official hill resorts list with ten apartments and twenty beds.",
+    "translations": {
+      "el": {
+        "title": "Daniel's",
+        "area": "Κοίλη, Επαρχία Πάφου",
+        "description": "Αδειοδοτημένα ξενοδοχειακά διαμερίσματα στην Κοίλη, καταχωρισμένα στον επίσημο κατάλογο ορεινών θερέτρων με δέκα διαμερίσματα και είκοσι κλίνες."
+      }
+    },
+    "address": "30 Agiou Neophytou Avenue, 8543 Koili, Paphos, Cyprus",
+    "phone": "+357 99 892 303",
+    "classification": "B-class hotel apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 10 apartments · 20 beds · Status L"
   }
 ];
