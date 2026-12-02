@@ -97,5 +97,6 @@ $("type").addEventListener("change",load);
 $("area").addEventListener("change",load);
 $("accommodationCities").addEventListener("click",event=>{const button=event.target.closest("[data-city]");if(!button)return;$("area").value=button.dataset.city;load();});
 $("clear").addEventListener("click",()=>{$("q").value="";$("type").value="";$("area").value="";load();});
+const initialType=new URLSearchParams(window.location.search).get("type");if(["accommodation","restaurant","transport","tour","activity","other"].includes(initialType))$("type").value=initialType;
 applyCatalogAreaLabels();load();
 document.addEventListener("beloved:languagechange",()=>{applyCatalogAreaLabels();load();});
