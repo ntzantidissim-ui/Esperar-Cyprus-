@@ -81,3 +81,14 @@
 - Corrected the PAUL Famagusta Gate address to 35 Athinas Street and removed an unverified phone number; corrected the locality of Tea for Two at Poseidonos 56.
 - Each entry includes a source, verification note, structured address and map search. No unverified opening hours or prices are included.
 - Registry record count: 373; Coffee & Brunch records: 90.
+
+
+# Third island-wide Coffee & Brunch cross-check — 2026-12-02
+
+- Added 10 further entries from current specialist coffee/brunch guides, official venue locations and Visit Cyprus records.
+- Nicosia: Deliyard, Local All Day, Green Colibri Specialty Coffee, simpl., Seniman Coffeeshop and SCALE Restaurant at MAP Hotel.
+- Paphos: Deloubak Espresso Cuisine Co and Cultivos Coffee.
+- Protaras: SALTIES Protaras and The Bay – Bites & Brew.
+- Ayia Napa: COFFEEHOUSE TasteHabitat branch.
+- Entries include structured addresses, map searches, English fallback details and source/verification notes; no unverified hours or prices are included.
+- Registry record count: 383; Coffee & Brunch records: 100.
