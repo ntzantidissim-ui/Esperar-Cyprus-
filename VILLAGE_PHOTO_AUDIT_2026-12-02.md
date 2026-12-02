@@ -334,3 +334,15 @@ These are deliberate non-additions: a technically reusable image is not automati
 ## Potamitissa photo resolution upgrade — 02/12/2026
 
 Upgraded the existing Potamitissa mapping from `View of Potamitissa 30.jpg` (4,128 × 3,096) to `View of Potamitissa 57.jpg` (4,320 × 3,240). The Commons file record identifies the photograph as a view of Potamitissa, credits Xaris333, records the camera coordinates in the village area, and lists CC BY-SA 4.0 in structured license metadata. The replacement provides a modest increase in source resolution while retaining the same creator and license family.
+
+
+## Latest targeted photo suitability review — 02/12/2026
+
+Checked additional Commons candidates against the current registry and existing runtime mappings:
+- **Agridia:** the existing curated image is `View of Agridia 01.jpg` (4,128 × 3,096). `View of Agridia 04.jpg` is also 4,128 × 3,096, so it is not a resolution upgrade. The Agridia category lists images 06–10 at 4,320 × 3,240, but the individual file pages were not independently verified in this pass; no replacement was made without confirming author, exact depiction and license on the file page.
+- **Agios Konstantinos (Limassol):** an alternative `View of Agios Konstantinos, Cyprus (4).jpg` is explicitly described as the village, by Xaris333, CC BY-SA 4.0, 4,128 × 3,096, with camera coordinates in the village. It does not improve the existing mapping's resolution, so no change was justified.
+- **Monagroulli:** Commons has a suitable 4,128 × 3,096 village panorama by Xaris333 under CC BY-SA 4.0, but Monagroulli is not a record in the current 124-village registry. No out-of-scope mapping was added.
+- **Platanistasa:** the Commons category contains only low-resolution advertising-sign photos and a district locator map. Search results also include interior Byzantine fresco photographs from the historic church, not a representative village image. None is suitable for the village-card hero image.
+- **Kato Lefkara:** its Commons category currently contains only a district locator map; no suitable village photograph surfaced in this pass.
+
+This review produced no runtime image change. The decision was to preserve correct existing photos rather than replace them with same-resolution, unverified or non-representative alternatives.
