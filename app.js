@@ -426,7 +426,7 @@ function renderVillages(records){
  const buttons=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<button type="button" class="hidden-gem-region-btn" data-village-region="'+region.id+'" aria-pressed="false">'+regionLabel(region)+' <span>'+cardsByRegion[region.id].length+'</span></button>').join('');
  const panels=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<div class="hidden-gem-region-panel" data-village-panel="'+region.id+'" hidden><h3>'+regionLabel(region)+'</h3><div class="mini-grid">'+cardsByRegion[region.id].map(cardHTML).join('')+'</div></div>').join('');
  const chooseText=labels[language].choose;
- host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+labels[language].all+'">'+buttons+'</div></div>'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">''+labels[language].all+'</p>';
+ host.innerHTML='<div class="hidden-gem-region-picker"><p>'+chooseText+'</p><div class="hidden-gem-region-buttons" role="group" aria-label="'+labels[language].all+'">'+buttons+'</div></div'+panels+'<p class="hidden-gem-region-empty" aria-live="polite">'+labels[language].all+'</p>';
  host.onclick=(event)=>{
   const button=event.target.closest('[data-village-region]');if(!button)return;
   const selected=button.dataset.villageRegion;
