@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 373,
+  "record_count": 383,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 90
+    "cafe": 100
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,16 +70,16 @@
     }
   },
   "errors": [],
-  "csv_rows": 373,
+  "csv_rows": 383,
   "coffee_brunch": {
-    "total": 90,
+    "total": 100,
     "by_destination": {
-      "Nicosia": 27,
+      "Nicosia": 32,
       "Limassol": 17,
       "Larnaca": 12,
-      "Paphos": 19,
-      "AyiaNapa": 4,
-      "Protaras": 4,
+      "Paphos": 21,
+      "AyiaNapa": 5,
+      "Protaras": 6,
       "Paralimni": 2,
       "Troodos": 5
     },
@@ -169,7 +169,17 @@
       "Prova Kafenes (Γαλάτα)",
       "Jubilee Hotel Café (Τρόοδος)",
       "Home Café (Πόλη Χρυσοχούς)",
-      "Venetico (Πόλη Χρυσοχούς)"
+      "Venetico (Πόλη Χρυσοχούς)",
+      "Deliyard (Στρόβολος)",
+      "Local All Day (Αγλαντζιά)",
+      "simpl. (Λευκωσία)",
+      "Seniman Coffeeshop (Λευκωσία)",
+      "SCALE Restaurant – MAP Hotel (Λευκωσία)",
+      "Deloubak Espresso Cuisine Co (Πάφος)",
+      "Cultivos Coffee (Πάφος)",
+      "SALTIES Protaras (Πρωταράς)",
+      "The Bay – Bites & Brew (Πρωταράς)",
+      "COFFEEHOUSE TasteHabitat – Ayia Napa (Αγία Νάπα)"
     ]
   }
 }
