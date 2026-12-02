@@ -306,22 +306,23 @@ function renderVillages(records){
  }).join('');
  loadVillagePhotos(host);
 }
-const VILLAGE_PHOTO_CACHE_KEY='esperar-village-photo-cache-v1';
+const VILLAGE_PHOTO_CACHE_KEY='esperar-village-photo-cache-v2';
 let villagePhotoCache={};
 try{villagePhotoCache=JSON.parse(localStorage.getItem(VILLAGE_PHOTO_CACHE_KEY)||'{}')||{};}catch(e){}
 const villagePhotoPending=new Map(),villagePhotoQueue=[];
 let villagePhotoActive=0;
 const villagePhotoText=value=>String(value||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim();
-const villagePhotoTokens=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').split(/\s+/).filter(x=>x.length>2&&!['the','and','village','cyprus','community','of','saint'].includes(x));
+const villagePhotoTokens=value=>String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').split(/\s+/).filter(x=>x.length>2&&!['the','and','village','cyprus','community','of','saint','agios','agia'].includes(x));
 async function findVillagePhoto(record){
  const id=String(record.id||'');if(villagePhotoCache[id])return villagePhotoCache[id];if(villagePhotoPending.has(id))return villagePhotoPending.get(id);
- const name=record.english?.name||record.name||'',query=(name+' Cyprus village').trim();
+ const name=record.english?.name||record.name||'',district=record.english?.district||record.district||'',query=(name+' '+district+' Cyprus village').trim();
  const task=(async()=>{
-  const params=new URLSearchParams({action:'query',generator:'search',gsrsearch:query+' Cyprus',gsrnamespace:'6',gsrlimit:'10',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'1000',format:'json',origin:'*'});
+  const params=new URLSearchParams({action:'query',generator:'search',gsrsearch:query,gsrnamespace:'6',gsrlimit:'12',prop:'imageinfo',iiprop:'url|extmetadata',iiurlwidth:'1200',format:'json',origin:'*'});
   const response=await fetch('https://commons.wikimedia.org/w/api.php?'+params.toString(),{headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Village photo search failed');
   const data=await response.json(),tokens=villagePhotoTokens(name);
-  const candidates=Object.values(data.query?.pages||{}).filter(page=>page.imageinfo?.[0]?.thumburl||page.imageinfo?.[0]?.url).map(page=>({page,matches:tokens.filter(token=>villagePhotoTokens(page.title).includes(token)).length})).sort((a,b)=>b.matches-a.matches);
-  const best=candidates[0];if(!best||best.matches<Math.min(2,tokens.length))return null;
+  if(!tokens.length)return null;
+  const candidates=Object.values(data.query?.pages||{}).map(page=>{const info=page.imageinfo?.[0];if(!info||!(info.thumburl||info.url)||+(info.width||0)<700||+(info.height||0)<450)return null;const titleTokens=new Set(villagePhotoTokens(page.title));const matches=tokens.filter(token=>titleTokens.has(token)).length;return {page,matches,ratio:matches/tokens.length,area:(info.width||0)*(info.height||0)};}).filter(x=>x&&x.matches>=tokens.length&&x.ratio>=0.85).sort((a,b)=>b.ratio-a.ratio||b.area-a.area);
+  const best=candidates[0];if(!best)return null;
   const info=best.page.imageinfo[0],meta=info.extmetadata||{};
   return {image:info.thumburl||info.url,page:info.descriptionurl||'',title:best.page.title,artist:villagePhotoText(meta.Artist?.value||meta.Credit?.value||'Wikimedia Commons contributor'),license:villagePhotoText(meta.LicenseShortName?.value||'See file page')};
  })().then(photo=>{if(photo){villagePhotoCache[id]=photo;try{localStorage.setItem(VILLAGE_PHOTO_CACHE_KEY,JSON.stringify(villagePhotoCache));}catch(e){}}return photo;}).catch(error=>{console.warn('Village photo lookup failed:',id,error);return null;}).finally(()=>villagePhotoPending.delete(id));
