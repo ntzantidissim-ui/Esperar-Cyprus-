@@ -46,8 +46,11 @@ function card(raw){
  const phone=item.phone?'<p class="contact">'+escapeHtml(item.phone)+'</p>':"";
  const address=item.address?'<p class="contact">'+escapeHtml(item.address)+'</p>':"";
  const mapQuery=[item.title,item.address,item.area,"Cyprus"].filter(Boolean).join(", ");
- const mapLink='<p class="map-link"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></p>';
- return '<article class="listing-card"><div class="photo">'+photo+'</div><div class="card-body"><span class="tag">'+escapeHtml(ui(categoryNames[item.listing_type]||"other"))+'</span><h2>'+escapeHtml(item.title)+'</h2><p class="location">📍 '+escapeHtml(item.area)+'</p><p class="desc">'+escapeHtml(item.description)+'</p>'+(item.price_note?'<p class="price">'+escapeHtml(item.price_note)+'</p>':"")+address+phone+mapLink+website+'</div></article>';
+ const mapUrl='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery);
+ const mapLink='<p class="map-link"><a href="'+mapUrl+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a></p>';
+ const favId=String(item.id||[item.title,item.area].join("|"));
+ const save=window.ESPERAR_Favorites?.button(favId,item.listing_type||"business",item.title,item.area,item.description,mapUrl)||"";
+ return '<article class="listing-card"><div class="photo">'+photo+'</div><div class="card-body"><span class="tag">'+escapeHtml(ui(categoryNames[item.listing_type]||"other"))+'</span><h2>'+escapeHtml(item.title)+'</h2><p class="location">📍 '+escapeHtml(item.area)+'</p><p class="desc">'+escapeHtml(item.description)+'</p>'+(item.price_note?'<p class="price">'+escapeHtml(item.price_note)+'</p>':"")+address+phone+mapLink+website+'<div class="save-action">'+save+'</div></div></article>';
 }
 function curatedMatches(){
  const q=$("q").value.trim().toLocaleLowerCase(),type=$("type").value,area=$("area").value;
