@@ -663,6 +663,14 @@ function renderConsularDirectory(){
   return `<article class="consular-card"><span class="mission-type">${m.kind}</span><h3>${m.country}</h3><p>${m.address}</p>${phone}${consular}${emergency}${email}${jurisdiction}<div class="mission-actions"><a href="${map}" target="_blank" rel="noopener" >Google Maps ↗</a>${website}</div></article>`;
  }).join('');
 }
+const consularOpenButton=document.getElementById('consularOpen');
+const consularContent=document.getElementById('consularContent');
+consularOpenButton?.addEventListener('click',()=>{
+ const isOpen=consularOpenButton.getAttribute('aria-expanded')==='true';
+ consularOpenButton.setAttribute('aria-expanded',String(!isOpen));
+ if(consularContent)consularContent.hidden=isOpen;
+ if(!isOpen)consularContent?.scrollIntoView({behavior:'smooth',block:'start'});
+});
 document.getElementById('consularCity')?.addEventListener('change',renderConsularDirectory);
 document.getElementById('consularSearch')?.addEventListener('input',renderConsularDirectory);
 renderConsularDirectory();
