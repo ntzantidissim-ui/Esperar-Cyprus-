@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 355,
+  "record_count": 373,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 72
+    "cafe": 90
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,16 +70,16 @@
     }
   },
   "errors": [],
-  "csv_rows": 355,
+  "csv_rows": 373,
   "coffee_brunch": {
-    "total": 72,
+    "total": 90,
     "by_destination": {
-      "Nicosia": 23,
-      "Limassol": 15,
-      "Larnaca": 11,
-      "Paphos": 11,
-      "Protaras": 4,
-      "Troodos": 3,
+      "Nicosia": 27,
+      "Limassol": 17,
+      "Larnaca": 12,
+      "Paphos": 19,
+      "Protaras": 5,
+      "Troodos": 5,
       "AyiaNapa": 5,
       "Paralimni": 1
     },
@@ -94,7 +94,7 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Entries use official venue pages or current local coffee/brunch directories and business listings. Third-party listings and review rankings are leads, not proof of ongoing operation; confirm current hours and seasonal operation directly before visiting.",
+    "verification_note": "New records were cross-checked against official venue websites, Visit Cyprus, local tourism boards, established local press and specialist café/brunch directories. Third-party listings are marked as such and do not independently guarantee ongoing operation; confirm current hours and seasonal availability directly before visiting.",
     "new_additions": [
       "Elysian Plant Based Kitchen Bar",
       "Zest at Pinakothiki",
@@ -151,7 +151,25 @@
       "SOL Coffee Club (Άγιος Τύχωνας)",
       "The Shopkeeper & Co (Λεμεσός)",
       "Natives Limassol (Λεμεσός)",
-      "Food Factory (Λεμεσός)"
+      "Food Factory (Λεμεσός)",
+      "The Boys At Number Five (Λευκωσία)",
+      "The Gym (Λευκωσία)",
+      "Pralina Experience (Λευκωσία)",
+      "Amyth Kouzina (Λευκωσία)",
+      "Columbia Pier (Λεμεσός)",
+      "Little Sins (Γερμασόγεια)",
+      "Coffee Corner (Φοινικούδες)",
+      "The Commissary (Πάφος)",
+      "Art Cafe Kivotos 3000 (Πόλη Χρυσοχούς)",
+      "Emel's (Πόλη Χρυσοχούς)",
+      "Noma Latchi (Λατσί)",
+      "Old Town Baristro (Πάφος)",
+      "speciality coffee. (Πάφος)",
+      "Fabricca Coffee n' Bites – Paralimni (Παραλίμνι)",
+      "Prova Kafenes (Γαλάτα)",
+      "Jubilee Hotel Café (Τρόοδος)",
+      "Home Café (Πόλη Χρυσοχούς)",
+      "Venetico (Πόλη Χρυσοχούς)"
     ]
   }
 }
