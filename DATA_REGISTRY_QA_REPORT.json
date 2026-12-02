@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 586,
+  "record_count": 561,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -10,7 +10,7 @@
     "restaurant": 100,
     "shop": 50,
     "tourist_information_office": 8,
-    "village": 124
+    "village": 99
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -44,7 +44,7 @@
     "records_without_phone": 7,
     "verified_coordinates": 0,
     "operational_status_note": "Source linkage, published venue information and directory listings do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
-    "csv_rows": 586,
+    "csv_rows": 561,
     "csv_nightlife_rows": 48,
     "json_csv_field_mismatches": 0,
     "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter",
@@ -72,7 +72,7 @@
     }
   },
   "errors": [],
-  "csv_rows": 586,
+  "csv_rows": 561,
   "coffee_brunch": {
     "total": 120,
     "approved_non_english_languages": [
@@ -206,11 +206,11 @@
     "electronics": 16
   },
   "village_directory": {
-    "total": 124,
-    "reviewed_english_names": 124,
-    "reviewed_english_descriptions": 124,
-    "source_urls": 124,
-    "map_search_queries": 124,
+    "total": 99,
+    "reviewed_english_names": 99,
+    "reviewed_english_descriptions": 99,
+    "source_urls": 99,
+    "map_search_queries": 99,
     "verified_coordinates": 0,
     "directory_map_action": "Each village card links to a Google Maps search using its curated map_search query.",
     "photo_action": "Village cards use curated Wikimedia Commons photo mappings where available and otherwise perform a lazy title-matched Commons lookup; visual confirmation is still required."
