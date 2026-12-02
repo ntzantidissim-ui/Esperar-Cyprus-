@@ -6,3 +6,6 @@
 - Existing records such as The Loop, Pinch Restaurant, Fabricca Coffee n' Bites, Alya All Day Concept, COFFEEHOUSE TasteHabitat, Zoumpoulias Coffee Roasters and Fusis Coffee Shop were retained without duplication.
 - No coordinates, accessibility claims, or seasonal opening-hour guarantees were added. New records are source-linked and are not marked as independently operationally verified; seasonal operation should be checked before visitor-facing hours are shown.
 - Total data-registry records after this update: 459 (97 restaurants, 120 cafés, 48 nightlife, 50 shops, 52 attractions, 64 beaches, 20 experiences, 8 tourist information offices).
+
+- Added three further high-rated Ayia Napa restaurants: Blueberries Restaurant & Bar, Hokkaido Japanese Restaurant and Al Ritrovo Italian Touch. Checked official business/tourism listings and current review profiles; Blueberries' published seasonal opening pattern is noted, and Al Ritrovo's seasonal hours are flagged for confirmation.
+- Final data-registry count for this food-directory pass: 462 records (100 restaurants, 120 cafés, 48 nightlife, 50 shops, 52 attractions, 64 beaches, 20 experiences, 8 tourist information offices).
