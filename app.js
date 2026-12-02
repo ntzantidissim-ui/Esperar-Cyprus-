@@ -287,7 +287,10 @@ const VILLAGE_PHOTOS={
  'village-tochni-village':{image:commonsFile('Panoramic View of Tochni Village.jpg'),credit:'Photo: Viaggiamocela · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Tochni_Village.jpg'},
  'village-pedoulas':{image:commonsFile('Pedoulas panorama.JPG'),credit:'Photo: Aliosha Bielenberg · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Pedoulas_panorama.JPG'},
  'village-vouni':{image:commonsFile('Vouni.jpg'),credit:'Photo: Kaktus999 · Public domain',url:'https://commons.wikimedia.org/wiki/File:Vouni.jpg'},
- 'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'}
+ 'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'},
+ 'village-pelendri':{image:commonsFile('View of Pelendri 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Pelendri_01.jpg'},
+ 'village-kato-drys-village':{image:commonsFile('Kato-drys-view.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kato-drys-view.jpg'},
+ 'village-alona':{image:commonsFile('A@a alona village 1 cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_alona_village_1_cyprus_-_panoramio.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
