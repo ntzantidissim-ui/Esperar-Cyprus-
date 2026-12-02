@@ -281,13 +281,24 @@ const VILLAGE_PHOTOS={
  platres:{image:commonsFile('Platres village (Cyprus).JPG'),credit:'Photo: AlekosCY · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Platres_village_(Cyprus).JPG'}
 };
 function renderVillages(records){
- const host=document.querySelector('#villageGrid');if(!host||!records.length)return;
- host.innerHTML=records.map(r=>{
-  const slug=String(r.id||r.slug||r.name||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-  const photo=VILLAGE_PHOTOS[slug];
+ const host=document.querySelector('#villageGrid');if(!host)return;
+ const lang=document.documentElement.lang||'en';
+ const visible=(Array.isArray(records)?records:[]).filter(r=>r&&r.category==='village');
+ if(!visible.length){host.innerHTML='<p class="directory-empty">Village information is being updated. Please check back soon.</p>';return;}
+ host.innerHTML=visible.map(r=>{
+  const translated=r.translations?.[lang]||{};
+  const english=r.english||{};
+  const value=(field)=>translated[field]||english[field]||r[field]||'';
+  const name=value('name');
+  const description=value('description')||[value('locality'),value('district')].filter(Boolean).join(' · ');
+  const locality=value('locality');
+  const district=value('district');
+  const slug=String(r.id||r.slug||name).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+  const photo=VILLAGE_PHOTOS[r.id]||VILLAGE_PHOTOS[slug];
   const style=photo?' style="background-image:url(\''+photo.image+'\')"':'';
   const credit=photo?'<span class="village-photo-credit">'+photo.credit+'</span>':'';
-  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+' role="img" aria-label="'+escapeHTML(r.name)+' village photograph"></div><h3>'+escapeHTML(r.name)+'</h3><p>'+escapeHTML(r.description||[r.locality,r.district].filter(Boolean).join(' · '))+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
+  const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
+  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div><h3>'+escapeHTML(name)+'</h3>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
  }).join('');
 }
 async function loadHomepageCMS(){
