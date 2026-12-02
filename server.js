@@ -34,7 +34,8 @@ app.set("trust proxy", Math.max(0, Math.min(5, Number(process.env.TRUST_PROXY ||
 app.use(helmet({contentSecurityPolicy:{directives:{
  scriptSrc:["'self'","https://unpkg.com"],
  styleSrc:["'self'","'unsafe-inline'","https://unpkg.com"],
- imgSrc:["'self'","data:","https://unpkg.com","https://*.tile.openstreetmap.org"]
+ imgSrc:["'self'","data:","https://unpkg.com"],
+ frameSrc:["'self'","https://www.google.com","https://maps.google.com"]
 }}}));
 app.use(cors({ origin: ALLOWED_ORIGINS, methods: ["GET", "POST", "PATCH", "DELETE"], allowedHeaders: ["Content-Type", "Authorization"] }));
 app.use(express.json({ limit: "32kb" }));
