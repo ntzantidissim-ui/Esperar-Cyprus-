@@ -290,3 +290,10 @@ Google Images and other web image discovery are being used to find candidates, b
 - Kormakitis: a strong Commons panorama exists (`Kormakitis general.jpg`, muffinn, CC BY 2.0, 3,648 × 1,786), but Kormakitis is not one of the 124 villages in the current Republic of Cyprus directory registry. It was not added to the existing village-photo mappings; any future inclusion requires a separate geographic/scope decision.
 
 No photo mapping changes were needed in this pass; all existing images in this set had sufficient place and rights evidence and were not improved by the alternatives found.
+
+
+## New direct Commons checks and runtime mapping updates — 02/12/2026
+
+- Agros: upgraded the curated mapping from `View of Agros, Cyprus 01.jpg` (4,128 × 3,096) to `View of Agros, Cyprus 05.jpg` (4,320 × 3,240). Both are by Xaris333 and CC BY-SA 4.0, with camera coordinates in Agros; the replacement offers a modest resolution increase while retaining the same confirmed location and license.
+- Agios Pavlos (Limassol): added a new curated mapping `View of Agios Pavlos, Cyprus (1).jpg`, Xaris333, CC BY-SA 4.0, 4,128 × 3,096. The Commons description explicitly identifies Agios Pavlos Limassol and camera coordinates match the village. This adds a dedicated photo mapping for a village that previously relied on the dynamic title-matched lookup.
+- Akrotiri: the photo `View of Akrotiri (village) 03.jpg` is confirmed by its Commons page as Akrotiri village, Xaris333, CC BY-SA 4.0, 4,118 × 2,164. However, Akrotiri is not present in the current 124-village registry, so it was not added to the existing village-photo object. Its possible inclusion belongs in a separate registry-scope review, not a photo-only change.
