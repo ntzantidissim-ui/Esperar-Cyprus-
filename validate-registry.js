@@ -30,6 +30,15 @@ for (const r of data.records) {
     if (hasAddressSource && (!r.address || !r.english?.address)) errors.push(`${r.id}: restaurant address from notes must be structured in Greek and English fields`);
     if (hasPhoneSource && (!r.phone || !r.english?.phone)) errors.push(`${r.id}: restaurant phone from notes must be structured in Greek and English fields`);
   }
+  if (r.category === 'cafe') {
+    if (!r.locality) errors.push(`${r.id}: café missing physical locality`);
+    if (!r.address || !r.english?.address) errors.push(`${r.id}: café address must be structured in Greek and English fields`);
+    if (!r.english?.name || !r.english?.description) errors.push(`${r.id}: café missing reviewed English name or description`);
+    if (!r.map_search) errors.push(`${r.id}: café missing map search query`);
+    const sourceNotes = `${r.notes || ''} ${r.english?.notes || ''}`;
+    const hasPhoneSource = /(?<!\\d)(?:\\+?357[\\s().-]*)?(?:(?:[2-9]\\d|7\\d)[\\s().-]*\\d{6}|7\\d{3}[\\s().-]*\\d{4})(?!\\d)/.test(sourceNotes);
+    if (hasPhoneSource && (!r.phone || !r.english?.phone)) errors.push(`${r.id}: café phone from notes must be structured in Greek and English fields`);
+  }
   if (r.contact_method && !['phone','whatsapp'].includes(r.contact_method)) errors.push(`${r.id}: invalid contact_method`);
   if (r.contact_method === 'whatsapp' && !/^\+?\d{8,15}$/.test(String(r.phone || '').replace(/[\s()-]/g,''))) errors.push(`${r.id}: WhatsApp contact must contain one valid international number`);
   if (r.coordinates !== null && (!r.coordinates || !Number.isFinite(r.coordinates.lat) || !Number.isFinite(r.coordinates.lon) || r.coordinates.lat < 34 || r.coordinates.lat > 36 || r.coordinates.lon < 31.5 || r.coordinates.lon > 35.5)) errors.push(`${r.id}: invalid coordinates`);
