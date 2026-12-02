@@ -306,6 +306,8 @@ const VILLAGE_PHOTOS={
  'village-kathikas':{image:commonsFile('Panagia Evangelistria Church, Kathikas (3).jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Panagia_Evangelistria_Church,_Kathikas_(3).jpg'},
  'village-pano-arodes':{image:commonsFile('Pano arodes agios kalandionas.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pano_arodes_agios_kalandionas.jpg'},
  'village-pomos':{image:commonsFile('Pomos-harbour-and-cape-pomos.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pomos-harbour-and-cape-pomos.jpg'},
+ 'village-kritou-terra':{image:commonsFile('Kritou Tera, Cyprus, view to northeast.jpg'),credit:'Photo: Gerda Arendt · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Kritou_Tera,_Cyprus,_view_to_northeast.jpg'},
+ 'village-neo-chorio-paphos':{image:commonsFile('View from Neo Chorio - panoramio (1).jpg'),credit:'Photo: Богдан Митронов-Слободской · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:View_from_Neo_Chorio_-_panoramio_(1).jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
