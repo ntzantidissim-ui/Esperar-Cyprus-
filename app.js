@@ -295,6 +295,7 @@ const VILLAGE_PHOTOS={
  'village-laneia':{image:commonsFile('View of Laneia 3.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Laneia_3.jpg'},
  'village-lysos':{image:commonsFile('Square with Fountain of Lysos in Lysos, Cyprus.jpg'),credit:'Photo: Michal Klajban · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Square_with_Fountain_of_Lysos_in_Lysos,_Cyprus.jpg'},
  'village-kofinou':{image:commonsFile('Kofinou, Cyprus - panoramio (1).jpg'),credit:'Photo: Максим Улитин · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Kofinou,_Cyprus_-_panoramio_(1).jpg'},
+ 'village-delikipos':{image:commonsFile('Delikipos1.JPG'),credit:'Photo: Varneycon · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Delikipos1.JPG'},
  'village-vavla-village':{image:commonsFile('Cyprus-3109949.jpg'),credit:'Photo: dimitrisvetsikas1969 · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:Cyprus-3109949.jpg'},
  'village-skarinou-village':{image:commonsFile('A@a skarinou village from limassol to nicosia Cyprus - panoramio.jpg'),credit:'Photo: An. Antoniou · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:A@a_skarinou_village_from_limassol_to_nicosia_Cyprus_-_panoramio.jpg'},
  'village-choirokoitia-village':{image:commonsFile('Choirokoitia, Cyprus - panoramio.jpg'),credit:'Photo: Максим Улитин · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Choirokoitia,_Cyprus_-_panoramio.jpg'}
