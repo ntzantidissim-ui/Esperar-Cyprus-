@@ -204,5 +204,15 @@
     "souvenir": 12,
     "clothing": 15,
     "electronics": 16
+  },
+  "village_directory": {
+    "total": 121,
+    "reviewed_english_names": 121,
+    "reviewed_english_descriptions": 121,
+    "source_urls": 121,
+    "map_search_queries": 121,
+    "verified_coordinates": 0,
+    "directory_map_action": "Each village card links to a Google Maps search using its curated map_search query.",
+    "photo_action": "Relevant Wikimedia Commons photos are loaded lazily when village cards approach the viewport; results are matched against the village name and display creator/licence credits."
   }
 }
