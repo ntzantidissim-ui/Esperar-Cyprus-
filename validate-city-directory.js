@@ -13,7 +13,10 @@ const checks={
  toursAndActivitiesMapped:app.includes("c==='tour'||c==='activity'"),
  publicEndpointFiltersToPublished:server.includes("where=[\"l.status='published'\"]"),
  publicEndpointSupportsAreaAndLimit:server.includes('req.query.area')&&server.includes('req.query.limit'),
- registryHasExpectedRecords:registry.record_count===144&&registry.records.length===144
+ registryCountMatchesRecords:registry.record_count===registry.records.length&&registry.records.length>=144,
+ coffeeBrunchRecordsPresent:registry.records.filter(r=>r.category==='cafe').length>=16,
+ coffeeBrunchCategoryLabelPresent:app.includes("label:'Coffee & Brunch'")&&app.includes("en:'Coffee & Brunch'"),
+ troodosIncludesKyperounta:/κυπερούντ|kyperount/.test(app)
 };
 const failed=Object.entries(checks).filter(([,v])=>!v).map(([k])=>k);
 console.log(JSON.stringify({checks,status:failed.length?'FAIL':'PASS',failed},null,2));
