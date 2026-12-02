@@ -280,7 +280,11 @@ const VILLAGE_PHOTOS={
  kakopetria:{image:commonsFile('Kakopetria village and Troodos Mountains in the background Republic of Cyprus.jpg'),credit:'Photo: Petros3 · CC BY-SA',url:'https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg'},
  platres:{image:commonsFile('Platres village (Cyprus).JPG'),credit:'Photo: AlekosCY · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Platres_village_(Cyprus).JPG'},
  'village-agros':{image:commonsFile('View of Agros, Cyprus 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agros,_Cyprus_01.jpg'},
- 'village-lofou':{image:commonsFile('Lofou.jpg'),credit:'Photo: George Groutas · CC BY 2.0',url:'https://commons.wikimedia.org/wiki/File:Lofou.jpg'}
+ 'village-lofou':{image:commonsFile('Lofou.jpg'),credit:'Photo: George Groutas · CC BY 2.0',url:'https://commons.wikimedia.org/wiki/File:Lofou.jpg'},
+ 'village-kalopanagiotis':{image:commonsFile('Kalopanagiotis Dorf Kalopanagiotis 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Kalopanagiotis_Dorf_Kalopanagiotis_1.jpg'},
+ 'village-pedoulas':{image:commonsFile('Pedoulas panorama.JPG'),credit:'Photo: Aliosha Bielenberg · CC BY-SA 3.0',url:'https://commons.wikimedia.org/wiki/File:Pedoulas_panorama.JPG'},
+ 'village-vouni':{image:commonsFile('Vouni.jpg'),credit:'Photo: Kaktus999 · Public domain',url:'https://commons.wikimedia.org/wiki/File:Vouni.jpg'},
+ 'village-fikardou':{image:commonsFile('Fikarodou.jpg'),credit:'Photo: Edi Weissmann · CC BY-SA 2.0',url:'https://commons.wikimedia.org/wiki/File:Fikarodou.jpg'}
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 function renderVillages(records){
