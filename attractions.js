@@ -174,6 +174,7 @@ const PLACE_PHOTO_QUERIES={
  'choirokoitia':'Choirokoitia Neolithic Settlement Cyprus',
  'lefkara':'Pano Lefkara traditional village Cyprus',
  'cape-greco':'Cape Greco National Forest Park Cyprus',
+ 'fig-tree-bay':'Fig Tree Bay Protaras Cyprus beach',
  'ayia-napa-monastery':'Ayia Napa Medieval Monastery Cyprus',
  'thalassa-museum':'Thalassa Museum Ayia Napa Cyprus',
  'paralimni-museum':'Paralimni Municipal Museum Cyprus',
