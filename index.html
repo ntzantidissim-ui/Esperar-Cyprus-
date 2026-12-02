@@ -150,8 +150,14 @@
   </div>
 </section>
 
-<section id="consular" class="section wrap">
+<section id="consular" class="section wrap consular-section">
   <div class="section-head"><div><span class="eyebrow">TRAVEL ASSISTANCE</span><h2 data-i18n="consularTitle">Embassies & Consulates</h2></div><p data-i18n="consularText">For authoritative contact details, use the Republic of Cyprus Ministry of Foreign Affairs diplomatic resources.</p></div>
+  <button id="consularOpen" class="consular-open-card" type="button" aria-expanded="false" aria-controls="consularContent">
+    <span class="consular-open-icon" aria-hidden="true">🏛️</span>
+    <span class="consular-open-copy"><strong>Embassies & Consulates</strong><small>Find embassies, consulates and official contact details in Cyprus</small></span>
+    <span class="consular-open-arrow" aria-hidden="true">↗</span>
+  </button>
+  <div id="consularContent" class="consular-content" hidden>
   <div class="consular-tools">
     <div class="consular-filter">
       <label for="consularCity" data-i18n="consularChooseCity">Choose the city you are visiting</label>
@@ -164,6 +170,7 @@
     <p id="consularCityNotice" class="consular-note" aria-live="polite"></p>
     <div id="consularResults" class="consular-results" aria-live="polite"></div>
     <div class="consular-source"><p data-i18n="consularSourceNote">Official source: Cyprus Ministry of Foreign Affairs diplomatic list. Always call or check the mission’s website before visiting; services and opening hours may change. Honorary consulates may offer limited services.</p><a class="primary" href="https://www.gov.cy/app/uploads/sites/19/2026/11/Diplomatic-List-November-2026.pdf" target="_blank" rel="noopener" data-i18n="openDiplomaticList">Open official Diplomatic List (November 2026) ↗</a></div>
+  </div>
   </div>
 </section>
 
