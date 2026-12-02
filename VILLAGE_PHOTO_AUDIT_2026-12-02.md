@@ -168,3 +168,14 @@ The runtime photo map in `app.js` contains 85 curated image entries/aliases that
 | 122 | Androlikou | `village-androlikou` | No | No |
 | 123 | Pachyammos | `village-pachyammos` | No | No |
 | 124 | Pyrgos Tyllirias | `village-pygos-paphos` | No | No |
+
+
+## Attribution fallback correction — 02/12/2026
+
+The four static fallback cards that have CSS background photographs now also display visible Commons attribution links, so the creator and license are not omitted if the bundled static markup is shown before JavaScript replaces it. The exact CSS fallback image sources were checked against their Commons file pages:
+- Pano Lefkara: Frank Deiwick, CC BY-SA 4.0.
+- Omodos: Dmitry Panov, CC BY 3.0.
+- Kakopetria: Petros3, CC BY-SA 3.0.
+- Platres: Leonid Mamchenkov, CC BY 2.0.
+
+The curated runtime photo mapping for Kakopetria now states the exact CC BY-SA 3.0 version rather than the incomplete generic label. The file-page link is retained alongside each credit so the license terms remain accessible. This is a source-page and metadata check, not a visual review of every one of the 85 curated images.
