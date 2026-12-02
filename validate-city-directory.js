@@ -16,7 +16,8 @@ const checks={
  registryCountMatchesRecords:registry.record_count===registry.records.length&&registry.records.length>=144,
  coffeeBrunchRecordsPresent:registry.records.filter(r=>r.category==='cafe').length>=16,
  coffeeBrunchCategoryLabelPresent:app.includes("label:'Coffee & Brunch'")&&app.includes("en:'Coffee & Brunch'"),
- troodosIncludesKyperounta:/κυπερούντ|kyperount/.test(app)
+ troodosIncludesKyperounta:/κυπερούντ|kyperount/.test(app),
+ kyreniaDirectoryAliases:/kyrenia:\['Κερύνεια','Kyrenia','Girne'/.test(app)
 };
 const failed=Object.entries(checks).filter(([,v])=>!v).map(([k])=>k);
 console.log(JSON.stringify({checks,status:failed.length?'FAIL':'PASS',failed},null,2));
