@@ -13,5 +13,6 @@ function renderSaved(){const host=document.getElementById("savedPlacesGrid");if(
 document.addEventListener("click",e=>{const b=e.target.closest("[data-remove-saved]");if(!b)return;write(read().filter(x=>x.id!==b.dataset.removeSaved));renderSaved();sync();});
 document.addEventListener("DOMContentLoaded",()=>{sync();renderSaved();});
 document.addEventListener("esperar:favorites-change",()=>{sync();renderSaved();});
+document.addEventListener("beloved:languagechange",()=>{sync();renderSaved();});
 window.ESPERAR_Favorites={button,isSaved,read,render:renderSaved};
 })();
