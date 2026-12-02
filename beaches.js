@@ -5,7 +5,7 @@
 */
 const BLUE_FLAG_2026 = 'Blue Flag 2026';
 const ACCESS_GUIDE = 'Deputy Ministry of Tourism – Accessible Cyprus, 2025';
-const PHOTO_CACHE_KEY='esperar-cyprus-commons-photos-v3';
+const PHOTO_CACHE_KEY='esperar-cyprus-commons-photos-v4';
 const photoMemory=new Map(),photoPending=new Map(),photoCredits=new Map();
 let savedPhotoCache={};try{savedPhotoCache=JSON.parse(localStorage.getItem(PHOTO_CACHE_KEY)||'{}')||{};}catch(e){}
 const photoText=s=>String(s||'').replace(/<[^>]*>/g,' ').replace(/&nbsp;/g,' ').replace(/\s+/g,' ').trim();
