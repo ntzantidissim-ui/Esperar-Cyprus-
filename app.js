@@ -361,6 +361,7 @@ const VILLAGE_PHOTOS={
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
  'village-agios-pavlos-limassol':{image:commonsFile('View of Agios Pavlos, Cyprus (1).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agios_Pavlos,_Cyprus_(1).jpg'},
+ 'village-souni-zanakia':{image:commonsFile('View of Souni (3).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Souni_(3).jpg'},
 };
 VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
 VILLAGE_PHOTOS['village-omodos-village']=VILLAGE_PHOTOS.omodos;
