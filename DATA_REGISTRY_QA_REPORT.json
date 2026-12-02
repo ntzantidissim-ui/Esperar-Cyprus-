@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-02",
-  "record_count": 299,
+  "record_count": 313,
   "categories": {
     "attraction": 52,
     "beach": 64,
@@ -8,7 +8,7 @@
     "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 91,
-    "cafe": 16
+    "cafe": 30
   },
   "duplicate_ids": false,
   "nightlife": {
@@ -70,14 +70,14 @@
     }
   },
   "errors": [],
-  "csv_rows": 299,
+  "csv_rows": 313,
   "coffee_brunch": {
-    "total": 16,
+    "total": 30,
     "by_destination": {
-      "Nicosia": 4,
-      "Limassol": 3,
-      "Larnaca": 2,
-      "Paphos": 3,
+      "Nicosia": 8,
+      "Limassol": 5,
+      "Larnaca": 6,
+      "Paphos": 7,
       "Protaras": 2,
       "Troodos": 2
     },
@@ -92,6 +92,22 @@
       "zh"
     ],
     "ui_filter": "category cafe is rendered as Coffee & Brunch",
-    "verification_note": "Records use official venue websites, official social pages or reliable local editorial/tourism sources. Source linkage does not guarantee current opening hours or availability; visitors should confirm directly."
+    "verification_note": "New additions use official venue websites and reputable local tourism/editorial sources or local business listings. Operational status, exact current hours and seasonal availability should be confirmed directly before a visit; no opening hours or prices are asserted here.",
+    "new_additions": [
+      "Elysian Plant Based Kitchen Bar",
+      "Zest at Pinakothiki",
+      "Madama Residence & Bistrot",
+      "Henry's by Columbia",
+      "Edem's Yard",
+      "Happy Avogato",
+      "To Kafe Tis Chrysanthi's",
+      "Lazaris BakeryBar",
+      "Stoa Urban Kitchen",
+      "The Cookhouse",
+      "Malu Bistro",
+      "Piedra All Day Cafe Lounge Bar",
+      "Rum & Jam",
+      "Estrella Pafos"
+    ]
   }
 }
