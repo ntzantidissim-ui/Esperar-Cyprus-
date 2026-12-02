@@ -422,7 +422,7 @@ function renderVillages(records){
   const area=[locality,district].filter((v,i,a)=>v&&a.indexOf(v)===i).join(' · ');
   const mapQuery=r.map_search||[r.english?.name||name,r.english?.district||district,'Cyprus'].filter(Boolean).join(', ');
   const mapLink=mapQuery?'<a class="village-map-link" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>':'';
-  return '<article class="cms-village-card"><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div><h3>'+escapeHTML(name)+'</h3>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+mapLink+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</article>';
+  return '<article class="cms-village-card"><button type="button" class="cms-village-toggle" aria-expanded="false"><span>'+escapeHTML(name)+'</span><span class="cms-village-toggle-icon" aria-hidden="true">+</span></button><div class="cms-village-details" hidden><div class="mini-photo cms-village-photo '+(photo?slug:'')+'"'+style+photoAttrs+' role="img" aria-label="'+escapeHTML(name)+' village photograph"></div>'+(area?'<span class="village-area">'+escapeHTML(area)+'</span>':'')+'<p>'+escapeHTML(description)+'</p>'+mapLink+credit+(r.source_url?'<a href="'+escapeHTML(r.source_url)+'" target="_blank" rel="noopener noreferrer">Official information ↗</a>':'')+'</div></article>';
  };
  const buttons=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<button type="button" class="hidden-gem-region-btn" data-village-region="'+region.id+'" aria-pressed="false">'+regionLabel(region)+' <span>'+cardsByRegion[region.id].length+'</span></button>').join('');
  const panels=regions.filter(region=>(cardsByRegion[region.id]||[]).length).map(region=>'<div class="hidden-gem-region-panel" data-village-panel="'+region.id+'" hidden><h3>'+regionLabel(region)+'</h3><div class="mini-grid">'+cardsByRegion[region.id].map(cardHTML).join('')+'</div></div>').join('');
@@ -437,11 +437,20 @@ function renderVillages(records){
   loadVillagePhotos(host);
  };
  host.onclick=(event)=>{
+  const villageToggle=event.target.closest('.cms-village-toggle');
+  if(villageToggle){
+   const card=villageToggle.closest('.cms-village-card');
+   const details=card?.querySelector('.cms-village-details');
+   if(!details)return;
+   const expanded=villageToggle.getAttribute('aria-expanded')==='true';
+   villageToggle.setAttribute('aria-expanded',String(!expanded));
+   details.hidden=expanded;
+   const icon=villageToggle.querySelector('.cms-village-toggle-icon');if(icon)icon.textContent=expanded?'+':'−';
+   return;
+  }
   const button=event.target.closest('[data-village-region]');if(!button)return;
   activateRegion(button.dataset.villageRegion);
  };
- const firstRegion=regions.find(region=>(cardsByRegion[region.id]||[]).length);
- if(firstRegion)activateRegion(firstRegion.id);
  loadVillagePhotos(host);
 }
 function commonsLicenseUrl(label){
