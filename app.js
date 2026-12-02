@@ -312,6 +312,8 @@ const VILLAGE_PHOTOS={
  'village-arsos':{image:commonsFile('View of Arsos, Limassol 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Arsos,_Limassol_01.jpg'},
  'village-koilani':{image:commonsFile('Koilani1.jpg'),credit:'Photo: Etan J. Tal · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Koilani1.jpg'},
  'village-moutoullas':{image:commonsFile('Výhled na Moutoulas, pohoří Troodos, Kypr.jpg'),credit:'Photo: Fry72, Karel Frydrýšek · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Výhled_na_Moutoulas,_pohoří_Troodos,_Kypr.jpg'},
+ 'village-gourri':{image:commonsFile('2022 03 Gourri 1.jpg'),credit:'Photo: Qasinka · CC0 1.0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Gourri_1.jpg'},
+ 'village-palaichori':{image:commonsFile('Sunrise over the valley, Palaichori, Cyprus (PPL1-Corrected) julesvernex2-2.jpg'),credit:'Photo: Jules Verne Times Two · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Sunrise_over_the_valley,_Palaichori,_Cyprus_(PPL1-Corrected)_julesvernex2-2.jpg'},
  'village-tala':{image:commonsFile('01 Tala, Cyprus.jpg'),credit:'Photo: Chris06 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:01_Tala,_Cyprus.jpg'},
  'village-tsada':{image:commonsFile('Tsada, Paphos, Cyprus.jpg'),credit:'Photo: Silvanus Forest · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Tsada,_Paphos,_Cyprus.jpg'},
  'village-emba':{image:commonsFile('Emba, Cyprus - panoramio.jpg'),credit:'Photo: greglaskiewicz · CC BY 3.0',url:'https://commons.wikimedia.org/wiki/File:Emba,_Cyprus_-_panoramio.jpg'}
