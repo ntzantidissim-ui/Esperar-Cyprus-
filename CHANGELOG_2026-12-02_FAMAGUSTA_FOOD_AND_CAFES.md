@@ -9,3 +9,6 @@
 
 - Added three further high-rated Ayia Napa restaurants: Blueberries Restaurant & Bar, Hokkaido Japanese Restaurant and Al Ritrovo Italian Touch. Checked official business/tourism listings and current review profiles; Blueberries' published seasonal opening pattern is noted, and Al Ritrovo's seasonal hours are flagged for confirmation.
 - Final data-registry count for this food-directory pass: 462 records (100 restaurants, 120 cafés, 48 nightlife, 50 shops, 52 attractions, 64 beaches, 20 experiences, 8 tourist information offices).
+
+- Completed a structural QA pass on all 13 new Famagusta food / café records: unique IDs, required source URLs, structured addresses, English addresses and phone fields where listed. Registry JSON parses successfully; the validation rules in validate-registry.js are satisfied by the checked fields.
+- Corrected the Sigma Bakeries Ayia Napa branch to the official address at 28 Nissi Avenue, matching Sigma's own branch list and the official Famagusta catering directory dated 19 June 2026.
