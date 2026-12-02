@@ -43,20 +43,14 @@ function render(plan,available=state.records.length){
  let route=directions(d.spots),routeHtml=route?`<a class="day-route" href="${esc(route)}" target="_blank" rel="noopener">${esc(t("openRoute"))} ↗</a>`:d.spots.length>1?`<div class="day-route">${esc(t("routeUnavailable"))}</div>`:"";
  return `<section class="day-card"><header class="day-head"><h3>${esc(t("day"))} ${d.day} · ${esc(d.district)}</h3><span>${d.spots.length} ${esc(t("places"))}</span></header><div class="day-spots">${spots}</div>${routeHtml}</section>`}).join("")
 }
-function leaflet(){return new Promise((resolve,reject)=>{if(window.L)return resolve();let css=document.createElement("link");css.rel="stylesheet";css.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";css.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";css.crossOrigin="";document.head.appendChild(css);let s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="";s.onload=resolve;s.onerror=reject;document.head.appendChild(s)})}
-function drawMarkers(){
- if(!state.map)return;
- if(state.markerLayer)state.markerLayer.clearLayers();
- state.markerLayer=L.layerGroup().addTo(state.map);
- state.records.filter(verified).forEach(r=>{
-  let m=L.marker([+r.coordinates.lat,+r.coordinates.lon]).addTo(state.markerLayer),box=document.createElement("div"),b=document.createElement("strong");
-  b.textContent=r.name;box.append(b);let small=document.createElement("div");small.textContent=[r.locality,r.district].filter(Boolean).join(" · ");box.append(small);
-  let a=document.createElement("a");a.href=mapsSearch(r);a.target="_blank";a.rel="noopener";a.textContent=t("findMap");box.append(a);m.bindPopup(box);
- });
-}
 function mapStatus(){let n=state.records.filter(verified).length;$("mapStatus").textContent=n?t("mapLoaded",{n}):t("noPins")}
-async function loadMap(){ $("loadMap").disabled=true;$("mapStatus").textContent=t("mapLoading");try{await leaflet();$("mapCanvas").hidden=false;if(!state.map){state.map=L.map("mapCanvas").setView([35.05,33.25],8);L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'}).addTo(state.map)}drawMarkers();state.mapLoaded=true;setTimeout(()=>state.map.invalidateSize(),120);mapStatus()}catch(e){$("mapStatus").textContent=t("mapFailed")}finally{$("loadMap").disabled=false}}
-$("plannerLanguage").addEventListener("change",e=>{setLang(e.target.value);load().then(()=>{makePlan();if(state.mapLoaded){drawMarkers();mapStatus()}}).catch(()=>{$("plannerStatus").textContent=t("apiError")})});
+function loadMap(){
+ const canvas=$("mapCanvas");canvas.hidden=false;
+ const frame=document.createElement("iframe");frame.title="Google Maps – Cyprus";frame.loading="lazy";frame.referrerPolicy="no-referrer-when-downgrade";frame.allowFullscreen=true;
+ frame.src="https://maps.google.com/maps?q=Cyprus&output=embed";frame.style.cssText="width:100%;height:100%;min-height:420px;border:0;border-radius:16px";
+ canvas.replaceChildren(frame);state.mapLoaded=true;mapStatus();$("loadMap").disabled=false;
+}
+$("plannerLanguage").addEventListener("change",e=>{setLang(e.target.value);load().then(()=>{makePlan();if(state.mapLoaded){mapStatus()}}).catch(()=>{$("plannerStatus").textContent=t("apiError")})});
 $("tripDays").addEventListener("input",e=>$("tripDaysValue").textContent=e.target.value);
 $("buildPlan").addEventListener("click",makePlan);
 $("resetPlan").addEventListener("click",()=>{$("tripDays").value=3;$("tripDaysValue").textContent="3";$("tripRegion").value="all";$("tripPace").value="balanced";document.querySelectorAll('input[name="theme"]').forEach(x=>x.checked=["culture","beach","nature"].includes(x.value));makePlan()});
