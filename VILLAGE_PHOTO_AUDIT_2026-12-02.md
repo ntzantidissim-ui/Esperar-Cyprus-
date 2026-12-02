@@ -297,3 +297,10 @@ No photo mapping changes were needed in this pass; all existing images in this s
 - Agros: upgraded the curated mapping from `View of Agros, Cyprus 01.jpg` (4,128 × 3,096) to `View of Agros, Cyprus 05.jpg` (4,320 × 3,240). Both are by Xaris333 and CC BY-SA 4.0, with camera coordinates in Agros; the replacement offers a modest resolution increase while retaining the same confirmed location and license.
 - Agios Pavlos (Limassol): added a new curated mapping `View of Agios Pavlos, Cyprus (1).jpg`, Xaris333, CC BY-SA 4.0, 4,128 × 3,096. The Commons description explicitly identifies Agios Pavlos Limassol and camera coordinates match the village. This adds a dedicated photo mapping for a village that previously relied on the dynamic title-matched lookup.
 - Akrotiri: the photo `View of Akrotiri (village) 03.jpg` is confirmed by its Commons page as Akrotiri village, Xaris333, CC BY-SA 4.0, 4,118 × 2,164. However, Akrotiri is not present in the current 124-village registry, so it was not added to the existing village-photo object. Its possible inclusion belongs in a separate registry-scope review, not a photo-only change.
+
+
+## Additional high-resolution village photo upgrades — 02/12/2026
+
+- Koilani: upgraded from `Koilani1.jpg` to `View of Koilani 04.jpg`, an explicitly captioned photograph of Koilani by Xaris333, CC BY-SA 4.0, original 4,320 × 3,240. Commons file page supplies camera coordinates at 34.833167, 32.868867.
+- Lofou: upgraded from `Lofou.jpg` to `View of Lofou 04.jpg`, explicitly captioned as Lofou village in Cyprus, by Xaris333, CC BY-SA 4.0, original 4,320 × 3,240. Commons file page supplies camera coordinates at 34.816990, 32.872770.
+- Dierona: a matching Commons photograph `View of Dierona 15.jpg` exists at 4,320 × 3,240, Xaris333, CC BY-SA 4.0, and is explicitly captioned as Dierona. The village is not present in the current 124-village registry, so no mapping was added. This is a potential registry-scope candidate only.
