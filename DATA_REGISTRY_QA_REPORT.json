@@ -243,5 +243,16 @@
       "Coordinate counts describe registry data only; a Google Maps search link is not a claim of verified GPS coordinates.",
       "Blue Flag and accessibility labels retain their source-year context in the beach directory."
     ]
+  },
+  "mapping_standard": {
+    "provider": "Google Maps",
+    "homepage": "Embedded Google Maps view of Cyprus with direct city search links",
+    "city_guides": "Google Maps search link on each directory listing and destination guide",
+    "restaurants_and_accommodation": "Google Maps search link on every catalogue card using venue name, address and area",
+    "villages": "Google Maps search link on every village card using the curated map_search query",
+    "attractions_and_beaches": "Google Maps search or directions link on every place card",
+    "visitor_services": "Google Maps links for tourist information offices, consular missions and public hospital emergency departments",
+    "trip_planner": "Google Maps embed plus Google Maps search and driving directions links where verified coordinates are available",
+    "legacy_map_provider": "Leaflet and OpenStreetMap removed from active map interfaces"
   }
 }
