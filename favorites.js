@@ -1,5 +1,6 @@
 (()=>{"use strict";
 const KEY="esperar.savedPlaces.v1";
+const style=document.createElement("style");style.textContent=".save-action{margin-top:14px}.esperar-save-button{border:1px solid #c9b58e;border-radius:999px;background:#fffdf8;color:#8b6a36;padding:9px 14px;font:600 13px inherit;cursor:pointer;transition:background .15s,color .15s}.esperar-save-button[aria-pressed=true]{background:#173f4e;color:#fff;border-color:#173f4e}.esperar-save-button:focus-visible{outline:3px solid #d5b77c;outline-offset:3px}";document.head.appendChild(style);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const read=()=>{try{const v=JSON.parse(localStorage.getItem(KEY)||"[]");return Array.isArray(v)?v:[]}catch{return[]}};
 const write=v=>{try{localStorage.setItem(KEY,JSON.stringify(v));document.dispatchEvent(new CustomEvent("esperar:favorites-change",{detail:{items:v}}));return true}catch{return false}};
