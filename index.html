@@ -17,8 +17,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css" />
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
-  <link rel="stylesheet" href="consent.css">
+<link rel="stylesheet" href="consent.css">
 </head>
 <body>
 <header class="site-header">
@@ -76,8 +75,9 @@
 <section class="map-section wrap">
   <div class="map-card">
     <div><span class="eyebrow">INTERACTIVE GUIDE</span><h2 data-i18n="mapTitle">Explore Cyprus Map</h2><p data-i18n="mapText">Real island coastline, roads and city locations. Select a marker to open its city guide.</p></div>
-    <div id="belovedCyprusMap" class="beloved-real-map" role="application" aria-label="Real interactive map of Cyprus"></div>
-    <p class="map-attribution">Map data © OpenStreetMap contributors. City pins indicate approximate town-centre locations.</p>
+    <iframe id="belovedCyprusMap" class="beloved-real-map google-map-frame" title="Google Maps – Cyprus" src="https://maps.google.com/maps?q=Cyprus&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    <div class="google-map-city-links" aria-label="Google Maps city searches"><a href="https://www.google.com/maps/search/?api=1&query=Nicosia%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Nicosia</a><a href="https://www.google.com/maps/search/?api=1&query=Limassol%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Limassol</a><a href="https://www.google.com/maps/search/?api=1&query=Larnaca%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Larnaca</a><a href="https://www.google.com/maps/search/?api=1&query=Paphos%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Paphos</a><a href="https://www.google.com/maps/search/?api=1&query=Ayia%20Napa%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Ayia Napa</a><a href="https://www.google.com/maps/search/?api=1&query=Protaras%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Protaras</a><a href="https://www.google.com/maps/search/?api=1&query=Paralimni%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Paralimni</a><a href="https://www.google.com/maps/search/?api=1&query=Troodos%2C%20Cyprus" target="_blank" rel="noopener noreferrer">Troodos</a></div>
+    <p class="map-attribution">Powered by Google Maps. Open any destination directly in Google Maps for navigation.</p>
   </div>
 </section>
 
@@ -334,7 +334,7 @@
 <a href="partner.html" class="partner-apply-link" data-i18n="navPartner">Become a partner</a>
 <a href="partner-portal.html" class="partner-portal-link" data-i18n="partnerPortal">Partner portal</a>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
 <script>
 document.addEventListener('DOMContentLoaded',function(){
  const el=document.getElementById('belovedCyprusMap');if(!el)return;
