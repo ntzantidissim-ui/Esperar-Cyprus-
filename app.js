@@ -276,7 +276,7 @@ function renderCities(){
 function openCity(id){
  const c=cities.find(x=>x.id===id);if(!c)return;
  const panel=document.querySelector('#destination');panel.dataset.viewType='city';panel.dataset.cityId=id;delete panel.dataset.villageId;
- const backButton=document.querySelector('#backToDistrict');if(backButton){backButton.hidden=false;const currentLang=document.documentElement.lang||'en';backButton.textContent=(labels[currentLang]||labels.en).backCities;}
+ const backButton=document.querySelector('#backToDistrict');if(backButton){backButton.hidden=false;backButton.textContent='← Back to destinations';}
  const columns=document.querySelector('.destination-columns');columns?.querySelectorAll(':scope > article').forEach(article=>article.hidden=false);
  const first=columns?.querySelector(':scope > article');const heading=first?.querySelector('h3');if(heading)heading.innerHTML='📜 <span data-i18n="history">History</span>';
  const tourist=document.querySelector('#touristInformationSection');if(tourist)tourist.hidden=false;
