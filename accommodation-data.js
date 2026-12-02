@@ -1,6 +1,7 @@
 /* Curated editorial accommodation entries.
    Locality and official-register status checked against the Deputy Ministry of Tourism
-   register dated 19 Nov 2026. Booking.com guest scores are a dated snapshot (2 Dec 2026).
+   register dated 19 Nov 2026 (hill resorts register dated 11 Nov 2026).
+   Booking.com guest scores are a dated snapshot (2 Dec 2026).
    These are not partner submissions and do not imply live room availability. */
 window.ESPERAR_CURATED_ACCOMMODATION = [
   {
@@ -6932,5 +6933,320 @@ window.ESPERAR_CURATED_ACCOMMODATION = [
     "classification": "Hotel",
     "register_status": "P — licensing/classification process",
     "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 71 rooms · 142 beds · Status P"
+  },
+  {
+    "id": "limassol-district-oinoessa",
+    "listing_type": "accommodation",
+    "title": "Oinoessa Traditional Boutique Guest Houses",
+    "area": "Lofou, Troodos",
+    "description": "Collection of restored traditional village houses in Lofou, combining independent stone-built suites with a boutique guesthouse experience.",
+    "translations": {
+      "el": {
+        "title": "Oinoessa Traditional Boutique Guest Houses",
+        "area": "Λόφου, Τρόοδος",
+        "description": "Συγκρότημα αναπαλαιωμένων παραδοσιακών σπιτιών στη Λόφου, με ανεξάρτητες πέτρινες σουίτες και εμπειρία boutique ξενώνα."
+      }
+    },
+    "address": "41 Pafou Street, 4716 Lofou, Limassol, Cyprus",
+    "phone": "+357 99 373 371",
+    "website_url": "https://www.oinoessa.com/",
+    "classification": "Traditional apartments",
+    "register_status": "Mixed official register status: 1 entry P, 2 entries L",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 5 apartments · 12 beds across Oinoessa, Oinoessa 2 and Oinoessa 3"
+  },
+  {
+    "id": "limassol-district-apokryfo",
+    "listing_type": "accommodation",
+    "title": "Apokryfo Traditional Guesthouse",
+    "area": "Lofou, Troodos",
+    "description": "Boutique traditional guesthouse in Lofou, created from restored stone houses and listed in the official register under four related accommodation entries.",
+    "translations": {
+      "el": {
+        "title": "Apokryfo Traditional Guesthouse",
+        "area": "Λόφου, Τρόοδος",
+        "description": "Παραδοσιακός boutique ξενώνας στη Λόφου, σε αναπαλαιωμένα πέτρινα σπίτια, καταχωρισμένος στον επίσημο κατάλογο με τέσσερις σχετικές εγγραφές."
+      }
+    },
+    "address": "Lofou, 4716 Limassol, Cyprus",
+    "phone": "+357 25 813 777",
+    "website_url": "https://www.apokryfo.com/",
+    "classification": "Traditional house hotel and apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 8 registered units · 24 beds across To Apokryfo 1, 2, 3 and 4"
+  },
+  {
+    "id": "limassol-district-agrovino-lofou",
+    "listing_type": "accommodation",
+    "title": "Agrovino Lofou",
+    "area": "Lofou, Troodos",
+    "description": "Traditional agrotourism accommodation in Lofou, with studio units in the village's historic centre.",
+    "translations": {
+      "el": {
+        "title": "Agrovino Lofou",
+        "area": "Λόφου, Τρόοδος",
+        "description": "Παραδοσιακό αγροτουριστικό κατάλυμα στη Λόφου, με στούντιο στο ιστορικό κέντρο του χωριού."
+      }
+    },
+    "address": "Tsindouri Street, 4716 Lofou, Limassol, Cyprus",
+    "phone": "+357 25 470 202",
+    "website_url": "https://www.lofou-agrovino.com/",
+    "classification": "Traditional apartments",
+    "register_status": "Mixed official register status: 1 entry L, 1 entry P",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 5 apartments · 10 beds across Agrovino Lofou Studio No. 1 and No. 2"
+  },
+  {
+    "id": "limassol-district-apanemia",
+    "listing_type": "accommodation",
+    "title": "Apanemia",
+    "area": "Lofou, Troodos",
+    "description": "Small traditional accommodation in Lofou, listed in the official hill resorts register with one apartment and two beds.",
+    "translations": {
+      "el": {
+        "title": "Apanemia",
+        "area": "Λόφου, Τρόοδος",
+        "description": "Μικρό παραδοσιακό κατάλυμα στη Λόφου, καταχωρισμένο στον επίσημο κατάλογο ορεινών θερέτρων με ένα διαμέρισμα και δύο κλίνες."
+      }
+    },
+    "address": "13 Pontou Street, 4716 Lofou, Limassol, Cyprus",
+    "phone": "+357 99 527 711",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 1 apartment · 2 beds · Status P"
+  },
+  {
+    "id": "limassol-district-ambelikos",
+    "listing_type": "accommodation",
+    "title": "Ambelikos Traditional Agrohotel",
+    "area": "Potamitissa, Troodos",
+    "description": "Traditional agrohotel in Potamitissa, with mountain village atmosphere and an on-site hospitality experience.",
+    "translations": {
+      "el": {
+        "title": "Ambelikos Traditional Agrohotel",
+        "area": "Ποταμίτισσα, Τρόοδος",
+        "description": "Παραδοσιακό αγροξενοδοχείο στην Ποταμίτισσα, με ατμόσφαιρα ορεινού χωριού και φιλοξενία στον χώρο."
+      }
+    },
+    "address": "4879 Potamitissa, Limassol, Cyprus",
+    "phone": "+357 25 522 211",
+    "website_url": "https://www.ambelikos.com/",
+    "classification": "Traditional house hotel",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 15 rooms · 30 beds · Status L"
+  },
+  {
+    "id": "limassol-district-horio-vasa",
+    "listing_type": "accommodation",
+    "title": "Horio",
+    "area": "Vasa Koilaniou, Troodos",
+    "description": "Traditional village accommodation in Vasa Koilaniou, listed in the official register with two apartments and four beds.",
+    "translations": {
+      "el": {
+        "title": "Horio",
+        "area": "Βάσα Κοιλανίου, Τρόοδος",
+        "description": "Παραδοσιακό κατάλυμα στη Βάσα Κοιλανίου, καταχωρισμένο στον επίσημο κατάλογο με δύο διαμερίσματα και τέσσερις κλίνες."
+      }
+    },
+    "address": "4771 Vasa Koilaniou, Limassol, Cyprus",
+    "phone": "+357 25 399 454",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism hill resorts register, 11 Nov 2026 · 2 apartments · 4 beds · Status P"
+  },
+  {
+    "id": "limassol-district-vouni-calais",
+    "listing_type": "accommodation",
+    "title": "Vouni Calais Boutique House",
+    "area": "Vouni, Limassol District",
+    "description": "Small boutique village house in Vouni, combining traditional architecture with contemporary accommodation.",
+    "translations": {
+      "el": {
+        "title": "Vouni Calais Boutique House",
+        "area": "Βουνί, Επαρχία Λεμεσού",
+        "description": "Μικρό boutique κατάλυμα στο χωριό Βουνί, που συνδυάζει παραδοσιακή αρχιτεκτονική με σύγχρονη διαμονή."
+      }
+    },
+    "address": "4 Andrea Vlami Street, 4772 Vouni, Limassol, Cyprus",
+    "phone": "+357 25 565 653",
+    "classification": "Traditional apartments",
+    "register_status": "L — licensed accommodation establishment",
+    "price_note": "Deputy Ministry of Tourism register · 4 rooms · 8 beds · Status L"
+  },
+  {
+    "id": "larnaca-district-spiti-michali-skarinou",
+    "listing_type": "accommodation",
+    "title": "To Spiti tou Michali",
+    "area": "Skarinou, Larnaca District",
+    "description": "Traditional village accommodation in Skarinou, listed in the official register with four apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "To Spiti tou Michali",
+        "area": "Σκαρίνου, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό κατάλυμα στη Σκαρίνου, καταχωρισμένο στον επίσημο κατάλογο με τέσσερα διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "7731 Skarinou, Larnaca, Cyprus",
+    "phone": "+357 24 322 089",
+    "website_url": "https://www.agrotourismcyprus.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 4 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-spiti-vasilopoulou",
+    "listing_type": "accommodation",
+    "title": "To Spiti tou Vasilopoulou",
+    "area": "Tochni, Larnaca District",
+    "description": "Traditional self-catering accommodation in Tochni, listed with eight apartments and sixteen beds in the official register.",
+    "translations": {
+      "el": {
+        "title": "To Spiti tou Vasilopoulou",
+        "area": "Τόχνη, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό κατάλυμα αυτοεξυπηρέτησης στην Τόχνη, καταχωρισμένο με οκτώ διαμερίσματα και δεκαέξι κλίνες."
+      }
+    },
+    "address": "7740 Tochni, Larnaca, Cyprus",
+    "phone": "+357 24 332 531",
+    "website_url": "https://www.vasilopouloushouse.com.cy/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 8 apartments · 16 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-spiti-vraka",
+    "listing_type": "accommodation",
+    "title": "To Spiti tou Vraka",
+    "area": "Tochni, Larnaca District",
+    "description": "Traditional village apartments in Tochni, listed in the official tourism register with three apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "To Spiti tou Vraka",
+        "area": "Τόχνη, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακά διαμερίσματα στο χωριό Τόχνη, καταχωρισμένα στον επίσημο τουριστικό κατάλογο με τρία διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "7740 Tochni, Larnaca, Cyprus",
+    "phone": "+357 99 468 446",
+    "website_url": "https://www.tochnivillas.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 3 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-myrto-tochni",
+    "listing_type": "accommodation",
+    "title": "Myrto",
+    "area": "Tochni, Larnaca District",
+    "description": "Traditional village accommodation in Tochni, registered with four apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "Myrto",
+        "area": "Τόχνη, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό κατάλυμα στην Τόχνη, καταχωρισμένο με τέσσερα διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "7740 Tochni, Larnaca, Cyprus",
+    "phone": "+357 24 332 998",
+    "website_url": "https://www.cyprusvillages.com.cy/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 4 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-o-nostos",
+    "listing_type": "accommodation",
+    "title": "O Nostos",
+    "area": "Tochni, Larnaca District",
+    "description": "Small traditional apartment accommodation in Tochni, listed with two apartments and four beds.",
+    "translations": {
+      "el": {
+        "title": "O Nostos",
+        "area": "Τόχνη, Επαρχία Λάρνακας",
+        "description": "Μικρό παραδοσιακό κατάλυμα διαμερισμάτων στην Τόχνη, καταχωρισμένο με δύο διαμερίσματα και τέσσερις κλίνες."
+      }
+    },
+    "address": "7740 Tochni, Larnaca, Cyprus",
+    "phone": "+357 24 333 122",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 2 apartments · 4 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-vavla-rustic-retreat",
+    "listing_type": "accommodation",
+    "title": "Vavla Rustic Retreat",
+    "area": "Vavla, Larnaca District",
+    "description": "Traditional rural accommodation in Vavla, listed with five apartments and twelve beds in the official tourism register.",
+    "translations": {
+      "el": {
+        "title": "Vavla Rustic Retreat",
+        "area": "Βάβλα, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό αγροτικό κατάλυμα στη Βάβλα, καταχωρισμένο με πέντε διαμερίσματα και δώδεκα κλίνες στον επίσημο τουριστικό κατάλογο."
+      }
+    },
+    "address": "7713 Vavla, Larnaca, Cyprus",
+    "phone": "+357 96 865 404",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 19 Nov 2026 · 5 apartments · 12 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-palatakia-2",
+    "listing_type": "accommodation",
+    "title": "Palatakia 2",
+    "area": "Kato Drys, Larnaca District",
+    "description": "Additional traditional apartment accommodation in Kato Drys, separately listed in the official register.",
+    "translations": {
+      "el": {
+        "title": "Palatakia 2",
+        "area": "Κάτω Δρυς, Επαρχία Λάρνακας",
+        "description": "Επιπλέον παραδοσιακό κατάλυμα διαμερισμάτων στον Κάτω Δρυ, με ξεχωριστή εγγραφή στον επίσημο κατάλογο."
+      }
+    },
+    "address": "Kato Drys, 7714 Larnaca, Cyprus",
+    "phone": "+357 99 934 807",
+    "website_url": "https://www.palatakia.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 5 apartments · 10 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-porfyrios-country-house",
+    "listing_type": "accommodation",
+    "title": "Porfyrios Country House",
+    "area": "Choirokoitia, Larnaca District",
+    "description": "Traditional country-house accommodation in Choirokoitia, listed in the official register with four apartments and eight beds.",
+    "translations": {
+      "el": {
+        "title": "Porfyrios Country House",
+        "area": "Χοιροκοιτία, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό κατάλυμα σε εξοχικό σπίτι στη Χοιροκοιτία, καταχωρισμένο με τέσσερα διαμερίσματα και οκτώ κλίνες."
+      }
+    },
+    "address": "7741 Choirokoitia, Larnaca, Cyprus",
+    "phone": "+357 99 520 973",
+    "website_url": "https://www.filokypros.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 4 apartments · 8 beds · Status P"
+  },
+  {
+    "id": "larnaca-district-modus-vivendi",
+    "listing_type": "accommodation",
+    "title": "Modus Vivendi Psematismenos",
+    "area": "Psematismenos, Larnaca District",
+    "description": "Traditional village-house accommodation in Psematismenos, listed in the official register with five apartments and ten beds.",
+    "translations": {
+      "el": {
+        "title": "Modus Vivendi Psematismenos",
+        "area": "Ψεματισμένος, Επαρχία Λάρνακας",
+        "description": "Παραδοσιακό κατάλυμα σε χωριάτικα σπίτια στον Ψεματισμένο, καταχωρισμένο με πέντε διαμερίσματα και δέκα κλίνες."
+      }
+    },
+    "address": "7743 Psematismenos, Larnaca, Cyprus",
+    "phone": "+357 24 333 640",
+    "website_url": "https://www.modusvivendiholidays.com/",
+    "classification": "Traditional apartments",
+    "register_status": "P — licensing/classification process",
+    "price_note": "Deputy Ministry of Tourism register, 11 Nov 2026 · 5 apartments · 10 beds · Status P"
   }
 ];
