@@ -901,7 +901,10 @@
         "district": "Paphos",
         "kind": "National Forest Park",
         "description": "A protected natural area in north-western Cyprus, known for biodiversity, coastline and trails. It is a National Forest Park within the Natura 2000 network; it is not listed as a UNESCO World Heritage Site and is not confirmed as a UNESCO Biosphere Reserve."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/4d8c9898b5bb88437f053c8b957f47f3.jpg",
+      "image_source_url": "https://www.visitcyprus.com/wp-content/uploads/files/EDEN/EDEN_Cyprus_Routes_12_2014_EN.pdf",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "aphrodite-eco-camping",
@@ -1004,7 +1007,10 @@
         "district": "Paphos",
         "kind": "Nature & mythology",
         "description": "A natural grotto and spring in a shaded setting, associated with the myth of Aphrodite and Adonis. It is a starting point for the Aphrodite and Adonis nature trails. It is not presented as a spa or an authorised swimming area; follow posted signs and Department of Forests guidance."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/1c02df27d352caf7b0780fd631512bf4.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "akamas-blue-lagoon",
@@ -1083,7 +1089,10 @@
         "district": "Paphos",
         "kind": "Nature & hiking",
         "description": "A dramatic narrow gorge in the western part of Paphos district. Check trail conditions and any temporary closures with the Department of Forests before each visit."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/e4695529e9bbf8b60b6165d76397876b.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "akamas-smigies-trail",
