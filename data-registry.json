@@ -4016,7 +4016,10 @@
         }
       },
       "address": "Vasilissis Freiderikis 11, 1066 Λευκωσία",
-      "phone": "+357 94 056670"
+      "phone": "+357 94 056670",
+      "image_url": "https://archello.s3.eu-central-1.amazonaws.com/images/2022/08/25/ekky-studio-architects-ukiyo-listening-bar-bars-archello.1661428959.8666.jpg",
+      "image_source_url": "https://www.ekkystudioarchitects.com/ukiyo",
+      "image_credit": "EKKY Studio Architects / Creative Photo Room"
     },
     {
       "id": "mix-and-malt-nicosia",
@@ -4118,7 +4121,10 @@
         }
       },
       "address": "Afroditis 19, 1060 Λευκωσία",
-      "phone": "+357 22 210306"
+      "phone": "+357 22 210306",
+      "image_url": "https://cyprus.wiz-guide.com/assets/modules/kat/places/202306/3132/photos/gn_mixme.jpg",
+      "image_source_url": "https://cyprus.wiz-guide.com/places/mix-malt/3132",
+      "image_credit": "Wiz Guide"
     },
     {
       "id": "old-powerhouse-nicosia",
