@@ -1000,3 +1000,62 @@ body:has(.hero#home) .site-header .header-search span{
 body:has(.hero#home) .site-header .header-search span::after{
   background:#E8C982!important;
 }
+
+
+/* Clean header controls: one gold magnifier, plain hamburger, text-only language */
+body:has(.hero#home) .site-header .header-search{
+  border:0!important;outline:0!important;box-shadow:none!important;
+  background:transparent!important;border-radius:0!important;
+  width:38px!important;min-width:38px!important;height:42px!important;
+  padding:0!important;display:grid!important;place-items:center!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+body:has(.hero#home) .site-header .header-search span{
+  position:relative!important;display:block!important;
+  width:30px!important;height:30px!important;
+  font-size:0!important;line-height:0!important;
+  border:0!important;outline:0!important;background:transparent!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+}
+body:has(.hero#home) .site-header .header-search span::before{
+  content:""!important;position:absolute!important;
+  width:17px!important;height:17px!important;
+  left:2px!important;top:2px!important;
+  border:3px solid #E8C982!important;border-radius:50%!important;
+  background:transparent!important;
+}
+body:has(.hero#home) .site-header .header-search span::after{
+  content:""!important;position:absolute!important;
+  width:3px!important;height:11px!important;
+  left:22px!important;top:20px!important;
+  border:0!important;border-radius:2px!important;
+  background:#E8C982!important;
+  transform:rotate(-43deg)!important;transform-origin:top center!important;
+}
+body:has(.hero#home) .site-header .menu-btn{
+  border:0!important;outline:0!important;box-shadow:none!important;
+  background:transparent!important;border-radius:0!important;
+  width:40px!important;min-width:40px!important;height:42px!important;
+  padding:0!important;margin:0!important;
+  color:#E8C982!important;-webkit-text-fill-color:#E8C982!important;
+  font-size:0!important;line-height:0!important;
+}
+body:has(.hero#home) .site-header .menu-btn::before{
+  content:"☰"!important;display:block!important;
+  color:#E8C982!important;-webkit-text-fill-color:#E8C982!important;
+  font-size:34px!important;line-height:1!important;font-weight:400!important;
+}
+body:has(.hero#home) .site-header #lang{
+  appearance:none!important;-webkit-appearance:none!important;
+  border:0!important;outline:0!important;box-shadow:none!important;
+  background:transparent!important;border-radius:0!important;
+  width:auto!important;min-width:0!important;height:42px!important;
+  padding:0 4px!important;margin:0!important;
+  color:#E8C982!important;-webkit-text-fill-color:#E8C982!important;
+  font-size:18px!important;font-weight:600!important;
+  text-align:center!important;text-align-last:center!important;
+  text-shadow:none!important;
+}
+body:has(.hero#home) .site-header #lang option{
+  background:#09243A!important;color:#F5DFAD!important;
+}
