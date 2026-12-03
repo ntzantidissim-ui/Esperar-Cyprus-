@@ -634,6 +634,7 @@ function searchNameScore(query,name){
   else if(token.length>=4&&candidate.length>=4&&searchEditDistance(token,candidate)===1)best=Math.max(best,2);
  }if(!best)return 0;score+=best;}return score;
 }
+function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
 function detectarCategoriaBusca(query){
  const q=normalizeSearchText(query);
  const groups=[
@@ -646,7 +647,7 @@ function detectarCategoriaBusca(query){
  ['beach',['beach','beaches','παραλια','παραλιες']],
  ['attraction',['attraction','attractions','sightseeing','αξιοθεατο','αξιοθεατα']]
  ];
- for(const group of groups){for(const term of group[1]){const t=normalizeSearchText(term);if(q===t||q.startsWith(t+' ')||q.endsWith(' '+t)||q.includes(' '+t+' ')){let location=q.replace(t,' ').trim();location=location.replace(' in ',' ').replace(' near ',' ').replace(' at ',' ').replace(' στη ',' ').replace(' στην ',' ').replace(' στο ',' ').trim();return {type:group[0],location};}}}
+ for(const group of groups){for(const term of group[1]){const t=normalizeSearchText(term);if(q===t||q.startsWith(t+' ')||q.endsWith(' '+t)||q.includes(' '+t+' ')){let location=q.replace(t,' ').replace(/\\b(park|parks|in|near|at|the|of|στη|στην|στο|σε)\\b/g,' ').replace(/\\s+/g,' ').trim();return {type:group[0],location};}}}
  return null;
 }
 function matchesSearchCategory(record,type){
