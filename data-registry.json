@@ -5759,7 +5759,10 @@
         "phone": "+357 22 210200"
       },
       "address": "Ledra Street 89, Lefkosia 1011, Λευκωσία",
-      "phone": "+357 22 210200"
+      "phone": "+357 22 210200",
+      "image_url": "https://image-worker.mindtrip.ai/image-resize/format%3Dwebp%2Cw%3D720/https%3A/images.mindtrip.ai/restaurants/0492/ab9b/d86b/a30b/723e/8b9e/7e12/f564",
+      "image_source_url": "https://cyprusen.wiz-guide.com/places/to-anamma-traditional-restaurant/436",
+      "image_credit": "Wiz Guide / Mindtrip"
     },
     {
       "id": "beba-restaurant-nicosia",
@@ -5849,7 +5852,10 @@
         "phone": "+357 22 780555"
       },
       "address": "Μάρκου Δράκου 5, Άγιος Δομέτιος, 2369 Λευκωσία",
-      "phone": "+357 22 780555"
+      "phone": "+357 22 780555",
+      "image_url": "https://www.checkincyprus.com/media/images/FotoJet_38_fwJl2Ph.2e16d0ba.fill-1375x729.jpg",
+      "image_source_url": "https://www.checkincyprus.com/article/80078/to-istorikon-to-taberneio-stathmos-tou-agiou-dometiou-anoigei-kai-deutera-bradu/",
+      "image_credit": "Check In Cyprus"
     },
     {
       "id": "kathodon-nicosia",
@@ -5936,7 +5942,10 @@
         "phone": "+357 22 422002"
       },
       "address": "Νικοκλέους 4, 1011 Λευκωσία",
-      "phone": "+357 22 422002"
+      "phone": "+357 22 422002",
+      "image_url": "https://www.checkincyprus.com/media/images/2195-sitesdefaultfilestsolias_1_AsghClz.width-1920.jpg",
+      "image_source_url": "https://www.checkincyprus.com/venue/2195/tsolias-nicosia/",
+      "image_credit": "Check In Cyprus"
     },
     {
       "id": "stoa-tou-dimitri-nicosia",
@@ -5965,7 +5974,10 @@
         "phone": "+357 22 343030"
       },
       "address": "Λεωφόρος Διγενή Ακρίτα 28, 1045 Λευκωσία",
-      "phone": "+357 22 343030"
+      "phone": "+357 22 343030",
+      "image_url": "https://cyprus.wiz-guide.com/assets/modules/kat/places/201412/421/images/det_stoademetri.jpg",
+      "image_source_url": "https://cyprus.wiz-guide.com/places/stoa-toy-dimitri-i/421",
+      "image_credit": "Wiz Guide"
     },
     {
       "id": "barrio-nicosia",
