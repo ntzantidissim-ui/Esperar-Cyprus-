@@ -379,18 +379,15 @@ At the user's request, the village directory was narrowed to remove low-priority
 - Kato Lefkara — Lefkara craft heritage, historic churches and museums.
 - Kornos — traditional pottery and beekeeping heritage.
 - Platanistasa — nearby UNESCO-listed Stavros tou Agiasmati church.
-- Galata — UNESCO-listed Panagia Podithou church and painted-church heritage.
-- Pera Pedi and Vasa Koilaniou — wine-country visitor interest; Vasa also has local museums and wine heritage.
+- Pera Pedi — wine-country visitor interest.
 - Drouseia — traditional Laona village and Akamas-area visitor base.
 - Miliou — visitor interest linked to the local spa/wellness destination.
 - Steni — rural-life museum and North Paphos visitor route.
 - Xyliatos — nearby dam and nature/picnic setting.
 
-- Omodos, Kakopetria and Platres — major established mountain destinations; their runtime photo aliases remain in place.
+The nine currently unmapped records remain in the data registry. The 25 removed records were deleted from both JSON and CSV and their static homepage cards were removed. All other village records with existing curated photo mappings remain untouched.
 
-The nine currently unmapped records remain in the data registry: Kalavasos, Kato Lefkara, Kornos, Platanistasa, Pera Pedi, Drouseia, Miliou, Steni and Xyliatos. The 25 removed records were deleted from both JSON and CSV and their static homepage cards were removed. All other village records with existing curated photo mappings remain untouched.
-
-Official tourism references used to preserve high-value heritage destinations include Visit Cyprus pages for Lefkara, Kornos and Kalavasos, and the UNESCO church pages for Galata and Platanistasa. The directory now contains 99 village records and 561 total records. This is a content-scope update; it does not by itself confirm live-site rendering or deployment.
+Official tourism references used to preserve high-value heritage destinations include Visit Cyprus pages for Lefkara, Kornos and Kalavasos, and the UNESCO church pages for Galata and Platanistasa. The directory now contains 99 village records and 581 total records. This is a content-scope update; it does not by itself confirm live-site rendering or deployment.
 
 
 ## New curated village photo mappings — 03/12/2026
@@ -399,4 +396,4 @@ Official tourism references used to preserve high-value heritage destinations in
 - **Vasa Koilaniou** — village view by Xaris333, CC BY-SA 4.0; attribution and file-page link are stored with the mapping.
 - **Pachyammos** — coastal view from Pachyammos by Zairon, CC BY-SA 4.0; attribution and file-page link are stored with the mapping.
 
-These three additions reduce the records without curated photos from 12 to 9? No: current exact count is 9 after counting existing aliases and these three mappings. Do not treat the lazy fallback as a verified photograph.
+These three additions bring the curated mapping total to 90 of 99 village records. Nine remain without a curated mapping; the lazy fallback is not treated as a verified photograph.
