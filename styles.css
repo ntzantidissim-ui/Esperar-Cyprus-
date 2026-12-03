@@ -667,3 +667,53 @@ body:has(.hero#home) .taxi-form,body:has(.hero#home) .booking-notice{background:
 body:has(.hero#home) .experience-showcase{background:linear-gradient(120deg,#061629,#102f4b)!important;color:#f4efe4!important}
 body:has(.hero#home) footer{background:#041323!important;color:#d9c99f!important;border-top:1px solid rgba(218,190,130,.35)!important}
 body:has(.hero#home) footer a{color:#e6cf9a!important}
+
+
+/* Accessibility and contrast refinement for city and village detail pages.
+   Keep the warm luxury palette, but make every paragraph comfortably readable. */
+.destination-panel:not([hidden]) .destination-body{
+  color:#26394b!important;
+  background:#fffdf9!important;
+}
+.destination-panel:not([hidden]) .destination-body .lead,
+.destination-panel:not([hidden]) .destination-body p,
+.destination-panel:not([hidden]) .destination-body li,
+.destination-panel:not([hidden]) .destination-body .city-directory-disclaimer,
+.destination-panel:not([hidden]) .destination-body .city-directory-head p,
+.destination-panel:not([hidden]) .destination-body .tourist-information-card p,
+.destination-panel:not([hidden]) .destination-body .city-directory-card p{
+  color:#465568!important;
+  opacity:1!important;
+  -webkit-text-fill-color:#465568!important;
+  line-height:1.75;
+}
+.destination-panel:not([hidden]) .destination-body h2,
+.destination-panel:not([hidden]) .destination-body h3,
+.destination-panel:not([hidden]) .destination-body h4{
+  color:#17364b!important;
+  opacity:1!important;
+  -webkit-text-fill-color:#17364b!important;
+}
+.destination-panel:not([hidden]) .destination-columns article{
+  background:#ffffff!important;
+  border:1px solid #e8dcc8!important;
+  box-shadow:0 8px 24px rgba(13,39,57,.055);
+}
+.destination-panel:not([hidden]) .destination-columns article h3{
+  color:#8a642d!important;
+  -webkit-text-fill-color:#8a642d!important;
+}
+.destination-panel:not([hidden]) .destination-body a:not(.dest-actions a){
+  color:#14566b!important;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.destination-panel:not([hidden]) .destination-body .eyebrow{
+  color:#8a642d!important;
+  -webkit-text-fill-color:#8a642d!important;
+}
+@media(max-width:600px){
+  .destination-panel:not([hidden]) .destination-body p,
+  .destination-panel:not([hidden]) .destination-body li{font-size:16px;line-height:1.75}
+  .destination-panel:not([hidden]) .destination-columns article{padding:20px 18px}
+}
