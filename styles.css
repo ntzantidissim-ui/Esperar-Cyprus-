@@ -654,3 +654,16 @@ body:has(.hero#home) .experience-showcase h2 {
     padding:44px 18px 54px!important;
   }
 }
+
+/* Refined luxury treatment for every homepage section */
+body:has(.hero#home) main{background:#071a2d!important;color:#f4efe4!important}
+body:has(.hero#home) main>.section,body:has(.hero#home) main>.map-section,body:has(.hero#home) main>.nearby-section,body:has(.hero#home) main>.taxi-section,body:has(.hero#home) main>.consular-section,body:has(.hero#home) main>.emergency-section,body:has(.hero#home) main>.city-directory-section{background:linear-gradient(145deg,#102f4b 0%,#0a2239 55%,#071a2d 100%)!important;color:#f4efe4!important;border-color:rgba(218,190,130,.22)!important}
+body:has(.hero#home) main h1,body:has(.hero#home) main h2,body:has(.hero#home) main h3{color:#f3e8cf!important;font-family:'Playfair Display',Georgia,serif!important}
+body:has(.hero#home) main p{color:#c8d1d9!important}
+body:has(.hero#home) main .eyebrow{color:#d9bd80!important;letter-spacing:.16em!important}
+body:has(.hero#home) main .city-card,body:has(.hero#home) main .nearby-card,body:has(.hero#home) main .map-card,body:has(.hero#home) main .consular-box,body:has(.hero#home) main .link-card,body:has(.hero#home) main .mini-grid article{background:linear-gradient(145deg,#123552,#0b2741)!important;color:#f4efe4!important;border:1px solid rgba(218,190,130,.28)!important;border-radius:16px!important;box-shadow:0 16px 38px rgba(0,0,0,.24)!important}
+body:has(.hero#home) main .city-card p,body:has(.hero#home) main .mini-grid p,body:has(.hero#home) main .link-card small{color:#c8d1d9!important}
+body:has(.hero#home) .taxi-form,body:has(.hero#home) .booking-notice{background:#f5f0e5!important;color:#10283e!important;border:1px solid #d5bd87!important}
+body:has(.hero#home) .experience-showcase{background:linear-gradient(120deg,#061629,#102f4b)!important;color:#f4efe4!important}
+body:has(.hero#home) footer{background:#041323!important;color:#d9c99f!important;border-top:1px solid rgba(218,190,130,.35)!important}
+body:has(.hero#home) footer a{color:#e6cf9a!important}
