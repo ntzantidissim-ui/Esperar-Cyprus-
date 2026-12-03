@@ -422,3 +422,17 @@ Each file page was checked for exact subject/context, author, source dimensions 
 - Steni — Commons category exposes only a locator map; no suitable village photograph found.
 
 Current curated mapping count: **94 of 99**. The five remaining entries continue to use the unverified dynamic fallback and must not be reported as completed. No unlicensed or merely approximate image was inserted to force a 99/99 count.
+
+
+
+## Additional source and rights review — 03/12/2026
+
+A second targeted search checked municipal, tourism, archive and community-publisher sources for the five outstanding villages. It found useful exact-place image leads, but **no new image was added**, because the available pages either reserve copyright, include an uploader's non-commercial restriction, or do not state a reusable licence:
+
+- **Kato Lefkara:** Pixabay lists a 5,744 × 2,896 village panorama, but the photographer's profile explicitly says their photographs are not for commercial use. Excluded for this monetized project. The Commons category still contains only a locator map.
+- **Kornos:** the Cyprus University of Technology archive has a historic pottery photograph explicitly identified with Kornos, but its CC BY-NC-SA 4.0 licence is non-commercial. Excluded unless separate written permission is obtained.
+- **Pera Pedi:** the University of Cyprus mills archive lists multiple photographs from the Department of Antiquities photographic archive, and a government water report includes a Pera Pedi Dam image. The pages reviewed did not establish a reusable commercial image licence. Excluded pending permission/rights confirmation.
+- **Drouseia:** the official Community Council website has a dedicated photo gallery, but its footer states that rights are reserved. Pixabay also lists an exact Drouseia stone-houses photograph, but the uploader's profile says their photographs are not for commercial use. Neither was copied.
+- **Steni:** Paphos Life has a recent, exact village-centre drone photograph and further village images, but no reuse licence was stated on the page. Excluded pending permission. Commons still exposes only a locator map for Steni, Paphos.
+
+This pass improves the source trail but does not change the curated mapping count: **94/99**. The five villages remain explicitly outstanding; no map, nearby village, unrelated place or unlicensed photograph has been substituted as a village image.
