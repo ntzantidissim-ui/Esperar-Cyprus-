@@ -267,7 +267,11 @@
           "kind": "Patrimoine historique",
           "description": "Découvrez les rues piétonnes, les bâtiments historiques, les rues commerçantes et les sites culturels de la ville fortifiée et de ses environs."
         }
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Nikosia_old_town.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nikosia_old_town.jpg",
+      "image_credit": "Alehladutska / Wikimedia Commons",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "kourion",
@@ -910,7 +914,11 @@
         "district": "Limassol",
         "kind": "Nature",
         "description": "A mountain destination surrounded by forest, with walking trails and access to natural attractions in the area."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Platres.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Platres.jpg",
+      "image_credit": "Leonid Mamchenkov / Wikimedia Commons",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "akamas-park",
@@ -1186,7 +1194,11 @@
         "district": "Paphos",
         "kind": "Nature trail",
         "description": "A nature trail in the Baths of Aphrodite area, offering views across the peninsula. Check weather conditions and official guidance before hiking."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Aphrodite_Nature_Trail%2C_Cyprus%2C_view_to_Akamas_peninsula_from_Moutti_Tis_Sotiras.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Aphrodite_Nature_Trail,_Cyprus,_view_to_Akamas_peninsula_from_Moutti_Tis_Sotiras.jpg",
+      "image_credit": "Gerda Arendt / Wikimedia Commons",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "nissi-beach",
