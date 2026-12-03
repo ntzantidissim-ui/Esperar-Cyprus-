@@ -397,10 +397,12 @@ const VILLAGE_PHOTOS={
  'village-agios-pavlos-limassol':{image:commonsFile('View of Agios Pavlos, Cyprus (1).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Agios_Pavlos,_Cyprus_(1).jpg'},
  'village-souni-zanakia':{image:commonsFile('View of Souni (3).jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Souni_(3).jpg'},
 };
-VILLAGE_PHOTOS['village-pano-lefkara-village']=VILLAGE_PHOTOS.lefkara;
+VILLAGE_PHOTOS['village-pano-lefkara-village']={image:commonsFile('2022 03 Pano Lefkara 1.jpg'),credit:'Photo: Qasinka · CC0',url:'https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg'};
 VILLAGE_PHOTOS['village-omodos-village']=VILLAGE_PHOTOS.omodos;
 VILLAGE_PHOTOS['village-kakopetria-village']=VILLAGE_PHOTOS.kakopetria;
 VILLAGE_PHOTOS['village-platres-village']=VILLAGE_PHOTOS.platres;
+VILLAGE_PHOTOS['village-vasa-koilaniou']={image:commonsFile('View of Vasa Koilaniou 05.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:View_of_Vasa_Koilaniou_05.jpg'};
+VILLAGE_PHOTOS['village-pachyammos']={image:commonsFile('Pachyammos Blick von Pachyammos 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Pachyammos_Blick_von_Pachyammos_1.jpg'};
 VILLAGE_PHOTOS['village-galata']={image:commonsFile('Galata Blick aus unserem Hotelzimmer am Morgen 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Galata_Blick_aus_unserem_Hotelzimmer_am_Morgen_1.jpg'};
 function renderVillages(records){
  const host=document.querySelector('#villageGrid');if(!host)return;
