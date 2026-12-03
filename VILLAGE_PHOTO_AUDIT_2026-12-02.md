@@ -452,3 +452,11 @@ The curated mapping total is now **95 of 99**. Four village records remain witho
 - **Pera Pedi** now has a curated photograph of its official welcome road sign, taken at the village entrance by Xaris333 (3,096 × 4,128 px), licensed CC BY-SA 4.0. It is labelled explicitly as the village welcome sign, not as a panoramic village view. Source coordinates and author are available on the Commons file page.
 
 Current curated mapping count: **96 of 99**. Three records still lack a suitable, verified commercially reusable exact-place photograph: **Kornos, Drouseia and Steni**. Kornos pottery archive imagery remains excluded where the licence is non-commercial; Drouseia council-gallery rights are reserved; the readily located Steni Paphos images do not expose a reusable licence. No unrelated or misleading image has been used.
+
+
+
+## Verified additional local attraction mapping — 03/12/2026
+
+- **Drouseia** now has a curated image mapping for the **Droushia local rock viewpoint / crag**, photographed by Johnysvo and credited CC0 on the Cyprus Perks place page, which identifies the photo as a Wikimedia Commons image. This is a local viewpoint image, not a village panorama; the mapping and credit label say so explicitly.
+
+Current curated mapping count: **97 of 99**. Two entries remain without a suitable commercially reusable, exact-place photo: **Kornos** and **Steni**. Kornos pottery archive photos located so far carry non-commercial terms; the Steni Paphos material located so far is either a map or has no reusable licence established. A Steni forest photograph that appears in search results belongs to Steni in Greece, not Steni in Paphos, and is excluded.
