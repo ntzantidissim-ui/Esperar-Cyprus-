@@ -751,7 +751,11 @@
         "district": "Famagusta",
         "kind": "Village & tradition",
         "description": "Explore the historic centre, traditional landmarks, windmills and the Folklore Museum / Traditional House."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Paralimni-st-giorgios-old-church.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Paralimni-st-giorgios-old-church.JPG",
+      "image_credit": "Koryakov Yuri / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "troodos-painted-churches",
@@ -1484,7 +1488,11 @@
         "district": "Limassol",
         "kind": "Waterfall",
         "description": "A waterfall about 13 metres high, reached via the Caledonia nature trail. It is a hiking attraction; do not assume that swimming in its pool is permitted or safe."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kalidonia_Waterfall.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kalidonia_Waterfall.JPG",
+      "image_credit": "AlekosCY / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "millomeris-waterfall",
@@ -19785,7 +19793,11 @@
         "district": "Kyrenia",
         "kind": "Historic Castle",
         "description": "A dramatic hilltop castle in the Five Finger Mountains, with stepped courtyards, historic ruins and panoramic views over the north coast."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/St._Hilarion%27s_Castle_Cyprus_1957_01.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:St._Hilarion's_Castle_Cyprus_1957_01.jpg",
+      "image_credit": "Don Christie / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "bandabulya-kyrenia-market",
@@ -19807,7 +19819,11 @@
         "district": "Kyrenia",
         "kind": "Historic Market & Crafts",
         "description": "A restored historic market building in central Kyrenia, now presented as a visitor-oriented market and craft centre with local handmade goods and places to eat."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Bandabulya-1.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bandabulya-1.jpg",
+      "image_credit": "Nicosia Turkish Municipality / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0 (VRT permission confirmed)"
     },
     {
       "id": "round-tower-kyrenia",
