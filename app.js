@@ -607,7 +607,7 @@ function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};doc
 }
 function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function searchCategoryLabel(record,lang){
- const raw=String(record.category||record.kind||'').toLowerCase();
+ const raw=String(record.category||record.listing_type||record.kind||'').toLowerCase();
  const labels={en:{accommodation:'Accommodation',restaurant:'Restaurant',cafe:'Cafe & brunch',nightlife:'Nightlife',beach:'Beach',attraction:'Attraction',experience:'Experience',village:'Village',shop:'Shop',tourist_information_office:'Tourist information',consulate:'Consulate',embassy:'Embassy'},el:{accommodation:'Κατάλυμα',restaurant:'Εστιατόριο',cafe:'Καφέ & brunch',nightlife:'Νυχτερινή ζωή',beach:'Παραλία',attraction:'Αξιοθέατο',experience:'Εμπειρία',village:'Χωριό',shop:'Κατάστημα',tourist_information_office:'Τουριστικές πληροφορίες',consulate:'Προξενείο',embassy:'Πρεσβεία'}};
  const d=labels[lang]||labels.en;
  if(raw.includes('hotel')||raw.includes('accommodation')||raw.includes('lodging'))return d.accommodation;
@@ -639,7 +639,7 @@ function detectarCategoriaBusca(query){
  const groups=[
  ['zoo',['zoo','zoos','animal park','animal parks','farm park','farm parks','wildlife park','ζωολογικος κηπος','ζωολογικοι κηποι']],
  ['waterpark',['water park','water parks','waterpark','waterparks','υδροπαρκο','υδροπαρκα']],
- ['accommodation',['hotel','hotels','accommodation','accommodations','lodging','ξενοδοχειο','ξενοδοχεια','καταλυματα']],
+ ['hotel',['hotel','hotels','ξενοδοχειο','ξενοδοχεια']],\n ['accommodation',['accommodation','accommodations','lodging','guesthouse','guest houses','καταλυματα','διαμονη']],
  ['restaurant',['restaurant','restaurants','εστιατοριο','εστιατορια']],
  ['cafe',['cafe','cafes','coffee shop','coffee shops','καφε','καφετερια']],
  ['nightlife',['nightlife','bar','bars','club','clubs','μπαρ','νυχτερινη ζωη']],
@@ -673,6 +673,14 @@ function matchesSearchCategory(record,type){
  };
  const words=categoryWords[type]||[];
  const categoryMatch=words.some(word=>text.includes(normalizeSearchText(word)));
+ if(type==='hotel'){
+  const hotelFields=normalizeSearchText([
+   record.name,record.title,record.english?.name,record.english?.title,
+   record.classification,record.property_type,record.kind,
+   ...localized
+  ].filter(Boolean).join(' '));
+  return /\\bhotel\\b|\\bhotels\\b|\\bresort\\b|ξενοδοχ/.test(hotelFields);
+ }
  const taxonomyMatch=type==='accommodation'
   ? /accommodation|hotel|lodging|stay|διαμον|καταλυμ|ξενοδοχ/.test(rawCategory)
   : type==='zoo'
