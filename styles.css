@@ -1194,3 +1194,35 @@ body:has(.hero#home) .site-header .nav.open summary{
 .cyprus-history-card .cyprus-history-sources,
 .cyprus-history-card .cyprus-history-sources a{color:#344b53!important}
 .cyprus-history-card .cyprus-history-sources a{text-decoration-thickness:1px!important}
+
+/* 2026-12-03: Safari/iOS text-fill override for Cyprus history readability */
+.cyprus-history-card .eyebrow{
+  color:#8a622b!important;
+  -webkit-text-fill-color:#8a622b!important;
+}
+.cyprus-history-card h2,
+.cyprus-history-card #cyprusHistoryTitle{
+  color:#173b43!important;
+  -webkit-text-fill-color:#173b43!important;
+}
+.cyprus-history-card .cyprus-history-intro,
+.cyprus-history-card .cyprus-history-timeline article p,
+.cyprus-history-card .cyprus-history-fact p{
+  color:#263940!important;
+  -webkit-text-fill-color:#263940!important;
+  opacity:1!important;
+}
+.cyprus-history-card .cyprus-history-timeline article time{
+  color:#87551f!important;
+  -webkit-text-fill-color:#87551f!important;
+}
+.cyprus-history-card .cyprus-history-fact strong{
+  color:#123d4c!important;
+  -webkit-text-fill-color:#123d4c!important;
+}
+.cyprus-history-card .cyprus-history-sources,
+.cyprus-history-card .cyprus-history-sources *,
+.cyprus-history-card .cyprus-history-sources a{
+  color:#344b53!important;
+  -webkit-text-fill-color:#344b53!important;
+}
