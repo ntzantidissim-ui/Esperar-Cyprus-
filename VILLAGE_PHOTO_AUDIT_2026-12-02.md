@@ -436,3 +436,11 @@ A second targeted search checked municipal, tourism, archive and community-publi
 - **Steni:** Paphos Life has a recent, exact village-centre drone photograph and further village images, but no reuse licence was stated on the page. Excluded pending permission. Commons still exposes only a locator map for Steni, Paphos.
 
 This pass improves the source trail but does not change the curated mapping count: **94/99**. The five villages remain explicitly outstanding; no map, nearby village, unrelated place or unlicensed photograph has been substituted as a village image.
+
+
+
+## Verified additional landmark mapping — 03/12/2026
+
+- **Kato Lefkara** now has a curated image mapping for the **Archangel Michael church interior** (a local heritage landmark, not a village panorama). The image is published as CC0 on PxHere, at 4,098 × 2,471 pixels. The site mapping links back to the source page and labels the subject as the church so it is not misrepresented as a village-wide view.
+
+The curated mapping total is now **95 of 99**. Four village records remain without a suitable commercially reusable, exact-place image: Kornos, Pera Pedi, Drouseia and Steni. The earlier Pixabay Kato Lefkara panorama was not used because the photographer's profile states a non-commercial restriction.
