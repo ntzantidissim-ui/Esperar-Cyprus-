@@ -78,11 +78,23 @@ function loadAccommodationPhotos(){
   if("IntersectionObserver"in window){const observer=new IntersectionObserver(entries=>{if(entries.some(x=>x.isIntersecting)){observer.disconnect();run();}},{rootMargin:"180px"});observer.observe(el);}else run();
  });
 }
+function matchesStayCategory(item,category){
+ const text=[item.classification,item.property_type,item.kind,item.title,item.description].filter(Boolean).join(" ").toLocaleLowerCase();
+ const has=re=>re.test(text);
+ if(category==="luxury")return has(/\\b(4|5)[- ]star\\b|\\b(4|5) star\\b|luxury|resort/);
+ if(category==="boutique")return has(/boutique/);
+ if(category==="apartments")return has(/apartment|aparthotel|serviced suite|serviced accommodation|suite/)&&!has(/villa/);
+ if(category==="villas")return has(/villa|holiday home|holiday cottage|tourist villa|tourist village/);
+ if(category==="traditional")return has(/guesthouse|guest house|traditional|agro[- ]hotel|bed ?& ?breakfast/);
+ if(category==="hotel")return has(/hotel/)&&!has(/hotel apartments|hotel apartment|aparthotel|guesthouse|guest house|traditional house/);
+ return true;
+}
 function curatedMatches(){
  const q=$("q").value.trim().toLocaleLowerCase(),type=$("type").value,area=$("area").value;
  return (window.ESPERAR_CURATED_ACCOMMODATION||[]).filter(raw=>{
   const item=localized(raw);
-  if(type&&item.listing_type!==type)return false;
+  if(item.listing_type!=="accommodation")return false;
+  if(type&&!matchesStayCategory(item,type))return false;
   if(area&&!areaMatches(item.area,area))return false;
   if(q&&!([item.title,item.area,item.description,item.address||""].join(" ").toLocaleLowerCase().includes(q)))return false;
   return true;
@@ -98,7 +110,7 @@ function mergeUnique(curated,partner){
  return out;
 }
 function renderCityPicker(){
- const box=$("accommodationCities"),isAccommodation=$("type").value==="accommodation",lang=document.documentElement.lang||"en";
+ const box=$("accommodationCities"),isAccommodation=true,lang=document.documentElement.lang||"en";
  box.hidden=!isAccommodation;
  if(!isAccommodation)return;
  const selected=$("area").value;
@@ -107,21 +119,17 @@ function renderCityPicker(){
 async function load(){
  renderCityPicker();
  const area=$("area").value,type=$("type").value;
- if(type==="accommodation"&&!area){
-  $("resultCount").textContent="";
-  $("results").innerHTML='<p class="empty">'+((document.documentElement.lang||"en")==="el"?"Επίλεξε πρώτα πόλη ή περιοχή για να εμφανιστούν τα ξενοδοχεία και τα καταλύματα.":"Choose a city or area first to view its hotels and accommodation.")+'</p>';
-  return;
- }
+
  const params=new URLSearchParams();params.set("lang",document.documentElement.lang||"en");
  if($("q").value.trim())params.set("q",$("q").value.trim());
- if(type)params.set("type",type);
+ params.set("type","accommodation");
  if(area){params.set("area",area);params.set("area_en",catalogAreaLabels[area]||area);}
  $("results").innerHTML='<p class="empty">'+ui("searching")+'</p>';
  const curated=curatedMatches();let partner=[];
  try{
   const response=await fetch("/api/public/listings?"+params,{headers:{Accept:"application/json"}});
   if(!response.ok)throw new Error(ui("serverError"));
-  const data=await response.json();partner=Array.isArray(data.listings)?data.listings:[];
+  const data=await response.json();partner=Array.isArray(data.listings)?data.listings.filter(x=>x.listing_type==="accommodation"):[];
  }catch(error){
   if(!curated.length){$("resultCount").textContent="";$("results").innerHTML='<p class="empty">'+escapeHtml(error.message)+'</p>';return;}
  }
@@ -138,6 +146,6 @@ $("type").addEventListener("change",load);
 $("area").addEventListener("change",load);
 $("accommodationCities").addEventListener("click",event=>{const button=event.target.closest("[data-city]");if(!button)return;$("area").value=button.dataset.city;load();});
 $("clear").addEventListener("click",()=>{$("q").value="";$("type").value="";$("area").value="";load();});
-const initialType=new URLSearchParams(window.location.search).get("type");if(["accommodation","restaurant","transport","tour","activity","other"].includes(initialType))$("type").value=initialType;
+const initialType=new URLSearchParams(window.location.search).get("type");if(["hotel","luxury","boutique","apartments","villas","traditional"].includes(initialType))$("type").value=initialType;
 applyCatalogAreaLabels();load();
 document.addEventListener("beloved:languagechange",()=>{applyCatalogAreaLabels();load();});
