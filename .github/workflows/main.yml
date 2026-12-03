@@ -38,6 +38,7 @@ jobs:
           node validate-registry.js
           node validate-trip-planner.js
           node validate-city-directory.js
+          node validate-geospatial-readiness.js
 
       - name: Validate English city directory content
         run: |
