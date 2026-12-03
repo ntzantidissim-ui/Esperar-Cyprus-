@@ -486,7 +486,7 @@ app.get("/api/public/content", (req, res) => {
  const records = rows.filter(row => row.status === "published").map(row => {
   const data = JSON.parse(row.data_json);
   const translations = JSON.parse(row.translations_json || "{}");
-  const translated = language !== "auto" ? (translations[language] || {}) : {};
+  const translated = language !== "auto" ? (translations[language] || (language === "en" ? (data.english || {}) : {})) : {};
   return {
    id: row.id, category: row.category,
    name: translated.name || data.name || "",
@@ -496,7 +496,7 @@ app.get("/api/public/content", (req, res) => {
    district: translated.district || data.district || "",
    kind: translated.kind || data.kind || "",
    description: translated.description || data.description || "",
-   source_url: data.source_url || "", map_search: data.map_search || "",
+   source_url: data.source_url || "", map_search: data.map_search || "", image_url: data.image_url || "",
    award: data.award || "", accessibility: data.accessibility || "Δεν αναφέρεται",
    accessibility_status: data.accessibility_status || "not_assessed",
    address: translated.address || data.address || "", phone: data.phone || "", coverage_scope: data.coverage_scope || "",
