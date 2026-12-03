@@ -5,7 +5,7 @@ Current version
 - Six destination guides and a stylized clickable Cyprus map
 - Four village highlights
 - Official transport and Ministry of Foreign Affairs links
-- 19 language options; core interface labels are translated to varying degrees, while full editorial translation remains incomplete
+- 10 approved language options; core interface labels are translated to varying degrees, while full editorial translation remains incomplete
 - Pre-launch status: no live booking requests or payments; public partner applications are disabled by default until the privacy notice and partner terms are ready
 
 Important limitations
