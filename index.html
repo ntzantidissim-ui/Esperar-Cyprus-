@@ -263,7 +263,58 @@
     <p class="ai-disclosure">You are interacting with an assistant preview, not a live AI service. Please do not enter personal or payment information.</p>
   </section>
 </div>
-<script src="favorites.js?v=20261203-search-fix"></script><script src="accommodation-data.js?v=20261203-search-exact"></script><script src="app.js?v=20261203-ai-mobile-fix"></script><script>
+<script src="favorites.js?v=20261203-search-fix"></script><script src="accommodation-data.js?v=20261203-search-exact"></script><script src="app.js?v=20261203-ai-mobile-fix"></script>
+<script>
+/* Functional wiring for the EXISTING header controls only; no extra UI is created. */
+(()=>{
+ const bind=()=>{
+  const menu=document.querySelector('.site-header .menu-btn');
+  const nav=document.querySelector('.site-header .nav');
+  const magnifier=document.querySelector('.site-header .header-search');
+  const hero=document.querySelector('#home.hero');
+  const input=document.querySelector('#searchInput');
+  const run=()=>{
+   if(typeof window.runSearchWhenReady==='function'){window.runSearchWhenReady();return;}
+   if(typeof window.doSearch==='function'){window.doSearch(String(input?.value||'').trim());return;}
+   const q=String(input?.value||'').trim().toLocaleLowerCase();
+   if(!q)return;
+   const items=[...document.querySelectorAll('.listing-card,.place-card,.directory-card,.result-card,[data-searchable]')];
+   let shown=0;
+   items.forEach(el=>{const match=el.textContent.toLocaleLowerCase().includes(q);el.hidden=!match;if(match)shown++;});
+   const results=document.querySelector('#searchResults');
+   if(results){results.hidden=false;results.textContent=shown?shown+' results found':'No matching results found';}
+  };
+  if(menu&&!menu.dataset.functionalWired){
+   menu.dataset.functionalWired='1';
+   menu.addEventListener('click',e=>{
+    e.preventDefault();e.stopImmediatePropagation();
+    if(!nav)return;
+    const opened=!nav.classList.contains('open');
+    nav.classList.toggle('open',opened);
+    menu.setAttribute('aria-expanded',String(opened));
+    menu.setAttribute('aria-label',opened?'Close menu':'Open menu');
+   },true);
+  }
+  if(magnifier&&!magnifier.dataset.functionalWired){
+   magnifier.dataset.functionalWired='1';
+   magnifier.addEventListener('click',e=>{
+    e.preventDefault();e.stopImmediatePropagation();
+    if(!hero||!input)return;
+    const active=hero.classList.contains('search-active');
+    if(active&&input.value.trim()){run();return;}
+    hero.classList.add('search-active');
+    magnifier.setAttribute('aria-expanded','true');
+    input.focus({preventScroll:true});
+   },true);
+  }
+  if(input&&!input.dataset.headerSearchWired){
+   input.dataset.headerSearchWired='1';
+   input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run();}});
+  }
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind,{once:true});else bind();
+})();
+</script><script>
 /* Independent, defensive setup so the return-to-top control works even if another script fails. */
 (()=>{const b=document.getElementById('backToTop');if(!b)return;const refresh=()=>{const visible=window.scrollY>250;b.classList.toggle('is-visible',visible);b.setAttribute('aria-hidden',String(!visible));};window.addEventListener('scroll',refresh,{passive:true});window.addEventListener('pageshow',refresh);b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));refresh();})();
 </script>
