@@ -662,6 +662,16 @@ function matchesSearchArea(record,area){
  const text=normalizeSearchText([record.locality,record.area,record.district,record.address,record.translations&&record.translations.el&&record.translations.el.area].filter(Boolean).join(' '));
  return text.includes(target);
 }
+function searchableRecordText(record){
+ const values=[];const seen=new Set();
+ function walk(value,depth){
+  if(value==null||depth>4)return;
+  if(typeof value==='string'||typeof value==='number'){const text=String(value).trim();if(text.length>1&&text.length<1200&&!/^https?:\\/\\//i.test(text))values.push(text);return;}
+  if(Array.isArray(value)){value.slice(0,100).forEach(item=>walk(item,depth+1));return;}
+  if(typeof value==='object'){if(seen.has(value))return;seen.add(value);Object.entries(value).forEach(([key,item])=>{if(/url|image|photo|source|license|credit|id|slug|coordinates|latitude|longitude/i.test(key))return;walk(item,depth+1);});}
+ }
+ walk(record,0);return normalizeSearchText(values.join(' '));
+}
 function doSearch(queryOverride){
  const input=document.querySelector('#searchInput'),q=String(queryOverride??input?.value??'').trim();
  const host=document.getElementById('searchResults'),hero=document.querySelector('.hero'),cards=[...document.querySelectorAll('.city-card')];
@@ -675,7 +685,13 @@ function doSearch(queryOverride){
   const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));if(seen.has(key))return null;seen.add(key);
   const primary=[r.name,r.title,r.english?.name,...Object.values(r.translations||{}).map(t=>t?.name||t?.title)].filter(Boolean);
   if(intent){if(!matchesSearchCategory(r,intent.type))return null;if(intent.location&&!matchesSearchArea(r,intent.location))return null;return {record:r,score:intent.location?100:50};}
-  const score=Math.max(0,...primary.map(name=>searchNameScore(q,name)));return score>0?{record:r,score}:null;
+  const fullText=searchableRecordText(r);
+  const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name)));
+  const phraseScore=fullText.includes(query)?62:0;
+  const tokens=query.split(' ').filter(Boolean);
+  const tokenScore=tokens.length&&tokens.every(token=>fullText.includes(token))?38:0;
+  const score=Math.max(nameScore,phraseScore,tokenScore);
+  return score>0?{record:r,score}:null;
  }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,30);
  cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
  if(!cityMatches.length)cards.forEach(card=>card.classList.add('hidden-search'));
