@@ -444,3 +444,11 @@ This pass improves the source trail but does not change the curated mapping coun
 - **Kato Lefkara** now has a curated image mapping for the **Archangel Michael church interior** (a local heritage landmark, not a village panorama). The image is published as CC0 on PxHere, at 4,098 × 2,471 pixels. The site mapping links back to the source page and labels the subject as the church so it is not misrepresented as a village-wide view.
 
 The curated mapping total is now **95 of 99**. Four village records remain without a suitable commercially reusable, exact-place image: Kornos, Pera Pedi, Drouseia and Steni. The earlier Pixabay Kato Lefkara panorama was not used because the photographer's profile states a non-commercial restriction.
+
+
+
+## Verified additional photo mapping — 03/12/2026
+
+- **Pera Pedi** now has a curated photograph of its official welcome road sign, taken at the village entrance by Xaris333 (3,096 × 4,128 px), licensed CC BY-SA 4.0. It is labelled explicitly as the village welcome sign, not as a panoramic village view. Source coordinates and author are available on the Commons file page.
+
+Current curated mapping count: **96 of 99**. Three records still lack a suitable, verified commercially reusable exact-place photograph: **Kornos, Drouseia and Steni**. Kornos pottery archive imagery remains excluded where the licence is non-commercial; Drouseia council-gallery rights are reserved; the readily located Steni Paphos images do not expose a reusable licence. No unrelated or misleading image has been used.
