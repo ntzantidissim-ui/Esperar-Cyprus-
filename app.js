@@ -634,42 +634,61 @@ function searchNameScore(query,name){
   else if(token.length>=4&&candidate.length>=4&&searchEditDistance(token,candidate)===1)best=Math.max(best,2);
  }if(!best)return 0;score+=best;}return score;
 }
+function detectarCategoriaBusca(query){
+ const q=normalizeSearchText(query);
+ const groups=[
+ ['zoo',['zoo','zoos','animal park','animal parks','farm park','farm parks','wildlife park','ζωολογικος κηπος','ζωολογικοι κηποι']],
+ ['waterpark',['water park','water parks','waterpark','waterparks','υδροπαρκο','υδροπαρκα']],
+ ['accommodation',['hotel','hotels','accommodation','accommodations','lodging','ξενοδοχειο','ξενοδοχεια','καταλυματα']],
+ ['restaurant',['restaurant','restaurants','εστιατοριο','εστιατορια']],
+ ['cafe',['cafe','cafes','coffee shop','coffee shops','καφε','καφετερια']],
+ ['nightlife',['nightlife','bar','bars','club','clubs','μπαρ','νυχτερινη ζωη']],
+ ['beach',['beach','beaches','παραλια','παραλιες']],
+ ['attraction',['attraction','attractions','sightseeing','αξιοθεατο','αξιοθεατα']]
+ ];
+ for(const group of groups){for(const term of group[1]){const t=normalizeSearchText(term);if(q===t||q.startsWith(t+' ')||q.endsWith(' '+t)||q.includes(' '+t+' ')){let location=q.replace(t,' ').trim();location=location.replace(' in ',' ').replace(' near ',' ').replace(' at ',' ').replace(' στη ',' ').replace(' στην ',' ').replace(' στο ',' ').trim();return {type:group[0],location};}}}
+ return null;
+}
+function matchesSearchCategory(record,type){
+ const s=normalizeSearchText([record.category,record.kind,record.listing_type,record.classification,record.name,record.title].filter(Boolean).join(' '));
+ const words={zoo:['zoo','animal','camel','farm park','wildlife','ζωολογ','ζωα','καμηλ','φαρμα'],waterpark:['water park','watermania','waterworld','aphrodite waterpark','υδροπαρκ'],accommodation:['hotel','accommodation','lodging','ξενοδοχ','καταλυμ'],restaurant:['restaurant','taverna','εστιατορ','ταβερν'],cafe:['cafe','coffee','brunch','καφε'],nightlife:['nightlife','bar','club','lounge','pub','μπαρ','νυχτεριν'],beach:['beach','shore','coast','παραλι'],attraction:['attraction','sight','museum','archaeolog','monument','αξιοθεατ','μουσει','αρχαιολογ']};
+ return (words[type]||[]).some(word=>s.includes(word));
+}
+function matchesSearchArea(record,area){
+ if(!area)return true;const q=normalizeSearchText(area);
+ const names=[...cities.flatMap(city=>[city.name,cityEnglishNames[city.id]||'',...cityAliases(city.id)]),'Famagusta','Ammochostos','Αμμόχωστος'].map(normalizeSearchText);
+ const target=names.find(name=>name&&(name===q||q===name||q.includes(name)||name.includes(q)));
+ if(!target)return false;
+ const text=normalizeSearchText([record.locality,record.area,record.district,record.address,record.translations&&record.translations.el&&record.translations.el.area].filter(Boolean).join(' '));
+ return text.includes(target);
+}
 function doSearch(queryOverride){
  const input=document.querySelector('#searchInput'),q=String(queryOverride??input?.value??'').trim();
  const host=document.getElementById('searchResults'),hero=document.querySelector('.hero'),cards=[...document.querySelectorAll('.city-card')];
  if(!q){if(host){host.hidden=true;host.innerHTML='';}hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));return;}
  const query=normalizeSearchText(q);if(!query)return;
  const lang=document.documentElement.lang||'en',isGreek=lang==='el';
+ const intent=detectarCategoriaBusca(q);
  const cityMatches=cities.filter(c=>[c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id)].map(normalizeSearchText).some(name=>name===query||name.startsWith(query)));
  const allRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[]),...(window.ESPERAR_CURATED_ACCOMMODATION||[])],seen=new Set();
  const matches=allRecords.map(r=>{
   const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));if(seen.has(key))return null;seen.add(key);
   const primary=[r.name,r.title,r.english?.name,...Object.values(r.translations||{}).map(t=>t?.name||t?.title)].filter(Boolean);
-  const searchable=[...primary,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.phone,r.email,r.website,r.map_search,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>Object.values(t||{}))].filter(Boolean).join(' ');
-  const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name)));
-  // Match the actual listing name only; descriptions and city text must never create unrelated hits.
-  return nameScore>0?{record:r,score:nameScore}:null;
- }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,20);
+  if(intent){if(!matchesSearchCategory(r,intent.type))return null;if(intent.location&&!matchesSearchArea(r,intent.location))return null;return {record:r,score:intent.location?100:50};}
+  const score=Math.max(0,...primary.map(name=>searchNameScore(q,name)));return score>0?{record:r,score}:null;
+ }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,30);
  cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
  if(!cityMatches.length)cards.forEach(card=>card.classList.add('hidden-search'));
  const recordItems=matches.map(({record:r})=>{
   const name=r.name||r.title||r.english?.name||'Place',place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
   const category=searchCategoryLabel(r,lang),mapQuery=[name,r.address,place,'Cyprus'].filter(Boolean).join(', ');
-  const url=String(r.website||r.url||''),hasUrl=url.startsWith('https://')||url.startsWith('http://');
+  const url=String(r.website||r.website_url||r.url||''),hasUrl=url.startsWith('https://')||url.startsWith('http://');
   const action=hasUrl?url:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery);
   const actionLabel=hasUrl?(isGreek?'Ιστότοπος ↗':'Website ↗'):'Google Maps ↗';
   return '<a class="search-result-item" href="'+escapeHTML(action)+'" target="_blank" rel="noopener noreferrer"><strong>'+escapeHTML(name)+'</strong><span>'+escapeHTML([category,place].filter(Boolean).join(' · '))+'</span><b>'+actionLabel+'</b></a>';
  }).join('');
  const cityItems=cityMatches.map(c=>'<button type="button" class="search-result-item search-city-result" data-search-city="'+escapeHTML(c.id)+'"><strong>'+escapeHTML(cityText(c,'name'))+'</strong><span>'+escapeHTML(c.type||'Destination')+'</span><b>'+(isGreek?'Άνοιγμα οδηγού':'Open guide')+' ↗</b></button>').join('');
- if(host){
-  const title=isGreek?'Αποτελέσματα αναζήτησης':'Search results',mapLabel=isGreek?'Αναζήτηση στο Google Maps':'Search on Google Maps';
-  const results=recordItems+cityItems,google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+mapLabel+' ↗</a>';
-  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(results||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε ακριβής ή κοντινή καταχώριση στον οδηγό.':'No exact or close match was found in the guide.')+'</p>')+google;
-  host.hidden=false;hero?.classList.add('search-open');
-  host.querySelectorAll('[data-search-city]').forEach(button=>button.addEventListener('click',()=>{openCity(button.dataset.searchCity);host.hidden=true;hero?.classList.remove('search-open');}));
-  host.querySelector('#closeSearchResults')?.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));});
-  host.scrollIntoView({behavior:'smooth',block:'nearest'});
- }
+ if(host){const title=isGreek?'Αποτελέσματα αναζήτησης':'Search results',mapLabel=isGreek?'Αναζήτηση στο Google Maps':'Search on Google Maps';const results=recordItems+cityItems;const google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+mapLabel+' ↗</a>';host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(results||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε σχετική καταχώριση στον οδηγό.':'No relevant listing was found in the guide.')+'</p>')+google;host.hidden=false;hero?.classList.add('search-open');host.querySelectorAll('[data-search-city]').forEach(button=>button.addEventListener('click',()=>{openCity(button.dataset.searchCity);host.hidden=true;hero?.classList.remove('search-open');}));host.querySelector('#closeSearchResults')?.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));});host.scrollIntoView({behavior:'smooth',block:'nearest'});}
 }
 function runSearchWhenReady(){
  const input=document.getElementById('searchInput');
