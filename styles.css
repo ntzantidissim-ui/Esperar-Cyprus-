@@ -922,3 +922,42 @@ body:has(.hero#home) .site-header .menu-btn{
  body:has(.hero#home) .site-header #lang{right:9%!important;width:145px!important}
  body:has(.hero#home) .site-header .header-search{right:23%!important}
 }
+
+
+/* Mobile header final arrangement: hamburger at far LEFT; search + language on RIGHT */
+@media(max-width:600px){
+ body:has(.hero#home) .site-header .menu-btn{
+   position:absolute!important;
+   left:4px!important;right:auto!important;
+   width:40px!important;min-width:40px!important;height:42px!important;
+   display:grid!important;place-items:center!important;
+   margin:0!important;padding:0!important;
+   color:#f0d79d!important;-webkit-text-fill-color:#f0d79d!important;
+   border:1.5px solid #e8c982!important;border-radius:50%!important;
+   background:rgba(4,22,39,.72)!important;
+ }
+ body:has(.hero#home) .site-header #lang{
+   position:absolute!important;
+   left:auto!important;right:8px!important;
+   width:120px!important;min-width:120px!important;height:42px!important;
+   margin:0!important;padding:0 8px!important;
+   color:#f0d79d!important;-webkit-text-fill-color:#f0d79d!important;
+   border:1.5px solid #e8c982!important;border-radius:28px!important;
+   background:rgba(4,22,39,.72)!important;
+ }
+ body:has(.hero#home) .site-header .header-search{
+   position:absolute!important;
+   left:auto!important;right:136px!important;
+   width:38px!important;min-width:38px!important;height:42px!important;
+   display:grid!important;place-items:center!important;
+   margin:0!important;padding:0!important;
+   color:#f0d79d!important;-webkit-text-fill-color:#f0d79d!important;
+   border:1.5px solid #e8c982!important;border-radius:50%!important;
+   background:rgba(4,22,39,.72)!important;
+ }
+}
+@media(min-width:601px){
+ body:has(.hero#home) .site-header .menu-btn{left:2%!important;right:auto!important}
+ body:has(.hero#home) .site-header #lang{right:2%!important}
+ body:has(.hero#home) .site-header .header-search{right:19%!important}
+}
