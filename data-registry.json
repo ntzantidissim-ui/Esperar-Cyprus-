@@ -154,7 +154,10 @@
           "kind": "Archéologie",
           "description": "Le plus grand musée archéologique de l’île. Ses collections retracent la culture chypriote de la période néolithique au début de l’époque byzantine."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/85b62d4a27ea43297eb1ab349b6e06c6.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "leventis-museum",
@@ -187,7 +190,10 @@
           "kind": "Histoire",
           "description": "Découvrez l’histoire de Nicosie, de la préhistoire à nos jours, à travers des collections, des cartes, des documents, des œuvres d’art et des costumes."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/ee842e3019fee30e4ca87cc93974d54b.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "nicosia-walls",
@@ -220,7 +226,10 @@
           "kind": "Monument historique",
           "description": "Les fortifications historiques et l’une des principales portes de la vieille ville sont des lieux incontournables pour découvrir la Nicosie historique."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/bd3346ba561b5b55180dd1441a09d1ee.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "nicosia-old-town",
