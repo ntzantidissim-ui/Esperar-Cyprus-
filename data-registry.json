@@ -3593,7 +3593,10 @@
         "district": "Famagusta",
         "kind": "Museum & underwater art",
         "description": "An underwater sculpture museum off the coast of Ayia Napa, designed as an artificial reef and accessible to divers and snorkellers subject to sea conditions and suitable experience."
-      }
+      },
+      "image_url": "https://musan.com.cy/wp-content/uploads/2025/03/th-mus-1.jpg",
+      "image_source_url": "https://musan.com.cy/",
+      "image_credit": "MUSAN – Museum of Underwater Sculpture Ayia Napa"
     },
     {
       "id": "cape-greco-sea-caves",
@@ -3617,7 +3620,10 @@
         "district": "Famagusta",
         "kind": "Nature",
         "description": "Coastal caves and rock formations along the Cape Greco shoreline. Access and sea conditions vary; do not jump or enter the water where signs or conditions make it unsafe."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/463052dad9377fe2445d3b1bfb5f62a3.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/cape-gkreko-national-forest-park/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "akrotiri-salt-lake",
