@@ -2,7 +2,7 @@
 
 ## Scope and caution
 
-This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The original scan identified static village fallback cards in `index.html`, village records in `data-registry.json`, and explicit photo background rules in `styles.css`. A follow-up inspection of `app.js` confirmed that the homepage replaces the static fallback grid with the 124 registry records after the registry loads, merges published CMS records by stable ID, uses curated photo mappings for some villages, and lazily searches Wikimedia Commons for cards without a curated mapping. The dynamic lookup is not proof that a photo was found or that it depicts the correct village. No live rendered visual or complete legal audit has yet been performed.
+This is a **code-level audit**, not a full visual or legal approval. The current homepage loads village records from `data-registry.json`, applies curated image mappings from `VILLAGE_PHOTOS` in `app.js`, and uses a Wikimedia Commons lookup only when a village has no curated mapping. The dynamic lookup is not proof that a suitable image was found or that it depicts the exact village. No full live browser review of all 99 cards has yet been completed.
 
 ## Current code-level counts — 2026-12-03
 
@@ -14,9 +14,11 @@ This is a **code-level baseline**, not a visual or legal approval. The source fi
 
 The homepage replaces its fallback village grid with registry records after a successful registry load. The counts above were recalculated from the current `data-registry.json` and `VILLAGE_PHOTOS` mapping in `app.js`, including stable aliases.
 
-## Explicit photo rules found
+## Legacy static fallback photo rules (historical snapshot)
 
-- **Pano Lefkara** (`lefkara`): "https://commons.wikimedia.org/wiki/Special:FilePath/Lefkara%20-%20Street.jpg?width=1200" — no visible credit link in the card HTML
+The following entries describe earlier CSS/static fallback rules and should not be confused with the current runtime map. The runtime `VILLAGE_PHOTOS` mappings and their credits are authoritative for registry-backed cards.
+
+- **Pano Lefkara** (`lefkara`): now uses `2022 03 Pano Lefkara 1.jpg` by Qasinka (CC0 1.0), with a stable registry-ID mapping and attribution metadata.
 - **Omodos** (`omodos`): "https://commons.wikimedia.org/wiki/Special:FilePath/Omodos%20Village%2C%20Cyprus%20-%20panoramio.jpg?width=1200" — no visible credit link in the card HTML
 - **Kakopetria** (`kakopetria`): "https://commons.wikimedia.org/wiki/Special:FilePath/Kakopetria%20village%20and%20Troodos%20Mountains%20in%20the%20background%20Republic%20of%20Cyprus.jpg?width=1200" — no visible credit link in the card HTML
 - **Platres** (`platres`): "https://commons.wikimedia.org/wiki/Special:FilePath/Platres.jpg?width=1200" — no visible credit link in the card HTML
