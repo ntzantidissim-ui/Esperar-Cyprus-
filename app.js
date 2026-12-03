@@ -650,34 +650,49 @@ function detectarCategoriaBusca(query){
  return null;
 }
 function matchesSearchCategory(record,type){
- // Include reviewed names and keywords in every supported language.
- const localizedNames=Object.values(record.translations||{}).flatMap(t=>[t?.name,t?.title,t?.kind,t?.description]);
- const englishFields=record.english&&typeof record.english==='object'?Object.values(record.english):[];
- const keywordFields=Array.isArray(record.keywords)?record.keywords:[];
- const s=normalizeSearchText([
-  record.category,record.kind,record.listing_type,record.classification,
+ // Match the listing taxonomy and searchable labels in every supported language.
+ const localized=Object.values(record.translations||{}).flatMap(t=>t&&typeof t==='object'?Object.values(t):[]);
+ const english=record.english&&typeof record.english==='object'?Object.values(record.english):[];
+ const keywords=Array.isArray(record.keywords)?record.keywords:[];
+ const tags=Array.isArray(record.tags)?record.tags:[];
+ const rawCategory=normalizeSearchText([record.category,record.listing_type,record.classification,record.type,record.subcategory,record.kind].filter(Boolean).join(' '));
+ const text=normalizeSearchText([
   record.name,record.title,record.english?.name,record.english?.title,
-  ...localizedNames,...englishFields,...keywordFields
+  ...localized,...english,...keywords,...tags,
+  record.description,record.short_description,record.coverage_scope
  ].filter(Boolean).join(' '));
- const words={
-  zoo:['zoo','zoos','zoological','zoological park','animal park','animal parks','animal','animals','camel','farm park','wildlife','wildlife park','ζωολογ','ζωα','καμηλ','φαρμα'],
+ const categoryWords={
+  zoo:['zoo','zoos','zoological','zoological park','animal park','animal parks','animal','animals','camel park','farm park','wildlife park','wildlife','ζωολογ','ζωα','καμηλ','παρκο ζωων'],
   waterpark:['water park','water parks','waterpark','waterparks','watermania','waterworld','aphrodite waterpark','υδροπαρκ'],
-  accommodation:['hotel','hotels','accommodation','lodging','ξενοδοχ','καταλυμ'],
-  restaurant:['restaurant','restaurants','taverna','εστιατορ','ταβερν'],
-  cafe:['cafe','cafes','coffee','brunch','καφε'],
+  accommodation:['hotel','hotels','hotel resort','resort hotel','accommodation','accommodations','lodging','guesthouse','guest house','apartment','villa','ξενοδοχ','καταλυμ','διαμον'],
+  restaurant:['restaurant','restaurants','taverna','tavern','eatery','εστιατορ','ταβερν'],
+  cafe:['cafe','cafes','coffee','coffee shop','brunch','καφε'],
   nightlife:['nightlife','bar','bars','club','clubs','lounge','pub','μπαρ','νυχτεριν'],
   beach:['beach','beaches','shore','coast','παραλι'],
-  attraction:['attraction','attractions','sight','sights','museum','archaeolog','monument','αξιοθεατ','μουσει','αρχαιολογ']
+  attraction:['attraction','attractions','sight','sights','museum','archaeolog','monument','landmark','αξιοθεατ','μουσει','αρχαιολογ']
  };
- return (words[type]||[]).some(word=>s.includes(normalizeSearchText(word)));
+ const words=categoryWords[type]||[];
+ const categoryMatch=words.some(word=>text.includes(normalizeSearchText(word)));
+ const taxonomyMatch=type==='accommodation'
+  ? /accommodation|hotel|lodging|stay|διαμον|καταλυμ|ξενοδοχ/.test(rawCategory)
+  : type==='zoo'
+   ? /zoo|animal|wildlife|family|experience|attraction/.test(rawCategory)&&categoryMatch
+   : rawCategory.includes(normalizeSearchText(type));
+ return categoryMatch||taxonomyMatch;
 }
 function matchesSearchArea(record,area){
- if(!area)return true;const q=normalizeSearchText(area);
- const names=[...cities.flatMap(city=>[city.name,cityEnglishNames[city.id]||'',...cityAliases(city.id)]),'Famagusta','Ammochostos','Αμμόχωστος'].map(normalizeSearchText);
- const target=names.find(name=>name&&(name===q||q===name||q.includes(name)||name.includes(q)));
+ if(!area)return true;
+ const q=normalizeSearchText(area);
+ const cityEntries=cities.flatMap(city=>[city.name,cityEnglishNames[city.id]||'',...cityAliases(city.id)].map(normalizeSearchText).filter(Boolean));
+ const target=cityEntries.find(name=>name===q||q===name||q.includes(name)||name.includes(q));
  if(!target)return false;
- const text=normalizeSearchText([record.locality,record.area,record.district,record.address,record.translations&&record.translations.el&&record.translations.el.area].filter(Boolean).join(' '));
- return text.includes(target);
+ const areaText=normalizeSearchText([
+  record.locality,record.area,record.district,record.address,record.coverage_scope,
+  record.english?.locality,record.english?.district,record.english?.address,record.english?.coverage_scope,
+  record.translations?.el?.locality,record.translations?.el?.district,record.translations?.el?.area,
+  ...Object.values(record.translations||{}).flatMap(t=>t&&typeof t==='object'?[t.locality,t.district,t.area,t.address,t.coverage_scope]:[])
+ ].filter(Boolean).join(' '));
+ return areaText.includes(target);
 }
 function searchableRecordText(record){
  const values=[];const seen=new Set();
@@ -701,13 +716,19 @@ function doSearch(queryOverride){
  const matches=allRecords.map(r=>{
   const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));if(seen.has(key))return null;seen.add(key);
   const primary=[r.name,r.title,r.english?.name,...Object.values(r.translations||{}).map(t=>t?.name||t?.title)].filter(Boolean);
-  if(intent){if(!matchesSearchCategory(r,intent.type))return null;if(intent.location&&!matchesSearchArea(r,intent.location))return null;return {record:r,score:intent.location?100:50};}
   const fullText=searchableRecordText(r);
   const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name)));
-  const phraseScore=fullText.includes(query)?62:0;
   const tokens=query.split(' ').filter(Boolean);
-  const tokenScore=tokens.length&&tokens.every(token=>fullText.includes(token))?38:0;
-  const score=Math.max(nameScore,phraseScore,tokenScore);
+  const phraseScore=fullText.includes(query)?72:0;
+  const tokenScore=tokens.length&&tokens.every(token=>fullText.includes(token))?46:0;
+  const fuzzyTokenScore=tokens.length&&tokens.every(token=>fullText.split(' ').some(word=>word.startsWith(token)||token.length>=4&&word.length>=4&&searchEditDistance(token,word)===1))?28:0;
+  if(intent){
+   const categoryMatch=matchesSearchCategory(r,intent.type);
+   if(!categoryMatch)return null;
+   if(intent.location&&!matchesSearchArea(r,intent.location))return null;
+   return {record:r,score:180+nameScore+phraseScore+tokenScore};
+  }
+  const score=Math.max(nameScore,phraseScore,tokenScore,fuzzyTokenScore);
   return score>0?{record:r,score}:null;
  }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,30);
  cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
