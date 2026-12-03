@@ -988,3 +988,15 @@ body:has(.hero#home) .site-header .header-search span::after{
    background:transparent!important;
  }
 }
+
+
+/* Final magnifier color: champagne gold to match language and menu */
+body:has(.hero#home) .site-header .header-search,
+body:has(.hero#home) .site-header .header-search span{
+  color:#E8C982!important;
+  -webkit-text-fill-color:#E8C982!important;
+  border-color:#E8C982!important;
+}
+body:has(.hero#home) .site-header .header-search span::after{
+  background:#E8C982!important;
+}
