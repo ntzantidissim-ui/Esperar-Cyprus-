@@ -25,7 +25,7 @@ function render(){
   const mapQuery=r.map_search||[name,address,locality,'Cyprus'].filter(Boolean).join(', ');
   const phone=r.phone?'<a href="tel:'+esc(String(r.phone).replace(/[^+0-9]/g,''))+'">Call venue</a>':'';
   const website=r.source_url?'<a href="'+esc(r.source_url)+'" target="_blank" rel="noopener noreferrer">Venue / source ↗</a>':'';
-  return '<article class="food-card"><div class="food-card-top"><span class="food-kind">'+esc(kind)+'</span><span class="food-district">'+esc(field(r,'district')||r.district||'')+'</span></div><h2>'+esc(name)+'</h2><p class="food-location">📍 '+esc(locality)+'</p><p>'+esc(desc)+'</p>'+(address?'<p>'+esc(address)+'</p>':'')+(notes?'<p>'+esc(notes)+'</p>':'')+'<div class="food-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>'+phone+website+'</div></article>';
+  return '<article class="food-card">'+(r.image_url?'<img class="food-card-image" src="'+esc(r.image_url)+'" alt="'+esc(name)+'" loading="lazy" decoding="async">':'')+'<div class="food-card-top"><span class="food-kind">'+esc(kind)+'</span><span class="food-district">'+esc(field(r,'district')||r.district||'')+'</span></div><h2>'+esc(name)+'</h2><p class="food-location">📍 '+esc(locality)+'</p><p>'+esc(desc)+'</p>'+(address?'<p>'+esc(address)+'</p>':'')+(notes?'<p>'+esc(notes)+'</p>':'')+'<div class="food-actions"><a href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery)+'" target="_blank" rel="noopener noreferrer">Google Maps ↗</a>'+phone+website+'</div></article>';
  }).join(''):'<p class="food-empty">No places match these filters. Try another search or clear the filters.</p>';
 }
 async function init(){
