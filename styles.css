@@ -1120,3 +1120,25 @@ body:has(.hero#home) .site-header .nav.open summary{
 .varosha-source-links{margin:14px 0 0;color:#66716f;font-size:13px;line-height:1.8}
 @media(max-width:700px){.dest-photo-gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.dest-photo-gallery-grid img{height:150px}.dest-photo-gallery-grid figure:first-child{grid-column:1/-1}.dest-photo-gallery-grid figure:first-child img{height:210px}}
 @media(max-width:420px){.dest-photo-gallery-grid img{height:125px}}
+
+/* Accessible, compact expandable Cyprus history control + strong contrast */
+.cyprus-history-section{padding:18px 0 24px}
+.cyprus-history-accordion{max-width:1120px;margin:0 auto}
+.cyprus-history-toggle{display:flex;align-items:center;gap:12px;min-height:64px;padding:17px 22px;border:1px solid rgba(185,145,83,.55);border-radius:16px;background:#fffefa;color:#173b43;font-size:clamp(16px,2vw,19px);font-weight:800;letter-spacing:.01em;cursor:pointer;list-style:none;box-shadow:0 6px 20px rgba(20,42,49,.07)}
+.cyprus-history-toggle::-webkit-details-marker{display:none}
+.cyprus-history-toggle::marker{content:""}
+.cyprus-history-toggle-icon{color:#a87938;font-size:22px;line-height:1}
+.cyprus-history-chevron{margin-left:auto;color:#8b672f;font-size:25px;line-height:1;transition:transform .2s ease}
+.cyprus-history-accordion[open] .cyprus-history-chevron{transform:rotate(180deg)}
+.cyprus-history-toggle:hover{border-color:#b68b4d;background:#f8f5ed}
+.cyprus-history-toggle:focus-visible{outline:3px solid #b68b4d;outline-offset:3px}
+.cyprus-history-card{margin-top:12px;color:#344b53;background:#fffefa}
+.cyprus-history-card h2{color:#173b43!important}
+.cyprus-history-intro{color:#40545c!important}
+.cyprus-history-timeline article{background:#fff!important}
+.cyprus-history-timeline time{color:#875a25!important}
+.cyprus-history-timeline p,.cyprus-history-current{color:#40545c!important}
+.cyprus-history-fact strong{color:#123d4c!important}
+.cyprus-history-fact p{color:#40545c!important}
+.cyprus-history-sources{color:#4d5d62!important}
+@media(max-width:650px){.cyprus-history-section{padding:14px 0 20px}.cyprus-history-toggle{min-height:58px;padding:15px 17px;border-radius:14px}.cyprus-history-card{margin-top:10px}}
