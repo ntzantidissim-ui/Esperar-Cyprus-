@@ -961,3 +961,30 @@ body:has(.hero#home) .site-header .menu-btn{
  body:has(.hero#home) .site-header #lang{right:2%!important}
  body:has(.hero#home) .site-header .header-search{right:19%!important}
 }
+
+
+/* Header icon cleanup: exactly one white magnifier, no circular button outline */
+body:has(.hero#home) .site-header .header-search{
+  border:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+  background:transparent!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body:has(.hero#home) .site-header .header-search span{
+  border:3px solid #fff!important;
+  background:transparent!important;
+  color:#fff!important;
+  -webkit-text-fill-color:#fff!important;
+}
+body:has(.hero#home) .site-header .header-search span::after{
+  background:#fff!important;
+}
+@media(max-width:600px){
+ body:has(.hero#home) .site-header .header-search{
+   right:136px!important;width:38px!important;min-width:38px!important;
+   border:0!important;border-radius:0!important;
+   background:transparent!important;
+ }
+}
