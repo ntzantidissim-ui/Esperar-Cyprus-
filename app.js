@@ -650,9 +650,26 @@ function detectarCategoriaBusca(query){
  return null;
 }
 function matchesSearchCategory(record,type){
- const s=normalizeSearchText([record.category,record.kind,record.listing_type,record.classification,record.name,record.title].filter(Boolean).join(' '));
- const words={zoo:['zoo','animal','camel','farm park','wildlife','ζωολογ','ζωα','καμηλ','φαρμα'],waterpark:['water park','watermania','waterworld','aphrodite waterpark','υδροπαρκ'],accommodation:['hotel','accommodation','lodging','ξενοδοχ','καταλυμ'],restaurant:['restaurant','taverna','εστιατορ','ταβερν'],cafe:['cafe','coffee','brunch','καφε'],nightlife:['nightlife','bar','club','lounge','pub','μπαρ','νυχτεριν'],beach:['beach','shore','coast','παραλι'],attraction:['attraction','sight','museum','archaeolog','monument','αξιοθεατ','μουσει','αρχαιολογ']};
- return (words[type]||[]).some(word=>s.includes(word));
+ // Include reviewed names and keywords in every supported language.
+ const localizedNames=Object.values(record.translations||{}).flatMap(t=>[t?.name,t?.title,t?.kind,t?.description]);
+ const englishFields=record.english&&typeof record.english==='object'?Object.values(record.english):[];
+ const keywordFields=Array.isArray(record.keywords)?record.keywords:[];
+ const s=normalizeSearchText([
+  record.category,record.kind,record.listing_type,record.classification,
+  record.name,record.title,record.english?.name,record.english?.title,
+  ...localizedNames,...englishFields,...keywordFields
+ ].filter(Boolean).join(' '));
+ const words={
+  zoo:['zoo','zoos','zoological','zoological park','animal park','animal parks','animal','animals','camel','farm park','wildlife','wildlife park','ζωολογ','ζωα','καμηλ','φαρμα'],
+  waterpark:['water park','water parks','waterpark','waterparks','watermania','waterworld','aphrodite waterpark','υδροπαρκ'],
+  accommodation:['hotel','hotels','accommodation','lodging','ξενοδοχ','καταλυμ'],
+  restaurant:['restaurant','restaurants','taverna','εστιατορ','ταβερν'],
+  cafe:['cafe','cafes','coffee','brunch','καφε'],
+  nightlife:['nightlife','bar','bars','club','clubs','lounge','pub','μπαρ','νυχτεριν'],
+  beach:['beach','beaches','shore','coast','παραλι'],
+  attraction:['attraction','attractions','sight','sights','museum','archaeolog','monument','αξιοθεατ','μουσει','αρχαιολογ']
+ };
+ return (words[type]||[]).some(word=>s.includes(normalizeSearchText(word)));
 }
 function matchesSearchArea(record,area){
  if(!area)return true;const q=normalizeSearchText(area);
