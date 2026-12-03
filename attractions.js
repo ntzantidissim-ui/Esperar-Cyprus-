@@ -382,7 +382,12 @@ const PLACE_PHOTO_QUERIES={
  'mesa-potamos-waterfall':'Mesa Potamos Waterfall Cyprus',
  'musan-underwater-museum':'MUSAN underwater sculpture museum Ayia Napa Cyprus',
  'cape-greco-sea-caves':'Cape Greco sea caves Ayia Napa Cyprus',
- 'akrotiri-salt-lake':'Akrotiri Salt Lake Limassol Cyprus'
+ 'akrotiri-salt-lake':'Akrotiri Salt Lake Limassol Cyprus',
+ 'kyrenia-castle-shipwreck-museum':'Kyrenia Castle Shipwreck Museum harbour Cyprus',
+ 'bellapais-abbey-kyrenia':'Bellapais Abbey Gothic monastery Cyprus',
+ 'st-hilarion-castle-kyrenia':'St Hilarion Castle Kyrenia Mountains Cyprus',
+ 'bandabulya-kyrenia-market':'Bandabulya Old Market Kyrenia Cyprus',
+ 'round-tower-kyrenia':'Round Tower Kyrenia Old Town Cyprus'
 };
 function render(){
  const q=normalize($('search').value.trim()),district=$('district').value,locality=$('locality').value,kind=$('kind').value;
