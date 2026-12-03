@@ -822,3 +822,40 @@ body:has(.hero#home) footer a{color:#e6cf9a!important}
   .emergency-disclaimer{font-size:15px;line-height:1.7}
   .emergency-number-card{padding:20px 18px}
 }
+
+
+/* Visible, functional top-right controls matching the approved header reference */
+body:has(.hero#home) .site-header .header-search,
+body:has(.hero#home) .site-header #lang,
+body:has(.hero#home) .site-header .menu-btn{
+  visibility:visible!important;opacity:1!important;z-index:120!important;
+  color:#fff!important;background:rgba(5,25,43,.12)!important;
+  border:1px solid rgba(255,255,255,.82)!important;
+  box-shadow:none!important;backdrop-filter:blur(4px);
+}
+body:has(.hero#home) .site-header .header-search{
+  left:auto!important;right:30%!important;width:44px!important;height:44px!important;
+  display:grid!important;place-items:center!important;border-radius:50%!important;
+  font-size:32px!important;line-height:1!important;padding:0!important;
+}
+body:has(.hero#home) .site-header .header-search span{
+  color:#fff!important;font-size:34px!important;line-height:1!important;
+}
+body:has(.hero#home) .site-header #lang{
+  left:auto!important;right:12%!important;width:auto!important;min-width:145px!important;
+  height:48px!important;padding:0 15px!important;border-radius:28px!important;
+  appearance:auto!important;background:rgba(5,25,43,.2)!important;
+  color:#fff!important;font-size:16px!important;font-weight:600!important;
+  text-align:center!important;text-align-last:center!important;
+}
+body:has(.hero#home) .site-header #lang option{background:#102b43!important;color:#fff!important}
+body:has(.hero#home) .site-header .menu-btn{
+  right:2%!important;width:48px!important;height:48px!important;
+  display:grid!important;place-items:center!important;border-radius:50%!important;
+  font-size:30px!important;line-height:1!important;padding:0!important;
+}
+@media(max-width:600px){
+ body:has(.hero#home) .site-header .header-search{right:29%!important;width:38px!important;height:42px!important;font-size:29px!important}
+ body:has(.hero#home) .site-header #lang{right:11%!important;min-width:120px!important;width:120px!important;height:42px!important;padding:0 8px!important;font-size:14px!important}
+ body:has(.hero#home) .site-header .menu-btn{right:1%!important;width:40px!important;height:42px!important;font-size:27px!important}
+}
