@@ -548,7 +548,11 @@
         "district": "Larnaca",
         "kind": "Village & tradition",
         "description": "A traditional village renowned for Lefkaritika lace and silversmithing, with narrow lanes and distinctive local architecture."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/2022_03_Pano_Lefkara_1.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2022_03_Pano_Lefkara_1.jpg",
+      "image_credit": "Qasinka / Wikimedia Commons",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "cape-greco",
@@ -645,7 +649,11 @@
           "kind": "Musée",
           "description": "Un musée consacré à l’histoire maritime et aux liens de Chypre avec la mer, situé à Ayia Napa."
         }
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Agia_napa_thalassa_museum_1.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Agia_napa_thalassa_museum_1.JPG",
+      "image_credit": "ChristosV / Wikimedia Commons",
+      "image_license": "Public domain (released by copyright holder)"
     },
     {
       "id": "fig-tree-bay",
@@ -805,7 +813,11 @@
           "kind": "Monastère historique",
           "description": "Un monastère historique de montagne réputé pour son patrimoine religieux et sa collection d’icônes. Vérifiez les conditions d’accès actuelles avant votre visite."
         }
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Kykkos_Monastery%2C_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kykkos_Monastery,_Cyprus.jpg",
+      "image_credit": "Chrissgour1 / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "omodos",
@@ -838,7 +850,11 @@
           "kind": "Village traditionnel",
           "description": "Un village viticole traditionnel aux ruelles pavées, au caractère local marqué et doté d’un ensemble monastique historique."
         }
-      }
+      },
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Omodos%2C_Cyprus_%286%29.jpg/1280px-Omodos%2C_Cyprus_%286%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Omodos,_Cyprus_(6).jpg",
+      "image_credit": "Mercy / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "kakopetria",
