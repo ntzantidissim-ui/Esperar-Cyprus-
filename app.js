@@ -619,8 +619,8 @@ function searchCategoryLabel(record,lang){
  if(raw.includes('consul'))return d.consulate;if(raw.includes('embass'))return d.embassy;
  return raw?raw.replace(/_/g,' '):(lang==='el'?'Καταχώριση':'Listing');
 }
-function doSearch(){
- const input=document.querySelector('#searchInput'),q=String(input?.value||'').trim();
+function doSearch(queryOverride){
+ const input=document.querySelector('#searchInput'),q=String(queryOverride??input?.value??'').trim();
  const host=document.getElementById('searchResults'),hero=document.querySelector('.hero'),cards=[...document.querySelectorAll('.city-card')];
  if(!q){if(host){host.hidden=true;host.innerHTML='';}hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));return;}
  const query=normalizeSearchText(q),terms=query.split(' ').filter(Boolean);if(!query)return;
@@ -672,14 +672,17 @@ function doSearch(){
 function runSearchWhenReady(){
  const input=document.getElementById('searchInput');
  const query=String(input?.value||'').trim();
- // Show local city/section results immediately; never make the Search button
- // depend on every remote directory request finishing.
- doSearch();
+ if(!query){doSearch('');return;}
+ // Search immediately, then refresh when the local directory has finished loading.
+ // Keep the submitted query separately so the visible input can be cleared.
+ if(input)input.dataset.searchQuery=query;
+ doSearch(query);
+ if(input)input.value='';
  const pending=belovedDirectoryReady;
  if(pending&&typeof pending.then==='function'){
   pending.then(()=>{
-   // Refresh results when directory data arrives, but only for the same query.
-   if(String(input?.value||'').trim()===query)doSearch();
+   // Ignore stale completions if a newer search was submitted.
+   if(input?.dataset.searchQuery===query)doSearch(query);
   }).catch(error=>console.warn('Search directory load failed',error));
  }
 }
