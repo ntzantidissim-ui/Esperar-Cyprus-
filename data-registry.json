@@ -952,7 +952,10 @@
         "district": "Paphos",
         "kind": "Picnic site",
         "description": "A Department of Forests picnic site within Akamas Forest, with basic facilities for day visits and access to walking trails. It is not an overnight or camping area."
-      }
+      },
+      "image_url": "https://akamas.org.cy/wp-content/uploads/2024/12/smigies-photos-3.jpg",
+      "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
+      "image_credit": "Akamas Communities – Pafos Region"
     },
     {
       "id": "akamas-pikni",
@@ -976,7 +979,10 @@
         "district": "Paphos",
         "kind": "Picnic site",
         "description": "A picnic site serving the wider Akamas and Pegeia area. It is intended for day visits, not overnight stays."
-      }
+      },
+      "image_url": "https://akamas.org.cy/wp-content/uploads/2024/12/pikni-picnic.jpg",
+      "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
+      "image_credit": "Akamas Communities – Pafos Region"
     },
     {
       "id": "baths-aphrodite",
