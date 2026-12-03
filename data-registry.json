@@ -473,7 +473,10 @@
         "district": "Larnaca",
         "kind": "Nature",
         "description": "A complex of salt lakes and an important natural landscape. Flamingos and other waterbirds may be seen during the winter months."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/f8a458e18503c86603dc02339a944feb.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "choirokoitia",
@@ -513,7 +516,10 @@
           "kind": "Archéologie",
           "description": "L’un des établissements préhistoriques les mieux préservés de la Méditerranée orientale et un site inscrit au patrimoine mondial de l’UNESCO."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/b1d237aad44a95e3871fc116e6241517.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/choirokoitia-archaeological-site-neolithic-settlement/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "lefkara",
@@ -697,7 +703,10 @@
           "kind": "Musée",
           "description": "Un musée présentant des objets historiques de Grèce et de Chypre couvrant la période 1821–1974, ainsi que des expositions médiévales. Consultez la source officielle pour les horaires et les tarifs actuels."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2025/07/20250718_090601-scaled.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/paralimni-municipal-national-history-museum/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "paralimni-village",
