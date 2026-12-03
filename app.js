@@ -647,7 +647,7 @@ function detectarCategoriaBusca(query){
  ['beach',['beach','beaches','παραλια','παραλιες']],
  ['attraction',['attraction','attractions','sightseeing','αξιοθεατο','αξιοθεατα']]
  ];
- for(const group of groups){for(const term of group[1]){const t=normalizeSearchText(term);if(q===t||q.startsWith(t+' ')||q.endsWith(' '+t)||q.includes(' '+t+' ')){let location=q.replace(t,' ').replace(/\\b(park|parks|in|near|at|the|of|στη|στην|στο|σε)\\b/g,' ').replace(/\\s+/g,' ').trim();return {type:group[0],location};}}}
+ for(const group of groups){for(const term of group[1]){const t=normalizeSearchText(term);if(q===t||q.startsWith(t+' ')||q.endsWith(' '+t)||q.includes(' '+t+' ')){let location=q.replace(t,' ').split(' ').filter(word=>!['park','parks','in','near','at','the','of','στη','στην','στο','σε'].includes(word)).join(' ').trim();return {type:group[0],location};}}}
  return null;
 }
 function matchesSearchCategory(record,type){
