@@ -42,7 +42,10 @@
           "kind": "Archéologie",
           "description": "Un vaste site archéologique présentant des monuments de la période hellénistique au Moyen Âge, notamment de célèbres mosaïques romaines. Il fait partie de l’inscription de Paphos au patrimoine mondial de l’UNESCO."
         }
-      }
+      },
+      "image_url": "https://www.visitpafos.org.cy/wp-content/uploads/2018/02/archaeological-park.jpg",
+      "image_source_url": "https://www.visitpafos.org.cy/a-proud-heritage/archaeological-sites/",
+      "image_credit": "Visit Pafos Region"
     },
     {
       "id": "tombs-kings",
@@ -82,7 +85,10 @@
           "kind": "Archéologie",
           "description": "Monumentales tombes souterraines creusées dans la roche naturelle et datant des périodes hellénistique et romaine. Malgré leur nom, elles accueillaient des hauts fonctionnaires et des aristocrates, et non des rois."
         }
-      }
+      },
+      "image_url": "https://www.visitpafos.org.cy/wp-content/uploads/2023/01/tombs1.jpg",
+      "image_source_url": "https://www.visitpafos.org.cy/a-proud-heritage/archaeological-sites/",
+      "image_credit": "Visit Pafos Region"
     },
     {
       "id": "petra-tou-romiou",
