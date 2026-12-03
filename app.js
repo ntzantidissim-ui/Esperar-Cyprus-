@@ -639,7 +639,8 @@ function detectarCategoriaBusca(query){
  const groups=[
  ['zoo',['zoo','zoos','animal park','animal parks','farm park','farm parks','wildlife park','ζωολογικος κηπος','ζωολογικοι κηποι']],
  ['waterpark',['water park','water parks','waterpark','waterparks','υδροπαρκο','υδροπαρκα']],
- ['hotel',['hotel','hotels','ξενοδοχειο','ξενοδοχεια']],\n ['accommodation',['accommodation','accommodations','lodging','guesthouse','guest houses','καταλυματα','διαμονη']],
+ ['hotel',['hotel','hotels','ξενοδοχειο','ξενοδοχεια']],
+ ['accommodation',['accommodation','accommodations','lodging','guesthouse','guest houses','καταλυματα','διαμονη']],
  ['restaurant',['restaurant','restaurants','εστιατοριο','εστιατορια']],
  ['cafe',['cafe','cafes','coffee shop','coffee shops','καφε','καφετερια']],
  ['nightlife',['nightlife','bar','bars','club','clubs','μπαρ','νυχτερινη ζωη']],
