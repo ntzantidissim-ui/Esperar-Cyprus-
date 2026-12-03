@@ -1452,7 +1452,11 @@
         "district": "Limassol",
         "kind": "Ancient baths",
         "description": "The ancient sanctuary included, among other features, a palaestra and a bath complex. It lies about 3 km west of Kourion Archaeological Site. The baths are archaeological remains, not facilities for modern use."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Sanctuary_of_Apollo_Hylates_baths_2010_3.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sanctuary_of_Apollo_Hylates_baths_2010_3.jpg",
+      "image_credit": "Wknight94 / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "caledonia-waterfall",
@@ -3729,7 +3733,11 @@
         "district": "Limassol",
         "kind": "Nature & birdwatching",
         "description": "A major wetland on the Akrotiri Peninsula and an important habitat for migratory birds, including flamingos in season. Observe wildlife from designated areas and follow access restrictions."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Cyprus-_Island_of_Snakes%2C_Cats%2C_and_Ophiolites_%281508114_-_akrotirisaltlake_oli_20261010%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprus-_Island_of_Snakes,_Cats,_and_Ophiolites_(1508114_-_akrotirisaltlake_oli_20261010).jpg",
+      "image_credit": "NASA Earth Observatory / Michala Garrison, Landsat 8",
+      "image_license": "Public domain (NASA/USGS satellite imagery)"
     },
     {
       "id": "cyprus-snorkelling-freediving",
