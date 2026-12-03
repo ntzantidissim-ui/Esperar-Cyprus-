@@ -515,3 +515,6 @@ Additional direct visual inspection:
 - Wikimedia Commons categories for both Kornos and Steni still contain only district locator maps, not usable village photographs. The Steni locator map is CC BY-SA 4.0, but it is a map and cannot substitute for a village photograph.
 
 **Decision:** No new photo mapping is added in this pass because neither candidate has a fully verified, directly reusable photo licence at the individual-image level. The count remains 97/99. The Steni drone view is now the top permission candidate; the Kornos Xplore gallery is the top lead for identifying a Commons-licensed photo.
+
+
+- **False-positive check — Kornoslimnos:** A further search result surfaced a public-domain image attributed to “Kornoslimnos”. The source identifies that uploader/image with Kornos village on Lemnos, Greece, not Kornos in Larnaca, Cyprus. It is explicitly excluded from the ESPERAR Kornos mapping. Source checked: https://mapcarta.com/12638554 and https://mapcarta.com/12855688.
