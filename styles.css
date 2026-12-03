@@ -1109,3 +1109,14 @@ body:has(.hero#home) .site-header .nav.open summary{
 .cyprus-history-sources{margin:20px 0 0;color:#64716f;font-size:13px;line-height:1.8}
 .cyprus-history-sources a{color:#245e61;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:650px){.cyprus-history-section{padding:22px 15px 32px}.cyprus-history-card{padding:23px 18px;border-radius:19px}.cyprus-history-timeline{grid-template-columns:1fr;gap:10px}.cyprus-history-timeline article{padding:16px}.cyprus-history-fact{padding:18px}}
+
+/* Famagusta / Varosha destination photo gallery */
+.dest-photo-gallery{margin:28px 0 34px}
+.dest-photo-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.dest-photo-gallery-grid figure{margin:0;overflow:hidden;border:1px solid #e6ddcf;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(18,43,51,.08)}
+.dest-photo-gallery-grid img{display:block;width:100%;height:220px;object-fit:cover;background:#e9e5dc}
+.dest-photo-gallery-grid figcaption{padding:10px 12px;color:#66716f;font-size:12px;line-height:1.55}
+.dest-photo-gallery-grid figcaption a,.varosha-source-links a{color:#245e61;text-decoration:underline;text-underline-offset:3px}
+.varosha-source-links{margin:14px 0 0;color:#66716f;font-size:13px;line-height:1.8}
+@media(max-width:700px){.dest-photo-gallery-grid{grid-template-columns:1fr 1fr;gap:10px}.dest-photo-gallery-grid img{height:150px}.dest-photo-gallery-grid figure:first-child{grid-column:1/-1}.dest-photo-gallery-grid figure:first-child img{height:210px}}
+@media(max-width:420px){.dest-photo-gallery-grid img{height:125px}}
