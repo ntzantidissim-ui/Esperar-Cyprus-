@@ -434,7 +434,10 @@
           "kind": "Monument religieux",
           "description": "Un monument islamique situé sur la rive ouest du lac salé de Larnaca et associé à Umm Haram. Il demeure un lieu actif d’importance religieuse."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/2722f6bcd13027c06fe9d3b0e6f955cf.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "larnaca-salt-lake",
