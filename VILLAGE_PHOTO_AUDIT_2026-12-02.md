@@ -483,3 +483,25 @@ A broader image-index search (including images surfaced through Google-style ima
 - **Important:** Google Images and other image search engines are discovery tools, not image licences. The image must be checked at its original source for author, exact subject and explicit commercial reuse rights or written permission.
 
 No photo mapping is changed in this pass. The count remains **97/99** until the rights holder grants permission or an open-licensed exact-place image is located.
+
+
+
+## Broader image search — verified visual candidates and licence screening — 03/12/2026
+
+A broader search including Google-indexed image results, official tourism pages, local tourism publishers and image credits produced more exact-place candidates:
+
+### Kornos
+- **Village panorama:** Politis news image, exact Kornos village view: `https://cdn.politis.com.cy/thumbnails/317160/conversions/kornos-large_thumbnail.webp`. Visually suitable, but the article does not grant commercial reuse rights.
+- **Traditional lane / stone houses:** Potamos Guest House image, `https://potamos.net/wp-content/uploads/2024/09/Leonardo_Kino_XL_Kornos_Village_in_Larnaca_0.jpg`. The filename identifies it as Leonardo Kino XL-generated; the page does not grant an image reuse licence, so it is not treated as an independently verified documentary photograph.
+- **Pottery workshop:** Visit Europe has exact Kornos pottery imagery, including `Kornos-clay.jpg.webp` and `Kornos-2.jpg.webp`; the page does not provide a reusable commercial licence.
+- **Traditional village path:** Be.CULTOUR's photo copyright register identifies `Kornos village_0.jpg` as a Laona Foundation photograph. It gives attribution but no licence allowing reuse by ESPERAR; permission is required.
+
+### Steni (Paphos)
+- **Village entrance sign:** Eos Villas image `https://www.eostravel.eu/mainsite/wp-content/uploads/2019/04/Things_To_Do_x900_welcome-to-steni-village.jpg`; exact-place and visually suitable, but no commercial reuse licence is stated.
+- **Museum interior:** CultureSpot image `https://culturespotter-live-0f64f811663a4524bc-d8a0c90.aldryn-media.com/images/The_Steni_Museum_of_Village_Life.2e16d0ba.fill-600x450.jpg`; exact Steni museum subject, but no commercial reuse licence is stated.
+- **Historic welcome sign / village scene:** CSTI booklet and the 2013 Digital Herodotus programme contain Steni material, but the sources do not grant an image reuse licence. Screenshots from the programme are not used.
+
+### Rights decision
+Google Images and search-result availability do not grant reuse permission. The official Visit Cyprus terms expressly reserve image rights and require prior written consent for copying/reproduction; the pages above were not treated as open-licensed merely because they are official or publicly viewable. No image was copied into the runtime without a licence or written permission.
+
+**Photo mapping count remains 97/99.** This search has identified the strongest candidates to request permission for: Politis/photographer for the Kornos panorama, Laona Foundation for the Kornos village path, Eos Villas or Steni Community Council for the Steni entrance sign, and CultureSpot for the Steni museum image.
