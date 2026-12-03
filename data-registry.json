@@ -1109,7 +1109,11 @@
         "district": "Paphos",
         "kind": "Protected beach",
         "description": "Important nesting beaches for green turtles and loggerhead turtles (Caretta caretta). Seasonal restrictions protect nesting and hatching turtles. Never drive on the sand; check current access and beach rules before visiting."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Akamas.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Akamas.jpg",
+      "image_credit": "Andrek33 / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "avakas-gorge",
@@ -19729,7 +19733,11 @@
         "district": "Kyrenia",
         "kind": "History & Archaeology",
         "description": "A landmark fortress at the harbour entrance, with historic fortifications, a chapel, cistern and the museum displaying the ancient Kyrenia shipwreck."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Kyrenia_Castle_1.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kyrenia_Castle_1.JPG",
+      "image_credit": "Dickelbers / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "bellapais-abbey-kyrenia",
@@ -19751,7 +19759,11 @@
         "district": "Kyrenia",
         "kind": "Historic Architecture",
         "description": "A celebrated Gothic abbey in the hillside village of Bellapais, known for its cloisters, refectory and views over the coast."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Bellapais_Abbey_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Bellapais_Abbey_Cyprus.jpg",
+      "image_credit": "Jirro / Wikimedia Commons",
+      "image_license": "CC BY 3.0"
     },
     {
       "id": "st-hilarion-castle-kyrenia",
