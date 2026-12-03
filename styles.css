@@ -421,3 +421,19 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .hero.search-open .search-results-panel .search-result-item{display:flex;min-height:64px}
 .hero.search-open .search-results-panel .search-results-heading{position:sticky;top:-16px;background:#fff;padding:6px 0 12px;z-index:3}
 .hero.search-open .search-results-panel .search-result-map{display:inline-flex}
+
+
+/* ESPERAR AI mobile layout refinement: keep the chat floating above the page. */
+.beloved-ai{z-index:150}
+.ai-panel{position:fixed;right:22px;bottom:88px;width:min(390px,calc(100vw - 28px));height:min(560px,calc(100dvh - 120px));max-height:calc(100dvh - 110px);z-index:151}
+.ai-launcher{position:relative;z-index:152;min-height:52px}
+.ai-panel[hidden]{display:none!important}
+@media(max-width:600px){
+  .beloved-ai{right:14px;bottom:14px}
+  .ai-panel{right:12px;bottom:78px;width:calc(100vw - 24px);height:min(520px,calc(100dvh - 105px));max-height:calc(100dvh - 96px);border-radius:18px}
+  .ai-header{padding:12px 14px}
+  .ai-messages{min-height:100px}
+  .ai-compose{padding:9px 10px}
+  .ai-compose input{font-size:16px}
+  .ai-disclosure{padding-bottom:10px}
+}
