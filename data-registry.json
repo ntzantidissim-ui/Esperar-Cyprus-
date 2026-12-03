@@ -155,9 +155,10 @@
           "description": "Le plus grand musée archéologique de l’île. Ses collections retracent la culture chypriote de la période néolithique au début de l’époque byzantine."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/85b62d4a27ea43297eb1ab349b6e06c6.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cyprusmuseum.JPG",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprusmuseum.JPG",
+      "image_credit": "ChristosV / Wikimedia Commons (public domain)",
+      "image_license": "Public domain (released by copyright holder)"
     },
     {
       "id": "leventis-museum",
