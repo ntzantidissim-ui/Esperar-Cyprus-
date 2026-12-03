@@ -409,6 +409,7 @@ VILLAGE_PHOTOS['village-platanistasa']={image:commonsFile('Stavros Agiasmati.JPG
 VILLAGE_PHOTOS['village-miliou']={image:commonsFile('House in Miliou.jpg'),credit:'Photo: Yosef Ben Melamed · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:House_in_Miliou.jpg'};
 VILLAGE_PHOTOS['village-xyliatos']={image:commonsFile('Xyliatos-dam-nature-trail.jpg'),credit:'Photo: Mboesch · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Xyliatos-dam-nature-trail.jpg'};
 VILLAGE_PHOTOS['village-kato-lefkara-village']={image:'https://c.pxhere.com/photos/ad/36/holy_handkerchief_jesus_christ_icon_painting_iconography_church_archangel_michael_12th_century-552059.jpg!d',credit:'Photo: PxHere · CC0 (Archangel Michael church, Kato Lefkara)',url:'https://pxhere.com/en/photo/552059'};
+VILLAGE_PHOTOS['village-pera-pedi']={image:commonsFile('Pera Pedi Road Sign 01.jpg'),credit:'Photo: Xaris333 · CC BY-SA 4.0 (Pera Pedi welcome sign)',url:'https://commons.wikimedia.org/wiki/File:Pera_Pedi_Road_Sign_01.jpg'};
 VILLAGE_PHOTOS['village-galata']={image:commonsFile('Galata Blick aus unserem Hotelzimmer am Morgen 1.jpg'),credit:'Photo: Zairon · CC BY-SA 4.0',url:'https://commons.wikimedia.org/wiki/File:Galata_Blick_aus_unserem_Hotelzimmer_am_Morgen_1.jpg'};
 function renderVillages(records){
  const host=document.querySelector('#villageGrid');if(!host)return;
