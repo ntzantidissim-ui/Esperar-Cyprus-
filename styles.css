@@ -494,3 +494,63 @@ body{font-family:'DM Sans',Arial,sans-serif;background:#fff;color:var(--ink)}
 .header-search span{font-size:0!important;position:relative!important;width:25px!important;height:25px!important;border:3px solid #fff!important;border-radius:50%!important;transform:none!important;display:block!important}
 .header-search span::after{content:'';position:absolute;width:12px;height:3px;right:-9px;bottom:-5px;background:#fff;border-radius:2px;transform:rotate(48deg)}
 @media(max-width:820px){.header-search span{width:21px!important;height:21px!important}}
+
+
+/* ESPERAR approved exact homepage artwork — image includes the complete header and hero */
+@media (min-width: 601px) {
+  body:has(.hero#home) .site-header {
+    position:absolute!important; top:0!important; left:50%!important; transform:translateX(-50%)!important;
+    width:min(100%,1170px)!important; height:clamp(54px,9.5vw,112px)!important;
+    min-height:0!important; padding:0 2.5%!important; margin:0!important;
+    background:transparent!important; border:0!important; box-shadow:none!important; z-index:100!important;
+  }
+}
+body:has(.hero#home) .site-header {
+  background:transparent!important; border:0!important; box-shadow:none!important;
+}
+body:has(.hero#home) .site-header .brand,
+body:has(.hero#home) .site-header .nav { visibility:hidden!important; }
+body:has(.hero#home) .site-header .header-search,
+body:has(.hero#home) .site-header #lang,
+body:has(.hero#home) .site-header .menu-btn {
+  position:absolute!important; top:0!important; height:100%!important; margin:0!important;
+  background:transparent!important; border:0!important; box-shadow:none!important;
+  color:transparent!important; opacity:0.01!important; z-index:101!important;
+}
+body:has(.hero#home) .site-header .header-search { left:66%!important; width:9%!important; }
+body:has(.hero#home) .site-header #lang { left:77%!important; width:13%!important; appearance:none!important; }
+body:has(.hero#home) .site-header .menu-btn { right:1%!important; width:9%!important; }
+body:has(.hero#home) .hero#home {
+  width:100%!important; max-width:1170px!important; margin:0 auto!important;
+  height:auto!important; min-height:0!important; max-height:none!important;
+  aspect-ratio:1170 / 1312!important;
+  background-image:url('/53ED2851-C91A-4EFD-AFD2-AC89D8A6B993.png?v=20261203-final')!important;
+  background-size:100% 100%!important; background-position:center!important;
+  background-repeat:no-repeat!important; overflow:visible!important;
+}
+body:has(.hero#home) .hero#home .hero-overlay { display:none!important; }
+body:has(.hero#home) .hero#home .hero-content { position:absolute!important; inset:0!important; pointer-events:none!important; }
+body:has(.hero#home) .hero#home .hero-content>* { visibility:hidden!important; }
+body:has(.hero#home) .hero#home .hero-content .searchbar {
+  display:none!important; visibility:visible!important; pointer-events:auto!important;
+  position:absolute!important; left:50%!important; top:76%!important; transform:translateX(-50%)!important;
+  width:min(720px,calc(100% - 34px))!important; z-index:20!important;
+}
+body:has(.hero#home) .hero#home.search-active .hero-content .searchbar,
+body:has(.hero#home) .hero#home.search-open .hero-content .searchbar { display:flex!important; }
+@media (max-width:600px) {
+  body:has(.hero#home) .site-header {
+    position:absolute!important; top:0!important; left:0!important; width:100%!important;
+    height:9.5vw!important; min-height:34px!important; max-height:76px!important;
+    padding:0 2.5%!important; margin:0!important; z-index:100!important;
+  }
+  body:has(.hero#home) .hero#home {
+    width:100%!important; max-width:none!important; aspect-ratio:1170 / 1312!important;
+    height:auto!important; min-height:0!important; max-height:none!important;
+    background-image:url('/53ED2851-C91A-4EFD-AFD2-AC89D8A6B993.png?v=20261203-final')!important;
+    background-size:100% 100%!important; background-position:center!important;
+  }
+  body:has(.hero#home) .site-header .header-search { left:66%!important; width:9%!important; }
+  body:has(.hero#home) .site-header #lang { left:77%!important; width:13%!important; }
+  body:has(.hero#home) .site-header .menu-btn { right:1%!important; width:9%!important; }
+}
