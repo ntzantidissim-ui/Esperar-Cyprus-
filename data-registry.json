@@ -5575,7 +5575,10 @@
         "phone": "+357 22 765501"
       },
       "address": "65 Trikoupi Street, Λευκωσία 1015",
-      "phone": "+357 22 765501"
+      "phone": "+357 22 765501",
+      "image_url": "https://cyprus.wiz-guide.com/assets/modules/kat/articles/202306/6925/editor/2.jpg",
+      "image_source_url": "https://cyprus.wiz-guide.com/blogs/zanettos-i-istoriki-taberna-tis-leykosias-konteyei-ta-100-ma-paramenei-nea/6925",
+      "image_credit": "Wiz Guide"
     },
     {
       "id": "topika-meze-bar-nicosia",
@@ -5776,7 +5779,10 @@
         "phone": "+357 22 252626"
       },
       "address": "Πινδάρου 2A–C, 1060 Λευκωσία",
-      "phone": "+357 22 252626"
+      "phone": "+357 22 252626",
+      "image_url": "https://starwinelist.com/storage/images/venue/5968/800x600/Beba.jpeg?signature=addcdd65917343f5adf603438d1df66522f90d8e6e49d9acb2b03e308fecd783",
+      "image_source_url": "https://starwinelist.com/wine-place/beba-restaurant",
+      "image_credit": "Star Wine List"
     },
     {
       "id": "picnic-social-house-nicosia",
