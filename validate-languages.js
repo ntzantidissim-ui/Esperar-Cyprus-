@@ -37,7 +37,7 @@ const mainCodes = mainCodesMatch ? [...mainCodesMatch[1].matchAll(/'([a-z]+)'/g)
 if (JSON.stringify(mainCodes) !== JSON.stringify(expectedCodes)) errors.push('Main language runtime allowlist does not exactly match the approved languages');
 const homeSelector = homepage.match(/<select id="lang"[^>]*>([\s\S]*?)<\/select>/);
 const homeCodes = homeSelector ? [...homeSelector[1].matchAll(/<option\b[^>]*value="([a-z]+)"/g)].map(m=>m[1]) : [];
-if (!homepage.includes('<script src="app.js"></script>')) errors.push('Homepage is missing its application runtime');
+if (!/<script src="app\.js(?:\?[^\"]*)?"><\/script>/.test(homepage)) errors.push('Homepage is missing its application runtime');
 if (!app.includes('const i18n={') || !app.includes('function translate(lang)') || !app.includes("document.querySelector('#lang').onchange")) errors.push('Homepage is missing its native language selection runtime');
 const homepageI18n = app.slice(app.indexOf('const i18n={'), app.indexOf('function translate(lang)'));
 const cafeCategory = app.match(/\{id:'cafe',[^\n]+/);
