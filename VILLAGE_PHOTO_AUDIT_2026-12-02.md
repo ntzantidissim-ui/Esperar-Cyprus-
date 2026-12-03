@@ -505,3 +505,13 @@ A broader search including Google-indexed image results, official tourism pages,
 Google Images and search-result availability do not grant reuse permission. The official Visit Cyprus terms expressly reserve image rights and require prior written consent for copying/reproduction; the pages above were not treated as open-licensed merely because they are official or publicly viewable. No image was copied into the runtime without a licence or written permission.
 
 **Photo mapping count remains 97/99.** This search has identified the strongest candidates to request permission for: Politis/photographer for the Kornos panorama, Laona Foundation for the Kornos village path, Eos Villas or Steni Community Council for the Steni entrance sign, and CultureSpot for the Steni museum image.
+
+
+## Follow-up image investigation — 03/12/2026
+
+Additional direct visual inspection:
+- **Steni village centre (strongest exact-location candidate):** Paphos Life's 2026 drone photograph `https://www.paphoslife.com/images/blog/2026/around-steni/around-steni_01.jpg` shows the municipal building/museum, square and village centre from above. The accompanying article explicitly identifies it as Central Steni. The page footer states all rights reserved; this is a permission-request candidate, not an image cleared for reuse. Source: https://www.paphoslife.com/blog/around-steni
+- **Kornos gallery leads:** XploreCyprus has a dedicated Kornos page with a six-image gallery. Its page-level credits identify contributors Mike Finn (CC BY 2.0), Dickelbers (CC BY-SA 3.0) and Jerrye and Roy Klotz (CC BY-SA 3.0), via Wikimedia Commons. However, the page does not clearly map each individual image to a contributor/file in its accessible gallery metadata. Do not copy until the exact underlying Commons file and licence/attribution are individually matched. Source: https://xplore.cy/villages/kornos
+- Wikimedia Commons categories for both Kornos and Steni still contain only district locator maps, not usable village photographs. The Steni locator map is CC BY-SA 4.0, but it is a map and cannot substitute for a village photograph.
+
+**Decision:** No new photo mapping is added in this pass because neither candidate has a fully verified, directly reusable photo licence at the individual-image level. The count remains 97/99. The Steni drone view is now the top permission candidate; the Kornos Xplore gallery is the top lead for identifying a Commons-licensed photo.
