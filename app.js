@@ -724,7 +724,35 @@ function runSearchWhenReady(){
  }
 }
 renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();belovedDirectoryReady=loadBelovedCityDirectory();
-document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=runSearchWhenReady;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')runSearchWhenReady()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};const headerSearch=document.querySelector('.header-search');headerSearch?.addEventListener('click',()=>{const hero=document.querySelector('.hero');const input=document.querySelector('#searchInput');const active=hero?.classList.toggle('search-active')??false;headerSearch.setAttribute('aria-expanded',String(active));if(active){input?.focus({preventScroll:true});}else{document.querySelector('#searchResults')?.setAttribute('hidden','');hero?.classList.remove('search-open');}});document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
+document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=runSearchWhenReady;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')runSearchWhenReady()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));const menuButton=document.querySelector('.menu-btn');
+const mainNav=document.querySelector('.site-header .nav');
+menuButton?.addEventListener('click',event=>{
+ event.preventDefault();
+ event.stopPropagation();
+ if(!mainNav)return;
+ const opened=!mainNav.classList.contains('open');
+ mainNav.classList.toggle('open',opened);
+ menuButton.setAttribute('aria-expanded',String(opened));
+ menuButton.setAttribute('aria-label',opened?'Close menu':'Open menu');
+});
+const headerSearch=document.querySelector('.header-search');
+headerSearch?.addEventListener('click',event=>{
+ event.preventDefault();
+ event.stopPropagation();
+ const hero=document.querySelector('.hero');
+ const input=document.querySelector('#searchInput');
+ if(!hero||!input)return;
+ const active=hero.classList.contains('search-active');
+ if(active&&input.value.trim()){
+   runSearchWhenReady();
+   headerSearch.setAttribute('aria-expanded','true');
+   return;
+ }
+ hero.classList.add('search-active');
+ headerSearch.setAttribute('aria-expanded','true');
+ input.focus({preventScroll:true});
+});
+document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
 
 
 
