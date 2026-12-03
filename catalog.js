@@ -81,7 +81,7 @@ function loadAccommodationPhotos(){
 function matchesStayCategory(item,category){
  const text=[item.classification,item.property_type,item.kind,item.title,item.description].filter(Boolean).join(" ").toLocaleLowerCase();
  const has=re=>re.test(text);
- if(category==="luxury")return has(/\\b(4|5)[- ]star\\b|\\b(4|5) star\\b|luxury|resort/);
+ if(category==="luxury")return has(/\b(4|5)[- ]star\b|\b(4|5) star\b|luxury|resort/);
  if(category==="boutique")return has(/boutique/);
  if(category==="apartments")return has(/apartment|aparthotel|serviced suite|serviced accommodation|suite/)&&!has(/villa/);
  if(category==="villas")return has(/villa|holiday home|holiday cottage|tourist villa|tourist village/);
