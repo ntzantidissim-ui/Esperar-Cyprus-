@@ -1059,3 +1059,15 @@ body:has(.hero#home) .site-header #lang{
 body:has(.hero#home) .site-header #lang option{
   background:#09243A!important;color:#F5DFAD!important;
 }
+
+
+/* Seamless transition from lighthouse hero image into category tiles */
+body:has(.hero#home) #home.hero{
+  border-bottom:0!important;
+  outline:0!important;
+  box-shadow:none!important;
+}
+body:has(.hero#home) .feature-strip{
+  border-top:0!important;
+  box-shadow:none!important;
+}
