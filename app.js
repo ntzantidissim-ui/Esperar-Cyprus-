@@ -739,7 +739,7 @@ function doSearch(queryOverride){
   }
   const score=Math.max(nameScore,phraseScore,tokenScore,fuzzyTokenScore);
   return score>0?{record:r,score}:null;
- }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,30);
+ }).filter(Boolean).sort((a,b)=>b.score-a.score);
  cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
  if(!cityMatches.length)cards.forEach(card=>card.classList.add('hidden-search'));
  const recordItems=matches.map(({record:r})=>{
