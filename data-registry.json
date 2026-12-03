@@ -1320,7 +1320,11 @@
         "district": "Nicosia",
         "kind": "Historic hammam",
         "description": "A historic 16th-century Ottoman bath at 8 Tillirias Square. Restored and operating as a hammam offering steam baths and treatments. Session arrangements, opening hours and services may change; check before visiting."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Nicosia_01-2017_img11_Omeriye_Hammam.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nicosia_01-2017_img11_Omeriye_Hammam.jpg",
+      "image_credit": "A.Savin / Wikimedia Commons",
+      "image_license": "Free Art License (FAL)"
     },
     {
       "id": "paphos-ottoman-hamam",
@@ -1344,7 +1348,11 @@
         "district": "Paphos",
         "kind": "Historic bath",
         "description": "A stone, domed building near Paphos old market, with a reception area and main bathing chambers. Used until the 1950s and restored in 2015. It is now presented as a monument and cultural site, not an operating public hammam."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ottoman_Baths.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Ottoman_Baths.jpg",
+      "image_credit": "Viaggiamocela / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "adonis-baths",
@@ -1416,7 +1424,11 @@
         "district": "Limassol",
         "kind": "Ancient baths",
         "description": "Remains of bathing facilities at Kourion. The House of Eustolios contains cold, warm and hot bathing areas, while public baths and a nymphaeum are recorded near the Roman Agora. These are monuments to visit, not swimming facilities."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/85/The_public_baths%2C_Kourion%2C_Cyprus_%2824246922450%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:The_public_baths,_Kourion,_Cyprus_(24246922450).jpg",
+      "image_credit": "Carole Raddato / Wikimedia Commons",
+      "image_license": "CC BY-SA 2.0"
     },
     {
       "id": "apollon-hylates-baths",
