@@ -634,7 +634,6 @@ function searchNameScore(query,name){
   else if(token.length>=4&&candidate.length>=4&&searchEditDistance(token,candidate)===1)best=Math.max(best,2);
  }if(!best)return 0;score+=best;}return score;
 }
-function escapeHTML(value){return String(value??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));}
 function detectarCategoriaBusca(query){
  const q=normalizeSearchText(query);
  const groups=[
