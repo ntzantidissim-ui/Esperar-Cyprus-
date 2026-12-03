@@ -47,6 +47,7 @@ const BEACH_STATIC_PHOTOS={
  'pernera-ayia':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Pernera_Beach_in_November_2021.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Pernera_Beach_in_November_2021.jpg',title:'Pernera Beach in November 2021.jpg',artist:'Marsupium',license:'CC0 1.0'},
  'landa':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Landa_Golden_Beach_-_Ayia_Napa_-_panoramio.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Landa_Golden_Beach_-_Ayia_Napa_-_panoramio.jpg',title:'Landa Golden Beach - Ayia Napa - panoramio.jpg',artist:'ant0ni0c',license:'CC BY-SA 3.0'},
  'loukkos-manti':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Loukkos_tou_Mandi_Beach.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Loukkos_tou_Mandi_Beach.jpg',title:'Loukkos tou Mandi Beach.jpg',artist:'Marsupium',license:'CC0 1.0'},
+ 'toxeftra':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Toxeftra_Beach_kz01.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Toxeftra_Beach_kz01.jpg',title:'Toxeftra Beach kz01.jpg',artist:'Krzysztof Ziarnek, Kenraiz',license:'CC BY-SA 4.0'},
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
