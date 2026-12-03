@@ -19845,7 +19845,11 @@
         "district": "Kyrenia",
         "kind": "Historic Landmark & Art Gallery",
         "description": "A restored remnant of Kyrenia’s medieval town fortifications, now used as a small gift shop and art gallery featuring souvenirs and works by local artists."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Girne_Round_Tower_2026-10-19_a.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Girne_Round_Tower_2026-10-19_a.jpg",
+      "image_credit": "Josef Moser / Wikimedia Commons",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "boutique-cyprus-gifts-kyrenia",
