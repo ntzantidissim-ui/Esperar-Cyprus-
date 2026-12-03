@@ -1025,21 +1025,21 @@
       "locality": "Ακάμας – βορειοδυτική ακτή",
       "district": "Πάφος",
       "kind": "Φύση & παραλία",
-      "description": "Γνωστός θαλάσσιος όρμος με καθαρά νερά στη χερσόνησο του Ακάμα. Η πρόσβαση γίνεται συνήθως με σκάφος από το Λατσί, με οργανωμένη εκδρομή ή μέσω πεζοπορίας· οι χωμάτινες διαδρομές δεν είναι κατάλληλες για όλα τα οχήματα.",
-      "source_url": "https://akamas.org.cy/a-proud-heritage/akamas-peninsula/",
+      "description": "Προστατευμένος θαλάσσιος όρμος στη βορειοδυτική χερσόνησο του Ακάμα, γνωστός για τα γαλαζοπράσινα νερά του. Δεν είναι οργανωμένη αμμώδης παραλία: η ακτή είναι κυρίως βραχώδης και δεν υπάρχουν ξαπλώστρες, σκιά ή εγκαταστάσεις. Η πρόσβαση γίνεται από τη θάλασσα ή με κατάλληλη διαδρομή πεζοπορίας· οι χωμάτινοι δρόμοι απαιτούν ιδιαίτερη προσοχή.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/sports-training/sports-diving/blue-lagoon/",
       "source_type": "listed_source",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-11-29",
+      "verification_status": "official_source_checked",
+      "last_checked": "2026-12-03",
       "map_search": "Blue Lagoon Akamas Cyprus",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "",
+      "notes": "Να παρουσιάζεται ως θαλάσσιος όρμος και σημείο κολύμβησης, όχι ως οργανωμένη παραλία. Μην συγχέεται με τη Γαλάζια Λίμνη στο Κάβο Γκρέκο.",
       "english": {
         "name": "Blue Lagoon (Akamas)",
         "locality": "Akamas – north-west coast",
         "district": "Paphos",
         "kind": "Nature & beach",
-        "description": "A well-known sea inlet with clear water on the Akamas Peninsula. Visitors usually reach it by boat from Latchi, on an organised trip or by hiking; dirt tracks are not suitable for every vehicle."
+        "description": "A sheltered sea inlet on the north-western Akamas Peninsula, known for its turquoise water. It is not an organised sandy beach: the shore is mainly rocky, with no sunbeds, shade or facilities. Access is by boat or a suitable hiking route; unsurfaced tracks require caution."
       }
     },
     {
@@ -1050,20 +1050,20 @@
       "district": "Πάφος",
       "kind": "Προστατευόμενη παραλία",
       "description": "Σημαντικές παραλίες ωοτοκίας της πράσινης χελώνας και της caretta caretta. Ισχύουν ειδικοί εποχικοί περιορισμοί για προστασία των χελωνών. Δεν επιτρέπεται ελεύθερη διανυκτέρευση ή κατασκήνωση στην παραλία.",
-      "source_url": "https://www.moa.gov.cy/moa/fd/fd.nsf/0/A686BD7F2868515BC2258CE3001DC807/%24file/AN250811.01%20%CE%91%CF%80%CE%B1%CE%B3%CE%BF%CF%81%CE%B5%CF%8D%CE%B5%CF%84%CE%B1%CE%B9%20%CE%B7%20%CE%BA%CE%B1%CF%84%CE%B1%CF%83%CE%BA%CE%AE%CE%BD%CF%89%CF%83%CE%B7%20%CF%83%CF%84%CE%B1%20%CE%BA%CF%81%CE%B1%CF%84%CE%B9%CE%BA%CE%AC%20%CE%B4%CE%AC%CF%83%CE%B7.pdf",
+      "source_url": "https://visitpolis.cy/en/beaches/lara-beach/",
       "source_type": "listed_source",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-11-29",
+      "verification_status": "official_regional_source_checked_seasonal_restrictions",
+      "last_checked": "2026-12-03",
       "map_search": "Lara Toxeftra turtle beaches Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Προστατευόμενη περιοχή χελωνών. Έλεγξε τις τρέχουσες απαγορεύσεις πριν την επίσκεψη.",
+      "notes": "Προστατευόμενη περιοχή ωοτοκίας χελωνών. Από αρχές Ιουνίου έως τέλη Σεπτεμβρίου ισχύουν εποχικοί περιορισμοί: απαγορεύονται ομπρέλες, ξαπλώστρες, σκηνές και τροχόσπιτα, ενώ η παραμονή στην παραλία απαγορεύεται από μία ώρα πριν τη δύση. Δεν οδηγούμε ποτέ πάνω στην άμμο. Επιβεβαίωσε τους ισχύοντες κανόνες πριν την επίσκεψη.",
       "english": {
         "name": "Lara & Toxeftra Beaches",
         "locality": "Akamas – Ineia / Pegeia area",
         "district": "Paphos",
         "kind": "Protected beach",
-        "description": "Important nesting beaches for green turtles and loggerhead turtles (Caretta caretta). Seasonal restrictions apply to protect nesting turtles. Overnight stays and camping on the beach are not permitted."
+        "description": "Important nesting beaches for green turtles and loggerhead turtles (Caretta caretta). Seasonal restrictions protect nesting and hatching turtles. Never drive on the sand; check current access and beach rules before visiting."
       }
     },
     {
@@ -1073,18 +1073,18 @@
       "locality": "Πέγεια – Δάσος Πέγειας",
       "district": "Πάφος",
       "kind": "Φύση & πεζοπορία",
-      "description": "Εντυπωσιακό στενό φαράγγι στο δυτικό τμήμα της επαρχίας Πάφου. Η κατάσταση του μονοπατιού και τυχόν προσωρινά κλεισίματα πρέπει να ελέγχονται από το Τμήμα Δασών πριν από κάθε επίσκεψη.",
-      "source_url": "https://www.moa.gov.cy/moa/fd/fd.nsf/fd61_gr/fd61_gr",
+      "description": "Εντυπωσιακό στενό φαράγγι στο δυτικό τμήμα της επαρχίας Πάφου. Το μονοπάτι αναφέρεται ως προσωρινά κλειστό από το Visit Cyprus· μην προγραμματίζεις επίσκεψη πριν επιβεβαιωθεί επίσημα η επαναλειτουργία του.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail/",
       "source_type": "listed_source",
-      "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-11-29",
+      "verification_status": "official_source_checked_temporarily_closed",
+      "last_checked": "2026-12-03",
       "map_search": "Avakas Gorge Pegeia Cyprus",
-      "accessibility_status": "not_assessed",
+      "accessibility_status": "temporarily_closed",
       "coordinates": {
         "lat": 34.920499,
         "lon": 32.337698
       },
-      "notes": "Έλεγξε την επίσημη ενημέρωση για ανοικτή/κλειστή διαδρομή πριν ξεκινήσεις.",
+      "notes": "ΠΡΟΣΩΡΙΝΑ ΚΛΕΙΣΤΟ: Το Visit Cyprus αναφέρει προσωρινό κλείσιμο. Απαιτείται νέα επιβεβαίωση από το Τμήμα Δασών πριν από επίσκεψη.",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
       "coordinate_verified_at": "2026-11-29",
@@ -1094,7 +1094,7 @@
         "locality": "Pegeia – Pegeia Forest",
         "district": "Paphos",
         "kind": "Nature & hiking",
-        "description": "A dramatic narrow gorge in the western part of Paphos district. Check trail conditions and any temporary closures with the Department of Forests before each visit."
+        "description": "A dramatic narrow gorge in western Paphos district. Visit Cyprus currently lists the trail as temporarily closed; do not plan a visit until its reopening is officially confirmed."
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/e4695529e9bbf8b60b6165d76397876b.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
