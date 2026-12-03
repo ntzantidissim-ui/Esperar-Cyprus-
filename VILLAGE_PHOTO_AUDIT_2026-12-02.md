@@ -1,23 +1,18 @@
-# Village photo audit baseline — 2026-12-02
+# Village photo audit — refreshed 2026-12-03
 
 ## Scope and caution
 
 This is a **code-level baseline**, not a visual or legal approval. The source files were inspected on the repository default branch. The original scan identified static village fallback cards in `index.html`, village records in `data-registry.json`, and explicit photo background rules in `styles.css`. A follow-up inspection of `app.js` confirmed that the homepage replaces the static fallback grid with the 124 registry records after the registry loads, merges published CMS records by stable ID, uses curated photo mappings for some villages, and lazily searches Wikimedia Commons for cards without a curated mapping. The dynamic lookup is not proof that a photo was found or that it depicts the correct village. No live rendered visual or complete legal audit has yet been performed.
 
-## Counts
+## Current code-level counts — 2026-12-03
 
-- Village records in data registry: **121**
-- Static fallback cards in homepage HTML: **124**
-- Canonical village records in the registry: **124**
-- Explicit CSS photo background rules in the original static fallback: **10**
-- Photo credits visible in the original static fallback: **6**
-- Dynamic homepage village photo mechanism: **confirmed in app.js** (curated mappings plus lazy Wikimedia Commons lookup)
+- Village records in the current data registry: **99**
+- Curated village photo mappings and stable aliases: **90**
+- Village records without a curated mapping: **9**
+- Remaining 9 records use the lazy Wikimedia Commons lookup; this is not proof that a suitable image was returned or that it depicts the exact village.
+- A complete live visual review and rights audit of every rendered card is still outstanding.
 
-The 124 static cards are fallback markup, not the final canonical count. On successful registry load, `renderVillages()` replaces that grid with the 124 registry records and merges published CMS entries by stable ID. The static fallback and registry now both contain 124 villages. The three missing registry entries were Omodos, Kakopetria and Platres; each was added using an official Visit Cyprus village page, and the existing curated photo mapping was connected to its registry ID.
-
-## Runtime photo mapping clarification
-
-The runtime photo map in `app.js` contains 85 curated image entries/aliases that now match 85 of the 124 registry villages. The remaining 39 cards use the lazy Wikimedia Commons lookup. Three pre-existing photo-map keys (`omodos`, `kakopetria`, `platres`) were previously not reachable from the registry IDs; aliases were added when the missing village records were added. The static CSS fallback count below remains a separate code-level count and is not the full runtime photo coverage.
+The homepage replaces its fallback village grid with registry records after a successful registry load. The counts above were recalculated from the current `data-registry.json` and `VILLAGE_PHOTOS` mapping in `app.js`, including stable aliases.
 
 ## Explicit photo rules found
 
@@ -348,7 +343,7 @@ Checked additional Commons candidates against the current registry and existing 
 This review produced no runtime image change. The decision was to preserve correct existing photos rather than replace them with same-resolution, unverified or non-representative alternatives.
 
 
-## Curated village directory reduction — 02/12/2026
+## Curated village directory and photo follow-up — 03/12/2026
 
 At the user's request, the village directory was narrowed to remove low-priority rural settlements that had no distinctive visitor attraction or sufficiently strong standalone tourism reason for inclusion. This is a directory-scope decision, not a judgment on the communities themselves.
 
@@ -379,9 +374,9 @@ At the user's request, the village directory was narrowed to remove low-priority
 - Androlikou (`village-androlikou`)
 - Pyrgos Tyllirias (`village-pygos-paphos`)
 
-**Retained 16 of the previously uncurated-photo group because they have clear visitor value:**
+**Nine village records remain without a curated village-photo mapping and are still worth retaining for visitor value:**
 - Kalavasos — nearby Tenta Neolithic archaeological site.
-- Kato Lefkara and Pano Lefkara — Lefkara craft heritage, historic churches and museums.
+- Kato Lefkara — Lefkara craft heritage, historic churches and museums.
 - Kornos — traditional pottery and beekeeping heritage.
 - Platanistasa — nearby UNESCO-listed Stavros tou Agiasmati church.
 - Galata — UNESCO-listed Panagia Podithou church and painted-church heritage.
@@ -390,9 +385,18 @@ At the user's request, the village directory was narrowed to remove low-priority
 - Miliou — visitor interest linked to the local spa/wellness destination.
 - Steni — rural-life museum and North Paphos visitor route.
 - Xyliatos — nearby dam and nature/picnic setting.
-- Pachyammos — distinctive Tylliria coastal destination.
+
 - Omodos, Kakopetria and Platres — major established mountain destinations; their runtime photo aliases remain in place.
 
-The 16 retained records remain in the data registry. The 25 removed records were deleted from both JSON and CSV and their static homepage cards were removed. All other village records with existing curated photo mappings remain untouched.
+The nine currently unmapped records remain in the data registry: Kalavasos, Kato Lefkara, Kornos, Platanistasa, Pera Pedi, Drouseia, Miliou, Steni and Xyliatos. The 25 removed records were deleted from both JSON and CSV and their static homepage cards were removed. All other village records with existing curated photo mappings remain untouched.
 
 Official tourism references used to preserve high-value heritage destinations include Visit Cyprus pages for Lefkara, Kornos and Kalavasos, and the UNESCO church pages for Galata and Platanistasa. The directory now contains 99 village records and 561 total records. This is a content-scope update; it does not by itself confirm live-site rendering or deployment.
+
+
+## New curated village photo mappings — 03/12/2026
+
+- **Pano Lefkara** — 2022 street photograph by Qasinka, CC0 1.0; the registry ID now points directly to the reviewed file.
+- **Vasa Koilaniou** — village view by Xaris333, CC BY-SA 4.0; attribution and file-page link are stored with the mapping.
+- **Pachyammos** — coastal view from Pachyammos by Zairon, CC BY-SA 4.0; attribution and file-page link are stored with the mapping.
+
+These three additions reduce the records without curated photos from 12 to 9? No: current exact count is 9 after counting existing aliases and these three mappings. Do not treat the lazy fallback as a verified photograph.
