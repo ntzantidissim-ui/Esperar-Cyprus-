@@ -717,3 +717,108 @@ body:has(.hero#home) footer a{color:#e6cf9a!important}
   .destination-panel:not([hidden]) .destination-body li{font-size:16px;line-height:1.75}
   .destination-panel:not([hidden]) .destination-columns article{padding:20px 18px}
 }
+
+
+/* High-contrast typography pass for booking, consular and emergency sections. */
+.booking-notice{
+  background:#fffdf8!important;
+  border:1px solid #d9c49b!important;
+  color:#26394b!important;
+}
+.booking-notice h3{
+  color:#17364b!important;
+  -webkit-text-fill-color:#17364b!important;
+  opacity:1!important;
+}
+.booking-notice p{
+  color:#465568!important;
+  -webkit-text-fill-color:#465568!important;
+  opacity:1!important;
+}
+.booking-status{
+  color:#24465b!important;
+  background:#edf2f5!important;
+}
+.emergency-number-card,
+.emergency-hospital-results article,
+.emergency-pharmacy{
+  background:#fff!important;
+  color:#34465a!important;
+  border:1px solid #dce5eb!important;
+}
+.emergency-number-card b,
+.emergency-number-card strong,
+.emergency-number-card small,
+.emergency-hospital-results h4,
+.emergency-hospital-results h3,
+.emergency-hospital-results p,
+.emergency-pharmacy h3,
+.emergency-pharmacy p{
+  opacity:1!important;
+}
+.emergency-number-card b,
+.emergency-hospital-results h4,
+.emergency-hospital-results h3,
+.emergency-pharmacy h3{
+  color:#17364b!important;
+  -webkit-text-fill-color:#17364b!important;
+}
+.emergency-number-card small,
+.emergency-hospital-results p,
+.emergency-pharmacy p{
+  color:#526174!important;
+  -webkit-text-fill-color:#526174!important;
+  line-height:1.7;
+}
+.emergency-number-card strong a{
+  color:#145f9b!important;
+  -webkit-text-fill-color:#145f9b!important;
+}
+.emergency-disclaimer{
+  background:#fff8e9!important;
+  border:1px solid #e6d3ad!important;
+  color:#4b5968!important;
+  -webkit-text-fill-color:#4b5968!important;
+  opacity:1!important;
+  line-height:1.75!important;
+}
+.emergency-sources,
+.emergency-sources b{
+  color:#dce6ee!important;
+  -webkit-text-fill-color:#dce6ee!important;
+  opacity:1!important;
+}
+.emergency-sources a{
+  color:#79c5ee!important;
+  -webkit-text-fill-color:#79c5ee!important;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+.consular-open-card,
+.consular-content,
+.consular-results article{
+  color:#34465a!important;
+}
+.consular-open-copy strong{
+  color:#17364b!important;
+  -webkit-text-fill-color:#17364b!important;
+}
+.consular-open-copy small{
+  color:#526174!important;
+  -webkit-text-fill-color:#526174!important;
+  opacity:1!important;
+}
+.consular-content p,
+.consular-content small,
+.consular-content label{
+  color:#465568!important;
+  -webkit-text-fill-color:#465568!important;
+  opacity:1!important;
+}
+@media(max-width:600px){
+  .booking-notice p,
+  .emergency-number-card small,
+  .emergency-pharmacy p,
+  .emergency-disclaimer{font-size:15px;line-height:1.7}
+  .emergency-number-card{padding:20px 18px}
+}
