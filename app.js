@@ -669,11 +669,19 @@ function doSearch(){
   host.scrollIntoView({behavior:'smooth',block:'nearest'});
  }
 }
-async function runSearchWhenReady(){
- const host=document.getElementById('searchResults');
- if(host){host.hidden=false;host.innerHTML='<p class="search-no-local">'+(document.documentElement.lang==='el'?'Φορτώνω τις καταχωρίσεις…':'Loading directory listings…')+'</p>';}
- try{await belovedDirectoryReady;}catch(e){console.warn('Search directory load failed',e);}
+function runSearchWhenReady(){
+ const input=document.getElementById('searchInput');
+ const query=String(input?.value||'').trim();
+ // Show local city/section results immediately; never make the Search button
+ // depend on every remote directory request finishing.
  doSearch();
+ const pending=belovedDirectoryReady;
+ if(pending&&typeof pending.then==='function'){
+  pending.then(()=>{
+   // Refresh results when directory data arrives, but only for the same query.
+   if(String(input?.value||'').trim()===query)doSearch();
+  }).catch(error=>console.warn('Search directory load failed',error));
+ }
 }
 renderCities();const languageSelect=document.querySelector('#lang');let initialLanguage='en';try{initialLanguage=localStorage.getItem('belovedCyprusLanguage')||'en'}catch(e){}if(languageSelect){languageSelect.value=i18n[initialLanguage]?initialLanguage:'en'}translate(languageSelect?.value||'en');loadHomepageCMS();belovedDirectoryReady=loadBelovedCityDirectory();
 document.querySelector('#closeDestination').onclick=closeCity;document.querySelector('#backToDistrict').onclick=()=>{const panel=document.querySelector('#destination');const view=panel.dataset.viewType;if(view==='village'){panel.hidden=true;panel.dataset.viewType='';const modal=document.getElementById('hiddenGemDistrictModal');if(modal){modal.hidden=false;document.body.style.overflow='hidden';}else{document.body.style.overflow='';}return;}if(view==='city'){panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';document.querySelector('#cities')?.scrollIntoView({behavior:'smooth',block:'start'});}};document.querySelector('#lang').onchange=e=>{translate(e.target.value);loadHomepageCMS();loadBelovedCityDirectory();const panel=document.querySelector('#destination');if(panel&&!panel.hidden&&panel.dataset.cityId)openCity(panel.dataset.cityId)};document.querySelector('#searchBtn').onclick=runSearchWhenReady;document.querySelector('#searchInput').addEventListener('keydown',e=>{if(e.key==='Enter')runSearchWhenReady()});document.querySelectorAll('.quick-pills [data-target]').forEach(b=>b.onclick=()=>openCity(b.dataset.target));document.querySelector('.menu-btn').onclick=()=>{const nav=document.querySelector('.nav');const opened=nav.classList.toggle('open');document.querySelector('.menu-btn').setAttribute('aria-expanded',String(opened))};document.querySelectorAll('.nav a').forEach(a=>a.onclick=()=>{document.querySelector('.nav').classList.remove('open');document.querySelector('.menu-btn')?.setAttribute('aria-expanded','false')});
