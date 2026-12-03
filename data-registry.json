@@ -403,7 +403,10 @@
           "kind": "Monument religieux",
           "description": "Une importante église historique au centre de Larnaca, dédiée à saint Lazare et étroitement liée à l’histoire religieuse de la ville."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/56dab2b3675237b0ba79395c67ee9ae4.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "hala-sultan",
@@ -591,7 +594,10 @@
           "kind": "Monument historique",
           "description": "Un ensemble monastique historique situé sur la place centrale d’Ayia Napa et l’un des monuments les plus connus de la ville."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/461011bcaf5b5e723e897c33f049f169.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "thalassa-museum",
@@ -655,7 +661,10 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A popular beach with golden sand and clear water in the Protaras resort area. The official source also lists services and accessibility provisions."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/ca9456ad89fef6c66a71b99b32dfe05e.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "paralimni-museum",
@@ -1144,7 +1153,10 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "One of Cyprus’s best-known beaches, about 3.3 km west of Ayia Napa centre. The official tourism source describes an approximately 600 m stretch of golden sand, shallow relatively calm water, organised facilities and water sports. A small islet offshore is connected to the beach by a sandbar when conditions allow."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/42a35505dabe860dcdeb51f92d5be768.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "makronissos-beach",
