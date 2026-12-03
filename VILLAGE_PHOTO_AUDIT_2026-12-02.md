@@ -471,3 +471,15 @@ A further search checked exact-place photo leads beyond the Commons category pag
 - **Steni (Paphos):** Visit Cyprus confirms the Museum of Village Life as an attraction in the village, but its page does not grant a photo reuse licence. Cyprusalive and other tourism pages show exact-place images credited to their contributors, but the reviewed pages do not provide a reuse licence. The Commons category still contains only the district locator map. A similarly named Steni village in Tinos, Greece, was explicitly excluded.
 
 **No new image mapping was added in this pass.** The curated total remains **97/99**. Kornos and Steni remain open items pending a photograph with a clearly compatible commercial-use licence or written permission from the rights holder. This is preferable to copying a copyrighted tourism photograph or substituting a map/unrelated location.
+
+
+
+## Google-indexed image search — final two villages — 03/12/2026
+
+A broader image-index search (including images surfaced through Google-style image indexing) found several better visual candidates, but image discovery does not grant reuse rights:
+
+- **Kornos:** a genuine aerial village view appears in an Altamira Real Estate listing; a second village panorama appears in a Politis news article; the Visit Cyprus EDEN brochure also contains a village landscape photograph. These are useful exact-place candidates, but the reviewed pages do not grant ESPERAR a commercial reuse licence. A Potamos Guest House page also shows a Kornos lane image, but its source/author and reuse permission are not established. These are not copied.
+- **Steni:** a photograph of the village bazaar and Museum of Village Life appears on a 2016 travel blog; Eos Villas has a photograph of the Steni welcome sign; Paphos Life has a recent village-centre drone image. The pages do not grant a commercial reuse licence, so none is copied.
+- **Important:** Google Images and other image search engines are discovery tools, not image licences. The image must be checked at its original source for author, exact subject and explicit commercial reuse rights or written permission.
+
+No photo mapping is changed in this pass. The count remains **97/99** until the rights holder grants permission or an open-licensed exact-place image is located.
