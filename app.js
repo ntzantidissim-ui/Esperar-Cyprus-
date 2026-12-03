@@ -605,7 +605,7 @@ function translate(lang){const base=i18n.en, t={...base,...(i18n[lang]||{})};doc
  ['consularCity','emergencyCity'].forEach(id=>{const select=document.getElementById(id);if(select)[...select.options].forEach(option=>{if(cityLabels[option.value])option.textContent=cityLabels[option.value]})});
   document.dispatchEvent(new CustomEvent('beloved:languagechange',{detail:{language:lang}}));
 }
-function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLocaleLowerCase().replace(/[^\\p{L}\\p{N}]+/gu,' ').trim();}
+function normalizeSearchText(value){return String(value||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();}
 function searchCategoryLabel(record,lang){
  const raw=String(record.category||record.kind||'').toLowerCase();
  const labels={en:{accommodation:'Accommodation',restaurant:'Restaurant',cafe:'Cafe & brunch',nightlife:'Nightlife',beach:'Beach',attraction:'Attraction',experience:'Experience',village:'Village',shop:'Shop',tourist_information_office:'Tourist information',consulate:'Consulate',embassy:'Embassy'},el:{accommodation:'Κατάλυμα',restaurant:'Εστιατόριο',cafe:'Καφέ & brunch',nightlife:'Νυχτερινή ζωή',beach:'Παραλία',attraction:'Αξιοθέατο',experience:'Εμπειρία',village:'Χωριό',shop:'Κατάστημα',tourist_information_office:'Τουριστικές πληροφορίες',consulate:'Προξενείο',embassy:'Πρεσβεία'}};
