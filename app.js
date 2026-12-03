@@ -646,8 +646,9 @@ function doSearch(queryOverride){
   const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));if(seen.has(key))return null;seen.add(key);
   const primary=[r.name,r.title,r.english?.name,...Object.values(r.translations||{}).map(t=>t?.name||t?.title)].filter(Boolean);
   const searchable=[...primary,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.phone,r.email,r.website,r.map_search,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>Object.values(t||{}))].filter(Boolean).join(' ');
-  const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name))),fullScore=searchNameScore(q,searchable),score=nameScore?nameScore+30:fullScore;
-  return score>0?{record:r,score}:null;
+  const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name)));
+  // Match the actual listing name only; descriptions and city text must never create unrelated hits.
+  return nameScore>0?{record:r,score:nameScore}:null;
  }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,20);
  cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
  if(!cityMatches.length)cards.forEach(card=>card.classList.add('hidden-search'));
