@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import { normalizeCoordinateFields, publicCoordinates } from './server/src/coordinates.js';
+import { normalizeCoordinateFields, publicCoordinates } from './coordinates.js';
 const registry = JSON.parse(fs.readFileSync(new URL('./data-registry.json', import.meta.url), 'utf8'));
 const records = registry.records || [];
 const verified = records.filter(r => publicCoordinates(r));
@@ -17,7 +17,7 @@ const tests = {
   incompleteCoordinatePairRejected: (() => { try { normalizeCoordinateFields({ latitude: '34.9' }); return false; } catch { return true; } })(),
   verifiedWithoutSourceRejected: (() => { try { normalizeCoordinateFields({ latitude: '34.9', longitude: '33.2', coordinate_status: 'verified', coordinate_verified_at: today }); return false; } catch { return true; } })(),
   invalidSourceProtocolRejected: (() => { try { normalizeCoordinateFields({ latitude: '34.9', longitude: '33.2', coordinate_status: 'verified', coordinate_source_url: 'http://example.org', coordinate_verified_at: today }); return false; } catch { return true; } })(),
-  apiOnlyReturnsVerifiedCoordinates: fs.readFileSync(new URL('./server/src/server.js', import.meta.url), 'utf8').includes('coordinates: publicCoordinates(data)')
+  apiOnlyReturnsVerifiedCoordinates: fs.readFileSync(new URL('./server.js', import.meta.url), 'utf8').includes('coordinates: publicCoordinates(data)')
 };
 const failed = Object.entries(tests).filter(([, ok]) => !ok).map(([name]) => name);
 console.log(JSON.stringify({ tests, existingVerifiedCoordinates: verified.length, recordsWithoutVerifiedCoordinates: records.length - verified.length, status: failed.length ? 'FAIL' : 'PASS', failed }, null, 2));
