@@ -619,36 +619,40 @@ function searchCategoryLabel(record,lang){
  if(raw.includes('consul'))return d.consulate;if(raw.includes('embass'))return d.embassy;
  return raw?raw.replace(/_/g,' '):(lang==='el'?'Καταχώριση':'Listing');
 }
+function searchEditDistance(a,b){
+ if(a===b)return 0;if(Math.abs(a.length-b.length)>1)return 2;
+ let i=0,j=0,edits=0;
+ while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue;}if(++edits>1)return 2;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++;}}
+ if(i<a.length||j<b.length)edits++;return edits;
+}
+function searchNameScore(query,name){
+ const q=normalizeSearchText(query),n=normalizeSearchText(name);if(!q||!n)return 0;
+ if(n===q)return 100;if(n.startsWith(q))return 85;if(n.includes(q))return 75;
+ const qt=q.split(' ').filter(Boolean),nt=n.split(' ').filter(Boolean);let score=0;
+ for(const token of qt){let best=0;for(const candidate of nt){
+  if(candidate===token)best=4;else if(candidate.startsWith(token)||token.startsWith(candidate))best=Math.max(best,3);
+  else if(token.length>=4&&candidate.length>=4&&searchEditDistance(token,candidate)===1)best=Math.max(best,2);
+ }if(!best)return 0;score+=best;}return score;
+}
 function doSearch(queryOverride){
  const input=document.querySelector('#searchInput'),q=String(queryOverride??input?.value??'').trim();
  const host=document.getElementById('searchResults'),hero=document.querySelector('.hero'),cards=[...document.querySelectorAll('.city-card')];
  if(!q){if(host){host.hidden=true;host.innerHTML='';}hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));return;}
- const query=normalizeSearchText(q),terms=query.split(' ').filter(Boolean);if(!query)return;
+ const query=normalizeSearchText(q);if(!query)return;
  const lang=document.documentElement.lang||'en',isGreek=lang==='el';
- const tokensMatch=value=>{const hay=normalizeSearchText(value);return terms.every(term=>hay.includes(term));};
- const cityMatches=cities.filter(c=>tokensMatch([c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id)].join(' ')));
- const allRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[])],seen=new Set();
- const matches=allRecords.filter(r=>{
-  const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));
-  if(seen.has(key))return false;seen.add(key);
-  const fields=[r.name,r.title,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.phone,r.email,r.website,r.map_search,r.english?.name,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>Object.values(t||{}))];
-  return tokensMatch(fields.filter(Boolean).join(' '));
- }).sort((a,b)=>{
-  const na=normalizeSearchText(a.name||a.title||''),nb=normalizeSearchText(b.name||b.title||'');
-  const rank=n=>(n===query?3:n.startsWith(query)?2:terms.every(t=>n.includes(t))?1:0);
-  return rank(nb)-rank(na);
- }).slice(0,20);
- const staticMatches=[];
- document.querySelectorAll('main section[id], section[id]').forEach(section=>{
-  if(section.id==='consular'&&section.querySelector('#consularContent')?.hidden)return;
-  const heading=section.querySelector('h1,h2,h3')?.textContent||section.id;
-  if(tokensMatch([heading,section.innerText].join(' ')))staticMatches.push({name:heading,sectionId:section.id});
- });
- const cityIds=new Set(cityMatches.map(c=>c.id));
- cards.forEach(card=>card.classList.toggle('hidden-search',cityIds.size>0&&!cityIds.has(card.dataset.city)));
- if(!cityIds.size)cards.forEach(card=>card.classList.add('hidden-search'));
- const recordItems=matches.map(r=>{
-  const name=r.name||r.title||'Place',place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
+ const cityMatches=cities.filter(c=>[c.name,cityEnglishNames[c.id]||'',...cityAliases(c.id)].map(normalizeSearchText).some(name=>name===query||name.startsWith(query)));
+ const allRecords=[...(belovedRegistryRecords||[]),...(belovedPartnerListings||[]),...(window.ESPERAR_CURATED_ACCOMMODATION||[])],seen=new Set();
+ const matches=allRecords.map(r=>{
+  const id=String(r.id||r.listing_id||''),key=id||normalizeSearchText([r.name,r.title,r.address].join('|'));if(seen.has(key))return null;seen.add(key);
+  const primary=[r.name,r.title,r.english?.name,...Object.values(r.translations||{}).map(t=>t?.name||t?.title)].filter(Boolean);
+  const searchable=[...primary,r.kind,r.category,r.locality,r.area,r.district,r.address,r.description,r.phone,r.email,r.website,r.map_search,r.english?.description,r.english?.address,...Object.values(r.translations||{}).flatMap(t=>Object.values(t||{}))].filter(Boolean).join(' ');
+  const nameScore=Math.max(0,...primary.map(name=>searchNameScore(q,name))),fullScore=searchNameScore(q,searchable),score=nameScore?nameScore+30:fullScore;
+  return score>0?{record:r,score}:null;
+ }).filter(Boolean).sort((a,b)=>b.score-a.score).slice(0,20);
+ cards.forEach(card=>card.classList.toggle('hidden-search',cityMatches.length>0&&!cityMatches.some(c=>c.id===card.dataset.city)));
+ if(!cityMatches.length)cards.forEach(card=>card.classList.add('hidden-search'));
+ const recordItems=matches.map(({record:r})=>{
+  const name=r.name||r.title||r.english?.name||'Place',place=[r.locality||r.area,r.district].filter(Boolean).join(', ');
   const category=searchCategoryLabel(r,lang),mapQuery=[name,r.address,place,'Cyprus'].filter(Boolean).join(', ');
   const url=String(r.website||r.url||''),hasUrl=url.startsWith('https://')||url.startsWith('http://');
   const action=hasUrl?url:'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(mapQuery);
@@ -656,16 +660,13 @@ function doSearch(queryOverride){
   return '<a class="search-result-item" href="'+escapeHTML(action)+'" target="_blank" rel="noopener noreferrer"><strong>'+escapeHTML(name)+'</strong><span>'+escapeHTML([category,place].filter(Boolean).join(' · '))+'</span><b>'+actionLabel+'</b></a>';
  }).join('');
  const cityItems=cityMatches.map(c=>'<button type="button" class="search-result-item search-city-result" data-search-city="'+escapeHTML(c.id)+'"><strong>'+escapeHTML(cityText(c,'name'))+'</strong><span>'+escapeHTML(c.type||'Destination')+'</span><b>'+(isGreek?'Άνοιγμα οδηγού':'Open guide')+' ↗</b></button>').join('');
- const staticItems=staticMatches.map(r=>'<a class="search-result-item" href="#'+escapeHTML(r.sectionId)+'"><strong>'+escapeHTML(r.name)+'</strong><span>'+(isGreek?'Ενότητα οδηγού':'Guide section')+'</span><b>'+(isGreek?'Μετάβαση στην ενότητα':'Go to section')+' ↗</b></a>').join('');
  if(host){
   const title=isGreek?'Αποτελέσματα αναζήτησης':'Search results',mapLabel=isGreek?'Αναζήτηση στο Google Maps':'Search on Google Maps';
-  const google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+mapLabel+' ↗</a>';
-  const results=cityItems+recordItems+staticItems;
-  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(results||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε αντίστοιχη καταχώριση στον οδηγό.':'No matching listing was found in the guide.')+'</p>')+google;
+  const results=recordItems+cityItems,google='<a class="search-result-map" href="https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Cyprus')+'" target="_blank" rel="noopener noreferrer">'+mapLabel+' ↗</a>';
+  host.innerHTML='<div class="search-results-heading">'+title+' <button type="button" id="closeSearchResults" aria-label="Close search results">×</button></div>'+(results||'<p class="search-no-local">'+(isGreek?'Δεν βρέθηκε ακριβής ή κοντινή καταχώριση στον οδηγό.':'No exact or close match was found in the guide.')+'</p>')+google;
   host.hidden=false;hero?.classList.add('search-open');
   host.querySelectorAll('[data-search-city]').forEach(button=>button.addEventListener('click',()=>{openCity(button.dataset.searchCity);host.hidden=true;hero?.classList.remove('search-open');}));
   host.querySelector('#closeSearchResults')?.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');cards.forEach(card=>card.classList.remove('hidden-search'));});
-  host.querySelectorAll('a[href^="#"]').forEach(link=>link.addEventListener('click',()=>{host.hidden=true;hero?.classList.remove('search-open');}));
   host.scrollIntoView({behavior:'smooth',block:'nearest'});
  }
 }
