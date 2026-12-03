@@ -41,6 +41,5 @@ async function init(){
 }
 ['foodSearch','foodCategory','foodArea'].forEach(id=>$(id).addEventListener(id==='foodSearch'?'input':'change',render));
 $('foodClear').addEventListener('click',()=>{$('foodSearch').value='';$('foodCategory').value='all';$('foodArea').value='all';render();});
-document.addEventListener('DOMContentLoaded',init);
-if(document.readyState!=='loading')init();
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
