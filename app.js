@@ -280,13 +280,17 @@ function openCity(id){
  const c=cities.find(x=>x.id===id);if(!c)return;
  const panel=document.querySelector('#destination');panel.dataset.viewType='city';panel.dataset.cityId=id;delete panel.dataset.villageId;
  const backButton=document.querySelector('#backToDistrict');if(backButton){backButton.hidden=false;backButton.textContent='← Back to destinations';}
- const columns=document.querySelector('.destination-columns');columns?.querySelectorAll(':scope > article').forEach(article=>article.hidden=false);
+ const isFamagusta=id==='famagusta';
+ const columns=document.querySelector('.destination-columns');
+ const articles=columns?.querySelectorAll(':scope > article')||[];
+ articles.forEach((article,index)=>{article.hidden=isFamagusta&&index>0;});
  const first=columns?.querySelector(':scope > article');const heading=first?.querySelector('h3');if(heading)heading.innerHTML='📜 <span data-i18n="history">History</span>';
- const tourist=document.querySelector('#touristInformationSection');if(tourist)tourist.hidden=false;
- const directory=document.querySelector('#cityDirectorySection');if(directory)directory.hidden=false;
- document.querySelectorAll('.dest-actions a').forEach(link=>link.hidden=false);
+ if(columns)columns.classList.toggle('famagusta-history-only',isFamagusta);
+ const tourist=document.querySelector('#touristInformationSection');if(tourist)tourist.hidden=isFamagusta;
+ const directory=document.querySelector('#cityDirectorySection');if(directory)directory.hidden=isFamagusta;
+ document.querySelectorAll('.dest-actions a').forEach(link=>link.hidden=isFamagusta);
  const cityMap=document.querySelector('#destGoogleMap');if(cityMap)cityMap.href='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(cityText(c,'name')+', Cyprus');
- renderTouristInformation(id);renderCityDirectory(id);
+ if(!isFamagusta){renderTouristInformation(id);renderCityDirectory(id);}
  panel.hidden=false;document.body.style.overflow='hidden';panel.scrollTop=0;
  const hero=document.querySelector('#destHero');hero.style.background=c.img?('center/cover url("'+c.img+'")'):c.bg||fallback('#4d8aa8','#d7bd78');hero.style.backgroundColor='#477b78';
  const creditLink=document.querySelector('#destPhotoCredit');if(creditLink){creditLink.hidden=true;creditLink.textContent='';}
