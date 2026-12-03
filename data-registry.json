@@ -780,7 +780,11 @@
           "kind": "Patrimoine religieux",
           "description": "Une inscription collective au patrimoine mondial de l’UNESCO. Les églises se trouvent dans différents villages de montagne; cette entrée ne désigne pas un seul site ni des églises situées dans la ville de Troodos."
         }
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Nikitari_Kirche_Panagia_Asinou_Fassade.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nikitari_Kirche_Panagia_Asinou_Fassade.jpg",
+      "image_credit": "Zairon / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "kykkos-monastery",
@@ -1500,7 +1504,11 @@
         "district": "Limassol",
         "kind": "Waterfall",
         "description": "A natural waterfall near Foini village in a lush setting. The natural pool should not automatically be considered a safe or approved swimming area."
-      }
+      },
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Platres_Chantara-Wasserfall_13.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Platres_Chantara-Wasserfall_13.jpg",
+      "image_credit": "Zairon / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "mesa-potamos-waterfall",
