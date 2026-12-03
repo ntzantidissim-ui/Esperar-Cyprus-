@@ -576,7 +576,7 @@ async function loadHomepageCMS(){
   }catch(fallbackError){/* Keep the page usable when both feeds are unavailable. */}
  }
 }
-function closeCity(){const panel=document.querySelector('#destination');panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';const districtModal=document.getElementById('hiddenGemDistrictModal');if(districtModal)districtModal.hidden=true;}
+function closeCity(){const panel=document.querySelector('#destination');panel.hidden=true;panel.dataset.viewType='';document.body.style.overflow='';const districtModal=document.getElementById('hiddenGemDistrictModal');if(districtModal)districtModal.hidden=true;const hero=document.querySelector('.hero');hero?.classList.remove('search-active','search-open');const results=document.querySelector('#searchResults');if(results){results.hidden=true;results.innerHTML='';}document.querySelector('.header-search')?.setAttribute('aria-expanded','false');}
 // Keep the primary navigation complete in every language offered by the homepage.
 Object.assign(i18n.el,{navCities:'Προορισμοί',navExperiences:'Εμπειρίες'});
 Object.assign(i18n.es,{navBusinessDirectory:'Directorio de empresas',navAttractions:'Lugares de interés',navBeaches:'Playas',navExperiences:'Experiencias e información'});
