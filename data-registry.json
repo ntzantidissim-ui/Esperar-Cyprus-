@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "project": "ESPERAR Cyprus",
   "generated_at": "2026-12-03",
-  "record_count": 578,
+  "record_count": 581,
   "records": [
     {
       "id": "kato-paphos-park",
@@ -20068,6 +20068,102 @@
       "image_url": "https://goldendonkeys.com/wp-content/uploads/2023/02/IMG_0285-scaled.jpg",
       "coverage_scope": "Σκαρίνου · Επαρχία Λάρνακας",
       "address": "Σκαρίνου 7731, Λάρνακα, Κύπρος"
+    },
+    {
+      "id": "nature-trail-kavos-cape-greco",
+      "category": "experience",
+      "name": "Μονοπάτι Κάβος – Κάβο Γκρέκο (κυκλικό)",
+      "locality": "Κάβος – Εθνικό Δασικό Πάρκο Κάβο Γκρέκο, Αγία Νάπα",
+      "district": "Αμμόχωστος",
+      "coverage_scope": "Αγία Νάπα · Κάβο Γκρέκο",
+      "kind": "Μονοπάτι φύσης",
+      "description": "Κυκλικό μονοπάτι στο Εθνικό Δασικό Πάρκο Κάβο Γκρέκο. Η επίσημη πύλη Visit Cyprus δημοσιεύει συντεταγμένες για το σημείο εκκίνησης. Το σημείο στον χάρτη αφορά την αφετηρία και όχι ολόκληρη τη χάραξη της διαδρομής.",
+      "source_url": "https://www.visitcyprus.com/nature/",
+      "source_type": "official_tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-03",
+      "map_search": "Kavos Nature Trail trailhead Cape Greco National Forest Park Ayia Napa Cyprus",
+      "coordinates": {
+        "lat": 34.963785,
+        "lon": 34.067116
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/nature/",
+      "coordinate_verified_at": "2026-12-03",
+      "coordinate_verification_note": "Visit Cyprus publishes this GPS point as the starting point of the Kavos circular nature trail; it is a trailhead pin, not route geometry.",
+      "notes": "Το pin δηλώνει μόνο την επίσημα δημοσιευμένη αφετηρία. Έλεγξε τυχόν προσωρινές απαγορεύσεις, καιρό και συνθήκες πριν από την πεζοπορία.",
+      "english": {
+        "name": "Kavos – Cape Greco Nature Trail (Circular)",
+        "locality": "Kavos – Cape Greco National Forest Park, Ayia Napa",
+        "district": "Famagusta",
+        "coverage_scope": "Ayia Napa · Cape Greco",
+        "kind": "Nature trail",
+        "description": "A circular trail in Cape Greco National Forest Park. Visit Cyprus publishes GPS coordinates for its starting point. The map pin marks the trailhead, not the full route geometry."
+      }
+    },
+    {
+      "id": "nature-trail-psilondentro-pouziaris",
+      "category": "experience",
+      "name": "Μονοπάτι Ψηλόδεντρο – Πουζιάρης (κυκλικό)",
+      "locality": "Ψηλόδεντρο – Πουζιάρης, δάσος Τροόδους, περιοχή Πλατρών",
+      "district": "Λεμεσός",
+      "coverage_scope": "Τρόοδος · Πλάτρες",
+      "kind": "Μονοπάτι φύσης",
+      "description": "Κυκλικό μονοπάτι στο δάσος Τροόδους. Η επίσημη πύλη Visit Cyprus δημοσιεύει συντεταγμένες για το σημείο εκκίνησης στο Ψηλόδεντρο και ξεχωριστές συντεταγμένες για το τέλος της διαδρομής. Το pin του ESPERAR δείχνει την αφετηρία, όχι ολόκληρη τη διαδρομή.",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/nature/",
+      "source_type": "official_tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-03",
+      "map_search": "Psilondentro Pouziaris circular nature trail Troodos Platres Cyprus",
+      "coordinates": {
+        "lat": 34.895957,
+        "lon": 32.869154
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/",
+      "coordinate_verified_at": "2026-12-03",
+      "coordinate_verification_note": "Visit Cyprus publishes GPS coordinates for the trail starting point (34.895957, 32.869154) and endpoint (34.920633, 32.881826); the registry pin is the starting point only.",
+      "notes": "Το pin δηλώνει την αφετηρία. Η επίσημη πηγή δημοσιεύει επίσης σημείο τερματισμού 34.920633, 32.881826. Δεν έχει εισαχθεί πολυγραμμική χάραξη.",
+      "english": {
+        "name": "Psilondentro – Pouziaris Nature Trail (Circular)",
+        "locality": "Psilondentro – Pouziaris, Troodos Forest, Platres area",
+        "district": "Limassol",
+        "coverage_scope": "Troodos · Platres",
+        "kind": "Nature trail",
+        "description": "A circular trail in the Troodos Forest. Visit Cyprus publishes GPS coordinates for the starting point at Psilondentro and separate coordinates for the endpoint. The ESPERAR map pin marks the trailhead, not the full route."
+      }
+    },
+    {
+      "id": "nature-trail-prodromos-zoumi",
+      "category": "experience",
+      "name": "Μονοπάτι Πρόδρομος – Ζουμί (γραμμικό)",
+      "locality": "Πρόδρομος – Ζουμί, δάσος Τροόδους",
+      "district": "Λεμεσός · Λευκωσία",
+      "coverage_scope": "Τρόοδος · Πρόδρομος",
+      "kind": "Μονοπάτι φύσης",
+      "description": "Γραμμικό μονοπάτι στο δάσος Τροόδους. Η επίσημη πύλη Visit Cyprus δημοσιεύει συντεταγμένες για την αφετηρία και το τέλος της διαδρομής. Το pin στον χάρτη δείχνει την αφετηρία και δεν αναπαριστά ολόκληρη τη χάραξη.",
+      "source_url": "https://www.visitcyprus.com/nature/",
+      "source_type": "official_tourism_source",
+      "verification_status": "source_linked_not_operationally_verified",
+      "last_checked": "2026-12-03",
+      "map_search": "Prodromos Zoumi linear nature trail Troodos Cyprus",
+      "coordinates": {
+        "lat": 34.952183,
+        "lon": 32.8337
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/nature/",
+      "coordinate_verified_at": "2026-12-03",
+      "coordinate_verification_note": "Visit Cyprus publishes GPS coordinates for the trail starting point (34.952183, 32.833700) and endpoint (34.963214, 32.849812); the registry pin is the starting point only.",
+      "notes": "Το pin δηλώνει την αφετηρία. Η επίσημη πηγή δημοσιεύει επίσης σημείο τερματισμού 34.963214, 32.849812. Δεν έχει εισαχθεί πολυγραμμική χάραξη.",
+      "english": {
+        "name": "Prodromos – Zoumi Nature Trail (Linear)",
+        "locality": "Prodromos – Zoumi, Troodos Forest",
+        "district": "Limassol · Nicosia",
+        "coverage_scope": "Troodos · Prodromos",
+        "kind": "Nature trail",
+        "description": "A linear trail in the Troodos Forest. Visit Cyprus publishes GPS coordinates for the starting point and endpoint. The map pin marks the trailhead and does not represent the full route geometry."
+      }
     }
   ]
 }
