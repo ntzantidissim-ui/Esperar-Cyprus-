@@ -5761,8 +5761,8 @@
       "address": "Ledra Street 89, Lefkosia 1011, Λευκωσία",
       "phone": "+357 22 210200",
       "image_url": "https://image-worker.mindtrip.ai/image-resize/format%3Dwebp%2Cw%3D720/https%3A/images.mindtrip.ai/restaurants/0492/ab9b/d86b/a30b/723e/8b9e/7e12/f564",
-      "image_source_url": "https://cyprusen.wiz-guide.com/places/to-anamma-traditional-restaurant/436",
-      "image_credit": "Wiz Guide / Mindtrip"
+      "image_source_url": "https://mindtrip.ai/restaurant/nicosia-cyprus/topika-meze-bar/re-CH8Vjph7",
+      "image_credit": "Mindtrip (To Anamma image)"
     },
     {
       "id": "beba-restaurant-nicosia",
@@ -5913,7 +5913,10 @@
         "phone": "+357 22 662727"
       },
       "address": "Λεωφόρος Ευαγόρου 18Ε, 1066 Λευκωσία",
-      "phone": "+357 22 662727"
+      "phone": "+357 22 662727",
+      "image_url": "https://static.where-e.com/Cyprus/Nicosia/Ayios_Andreas/Mezostrati-Tavern_234e5446a7433054f5fe0437100e5d0c.jpg",
+      "image_source_url": "https://mezostrati-tavern.wheree.com/",
+      "image_credit": "Wheree"
     },
     {
       "id": "tsolias-nicosia",
