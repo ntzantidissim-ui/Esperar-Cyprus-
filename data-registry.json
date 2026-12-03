@@ -1211,7 +1211,7 @@
       "district": "Αμμόχωστος",
       "kind": "Αρχαιολογία",
       "description": "Νεκρόπολη ελληνιστικής και ρωμαϊκής περιόδου δίπλα στην παραλία Μακρόνησος. Περιλαμβάνει 19 υπόγειους λαξευτούς τάφους. Πρόκειται για αρχαιολογικό χώρο, όχι για μέρος της παραλίας.",
-      "source_url": "https://www.visitcyprus.com/wp-content/uploads/files/MAPS/CITY_TOUR_MAPS/Agia_Napa_Map.pdf",
+      "source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
       "source_type": "listed_source",
       "verification_status": "source_linked_not_operationally_verified",
       "last_checked": "2026-11-29",
@@ -1234,7 +1234,10 @@
           "kind": "Archéologie",
           "description": "Une nécropole des périodes hellénistique et romaine près de la plage de Makronissos, comprenant 19 tombes souterraines creusées dans la roche. Il s’agit d’un site archéologique distinct de la plage."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/bc4c6771b68b0ed330f1918b8b62d9c4.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "hamam-omeriye",
