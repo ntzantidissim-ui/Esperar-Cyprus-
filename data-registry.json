@@ -121,7 +121,11 @@
           "kind": "Site naturel et mythologique",
           "description": "Une formation rocheuse côtière remarquable près de Kouklia, associée au mythe de la naissance d’Aphrodite. C’est l’un des paysages les plus connus de l’ouest de Chypre."
         }
-      }
+      },
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Petra_tou_romiou_1.jpg/1280px-Petra_tou_romiou_1.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Petra_tou_romiou_1.jpg",
+      "image_credit": "Anton Zelenov / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "cyprus-museum",
@@ -155,10 +159,10 @@
           "description": "Le plus grand musée archéologique de l’île. Ses collections retracent la culture chypriote de la période néolithique au début de l’époque byzantine."
         }
       },
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cyprusmuseum.JPG",
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprusmuseum.JPG",
-      "image_credit": "ChristosV / Wikimedia Commons (public domain)",
-      "image_license": "Public domain (released by copyright holder)"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Cyprus_Archaeological_Museum_exterior_Nicosia_Republic_of_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprus_Archaeological_Museum_exterior_Nicosia_Republic_of_Cyprus.jpg",
+      "image_credit": "NicosiaRepublicCyprus / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "leventis-museum",
@@ -568,7 +572,11 @@
         "district": "Famagusta",
         "kind": "Nature",
         "description": "A National Forest Park with sea caves, coves, walking trails and views across the Mediterranean. This entry refers to the protected area, not to a single beach."
-      }
+      },
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Cape_Greco%2C_Cyprus.jpg/1280px-Cape_Greco%2C_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cape_Greco,_Cyprus.jpg",
+      "image_credit": "Vsatinet / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "ayia-napa-monastery",
@@ -854,7 +862,11 @@
         "district": "Nicosia",
         "kind": "Village & tradition",
         "description": "A mountain village with a traditional quarter, stone houses and scenery shaped by the surrounding forests and rivers."
-      }
+      },
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg/1280px-Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Kakopetria_village_and_Troodos_Mountains_in_the_background_Republic_of_Cyprus.jpg",
+      "image_credit": "Petros3 / Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "platres",
@@ -1041,7 +1053,11 @@
         "district": "Paphos",
         "kind": "Nature & beach",
         "description": "A sheltered sea inlet on the north-western Akamas Peninsula, known for its turquoise water. It is not an organised sandy beach: the shore is mainly rocky, with no sunbeds, shade or facilities. Access is by boat or a suitable hiking route; unsurfaced tracks require caution."
-      }
+      },
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Blue_lagoon_Cyprus.jpg/1280px-Blue_lagoon_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Blue_lagoon_Cyprus.jpg",
+      "image_credit": "Liilia Moroz / Wikimedia Commons",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "lara-toxeftra",
