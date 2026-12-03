@@ -5605,7 +5605,10 @@
         "notes": "Phone: +357 94 041900. Opening hours: Monday closed; Tuesday–Thursday 19:00–00:00; Friday–Saturday 19:00–00:30; Sunday closed. Kitchen: 19:00–23:00. Online booking requests are confirmed only after a call or SMS from the restaurant.",
         "phone": "+357 94 041900"
       },
-      "phone": "+357 94 041900"
+      "phone": "+357 94 041900",
+      "image_url": "https://cyprus.wiz-guide.com/assets/modules/kat/places/202105/2601/images/det_topika_wiz_1.jpg",
+      "image_source_url": "https://cyprus.wiz-guide.com/places/topika-meze-bar/2601",
+      "image_credit": "Wiz Guide"
     },
     {
       "id": "sentio-nicosia",
@@ -5634,7 +5637,10 @@
         "phone": "+357 22 322324"
       },
       "address": "Stasandrou 13, Λευκωσία 1060",
-      "phone": "+357 22 322324"
+      "phone": "+357 22 322324",
+      "image_url": "https://awards.share-architects.com/wp-content/uploads/2024/06/66597957cac81-scaled.jpg",
+      "image_source_url": "https://awards.share-architects.com/sentio-restaurant/",
+      "image_credit": "SHARE Architecture Awards"
     },
     {
       "id": "paparouna-meze-nicosia",
@@ -5663,7 +5669,10 @@
         "phone": "+357 22 435982"
       },
       "address": "Αρρεναγωγείου 34, Καϊμακλί, 1021 Λευκωσία",
-      "phone": "+357 22 435982"
+      "phone": "+357 22 435982",
+      "image_url": "https://static.wixstatic.com/media/b87745_64058b265c9745babb0a791c465e387f~mv2.png/v1/fill/w_824%2Ch_446%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/b87745_64058b265c9745babb0a791c465e387f~mv2.png",
+      "image_source_url": "https://www.paparounameze.com/en",
+      "image_credit": "Paparouna Meze"
     },
     {
       "id": "gefsikleous-62-nicosia",
