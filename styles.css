@@ -859,3 +859,35 @@ body:has(.hero#home) .site-header .menu-btn{
  body:has(.hero#home) .site-header #lang{right:11%!important;min-width:120px!important;width:120px!important;height:42px!important;padding:0 8px!important;font-size:14px!important}
  body:has(.hero#home) .site-header .menu-btn{right:1%!important;width:40px!important;height:42px!important;font-size:27px!important}
 }
+
+
+/* Champagne-gold header controls for clear visibility over the hero artwork */
+body:has(.hero#home) .site-header .header-search,
+body:has(.hero#home) .site-header #lang,
+body:has(.hero#home) .site-header .menu-btn{
+  color:#e8c982!important;
+  border-color:#e8c982!important;
+  text-shadow:0 1px 8px rgba(0,0,0,.65)!important;
+  background:rgba(4,22,39,.48)!important;
+}
+body:has(.hero#home) .site-header .header-search span{
+  color:#f0d79d!important;
+  -webkit-text-fill-color:#f0d79d!important;
+  text-shadow:0 2px 9px rgba(0,0,0,.85)!important;
+}
+body:has(.hero#home) .site-header #lang{
+  color:#f0d79d!important;
+  -webkit-text-fill-color:#f0d79d!important;
+  border:1.5px solid #e8c982!important;
+  background:rgba(4,22,39,.72)!important;
+  text-shadow:0 1px 6px rgba(0,0,0,.7)!important;
+}
+body:has(.hero#home) .site-header #lang option{
+  color:#f5dfad!important;background:#09243a!important;
+}
+body:has(.hero#home) .site-header .menu-btn{
+  color:#f0d79d!important;
+  -webkit-text-fill-color:#f0d79d!important;
+  border-color:#e8c982!important;
+  text-shadow:0 2px 9px rgba(0,0,0,.85)!important;
+}
