@@ -286,7 +286,10 @@
           "kind": "Archéologie",
           "description": "Une ancienne cité avec un théâtre gréco-romain, des maisons, des mosaïques et des bâtiments publics, dans un cadre côtier spectaculaire près d’Episkopi."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/fc50ce82f09f85f3c2e508b03860412c.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/kourion-archaeological-site-2/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "kolossi-castle",
@@ -319,7 +322,10 @@
           "kind": "Monument historique",
           "description": "Un monument fortifié construit au XIIIe siècle puis reconstruit sous sa forme actuelle au XVe siècle. Il est lié aux Hospitaliers et à l’histoire du vin de Commandaria."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/7539a1b30386b8951ffea14c91e802dc.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "amathus",
@@ -352,7 +358,10 @@
           "kind": "Archéologie",
           "description": "L’un des anciens royaumes-cités de Chypre, situé sur la côte est de Limassol, près d’Agios Tychonas."
         }
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/e9ad9fee9d0bc73e0b2c055eb0b268ce.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "st-lazarus",
