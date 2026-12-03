@@ -698,7 +698,7 @@ function searchableRecordText(record){
  const values=[];const seen=new Set();
  function walk(value,depth){
   if(value==null||depth>4)return;
-  if(typeof value==='string'||typeof value==='number'){const text=String(value).trim();if(text.length>1&&text.length<1200&&!/^https?:\\/\\//i.test(text))values.push(text);return;}
+  if(typeof value==='string'||typeof value==='number'){const text=String(value).trim();if(text.length>1&&text.length<1200&&!/^https?:\/\//i.test(text))values.push(text);return;}
   if(Array.isArray(value)){value.slice(0,100).forEach(item=>walk(item,depth+1));return;}
   if(typeof value==='object'){if(seen.has(value))return;seen.add(value);Object.entries(value).forEach(([key,item])=>{if(/url|image|photo|source|license|credit|id|slug|coordinates|latitude|longitude/i.test(key))return;walk(item,depth+1);});}
  }
