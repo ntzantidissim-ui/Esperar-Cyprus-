@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Discover restaurants, taverns, cafés, coffee shops and brunch spots across Cyprus.">
+<title>Food & Flavours in Cyprus | ESPERAR Cyprus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="food.css">
+</head>
+<body>
+<header class="site-header">
+<a class="brand" href="index.html" aria-label="ESPERAR Cyprus home"><span class="heart">♡</span><span><b>ESPERAR</b><small>LUXURY CYPRUS TRAVEL GUIDE</small></span></a>
+<nav class="nav" aria-label="Main navigation">
+<a href="index.html">Home</a><a href="index.html#cities">Destinations</a><a href="food.html" aria-current="page">Food & Flavours</a><a href="catalog.html?type=accommodation">Accommodation</a><a href="experiences.html">Experiences</a>
+</nav>
+<a class="food-home-link" href="index.html">← Home</a>
+</header>
+<main class="food-page">
+<section class="food-hero">
+<div class="food-hero-inner">
+<p class="food-eyebrow">TASTE CYPRUS</p>
+<h1>Food &amp; Flavours</h1>
+<p>Explore restaurants, traditional taverns, cafés, specialty coffee and brunch spots across the island.</p>
+<div class="food-stats"><span id="foodCount">Loading curated places…</span><span>Across Cyprus</span></div>
+</div>
+</section>
+<section class="food-directory" aria-label="Food and café directory">
+<div class="food-controls">
+<label class="food-search"><span>Search by name, dish or area</span><input id="foodSearch" type="search" placeholder="e.g. meze, brunch, Limassol…"></label>
+<label><span>Category</span><select id="foodCategory"><option value="all">All food & cafés</option><option value="restaurant">Restaurants & taverns</option><option value="cafe">Cafés, coffee & brunch</option></select></label>
+<label><span>Area</span><select id="foodArea"><option value="all">All Cyprus</option></select></label>
+<button id="foodClear" type="button">Clear filters</button>
+</div>
+<p class="food-note">Listings are drawn from the ESPERAR Cyprus curated content registry. Check directly with each venue for current opening hours and availability.</p>
+<div id="foodResults" class="food-grid" aria-live="polite"><p class="food-loading">Loading the food directory…</p></div>
+</section>
+</main>
+<footer class="food-footer"><a href="index.html">♡ ESPERAR CYPRUS</a><span>Discover Cyprus, one flavour at a time.</span></footer>
+<script src="language.js" defer></script>
+<script src="food.js" defer></script>
+</body>
+</html>
