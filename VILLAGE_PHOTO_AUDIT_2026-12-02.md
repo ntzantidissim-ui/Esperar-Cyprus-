@@ -399,3 +399,26 @@ Official tourism references used to preserve high-value heritage destinations in
 - **Pachyammos** — coastal view from Pachyammos by Zairon, CC BY-SA 4.0; attribution and file-page link are stored with the mapping.
 
 These three additions bring the curated mapping total to 90 of 99 village records. Nine remain without a curated mapping; the lazy fallback is not treated as a verified photograph.
+
+
+## Closure progress — verified photo mappings added — 03/12/2026
+
+Four of the nine unmapped records now have curated photo mappings in `app.js`:
+
+| Village | File | Creator | License | Depiction |
+|---|---|---|---|---|
+| Kalavasos | `Cyprus - Kalavasos-Neolithic Village - Site (tent).jpg` | Genet | CC BY-SA 4.0 | Tenta Neolithic site associated with Kalavasos; landmark image, not a village panorama |
+| Platanistasa | `Stavros Agiasmati.JPG` | Chneophytou | CC BY-SA 3.0 | UNESCO-listed Stavros tou Agiasmati church near Platanistasa |
+| Miliou | `House in Miliou.jpg` | Yosef Ben Melamed | CC BY-SA 4.0 | Residential house explicitly identified as being in Miliou |
+| Xyliatos | `Xyliatos-dam-nature-trail.jpg` | Mboesch | CC BY-SA 4.0 | Xyliatos Dam Nature Trail, a local visitor attraction |
+
+Each file page was checked for exact subject/context, author, source dimensions and reuse license. These four are intentionally described as local landmark/visitor images where they are not village panoramas; the site must not imply otherwise.
+
+**Five records still need a suitable, commercially reusable, exact-place photograph:**
+- Kato Lefkara — Commons category currently exposes only a locator map; no suitable village photo found.
+- Kornos — Commons category exposes only a locator map. A historic pottery photograph from the Cyprus University of Technology archive is marked CC BY-NC-SA 4.0, which is not suitable for this monetized site without separate permission.
+- Pera Pedi — Commons category exposes locator maps and road signs; the available historic group photograph is not a suitable modern village image.
+- Drouseia — no exact-place image with sufficiently verified reuse rights was established in this pass.
+- Steni — Commons category exposes only a locator map; no suitable village photograph found.
+
+Current curated mapping count: **94 of 99**. The five remaining entries continue to use the unverified dynamic fallback and must not be reported as completed. No unlicensed or merely approximate image was inserted to force a 99/99 count.
