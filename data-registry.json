@@ -1116,7 +1116,10 @@
         "district": "Paphos",
         "kind": "Nature trail",
         "description": "A nature trail in the Akamas Forest area, near Smigies Picnic Site. Follow the marked route and Department of Forests guidance."
-      }
+      },
+      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/4695cb3b19cbf906e45dac0da0913068.jpg",
+      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
+      "image_credit": "Visit Cyprus"
     },
     {
       "id": "akamas-aphrodite-trail",
