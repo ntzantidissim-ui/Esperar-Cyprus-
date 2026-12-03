@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-02",
-  "record_count": 561,
+  "checked_at": "2026-12-03",
+  "record_count": 581,
   "categories": {
-    "attraction": 52,
+    "attraction": 57,
     "beach": 64,
-    "cafe": 120,
-    "experience": 20,
+    "experience": 31,
+    "tourist_information_office": 8,
     "nightlife": 48,
     "restaurant": 100,
-    "shop": 50,
-    "tourist_information_office": 8,
+    "cafe": 120,
+    "shop": 54,
     "village": 99
   },
   "duplicate_ids": false,
@@ -44,7 +44,7 @@
     "records_without_phone": 7,
     "verified_coordinates": 0,
     "operational_status_note": "Source linkage, published venue information and directory listings do not independently confirm that a venue is currently open. Confirm current operation, hours and seasonal availability directly with each venue.",
-    "csv_rows": 561,
+    "csv_rows": 581,
     "csv_nightlife_rows": 48,
     "json_csv_field_mismatches": 0,
     "ui_filter": "category nightlife is rendered under the existing bar / Nightlife filter",
@@ -72,7 +72,7 @@
     }
   },
   "errors": [],
-  "csv_rows": 561,
+  "csv_rows": 581,
   "coffee_brunch": {
     "total": 120,
     "approved_non_english_languages": [
@@ -254,5 +254,15 @@
     "visitor_services": "Google Maps links for tourist information offices, consular missions and public hospital emergency departments",
     "trip_planner": "Google Maps embed plus Google Maps search and driving directions links where verified coordinates are available",
     "legacy_map_provider": "Leaflet and OpenStreetMap removed from active map interfaces"
+  },
+  "geospatial": {
+    "verified_coordinates": 12,
+    "records_without_verified_coordinates": 569,
+    "added_verified_trailheads": [
+      "nature-trail-kavos-cape-greco",
+      "nature-trail-psilondentro-pouziaris",
+      "nature-trail-prodromos-zoumi"
+    ],
+    "pin_semantics": "Trail coordinates represent official trailheads, not full route geometries."
   }
 }
