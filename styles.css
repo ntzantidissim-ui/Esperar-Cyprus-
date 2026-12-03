@@ -1180,3 +1180,17 @@ body:has(.hero#home) .site-header .nav.open summary{
   color:#40545c!important;
   opacity:1!important;
 }
+
+/* 2026-12-03: high-contrast typography for Cyprus history card */
+.cyprus-history-card .eyebrow{color:#8a622b!important;font-weight:800!important}
+.cyprus-history-card h2,
+.cyprus-history-card #cyprusHistoryTitle{color:#183b3a!important}
+.cyprus-history-card .cyprus-history-intro,
+.cyprus-history-card .cyprus-history-timeline p,
+.cyprus-history-card .cyprus-history-current,
+.cyprus-history-card .cyprus-history-fact p{color:#263940!important;font-weight:500!important}
+.cyprus-history-card .cyprus-history-timeline time{color:#87551f!important;font-weight:800!important}
+.cyprus-history-card .cyprus-history-fact strong{color:#123d4c!important}
+.cyprus-history-card .cyprus-history-sources,
+.cyprus-history-card .cyprus-history-sources a{color:#344b53!important}
+.cyprus-history-card .cyprus-history-sources a{text-decoration-thickness:1px!important}
