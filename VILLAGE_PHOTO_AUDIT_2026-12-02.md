@@ -460,3 +460,14 @@ Current curated mapping count: **96 of 99**. Three records still lack a suitable
 - **Drouseia** now has a curated image mapping for the **Droushia local rock viewpoint / crag**, photographed by Johnysvo and credited CC0 on the Cyprus Perks place page, which identifies the photo as a Wikimedia Commons image. This is a local viewpoint image, not a village panorama; the mapping and credit label say so explicitly.
 
 Current curated mapping count: **97 of 99**. Two entries remain without a suitable commercially reusable, exact-place photo: **Kornos** and **Steni**. Kornos pottery archive photos located so far carry non-commercial terms; the Steni Paphos material located so far is either a map or has no reusable licence established. A Steni forest photograph that appears in search results belongs to Steni in Greece, not Steni in Paphos, and is excluded.
+
+
+
+## Final targeted rights sweep for the last two villages — 03/12/2026
+
+A further search checked exact-place photo leads beyond the Commons category pages:
+
+- **Kornos:** the official Visit Cyprus village page and EDEN brochure contain a genuine village panorama, but the reviewed pages do not grant an image reuse licence and the portal's terms/footer reserve rights. The Flickr album by Φ-Filippos-Κ has useful exact village-centre and village-view photographs, but the individual image pages explicitly show **All rights reserved**. The Cyprus University of Technology archive's Kornos pottery photo is CC BY-NC-SA 4.0 and therefore excluded from commercial reuse. The official UNESCO/Visit Cyprus pottery publication is useful for factual context, but no open image licence was established for its photographs.
+- **Steni (Paphos):** Visit Cyprus confirms the Museum of Village Life as an attraction in the village, but its page does not grant a photo reuse licence. Cyprusalive and other tourism pages show exact-place images credited to their contributors, but the reviewed pages do not provide a reuse licence. The Commons category still contains only the district locator map. A similarly named Steni village in Tinos, Greece, was explicitly excluded.
+
+**No new image mapping was added in this pass.** The curated total remains **97/99**. Kornos and Steni remain open items pending a photograph with a clearly compatible commercial-use licence or written permission from the rights holder. This is preferable to copying a copyrighted tourism photograph or substituting a map/unrelated location.
