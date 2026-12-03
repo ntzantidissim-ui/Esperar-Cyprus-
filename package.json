@@ -6,11 +6,11 @@
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js",
-    "check:env": "node scripts/check-production-env.js",
-    "backup": "node scripts/backup-db.js",
-    "restore": "node scripts/restore-db.js",
-    "validate:map": "node ../validate-geospatial-readiness.js",
-    "validate:security": "node ../validate-security-hardening.js"
+    "check:env": "node check-production-env.js",
+    "backup": "node backup-db.js",
+    "restore": "node restore-db.js",
+    "validate:map": "node validate-geospatial-readiness.js",
+    "validate:security": "node validate-security-hardening.js"
   },
   "engines": {
     "node": ">=20"
