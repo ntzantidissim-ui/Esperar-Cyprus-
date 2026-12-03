@@ -808,7 +808,7 @@ renderEmergencyHospital();
   const input=document.getElementById('aiInput');
   const messages=document.getElementById('aiMessages');
   if(!launcher||!panel||!form||!input||!messages)return;
-  const open=()=>{panel.hidden=false;launcher.setAttribute('aria-expanded','true');input.focus();};
+  const open=()=>{panel.hidden=false;launcher.setAttribute('aria-expanded','true');};
   const shut=()=>{panel.hidden=true;launcher.setAttribute('aria-expanded','false');launcher.focus();};
   launcher.addEventListener('click',()=>panel.hidden?open():shut());
   close.addEventListener('click',shut);
