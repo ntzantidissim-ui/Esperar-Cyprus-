@@ -104,7 +104,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Petra tou Romiou Kouklia",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.66352,
+        "lon": 32.62697
+      },
       "notes": "",
       "english": {
         "name": "Petra tou Romiou (Aphrodite’s Rock)",
@@ -125,7 +128,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Paphos%2C_Cyprus%2C_Aphrodite%27s_Rock%2C_eastern_end.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Paphos,_Cyprus,_Aphrodite's_Rock,_eastern_end.jpg",
       "image_credit": "Gerda Arendt / Wikimedia Commons",
-      "image_license": "CC0 1.0"
+      "image_license": "CC0 1.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://commons.wikimedia.org/wiki/Category:Petra_Tou_Romiu",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact natural-feature point cross-checked against the OpenStreetMap-based Mapcarta feature entry; Visit Cyprus confirms the attraction identity and locality."
     },
     {
       "id": "cyprus-museum",
@@ -344,7 +351,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Kolossi Castle Cyprus",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.665123,
+        "lon": 32.934349
+      },
       "notes": "",
       "english": {
         "name": "Kolossi Medieval Castle",
@@ -364,7 +374,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/7539a1b30386b8951ffea14c91e802dc.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://history.about-cyprus.com/en/place/kolossi-castle/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Castle point cross-checked against the OpenStreetMap-based Mapcarta feature entry and the Historic Cyprus coordinates."
     },
     {
       "id": "amathus",
@@ -416,7 +430,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Church of Saint Lazarus Larnaca",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.9115,
+        "lon": 33.63483
+      },
       "notes": "",
       "english": {
         "name": "Church of Saint Lazarus",
@@ -436,7 +453,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/56dab2b3675237b0ba79395c67ee9ae4.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/W244379359",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Church building point cross-checked against an independent church reference listing at 34.91150, 33.63479."
     },
     {
       "id": "hala-sultan",
