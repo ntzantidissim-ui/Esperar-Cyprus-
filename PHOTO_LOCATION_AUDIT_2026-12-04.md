@@ -53,6 +53,14 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 
 | `agia-thekla` | Ayia Thekla Beach, Sotira | `02_Cyprus_vacation,_sandy_beach_of_Ayia_Thekla,_Sotira,_Cyprus.jpg` | Commons English description explicitly identifies the sandy beach of Ayia Thekla, Sotira; the file is also in the Ayia Thekla Beach category and structured data depicts Sotira and beach. No camera coordinates are displayed. | Subject and locality confirmed by caption/category; CC BY 3.0, attribution required |
 
+## Newly verified source-page matches on 2026-12-04
+
+| `makronissos` | Makronissos Beach, Ayia Napa | `03_Cyprus_beach_-_Makronissos_Beach_in_Ayia_Napa_-_sandy_Cyprus_beach_-_Zypern_Urlaubsgebiet.jpg` | Commons description explicitly identifies Makronissos Beach in Ayia Napa, Cyprus; original is 3012 × 2009. | Subject and locality confirmed; CC BY 3.0; creator attribution required |
+| `pernera-ayia` | Pernera Beach, Ayia Napa | `Pernera_Beach_in_November_2021.jpg` | Commons description names Pernera Beach and camera location is 34.985214, 33.983783. | Subject and location confirmed; CC0 1.0 |
+| `agia-triada` | Agia Triada / Trinity Beach, Paralimni | `Chypre_Agia_Trias_Trinity_Beach_13062014_-_panoramio.jpg` | Commons description names Agia Trias Trinity Beach; Panoramio tags Paralimni and camera location is 35.051768, 34.022330. | Subject and location confirmed; CC BY-SA 3.0 |
+| `vrysoudi-pro` | Vrysoudia, Paralimni | `Vrysoudion,_Paralimni,_Cyprus_-_panoramio_(2).jpg` | Commons description names Vrysoudion, Paralimni; camera location is 35.038737, 34.037292. | Subject and locality confirmed; exact shoreline segment still needs comparison to the directory pin; CC BY 3.0 |
+| `kastella` | Kastella Beach, Larnaca | `Kastella_Beach_-_panoramio.jpg` | Commons description explicitly names Kastella Beach; camera location is 34.899229, 33.638937 in Larnaca. | Subject and location confirmed; CC BY 3.0 |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -62,7 +70,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the twenty-nine completed source checks above
+## Next checks — do not repeat the thirty-four completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
