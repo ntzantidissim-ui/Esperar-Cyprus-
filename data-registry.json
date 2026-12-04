@@ -2520,9 +2520,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Ziatzi Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.9823,
+        "lon": 33.9529
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Ziatzi Beach",
@@ -2530,7 +2533,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach included in the 2026 Blue Flag awards. Confirm the exact access point with the local authority."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/17_PROFILE_ZIATZH.pdf?openelement",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Ziatzi, Ayia Napa. Official profile identifies this as the representative point at the centre of the beach (ETRS89); coordinate is published as 33.9529E, 34.9823N."
     },
     {
       "id": "makronissos",
