@@ -145,3 +145,8 @@ Added curated static mappings for two Agia Napa landmarks:
 - `ayia-napa-monastery`: Monastery of Ayia Napa — Andrew Milligan sumo, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Monastery_of_Ayia_Napa,_Cyprus_(52103577096).jpg
 
 Commons descriptions and licence metadata checked. Thalassa Museum was not changed in this batch because the candidate photo's individual file licence was not confirmed. Rendered-page visual confirmation remains pending. No layout or unrelated functionality changed.
+
+
+## Correction to the continuation log — 2026-12-04
+
+The temporary Cyprus Museum image replacement recorded above was reverted. The directory now retains the previously committed `Cyprusmuseum.JPG` mapping from the earlier checked update (`Use verified Cyprus Museum photo in Attractions directory`, 2026-12-03). Do not count the temporary replacement as a new correction or revisit this already checked item unless a concrete rendering problem is reported.
