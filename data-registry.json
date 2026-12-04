@@ -3560,9 +3560,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Latchi Beach Polis Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.039528,
+        "lon": 32.40433
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Latchi Beach",
@@ -3570,7 +3573,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach near Latchi harbour. The 2025 accessibility guide lists Latchi A, B and C beaches with different facilities."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://commons.wikimedia.org/wiki/File:Latchi_beach_9737_-_panoramio.jpg",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Geotagged Wikimedia Commons photograph explicitly titled 'Latchi beach'. The published camera position is on the Latchi beach area and is used as a representative beach access/photo point, not a surveyed beach-boundary centroid. Image is already mapped in beaches.js with CC BY 3.0 attribution."
     },
     {
       "id": "lara",
@@ -3584,9 +3591,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Lara Beach Akamas Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.919468,
+        "lon": 32.326632
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Lara Beach",
@@ -3594,7 +3604,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "An important sea turtle nesting area. Seasonal protection rules and access restrictions apply. It is not an organised beach with standard facilities."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://commons.wikimedia.org/wiki/File:Lara_Beach,_Akamas_Peninsula,_Cyprus_-_panoramio_(1).jpg",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Geotagged Wikimedia Commons photograph explicitly titled 'Lara Beach, Akamas Peninsula, Cyprus'. The published camera position is on the Lara Beach shore and is used as a representative point, not a surveyed beach-boundary centroid. Image is already mapped in beaches.js with CC BY 3.0 attribution."
     },
     {
       "id": "toxeftra",
@@ -3608,9 +3622,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Toxeftra Beach Akamas Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.920327,
+        "lon": 32.326803
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Toxeftra Beach",
@@ -3618,7 +3635,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A protected coastal turtle area. Follow all restrictions and posted signs."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://commons.wikimedia.org/wiki/File:Toxeftra_Beach_kz01.jpg",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Geotagged Wikimedia Commons photograph explicitly described as Toxeftra Beach north of Agios Georgios Pegeias. The published camera position is on the shore and is used as a representative point, not a surveyed beach-boundary centroid. Image is already mapped in beaches.js with CC BY-SA 4.0 attribution."
     },
     {
       "id": "paramali",
@@ -3656,9 +3677,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "White River Beach Pegeia Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.911442,
+        "lon": 32.326955
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "White River Beach",
@@ -3666,7 +3690,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A natural beach in the Pegeia area. Access may be difficult and facilities are limited."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://commons.wikimedia.org/wiki/File:White_River_Beach,_Peyia,_Cyprus_01.jpg",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Geotagged Wikimedia Commons photograph explicitly captioned White River Beach, Peyia. Its camera position is used as a representative beach point, not a surveyed beach-boundary centroid; it is independently consistent with the Commons White River Beach category geolocation. Image is already mapped in beaches.js with CC BY-SA 4.0 attribution."
     },
     {
       "id": "polys-latchi-cove",
