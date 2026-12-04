@@ -3,9 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const serverRoot = path.resolve(here, '..');
-const dataDir = path.resolve(serverRoot, 'data');
+const serverRoot = path.dirname(fileURLToPath(import.meta.url));
+const dataDir = path.join(serverRoot, 'data');
 const dbPath = process.env.DATABASE_PATH ? path.resolve(serverRoot, process.env.DATABASE_PATH) : path.join(dataDir, 'beloved.sqlite');
 const backupRoot = process.env.BACKUP_DIR ? path.resolve(serverRoot, process.env.BACKUP_DIR) : path.join(serverRoot, 'backups');
 const backupDir = process.argv[2] ? path.resolve(process.argv[2]) : '';
