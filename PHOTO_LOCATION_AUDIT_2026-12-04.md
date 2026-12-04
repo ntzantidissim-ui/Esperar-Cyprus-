@@ -230,3 +230,14 @@ All four entries now have `coordinate_status: verified` and source notes dated 2
 
 - Added `cape-greco-sea-caves`: 34.975349, 34.075822, using the official Visit Cyprus Sea Caves – Agioi Anargyroi trail listing. The source explicitly gives this as the starting point when choosing option (a) Sea Caves, rather than option (b) Agioi Anargyroi Church: https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail-2/.
 - The record now has `coordinate_status: verified` and a dated source note. Commit: `ae40cadc22dcbce7e7eebc94d41df058ff105aa5`.
+
+
+## Four additional historic-site coordinates — 2026-12-04
+
+Added four exact feature points in `data-registry.json`:
+- `paphos-ottoman-hamam`: 34.777416, 32.419550 — official Visit Cyprus GPS for the Ottoman Hamam, Minoos Street, Paphos: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/loutra-ottoman-hamam/
+- `hamam-omeriye`: 35.172466, 33.365443 — official Visit Cyprus GPS for Hamam Omeriye, Plateia Tyllirias 8, Nicosia: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hamam-omeriye/
+- `amathus-public-baths`: 34.711900, 33.143790 — named OpenStreetMap feature “Amathous, Greek Bath”; this is the individual bath feature, not the broad Amathus site centre: https://mapcarta.com/31934214
+- `makronissos-tombs`: 34.981140, 33.954010 — Historic Cyprus tomb-site point cross-checked against the Mapcarta OpenStreetMap node and Wikimedia Commons category location: https://history.about-cyprus.com/en/place/makronissos-tombs/
+
+All four now have `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `84833bb0e9eaa3744529cb12b588f841baf8f291`.
