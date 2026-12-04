@@ -331,10 +331,7 @@
     input.focus({preventScroll:true});
    },true);
   }
-  if(input&&!input.dataset.headerSearchWired){
-   input.dataset.headerSearchWired='1';
-   input.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();run();}});
-  }
+  // Enter is handled once by app.js; avoid binding a duplicate submission here.
  };
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bind,{once:true});else bind();
 })();
