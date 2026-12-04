@@ -40,6 +40,15 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `landa` | Landa Golden Beach, Ayia Napa | `Landa_Golden_Beach_-_Ayia_Napa_-_panoramio.jpg` | Commons description and depicted-item metadata identify Landa Golden Beach; camera coordinates are 34.987257, 33.959993. | Subject and location confirmed; CC BY-SA 3.0 |
 | `vathia-gonia` | Vathia Gonia Beach, Ayia Napa | `Vathia_Gonia_Beach_in_November_2021.jpg` | Commons description explicitly names Vathia Gonia Beach; structured data identifies the beach and its category is Agia Napa Beach. No camera coordinates are shown. | Subject confirmed; locality corroborated by category; CC0 1.0 |
 
+## Newly verified source-page matches on 2026-12-04
+
+| `katsarka` | Katsarka Beach, Ayia Napa | `Katsarka_Beach_in_November_2021.jpg` | Commons file description names Katsarka Beach; camera coordinates are 34.985331, 33.989953 and the category is Agia Napa Beach. | Subject and locality confirmed; CC0 1.0 |
+| `vrysoudi-a` | Vrysoudia Beach, Paphos | `Vrysoudia_Beach,_Paphos,_Cyprus_2.jpg` | Commons description names Vrysoudia Beach, Paphos; camera coordinates are 34.751274, 32.420134. | Subject and location confirmed; file metadata shows CC BY-SA 4.0 |
+| `vrysoudi-b` | Vrysoudia II Beach, Paphos | `Vrysoudia_II_Beach,_Paphos,_Cyprus_2.jpg` | Commons description names Vrysoudia II Beach, Paphos; camera coordinates are 34.752066, 32.419701. | Subject and location confirmed; file metadata shows CC BY-SA 4.0 |
+| `alykes-paphos` | Alykes Beach, Paphos | `Alykes_Beach,_Paphos,_Cyprus_01.jpg` | English caption explicitly names Alykes Beach, Paphos; camera coordinates are 34.753477, 32.418951. | Subject and location confirmed; CC BY-SA 4.0 |
+| `glyki-nero` | Glyki Nero Beach, Ayia Napa | `Glyki_Nero_Beach,_Agia_Napa,_Cyprus.jpg` | Commons description and category identify Glyki Nero Beach, Ayia Napa; camera coordinates are 34.984081, 34.005634. | Subject and location confirmed; CC BY-SA 4.0 |
+| `pachyammos-1` | Pachyammos A’ Municipal Beach, Paphos | `Pachyammos_A'_Municipal_Beach,_Pafos,_Kypr_01.jpg` | Commons Czech caption and description identify Pachyammos A’ Municipal Beach, Paphos; camera coordinates are 34.745950, 32.424407. | Subject and location confirmed; CC BY-SA 4.0 |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -49,7 +58,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the twenty-two completed source checks above
+## Next checks — do not repeat the twenty-eight completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
