@@ -63,6 +63,7 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
+ 'aphrodite-neo-chorio':'Aphrodite Beach Neo Chorio Baths of Aphrodite Akamas Cyprus rocky pebble cove',
  'pitili':'Pitili Beach east of Platani river mouth Neo Chorio Paphos rocky bay Cyprus',
  'acheleia-dog':'Acheleia dog beach Ezousa river mouth northwest Paphos airport Cyprus shoreline',
  'timi-beach':'Timi Beach small bay near Paphos International Airport eucalyptus grove Cyprus',
@@ -155,6 +156,7 @@ const BEACH_PHOTO_QUERIES={
  'karafa-kato-pyrgos':'Karafa Beach east of Kato Pyrgos fishing shelter Cyprus'
 };
 const beaches = [
+ ['aphrodite-neo-chorio','Παραλία Αφροδίτη (Aphrodite Beach)','Νέο Χωριό – περιοχή Λουτρών Αφροδίτης','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρή, απομονωμένη ακτή με βράχια και βότσαλα στην περιοχή Νέου Χωριού, κοντά στα Λουτρά της Αφροδίτης. Καταγράφεται ξεχωριστά ως Aphrodite Beach από τον τουριστικό οδηγό του Δήμου Ακάμα. Δεν πρέπει να συγχέεται με την παραλία Aphrodite στον Άγιο Τύχωνα της Λεμεσού. Η πρόσβαση, η κατάσταση της θάλασσας και οι παροχές χρειάζονται επιτόπια επιβεβαίωση.','Aphrodite Beach Neo Chorio Baths of Aphrodite Akamas Cyprus rocky pebble shore'],
  ['pitili','Παραλία Πιτίλι (Pitili Dog Beach)','Νέο Χωριό – ανατολικά των εκβολών του ποταμού Πλατανιά','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Απομονωμένη, φυσική και βραχώδης ακτή ανατολικά των εκβολών του ποταμού Πλατανιά, εντός της κοινότητας Νέου Χωριού. Αναφέρεται ως καθορισμένη παραλία για σκύλους. Η πρόσβαση είναι δύσκολη, η ακτή έχει βράχια και πέτρες και η θάλασσα μπορεί να είναι επικίνδυνη· δεν πρέπει να παρουσιάζεται ως οργανωμένη ή εύκολη παραλία κολύμβησης. Να ελέγχονται οι τοπικές πινακίδες και οι ισχύοντες κανόνες πριν από την επίσκεψη.','Pitili dog beach east of Platani river mouth Neo Chorio Akamas Cyprus rocky coast'],
  ['acheleia-dog','Παραλία Αχέλειας (Acheleia Dog Beach)','Αχέλεια – εκβολές ποταμού Έζουσα, βορειοδυτικά του αεροδρομίου Πάφου','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Καθορισμένη παραλία για σκύλους από την Κεντρική Επιτροπή Παραλιών. Βρίσκεται βορειοδυτικά του αεροδρομίου Πάφου, κοντά στις εκβολές του ποταμού Έζουσα, εντός των ορίων της κοινότητας Αχέλειας. Να μη συγχέεται με την παραλία Τίμης, που βρίσκεται ανατολικότερα. Οι επισκέπτες πρέπει να τηρούν τους κανόνες για λουρί, βιβλιάριο υγείας και καθαριότητα.','Acheleia designated dog beach Ezousa river mouth northwest Paphos airport Cyprus'],
  ['timi-beach','Παραλία Τίμης (Timi Beach)','Τίμη – ανατολικά του αεροδρομίου Πάφου','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός φυσικός όρμος και παραλία κοντά στο αεροδρόμιο Πάφου, δίπλα στον ευκαλυπτώνα της Τίμης. Η επίσημη ποδηλατική διαδρομή Visit Cyprus περιγράφει ρητά το σημείο ως Timi beach. Δεν συγχέεται με τη μεγαλύτερη παράκτια ζώνη Τίμη–Μανδριών.','Timi Beach Paphos airport eucalyptus grove Cyprus'],
@@ -263,6 +265,8 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
+ 'aphrodite-neo-chorio':{name:'Aphrodite Beach',locality:'Neo Chorio – Baths of Aphrodite area',district:'Paphos',summary:'A small, secluded rocky and pebbly shore in Neo Chorio near the Baths of Aphrodite. Listed separately as Aphrodite Beach by the Akamas tourism guide. Do not confuse it with Aphrodite Beach in Agios Tychonas, Limassol. Access, sea conditions and facilities require on-site confirmation.'},
+
  'pitili':{name:'Pitili Dog Beach',locality:'Neo Chorio – east of the Platani river mouth',district:'Paphos',summary:'A remote, natural and rocky shore east of the Platani river mouth, within Neo Chorio. It is reported as a designated dog beach. Access is difficult, the shore is rocky and stony, and sea conditions can be dangerous. Do not present it as an organised or easy swimming beach. Check local signs and current rules before visiting.'},
 
  'acheleia-dog':{name:'Acheleia Dog Beach',locality:'Acheleia – Ezousa river mouth, northwest of Paphos Airport',district:'Paphos',summary:'A designated dog beach appointed by the Central Beaches Committee. It lies northwest of Paphos Airport near the mouth of the Ezousa River, within the Acheleia community. Distinct from Timi Beach to the east. Visitors must follow leash, health-book and cleanliness rules.'},
