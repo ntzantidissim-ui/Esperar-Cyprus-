@@ -343,3 +343,14 @@ A fresh inspection of the current `attractions.js` resolves one stale item in th
 - Added `aphrodite-eco-camping` to `NO_AUTO_PHOTO_IDS` in `attractions.js` (commit `9519f44ff896c7f78c147c78d306057d4038aa40`). This prevents the runtime Commons fallback from attaching an unrelated or misleading image while rights remain unresolved. No layout or unrelated data was changed.
 
 Current photo conclusion for these two records: Amathus Public Baths has a curated exact CC0 photo mapping; Aphrodite Family Eco Camping is intentionally left without a photo until a reusable image or explicit permission is obtained. The live rendered page still needs browser visual confirmation.
+
+
+## Campsite operational and licensing accuracy — 2026-12-04
+
+The Aphrodite Family Eco Camping record was corrected in `data-registry.json` and the bundled `attractions.js` fallback:
+
+- Removed the unsupported description "licensed". The current Visit Cyprus listing and the 2026 Deputy Ministry of Tourism establishment register mark its status as **P**, meaning licensing/classification is in process: https://www.visitcyprus.com/el/el-accommodation/aphrodite-family-eco/ and https://www.gov.cy/app/uploads/sites/26/2026/10/PANCYPRIAN_HOTELS_8.10.2026.pdf#page=126.
+- Added the operating season published by the booking platform: **1 March–30 November**, with advice to confirm current availability before visiting: https://aphroditecamping.reserve-online.net/about.
+- Updated the registry last-checked date to 2026-12-04. The exact coordinate and image safeguard remain unchanged.
+
+This is a factual content correction, not a claim that the site's live visual rendering has been inspected.
