@@ -1107,14 +1107,14 @@
       "map_search": "Baths of Aphrodite Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": {
-        "lat": 35.056078,
-        "lon": 32.346242
+        "lat": 35.056063,
+        "lon": 32.345565
       },
       "notes": "",
       "coordinate_status": "verified",
-      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/",
-      "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for the visitor site.",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/423/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS identifies Loutra tis Afroditis (Baths of Aphrodite) as the Aphrodite Trail starting point.",
       "english": {
         "name": "Baths of Aphrodite",
         "locality": "Neo Chorio – Akamas",
@@ -1203,8 +1203,8 @@
       "notes": "ΠΡΟΣΩΡΙΝΑ ΚΛΕΙΣΤΟ: Το Visit Cyprus αναφέρει προσωρινό κλείσιμο. Απαιτείται νέα επιβεβαίωση από το Τμήμα Δασών πριν από επίσκεψη.",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
-      "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus coordinates for the Avakas Gorge trailhead, not a centroid for the entire gorge.",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Avakas Gorge trail starting point; the same official page currently labels the trail temporarily closed.",
       "english": {
         "name": "Avakas Gorge",
         "locality": "Pegeia – Pegeia Forest",
@@ -1230,7 +1230,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Smigies Nature Trail Akamas",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.02402,
+        "lon": 32.333115
+      },
       "notes": "",
       "english": {
         "name": "Smigies Nature Trail",
@@ -1241,7 +1244,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/4695cb3b19cbf906e45dac0da0913068.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/page/13/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies Nature Trail starting point."
     },
     {
       "id": "akamas-aphrodite-trail",
@@ -1257,7 +1264,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Aphrodite Nature Trail Akamas",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.056063,
+        "lon": 32.345565
+      },
       "notes": "",
       "english": {
         "name": "Aphrodite Nature Trail",
@@ -1269,7 +1279,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Aphrodite_Nature_Trail%2C_Cyprus%2C_view_to_Akamas_peninsula_from_Moutti_Tis_Sotiras.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Aphrodite_Nature_Trail,_Cyprus,_view_to_Akamas_peninsula_from_Moutti_Tis_Sotiras.jpg",
       "image_credit": "Gerda Arendt / Wikimedia Commons",
-      "image_license": "CC0 1.0"
+      "image_license": "CC0 1.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/423/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Aphrodite Nature Trail starting point at Baths of Aphrodite."
     },
     {
       "id": "nissi-beach",
