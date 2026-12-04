@@ -108,9 +108,9 @@ Do not repeat checks on any of the newly verified records or on previously verif
 
 ### Reconciled beach coordinate queue
 
-The latest registry contains 64 beach records. 62 have verified coordinates. Two remain intentionally without a precise point:
+The latest registry contains 64 beach records: 63 have verified coordinates, one regional entry is explicitly marked `not_applicable`, and one beach remains pending a sufficiently authoritative point source.
 
 1. `paramali` — a third-party candidate coordinate is not independently corroborated by an authoritative beach-specific source. Keep unpinned rather than inventing precision.
-2. `polys-latchi-cove` — this is a broad coastline record, not one discrete beach; do not assign an arbitrary single pin. The separate Polis Chrysochous Municipal Beach entry is already verified.
+2. `polys-latchi-cove` — explicitly marked `not_applicable`: this is a broad coastline record, not one discrete beach. The separate Polis Chrysochous Municipal Beach entry is already verified.
 
-Vyzakia is now verified and must not be listed as pending again. Previously verified beaches are not to be rechecked absent a specific discrepancy.
+Vyzakia is verified and must not be listed as pending again. The latest photo source is retained once (duplicate object key removed in commit `d5c3d6456be1718e96e6ca656a55e49801e99c53`). Previously verified beaches are not to be rechecked absent a specific discrepancy.
