@@ -3667,9 +3667,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Paramali Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.66270439275938,
+        "lon": 32.79867631559344
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Paramali Beach",
@@ -3677,7 +3680,11 @@
         "district": "Limassol",
         "kind": "Beach",
         "description": "A coastal area also used for water sports when conditions permit. Check local access rules and restrictions."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://paramalivillage.com/paramali-turtle-beach/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "The official Paramali community website identifies this location as Paramali Turtle Beach and states that it is also known as Paramali Beach. Its embedded Google Maps view is centred at 34.66270439275938 N, 32.79867631559344 E; used as a representative beach access/area point, not a surveyed beach-boundary centroid. This replaces an inconsistent third-party coordinate candidate."
     },
     {
       "id": "white-river",
