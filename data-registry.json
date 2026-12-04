@@ -1624,7 +1624,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Millomeris Waterfall Pano Platres",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.8839,
+        "lon": 32.8664
+      },
       "notes": "Έλεγξε τη ροή του νερού και την κατάσταση του μονοπατιού ανά εποχή.",
       "english": {
         "name": "Millomeris Waterfall",
@@ -1636,7 +1639,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Millomeris_Waterfall_-_%CE%9A%CE%B1%CF%84%CE%B1%CF%81%CF%81%CE%AC%CE%BA%CF%84%CE%B7%CF%82_%CF%84%CE%BF%CF%85_%CE%9C%CE%B9%CE%BB%CE%BB%CE%BF%CE%BC%CE%AD%CF%81%CE%B7.JPG",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Millomeris_Waterfall_-_Καταρράκτης_του_Μιλλομέρη.JPG",
       "image_credit": "AlekosCY / Wikimedia Commons",
-      "image_license": "CC BY-SA 3.0"
+      "image_license": "CC BY-SA 3.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://procy.site/en/places/millomeris-waterfall",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Waterfall point cross-checked against independent waterfall coordinate listings within approximately 100 metres; not the nearby bus-stop pin."
     },
     {
       "id": "chantara-waterfall",
@@ -1684,7 +1691,10 @@
       "image_credit": "Anton Zelenov",
       "image_license": "CC BY-SA 4.0",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.89278,
+        "lon": 32.90737
+      },
       "notes": "Η πρόσβαση και η ροή εξαρτώνται από την εποχή και τις καιρικές συνθήκες.",
       "english": {
         "name": "Mesa Potamos Waterfall",
@@ -1692,7 +1702,11 @@
         "district": "Limassol",
         "kind": "Waterfall",
         "description": "A waterfall on the Arkolachania River, north-west of Saittas and near Mesa Potamos Timios Prodromos Monastery. It is a natural visitor attraction, not an organised bathing facility."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/N3500896289",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact waterfall feature point from OpenStreetMap-based Mapcarta; independently matched by a local route guide at the same coordinates."
     },
     {
       "id": "kafizis",
