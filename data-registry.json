@@ -2371,7 +2371,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Loukkos tou Manti Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.982501,
+        "lon": 33.998285
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Loukkos tou Manti Beach",
@@ -2379,7 +2382,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/loukkos-tou-mandi-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "GPS coordinates published by Visit Cyprus for Loukkos tou Mandi Beach: 34.982501, 33.998285; corroborated by OpenStreetMap-based Mapcarta location."
     },
     {
       "id": "pantachou",
