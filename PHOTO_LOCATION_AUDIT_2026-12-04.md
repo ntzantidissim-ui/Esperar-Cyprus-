@@ -18,7 +18,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `nissi` | Nissi Beach, Ayia Napa | `Nissi_Beach_at_Ayia_Napa,_Cyprus_-_panoramio.jpg` | Commons description identifies Nissi Beach at Ayia Napa; camera coordinates are 34.986080, 33.967865. | Subject and location confirmed; CC BY 3.0 |
 | `lara` | Lara Beach, Akamas | `Lara_Beach,_Akamas_Peninsula,_Cyprus_-_panoramio_(1).jpg` | Commons description identifies Lara Beach, Akamas Peninsula; camera coordinates are 34.919468, 32.326632. | Subject and location confirmed; CC BY 3.0 |
 | `latchi` | Latchi Beach, Polis Chrysochous | `Latchi_beach_9737_-_panoramio.jpg` | Commons description and Panoramio tags identify Latchi beach; camera coordinates are 35.039528, 32.404330. | Subject and location confirmed; CC BY 3.0 |
-| `pissouri` | Pissouri Beach | `Pissouri_Beach.jpg` | Commons description is only “View from the kebab house”; the file title names Pissouri Beach, but no camera coordinates are shown. | Pending stronger location confirmation; CC BY 2.0 |
+| `pissouri` | Pissouri Beach | `Pissouri_beach_-_panoramio.jpg` (replaced the weaker previous mapping) | Commons description explicitly names Pissouri beach; camera location is 34.649871, 32.726311, and the file is categorized under Pissouri. The opened original image visibly shows the beach, beachfront buildings and shoreline. | Subject and location confirmed; CC BY-SA 3.0; creator Mutzy |
 
 | `kourion-beach` | Kourion Beach | `Kourion_Beach_Cyprus.jpg` | Commons description explicitly identifies Kourion Beach, Cyprus. | Subject confirmed; licence CC BY 3.0 Poland; no camera coordinates surfaced in page text |
 | `finikoudes` | Finikoudes Beach, Larnaca | `Foinikoudes_beach_in_Larnaca_Republic_of_Cyprus.jpg` | Commons description explicitly identifies Finikoudes Beach in Larnaca, Republic of Cyprus. | Subject and locality confirmed; CC BY-SA 3.0 |
@@ -70,9 +70,9 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the thirty-four completed source checks above
+## Next checks — do not repeat the thirty-five completed source checks above
 
-1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
+1. Resolve the Loukkos tou Mandi static image source page/visual match; its filename and Commons category point to Agia Napa, but a full file-page verification is still pending.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
 3. Review all beach locality/district assignments and coordinate records; do not infer coordinates from a photo or a Google Maps search label.
 4. Trigger and inspect lazy-loaded images in the live page. Record each as `approved`, `replace`, `missing`, or `pending_visual_check`.
