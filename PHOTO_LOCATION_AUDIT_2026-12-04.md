@@ -196,3 +196,9 @@ Added three more attraction points in `data-registry.json`, using named-feature 
 - `st-lazarus`: 34.911500, 33.634830 — Mapcarta church-building coordinate cross-checked against an independent church reference listing at 34.91150, 33.63479. https://mapcarta.com/W244379359
 
 All three now carry `coordinate_status: verified` and dated source notes. Commit: `d2db3f93af8dcfb0e435801b7f3bf10209de2551`. These are exact feature points, not inferred city-centre pins.
+
+
+## Official coordinate verification — Hala Sultan Tekke
+
+- Added `hala-sultan` coordinates 34.885300, 33.610074 to `data-registry.json` using the official Visit Cyprus GPS listing: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/.
+- Set `coordinate_status: verified`, source URL and verification date 2026-12-04. Commit: `a634d89dd8b1d5f49a5986b3d001d3dd0dc39188`.
