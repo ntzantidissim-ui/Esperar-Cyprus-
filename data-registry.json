@@ -1092,7 +1092,7 @@
         "lat": 35.02402,
         "lon": 32.333115
       },
-      "notes": "Ημερήσια χρήση· όχι κατασκήνωση. Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
+      "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
       "english": {
         "name": "Smigies Picnic Site",
         "locality": "Neo Chorio – Akamas",
@@ -1100,14 +1100,15 @@
         "kind": "Picnic site",
         "description": "A Department of Forests picnic site within Akamas Forest, with basic facilities for day visits and access to walking trails. It is not an overnight or camping area."
       },
-      "image_url": null,
-      "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
-      "image_credit": "Akamas Communities – Pafos Region",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprus-smigies-picknick-site.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprus-smigies-picknick-site.jpg",
+      "image_credit": "Mboesch",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
       "coordinate_verified_at": "2026-12-04",
       "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies picnic site trailhead; the source explicitly identifies the starting point as Smigies picnic site.",
-      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
+      "image_license": "CC BY-SA 4.0",
+      "image_title": "Cyprus-smigies-picknick-site.jpg"
     },
     {
       "id": "akamas-pikni",
