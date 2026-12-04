@@ -2135,7 +2135,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Pissouri Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.64974,
+        "lon": 32.72205
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Pissouri Beach",
@@ -2143,7 +2146,11 @@
         "district": "Limassol",
         "kind": "Beach",
         "description": "A long beach in Pissouri Bay. The 2025 accessibility guide lists partial accessibility at the municipal beach."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/391/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 391); point represents the named beach."
     },
     {
       "id": "kourion-beach",
@@ -2165,9 +2172,9 @@
       },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "coordinate_status": "verified",
-      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/kourion-beach-blue-flag/",
-      "coordinate_verified_at": "2026-11-29",
-      "coordinate_verification_note": "Visit Cyprus published GPS coordinates for Kourion Beach, not the Kourion archaeological site.",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/391/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 391); point represents the named beach.",
       "english": {
         "name": "Kourion Beach",
         "locality": "Episkopi",
@@ -2190,7 +2197,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Parekklisia Community Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.71199,
+        "lon": 33.16555
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Parekklisia Community Beach",
@@ -2198,7 +2208,11 @@
         "district": "Limassol",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists the community beach and a floating-wheelchair facility in the area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/391/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 391); point represents the named beach."
     },
     {
       "id": "governors",
