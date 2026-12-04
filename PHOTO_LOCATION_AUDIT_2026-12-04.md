@@ -213,3 +213,14 @@ Added four specific attraction points to `data-registry.json`:
 - `musan-underwater-museum`: 34.982820, 33.983840 — underwater dive-site coordinate cross-checked by PADI and Dive Navigator; official MUSAN FAQ confirms the museum is offshore, about 200m from Pernera Beach: https://musan.com.cy/faq/
 
 Each record is marked `coordinate_status: verified` with its source and 2026-12-04 verification date. Commit: `e04f9d575e137a70cc75232566b6aec7c843a2ef`. For MUSAN the pin is the underwater sculpture site, not the shore-side visitor access point.
+
+
+## Akamas trail and landmark coordinates — 2026-12-04
+
+Added four named points from official Visit Cyprus trail GPS listings:
+- `avakas-gorge`: 34.920499, 32.337698 — official trail starting point. The source currently labels the trail temporarily closed; this status is preserved in the coordinate note. https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/
+- `akamas-aphrodite-trail`: 35.056063, 32.345565 — official Aphrodite Nature Trail starting point. https://www.visitcyprus.com/discover-cyprus/page/423/
+- `baths-aphrodite`: 35.056063, 32.345565 — same official trail source explicitly identifies Loutra tis Afroditis as the trail starting point.
+- `akamas-smigies-trail`: 35.024020, 32.333115 — official Smigies Nature Trail starting point. https://www.visitcyprus.com/discover-cyprus/nature/page/13/
+
+All four entries now have `coordinate_status: verified` and source notes dated 2026-12-04. These represent trail starts or named landmarks, not arbitrary centroids. Commit: `5f1c5ed798c687251863e53ca500346fa1d5676d`.
