@@ -156,5 +156,6 @@ The temporary Cyprus Museum image replacement recorded above was reverted. The d
 
 - During the next attraction-photo audit, a JavaScript syntax error was found in `ATTRACTION_STATIC_PHOTOS`: the `kykkos-monastery` entry was missing a comma before `st-lazarus`.
 - This made the attraction directory script invalid and could prevent the entire Attractions directory (including its photo-loading logic) from running.
-- Added the missing comma in commit `caf236fad60029a387822614a94a57450f0fe77e` (`Fix missing comma in attraction photo map`).
-- A scan of the static-photo object found no other adjacent-entry separator omissions. This is a source-level correction; the live page still needs a browser check to confirm rendering.
+- The first attempted commit (`caf236fad60029a387822614a94a57450f0fe77e`) did not alter the missing separator; this was caught during immediate verification.
+- The comma was then correctly added and verified in commit `19d317500f2937abf6a2be0beab107f7b1e16444` (`Actually fix missing comma in attraction photo map`).
+- A scan of the static-photo object now finds no other adjacent-entry separator omissions. This is a source-level correction; the live page still needs a browser check to confirm rendering.
