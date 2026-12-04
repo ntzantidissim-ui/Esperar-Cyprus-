@@ -642,7 +642,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Ayia Napa Monastery",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.989202,
+        "lon": 33.999746
+      },
       "notes": "",
       "english": {
         "name": "Ayia Napa Medieval Monastery",
@@ -662,7 +665,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/461011bcaf5b5e723e897c33f049f169.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/415/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Agia Napa Monastery."
     },
     {
       "id": "thalassa-museum",
@@ -678,7 +685,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Thalassa Museum Ayia Napa",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.987634,
+        "lon": 34.002424
+      },
       "notes": "",
       "english": {
         "name": "Thalassa Municipal Museum",
@@ -699,7 +709,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Agia_napa_thalassa_museum_1.JPG",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Agia_napa_thalassa_museum_1.JPG",
       "image_credit": "ChristosV / Wikimedia Commons",
-      "image_license": "Public domain (released by copyright holder)"
+      "image_license": "Public domain (released by copyright holder)",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/thalassa-agia-napa-municipal-museum/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Thalassa Agia Napa Municipal Museum."
     },
     {
       "id": "fig-tree-bay",
@@ -850,7 +864,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Kykkos Monastery Cyprus",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98334,
+        "lon": 32.741299
+      },
       "notes": "",
       "english": {
         "name": "Kykkos Monastery",
@@ -871,7 +888,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Kykkos_Monastery%2C_Cyprus.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Kykkos_Monastery,_Cyprus.jpg",
       "image_credit": "Chrissgour1 / Wikimedia Commons",
-      "image_license": "CC BY-SA 4.0"
+      "image_license": "CC BY-SA 4.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Kykkos Monastery."
     },
     {
       "id": "omodos",
@@ -3761,7 +3782,10 @@
       "last_checked": "2026-11-29",
       "map_search": "MUSAN Museum of Underwater Sculpture Ayia Napa Pernera",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98282,
+        "lon": 33.98384
+      },
       "notes": "Η απόσταση, οι τρόποι επίσκεψης και οι κανόνες βασίζονται στις επίσημες πληροφορίες MUSAN. Δεν καταχωρίζονται τιμές ή ωράρια καταδυτικών σχολών.",
       "english": {
         "name": "MUSAN – Ayia Napa Underwater Sculpture Museum",
@@ -3772,7 +3796,11 @@
       },
       "image_url": "https://musan.com.cy/wp-content/uploads/2025/03/th-mus-1.jpg",
       "image_source_url": "https://musan.com.cy/",
-      "image_credit": "MUSAN – Museum of Underwater Sculpture Ayia Napa"
+      "image_credit": "MUSAN – Museum of Underwater Sculpture Ayia Napa",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://travel.padi.com/dive-site/cyprus/musan/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Underwater dive-site coordinates cross-checked between PADI and Dive Navigator; the official MUSAN FAQ confirms the museum is offshore, about 200 metres from Pernera Beach."
     },
     {
       "id": "cape-greco-sea-caves",
