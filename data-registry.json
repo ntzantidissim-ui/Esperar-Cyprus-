@@ -1908,7 +1908,11 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/1333994856A2E4E7C22580AA0036ED75/$file/96-PROFILE-KOTSIAS.pdf",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Department of Environment bathing-water profile 96, representative monitoring point 34.8125 N, 32.3933 E (ETRS89); cross-checked against the mapped Kotsia Beach feature."
+      "coordinate_verification_note": "Department of Environment bathing-water profile 96, representative monitoring point 34.8125 N, 32.3933 E (ETRS89); cross-checked against the mapped Kotsia Beach feature.",
+      "image_url": "https://live.staticflickr.com/65535/48186046711_b3733c5276.jpg",
+      "image_source_url": "https://www.flickr.com/photos/sergeigussev/48186046711",
+      "image_credit": "Sergei Gussev",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "palaiokastro",
