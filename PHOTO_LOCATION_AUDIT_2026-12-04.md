@@ -1,0 +1,36 @@
+# Photo and location audit — 2026-12-04
+
+## Scope and status
+
+This is a source-level audit and a continuation ledger. It is not a full live-browser visual approval. Do not mark an image as visually approved solely because a file title, source page, or automated Commons lookup matches.
+
+## Verified source-page matches on 2026-12-04
+
+| Listing ID | Listing | Current image file | Source-page finding | Status |
+|---|---|---|---|---|
+| `faros-paphos` | Faros Beach, Kato Paphos | `Paphos, Cyprus - panoramio (108).jpg` | Commons source page places the photograph in the Lighthouse Beach in Paphos category; its camera coordinates are in Kato Paphos. | Source and location match confirmed |
+| `palaiokastro` | Venus Beach, Paphos | `Venus Beach and Coastal Broadway from Tombs of the Kings, Cyprus.jpg` | Commons caption, description and category identify Venus Beach and the Lighthouse coastal broadwalk in Paphos. The file is high resolution and lists CC BY-SA 4.0 with creator Fry72 / Karel Frydrýšek. | Subject, location and licence metadata confirmed |
+
+## Code-level inventory snapshot
+
+- `attractions.js` contains 124 attraction entries.
+- 57 attraction IDs have dedicated photo-query terms.
+- 15 attraction IDs have curated static photo mappings.
+- A set of historic watermill entries is intentionally excluded from automatic generic photo matching; do not remove that safeguard or assign a generic village image as a substitute.
+- `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
+- The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
+
+## Next checks — do not repeat the two completed source checks above
+
+1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
+2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
+3. Review all beach locality/district assignments and coordinate records; do not infer coordinates from a photo or a Google Maps search label.
+4. Trigger and inspect lazy-loaded images in the live page. Record each as `approved`, `replace`, `missing`, or `pending_visual_check`.
+5. Check image attribution and licence details on the original file page before marking a photo approved.
+
+## Guardrails
+
+- Keep already checked items out of the new-work queue.
+- Do not claim a live visual check unless the rendered page was actually inspected.
+- Do not replace a missing exact photo with a generic image of the town, district, or nearby coastline.
+- Preserve the current layout and unrelated site functionality during photo/location corrections.
