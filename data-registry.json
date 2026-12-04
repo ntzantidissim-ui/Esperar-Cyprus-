@@ -2947,9 +2947,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Nissia Gardens Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.996541,
+        "lon": 34.068918
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Nissia Gardens Beach",
@@ -2957,7 +2960,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards. Check the local signs to confirm the exact access point and name."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_NISIA%20GARDENS_PARALIMNI.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Nissia Gardens, Paralimni. Published WGS84 GPS coordinate is the official representative bathing-water monitoring point, not a surveyed beach-boundary centroid."
     },
     {
       "id": "nisia",
@@ -3384,9 +3391,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Armyropigado Beach Paralimni Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.061342,
+        "lon": 34.007364
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Armyropigado Beach",
@@ -3394,7 +3404,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_Armyropigado.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Armyropigado, Protaras. Published WGS84 GPS coordinate is the official representative bathing-water monitoring point, not a surveyed beach-boundary centroid."
     },
     {
       "id": "glyki-nero-pro",
