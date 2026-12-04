@@ -176,3 +176,13 @@ The temporary Cyprus Museum image replacement recorded above was reverted. The d
 - `aphrodite-eco-camping`: the official operator gallery exists (https://www.aphroditecamping.com/gallery.php), but the individual images' reuse permissions were not established in this pass. No image was copied or added; status remains pending rights review.
 - `amathus-public-baths`: the exact archaeological feature is a Hellenistic balaneion south of the Amathus agora (official Visit Cyprus description: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/). A general Amathus ruins image would not reliably depict this feature. No sufficiently specific, reusable image was verified. Added `amathus-public-baths` to `NO_AUTO_PHOTO_IDS` in `attractions.js` so automatic Commons fallback cannot attach a misleading generic Amathus image. Commit: a131c2fefa0da2c73e49cdfa93e7d531973b40d3.
 - This is a source-level safeguard, not confirmation of the live card's appearance. Browser visual verification and a properly licensed, exact image remain pending.
+
+
+## Official attraction coordinates added — 2026-12-04
+
+Added authoritative Visit Cyprus GPS points to three previously unlocated attraction records in `data-registry.json`:
+- `cyprus-museum`: 35.171980, 33.355569 — https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/
+- `leventis-museum`: 35.170600, 33.361470 — https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/
+- `nicosia-walls` (represented by its named Famagusta Gate point): 35.174328, 33.371060 — https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/
+
+Each record now has `coordinate_status: verified`, the official source URL, and the verification date. Commit: `287ec9e03316318a7beefacef4f822e01880e949`. No coordinates were inferred for the broader Nicosia Old Town entry or other area-level records.
