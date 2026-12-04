@@ -63,6 +63,11 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
+ 'pyla':undefined,
+ 'faros-larnaca':undefined,
+ 'zygi-limanaki':undefined,
+ 'dasaki-pyla':undefined,
+ 'pervolia-municipal':undefined,
  'akti-olympion-a':undefined,
  'akti-olympion-b':undefined,
  'columbia':undefined,
@@ -297,6 +302,11 @@ const beaches = [
  ["avdimou","Παραλία Αυδήμου (Avdimou Beach)","Αυδήμου – δυτική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Εκτεταμένη αμμώδης ακτή κοντά στο χωριό Αυδήμου. Διαθέτει κοντινό παραθαλάσσιο εστιατόριο και βραχώδη σημεία κατάλληλα για παρατήρηση του υποθαλάσσιου τοπίου με μάσκα.","Avdimou Beach Limassol Cyprus sandy coast"],
  ["aoratoi","Παραλία Αόρατοι (Aoratoi Beach)","Πύργος – ανατολική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Αμμώδης παραλία στην περιοχή Πύργου, με οργανωμένες παροχές, ξαπλώστρες, θαλάσσια σπορ και καταλύματα στην ευρύτερη περιοχή. Καταγράφεται ως ξεχωριστή παραλία στον επίσημο τουριστικό κατάλογο.","Aoratoi Beach Pyrgos Limassol Cyprus"],
  ["kalymnos","Παραλία Καλύμνος (Kalymnos Beach)","Πεντάκωμο – περιοχή Governor’s Beach","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Παραλία της παράκτιας ζώνης Πεντακώμου, κοντά στην περιοχή Governor’s Beach. Καταγράφεται ως ξεχωριστό σημείο στην ευρύτερη ακτογραμμή, με αμμώδη τμήματα και σημεία κατάλληλα για οικογενειακή επίσκεψη.","Kalymnos Beach Pentakomo Limassol Cyprus"],
+ ["pyla","Παραλία Πύλας (Pyla Beach)","Πύλα – παραλιακή οδός Δεκέλειας","Λάρνακα","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Προσβάσιμη (οδηγός 2025)","Δημοφιλής οικογενειακή παραλία στην τουριστική ζώνη Πύλας, κατά μήκος της οδού Δεκέλειας. Διαθέτει αμμώδη ακτή, ήρεμα και σχετικά ρηχά νερά, ναυαγοσωστική κάλυψη κατά την περίοδο λειτουργίας και οργανωμένες παροχές. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο στη Δημοτική Παραλία Πύλας.","Pyla Beach Dhekelia Road Larnaca Cyprus"],
+ ["faros-larnaca","Παραλία Φάρος (Faros Beach)","Περβόλια – Ακρωτήριο Κίτι","Λάρνακα","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Προσβάσιμη (οδηγός 2025)","Αμμώδης παραλία μήκους περίπου 500 μέτρων, νότια του χωριού Περβόλια, δίπλα στον φάρο του Ακρωτηρίου Κιτίου. Διαθέτει χώρο στάθμευσης, ναυαγοσωστική κάλυψη κατά την περίοδο λειτουργίας και εγκαταστάσεις. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.","Faros Beach Pervolia Kiti Lighthouse Larnaca Cyprus"],
+ ["zygi-limanaki","Παραλία Ζύγι Λιμανάκι (Zygi Limanaki Beach)","Ζύγι – αλιευτικό καταφύγιο","Λάρνακα","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Μικρή οργανωμένη παραλία δίπλα στο γραφικό αλιευτικό καταφύγιο του Ζυγίου. Η θέση της δίπλα στα εστιατόρια ψαριού του λιμανιού την κάνει βολική για συνδυασμό κολύμβησης και φαγητού. Η πρόσβαση γίνεται από την παραλιακή ζώνη του χωριού.","Zygi Limanaki Beach fishing harbour Larnaca Cyprus"],
+ ["dasaki-pyla","Παραλία Δασάκι (Dasaki Beach)","Πύλα – τουριστική περιοχή Δεκέλειας","Λάρνακα","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Μερικώς προσβάσιμη (οδηγός 2025)","Παραλία στην περιοχή Πύλας, καταγεγραμμένη στον επίσημο οδηγό προσβάσιμων παραλιών 2025 ως Dasaki. Διαθέτει πρόσβαση με διαδρομή/ράμπα έως τμήμα της παραλίας και βασικές υποδομές υγιεινής και στάθμευσης για άτομα με αναπηρία· η πρόσβαση δεν επεκτείνεται μέσα στη θάλασσα.","Dasaki Beach Pyla Dhekelia Larnaca Cyprus"],
+ ["pervolia-municipal","Δημοτική Παραλία Περβολιών (Pervolia Municipal Beach)","Περβόλια – ακτή νότια της Λάρνακας","Λάρνακα","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Μερικώς προσβάσιμη (οδηγός 2025)","Δημοτική παραλία στην παράκτια περιοχή των Περβολιών. Περιλαμβάνεται στον επίσημο οδηγό προσβάσιμων παραλιών 2025 ως μερικώς προσβάσιμη, με διαδρομή ή ράμπα προς τμήμα της ακτής και βασικές υποδομές προσβασιμότητας.","Pervolia Municipal Beach Larnaca Cyprus"],
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -309,6 +319,11 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
+ 'pyla':{name:"Pyla Beach",locality:"Pyla – Dhekelia tourist strip",district:"Larnaca",summary:"A popular family beach along the Pyla tourist strip of Dhekelia Road. It has sandy shores, generally calm shallow water, seasonal lifeguard cover and organized facilities. The 2025 accessible beaches guide lists a floating wheelchair at Pyla Municipal Beach."},
+ 'faros-larnaca':{name:"Faros Beach",locality:"Pervolia – Cape Kiti",district:"Larnaca",summary:"A roughly 500-metre sandy beach just south of Pervolia village, beside the Cape Kiti lighthouse. It has parking, seasonal lifeguard cover and facilities. The 2025 accessible beaches guide lists a floating wheelchair."},
+ 'zygi-limanaki':{name:"Zygi Limanaki Beach",locality:"Zygi – fishing harbour",district:"Larnaca",summary:"A small organized beach beside Zygi's picturesque fishing harbour. Its location near the harbour's fish restaurants makes it convenient to combine a swim with a meal."},
+ 'dasaki-pyla':{name:"Dasaki Beach",locality:"Pyla – Dhekelia tourist area",district:"Larnaca",summary:"A beach in the Pyla area, listed in the 2025 accessible beaches guide as Dasaki. It has a ramp or pathway to part of the beach and basic accessible parking and hygiene facilities; access does not extend into the sea."},
+ 'pervolia-municipal':{name:"Pervolia Municipal Beach",locality:"Pervolia – coast south of Larnaca",district:"Larnaca",summary:"A municipal beach in the Pervolia coastal area. It is listed as partially accessible in the 2025 accessible beaches guide, with a ramp or pathway to part of the beach and basic accessibility facilities."},
  'akti-olympion-a':{name:"Akti Olympion A Beach",locality:"Limassol – central seafront",district:"Limassol",summary:"A central section of Limassol's urban beach along the seafront. The 2025 accessible beaches guide lists Seatrac and a floating wheelchair here."},
  'akti-olympion-b':{name:"Akti Olympion B Beach",locality:"Limassol – central seafront",district:"Limassol",summary:"The eastern section of Limassol's urban beach, listed separately from Akti Olympion A in the official Limassol tourism guide."},
  'columbia':{name:"Columbia Beach",locality:"Germasogeia – Limassol seafront",district:"Limassol",summary:"A named beach in the Germasogeia coastal area, listed separately in the official Limassol tourism beach guide."},
