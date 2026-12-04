@@ -4340,13 +4340,14 @@
         "kind": "Museum & underwater art",
         "description": "An underwater sculpture museum off the coast of Ayia Napa, designed as an artificial reef and accessible to divers and snorkellers subject to sea conditions and suitable experience."
       },
-      "image_url": "https://musan.com.cy/wp-content/uploads/2025/03/th-mus-1.jpg",
-      "image_source_url": "https://musan.com.cy/",
-      "image_credit": "MUSAN – Museum of Underwater Sculpture Ayia Napa",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Musan_Underwater_Sculpture_Museum%3B_Cyprus%3B_Aiya_Napa.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Musan_Underwater_Sculpture_Museum;_Cyprus;_Aiya_Napa.jpg",
+      "image_credit": "Costas Constantinou",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://travel.padi.com/dive-site/cyprus/musan/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Underwater dive-site coordinates cross-checked between PADI and Dive Navigator; the official MUSAN FAQ confirms the museum is offshore, about 200 metres from Pernera Beach."
+      "coordinate_verification_note": "Underwater dive-site coordinates cross-checked between PADI and Dive Navigator; the official MUSAN FAQ confirms the museum is offshore, about 200 metres from Pernera Beach.",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "cape-greco-sea-caves",
