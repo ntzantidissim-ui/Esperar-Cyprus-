@@ -114,3 +114,11 @@ The latest registry contains 64 beach records: 63 have verified coordinates, one
 2. `polys-latchi-cove` — explicitly marked `not_applicable`: this is a broad coastline record, not one discrete beach. The separate Polis Chrysochous Municipal Beach entry is already verified.
 
 Vyzakia is verified and must not be listed as pending again. The latest photo source is retained once (duplicate object key removed in commit `d5c3d6456be1718e96e6ca656a55e49801e99c53`). Previously verified beaches are not to be rechecked absent a specific discrepancy.
+
+
+## Final reconciliation — 2026-12-04
+
+- `paramali`: verified at **34.662704, 32.798676** using the embedded Google Maps location on the Paramali community's own page for “Paramali Turtle Beach”. The page explicitly says this is also known as Paramali Beach. The point is a representative beach access/area location, not a surveyed beach-boundary centroid. Source: https://paramalivillage.com/paramali-turtle-beach/ (embedded map: https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.6831359728535!2d32.79867631559344!3d34.66270439275938...). Registry commit: `8942cb08b184b039e1bf6fea734a0c867b63fa6c`.
+- The latest `data-registry.json` contains 64 beach records: **63 with verified coordinates, 1 regional entry marked `not_applicable`, and 0 unresolved coordinate records**.
+- `polys-latchi-cove` remains intentionally unpinned because it represents a broad coastal region, not one discrete beach. The separate Polis Chrysochous Municipal Beach record remains the verified navigable beach point.
+- `amathus-public-baths` now has one static photograph of the Amathus Roman bathhouse, attributed to Jona Lendering under CC0 1.0, and the explicit static mapping is allowed through the photo loader. Do not duplicate or replace it without a specific visual mismatch.
