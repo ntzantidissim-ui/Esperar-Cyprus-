@@ -168,3 +168,11 @@ The temporary Cyprus Museum image replacement recorded above was reverted. The d
 - Commit `1d797bb6ebc34c141021d35d6f166863abb1862f` passed all workflow checks and the GitHub Pages deploy step (workflow run 1221, conclusion `success`).
 - Eight keys in `PLACE_PHOTO_QUERIES` are not in the bundled `places` array, but each has a corresponding attraction record in `data-registry.json`. The directory's `applyPublishedAttractions()` also appends records returned by `/api/public/content?category=attraction`; these eight are therefore not marked missing from the live directory without confirming the published API response. Their query keys are preserved.
 - The live rendered page and lazy-loaded photo appearance still require a browser visual check; source checks and successful deployment do not prove each card's image is visually correct.
+
+
+## Remaining attraction photo gaps — 2026-12-04
+
+- Registry review found two attraction records without a stored `image_url`: `aphrodite-eco-camping` and `amathus-public-baths`. The directory also has a runtime Commons photo lookup, so a missing registry URL alone is not proof that the rendered card is blank.
+- `aphrodite-eco-camping`: the official operator gallery exists (https://www.aphroditecamping.com/gallery.php), but the individual images' reuse permissions were not established in this pass. No image was copied or added; status remains pending rights review.
+- `amathus-public-baths`: the exact archaeological feature is a Hellenistic balaneion south of the Amathus agora (official Visit Cyprus description: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/). A general Amathus ruins image would not reliably depict this feature. No sufficiently specific, reusable image was verified. Added `amathus-public-baths` to `NO_AUTO_PHOTO_IDS` in `attractions.js` so automatic Commons fallback cannot attach a misleading generic Amathus image. Commit: a131c2fefa0da2c73e49cdfa93e7d531973b40d3.
+- This is a source-level safeguard, not confirmation of the live card's appearance. Browser visual verification and a properly licensed, exact image remain pending.
