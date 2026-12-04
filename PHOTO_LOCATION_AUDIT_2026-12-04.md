@@ -109,3 +109,10 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - Do not claim a live visual check unless the rendered page was actually inspected.
 - Do not replace a missing exact photo with a generic image of the town, district, or nearby coastline.
 - Preserve the current layout and unrelated site functionality during photo/location corrections.
+
+
+## Attraction photo correction — 2026-12-04
+
+- `cyprus-museum` (Nicosia): replaced the older 2008 `Cyprusmuseum.JPG` static image mapping with `Cyprus museum entrance, 22 February 2025.jpg` by Azniv Stepanian. Wikimedia Commons identifies the file as the Cyprus Museum entrance and licenses it CC0 1.0. Source: https://commons.wikimedia.org/wiki/File:Cyprus_museum_entrance,_22_February_2025.jpg
+- The entry already had a static photo mapping in source code; this change updates the actual selected image rather than treating it as an unmapped attraction.
+- Status: source title, place identity and licence metadata checked; live rendered card still requires browser visual confirmation. No layout or unrelated functionality changed.
