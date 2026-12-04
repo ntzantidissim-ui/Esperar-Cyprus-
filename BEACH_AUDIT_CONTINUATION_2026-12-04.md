@@ -1,0 +1,24 @@
+# Beach audit continuation — 2026-12-04
+
+## Checks completed in this pass
+
+### Loukkos tou Mandi Beach — Agia Napa
+- Visit Cyprus identifies the beach as west of Agia Napa harbour and publishes GPS **34.982501, 33.998285**: https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/loukkos-tou-mandi-beach-blue-flag/
+- The Department of Environment bathing-water profile independently gives the representative monitoring point as **34.9822 N, 33.9983 E** (ETRS89): https://www.moa.gov.cy/moa/environment/environmentnew.nsf/036392DAF6E5C666C22580AA0029A9E2/$file/13-PROFILE_LOUKOS-MANTH.pdf
+- OpenStreetMap/Mapcarta beach geometry is nearby at **34.98245, 33.9984**: https://mapcarta.com/W1079234611
+- Current static image candidate in the site: `Loukkos_tou_Mandi_Beach.jpg`, listed in Commons category Agia Napa Beach (4032 × 3024): https://commons.wikimedia.org/wiki/Category:Agia_Napa_Beach
+- **Status:** location confirmed by official tourism and environmental sources; candidate file exists and is categorized appropriately, but the individual Commons file page could not be inspected in this pass. Do not mark the image licence or visual content approved yet.
+
+### Kotzias / Kotsias Beach — Lemba, Paphos
+- The 2025 Blue Flag list on Visit Cyprus lists **KOTZIAS** under **LEMBA** (not Pissouri): https://www.visitcyprus.com/wp-content/uploads/2025/08/BLUE-FLAGS-2025.pdf
+- Lemba Community Council confirms Kotzia Beach is a beach managed/used by the community: https://www.lemba.org.cy/alles-drastiriotites/?lang=en
+- Waze identifies Kotsias Beach at **R97V+4C5, Lempa 8260, Cyprus**: https://www.waze.com/live-map/directions/cy/paphos/lempa/kotsias-beach?to=place.ChIJIWL50c4H5xQRzJHq62n4YyU
+- OpenStreetMap-derived Mapcarta point for Kotsia Beach is **34.81308, 32.39384**: https://mapcarta.com/W137702796
+- A separate Mapcarta viewpoint record is **34.8134, 32.39374** and is not the beach geometry: https://mapcarta.com/N4586487389
+- **Important name collision:** do not confuse Lemba's Kotsias/Kotzias Beach with **Kotzias Beach Apartments**, a hotel in Pissouri (Visit Cyprus lists that accommodation at 1 Ampelonos Street, Pissouri). The hotel's coordinates must not be assigned to the Lemba beach.
+- **Status:** beach identity and Lemba locality confirmed by official/community sources. Coordinates above are OSM-derived and a Waze plus code, not an authoritative GPS coordinate published by an official beach source. Keep coordinate status pending; do not write these as verified official coordinates.
+
+## Next actions
+1. Inspect the individual Wikimedia Commons file page for `Loukkos_tou_Mandi_Beach.jpg` and verify the actual image, creator, and licence before approval.
+2. Seek an official GPS coordinate for Kotzias/Kotsias Beach from Visit Cyprus, the Department of Environment, or Lemba Community Council. Until then retain pending coordinate status.
+3. Continue only with beach records that still lack verified coordinates; do not repeat photo checks already marked confirmed.
