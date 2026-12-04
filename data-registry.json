@@ -15,7 +15,7 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/archaeological-park-of-kato-pafos-paphos/",
       "source_type": "listed_source",
       "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Αρχαιολογικό Πάρκο Κάτω Πάφου",
       "accessibility_status": "not_assessed",
       "coordinates": {
@@ -1035,7 +1035,7 @@
       "locality": "Λουτρά της Αφροδίτης, Νέο Χωριό",
       "district": "Πάφος",
       "kind": "Κάμπινγκ",
-      "description": "Οργανωμένος και αδειοδοτημένος χώρος κατασκήνωσης δίπλα στο Εθνικό Δασικό Πάρκο Ακάμα και εντός της περιοχής Natura 2000. Διαθέτει θέσεις για σκηνές και τροχόσπιτα, καθώς και ξύλινα καταλύματα. Για διανυκτέρευση απαιτείται κράτηση και επιβεβαίωση λειτουργίας/διαθεσιμότητας.",
+      "description": "Οργανωμένος χώρος κατασκήνωσης δίπλα στο Εθνικό Δασικό Πάρκο Ακάμα και εντός της περιοχής Natura 2000. Διαθέτει θέσεις για σκηνές και τροχόσπιτα, καθώς και ξύλινα καταλύματα. Η επίσημη πλατφόρμα κρατήσεων αναφέρει περίοδο λειτουργίας 1 Μαρτίου έως 30 Νοεμβρίου· πριν από επίσκεψη απαιτείται επιβεβαίωση λειτουργίας και διαθεσιμότητας. Στον κατάλογο του Υφυπουργείου Τουρισμού η κατάσταση άδειας εμφανίζεται ως P (σε διαδικασία αδειοδότησης/ταξινόμησης).",
       "source_url": "https://www.aphroditecamping.com/",
       "source_type": "listed_source",
       "verification_status": "source_linked_not_operationally_verified",
@@ -1046,13 +1046,13 @@
         "lat": 35.0563021,
         "lon": 32.3441523
       },
-      "notes": "Η διανυκτέρευση αφορά τον οργανωμένο χώρο, όχι ελεύθερη κατασκήνωση μέσα στο δάσος.",
+      "notes": "Η διανυκτέρευση αφορά τον οργανωμένο χώρο, όχι ελεύθερη κατασκήνωση μέσα στο δάσος. Οι επίσημες πηγές αναφέρουν εποχική λειτουργία 1 Μαρτίου–30 Νοεμβρίου και κατάσταση άδειας P (σε διαδικασία).",
       "english": {
         "name": "Aphrodite Family Eco Camping",
         "locality": "Baths of Aphrodite, Neo Chorio",
         "district": "Paphos",
         "kind": "Campsite",
-        "description": "An organised, licensed campsite beside Akamas National Forest Park and within the Natura 2000 area. It offers tent and caravan pitches as well as wooden accommodation. Reservations and confirmation of current operation and availability are required."
+        "description": "An organised campsite beside Akamas National Forest Park and within the Natura 2000 area, offering tent and caravan pitches and wooden accommodation. The official booking platform lists an operating season from 1 March to 30 November; confirm current operation and availability before visiting. The Deputy Ministry of Tourism's establishment register marks its licence status as P (licensing/classification in process)."
       },
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.camping.info/en/campsite/aphrodite-family-eco-camping",
