@@ -99,3 +99,18 @@ A fresh filter of `data-registry.json` (`category === "beach"` and `coordinate_s
 3. `polys-latchi-cove` — this record represents a broad coastline rather than one discrete beach; do not assign a single arbitrary pin. The separate Polis Chrysochous Municipal Beach record is already verified.
 
 Do not repeat checks on any of the newly verified records or on previously verified records. The remaining queue is intentionally limited to the three unresolved cases above.
+
+
+## Final continuation update — 2026-12-04
+
+- `vyzakia`: added GPS 35.001172, 34.065281 from the Paralimni Municipality Accessibility Guide (Obstacle-free Tourism / ERMIS II), which has a dedicated Vyzakia Beach entry and beach-specific GPS coordinates. This is a municipal guide source, not a guessed point. Registry commit: `2f333a2173fae8f5105d4a7ae102c02218b49432`. Source: https://keep.eu/api/project-attachment/9908/get_file/
+- `amathus-public-baths`: added a specific photograph of the Amathus Roman bathhouse to `attractions.js`. Source page identifies the subject as Amathus Roman bathhouse, creator Jona Lendering, licence CC0 1.0. Removed this record from the no-auto-photo exclusion so the exact static photo can load. Commit: `0628d151296b884d5a517ea60250f781e395d887`. Source: https://www.livius.org/pictures/cyprus/limassol-amathus/amathus-roman-bathhouse-1/
+
+### Reconciled beach coordinate queue
+
+The latest registry contains 64 beach records. 62 have verified coordinates. Two remain intentionally without a precise point:
+
+1. `paramali` — a third-party candidate coordinate is not independently corroborated by an authoritative beach-specific source. Keep unpinned rather than inventing precision.
+2. `polys-latchi-cove` — this is a broad coastline record, not one discrete beach; do not assign an arbitrary single pin. The separate Polis Chrysochous Municipal Beach entry is already verified.
+
+Vyzakia is now verified and must not be listed as pending again. Previously verified beaches are not to be rechecked absent a specific discrepancy.
