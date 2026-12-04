@@ -63,6 +63,16 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
+ 'akti-olympion-a':undefined,
+ 'akti-olympion-b':undefined,
+ 'columbia':undefined,
+ 'amathounta':undefined,
+ 'ama':undefined,
+ 'panagies':undefined,
+ 'melanda':undefined,
+ 'avdimou':undefined,
+ 'aoratoi':undefined,
+ 'kalymnos':undefined,
  'santa-barbara':undefined,
  'vouppa':undefined,
  'armonia':undefined,
@@ -277,6 +287,16 @@ const beaches = [
  ["onisilos","Παραλία Ονήσιλος (Onisilos Beach)","Άγιος Τύχωνας – παραλιακή ζώνη Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Παραλία της περιοχής Αγίου Τύχωνα, καταχωρισμένη στον επίσημο τουριστικό οδηγό Λεμεσού. Αποτελεί ξεχωριστή ονομασμένη ακτή της ανατολικής παραλιακής ζώνης και όχι γενική αναφορά σε ολόκληρη την ακτογραμμή.","Onisilos Beach Agios Tychonas Limassol Cyprus"],
  ["catella-limassol","Παραλία Κατέλλα (Catella Beach – Limassol)","Άγιος Τύχωνας – ανατολική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Ξεχωριστή ονομασμένη παραλία της περιοχής Αγίου Τύχωνα, καταχωρισμένη στον επίσημο τουριστικό οδηγό Λεμεσού. Δεν πρέπει να συγχέεται με την παραλία Καστέλλα στη Λάρνακα.","Catella Beach Agios Tychonas Limassol Cyprus"],
  ["miami","Παραλία Μιάμι (Miami Beach)","Άγιος Αθανάσιος – παραλιακή ζώνη Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Προσβάσιμη (οδηγός 2025)","Παραλία της παράκτιας περιοχής του Αγίου Αθανασίου, καταγεγραμμένη με την ονομασία Miami στον κατάλογο Blue Flag 2025 και στον επίσημο οδηγό προσβάσιμων παραλιών. Αποτελεί ξεχωριστή καταχώριση από τις παραλίες του Αγίου Τύχωνα.","Miami Beach Agios Athanasios Limassol Cyprus"],
+ ["akti-olympion-a","Ακτή Ολυμπίων Α (Akti Olympion A)","Λεμεσός – κεντρική παραλιακή ζώνη","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Προσβάσιμη – Seatrac και πλωτό αμαξίδιο (οδηγός 2025)","Κεντρικό τμήμα της αστικής παραλίας της Λεμεσού, κατά μήκος της παραλιακής λεωφόρου. Η επίσημη λίστα προσβάσιμων παραλιών αναφέρει Seatrac και πλωτό αμαξίδιο για το 2025.","Akti Olympion A Beach Limassol Cyprus"],
+ ["akti-olympion-b","Ακτή Ολυμπίων Β (Akti Olympion B)","Λεμεσός – κεντρική παραλιακή ζώνη","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Το ανατολικό τμήμα της αστικής παραλίας της Λεμεσού, ξεχωριστά καταγεγραμμένο από την Ακτή Ολυμπίων Α στον επίσημο τουριστικό οδηγό. Να διατηρείται ως ξεχωριστή εγγραφή για σωστή πλοήγηση και πληροφόρηση.","Akti Olympion B Beach Limassol Cyprus"],
+ ["columbia","Παραλία Κολούμπια (Columbia Beach)","Γερμασόγεια – παραλιακή ζώνη Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Παραλία της περιοχής Γερμασόγειας, καταχωρισμένη με το όνομα Columbia στον επίσημο οδηγό παραλιών της Λεμεσού. Διατηρείται ως ξεχωριστή ονομασμένη ακτή και όχι ως γενική αναφορά στο Δασούδι.","Columbia Beach Germasogeia Limassol Cyprus"],
+ ["amathounta","Παραλία Αμαθούντας (Amathounta Beach)","Άγιος Τύχωνας – αρχαιολογικός χώρος Αμαθούντας","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Παραλία στην περιοχή του αρχαιολογικού χώρου της Αμαθούντας, καταχωρισμένη χωριστά από τις γειτονικές παραλίες Αγίου Τύχωνα στον επίσημο τουριστικό οδηγό Λεμεσού.","Amathounta Beach Amathus archaeological site Agios Tychonas Cyprus"],
+ ["ama","Παραλία Ama (Ama Beach)","Άγιος Τύχωνας – ανατολική ακτή","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Ξεχωριστή ονομασμένη παραλία στην περιοχή Αγίου Τύχωνα, καταχωρισμένη στον επίσημο κατάλογο παραλιών τουρισμού Λεμεσού. Δεν συγχωνεύεται με την Aphrodite ή τη Loures.","Ama Beach Agios Tychonas Limassol Cyprus"],
+ ["panagies","Παραλία Παναγιές (Panagies Beach)","Πύργος – ανατολικά της Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Προσβάσιμη (οδηγός 2025)","Οργανωμένη παραλία στην περιοχή Πύργου, ανατολικά της πόλης της Λεμεσού. Ο επίσημος τουριστικός οδηγός αναφέρει ότι συνδέεται ομαλά με την κεντρική παραλιακή ζώνη, ενώ ο οδηγός προσβάσιμων παραλιών 2025 την περιλαμβάνει στις προσβάσιμες.","Panagies Beach Pyrgos Limassol Cyprus"],
+ ["melanda","Παραλία Μελάντα (Melanda Beach)","Αυδήμου – δυτική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Ήσυχη ακτή κοντά στην Αυδήμου, με χαρακτηριστικούς κόκκινους ψαμμιτικούς βράχους. Η παραλία είναι κυρίως αμμώδης με τμήματα από βότσαλα και περιορισμένες εγκαταστάσεις· η περιοχή έχει φυσικό χαρακτήρα.","Melanda Beach Avdimou red sandstone cliffs Limassol Cyprus"],
+ ["avdimou","Παραλία Αυδήμου (Avdimou Beach)","Αυδήμου – δυτική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Εκτεταμένη αμμώδης ακτή κοντά στο χωριό Αυδήμου. Διαθέτει κοντινό παραθαλάσσιο εστιατόριο και βραχώδη σημεία κατάλληλα για παρατήρηση του υποθαλάσσιου τοπίου με μάσκα.","Avdimou Beach Limassol Cyprus sandy coast"],
+ ["aoratoi","Παραλία Αόρατοι (Aoratoi Beach)","Πύργος – ανατολική ακτή Λεμεσού","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Αμμώδης παραλία στην περιοχή Πύργου, με οργανωμένες παροχές, ξαπλώστρες, θαλάσσια σπορ και καταλύματα στην ευρύτερη περιοχή. Καταγράφεται ως ξεχωριστή παραλία στον επίσημο τουριστικό κατάλογο.","Aoratoi Beach Pyrgos Limassol Cyprus"],
+ ["kalymnos","Παραλία Καλύμνος (Kalymnos Beach)","Πεντάκωμο – περιοχή Governor’s Beach","Λεμεσός","Δεν επιβεβαιώνεται βράβευση Blue Flag 2026","Δεν αναφέρεται","Παραλία της παράκτιας ζώνης Πεντακώμου, κοντά στην περιοχή Governor’s Beach. Καταγράφεται ως ξεχωριστό σημείο στην ευρύτερη ακτογραμμή, με αμμώδη τμήματα και σημεία κατάλληλα για οικογενειακή επίσκεψη.","Kalymnos Beach Pentakomo Limassol Cyprus"],
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -289,6 +309,16 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
+ 'akti-olympion-a':{name:"Akti Olympion A Beach",locality:"Limassol – central seafront",district:"Limassol",summary:"A central section of Limassol's urban beach along the seafront. The 2025 accessible beaches guide lists Seatrac and a floating wheelchair here."},
+ 'akti-olympion-b':{name:"Akti Olympion B Beach",locality:"Limassol – central seafront",district:"Limassol",summary:"The eastern section of Limassol's urban beach, listed separately from Akti Olympion A in the official Limassol tourism guide."},
+ 'columbia':{name:"Columbia Beach",locality:"Germasogeia – Limassol seafront",district:"Limassol",summary:"A named beach in the Germasogeia coastal area, listed separately in the official Limassol tourism beach guide."},
+ 'amathounta':{name:"Amathounta Beach",locality:"Agios Tychonas – Amathus archaeological area",district:"Limassol",summary:"A beach in the coastal area by the Amathus archaeological site, listed separately from neighbouring Agios Tychonas beaches in the official Limassol tourism guide."},
+ 'ama':{name:"Ama Beach",locality:"Agios Tychonas – eastern coast",district:"Limassol",summary:"A separately named beach in Agios Tychonas, listed in the official Limassol tourism beach directory."},
+ 'panagies':{name:"Panagies Beach",locality:"Pyrgos – east of Limassol",district:"Limassol",summary:"An organized beach in the Pyrgos area east of Limassol. The official tourism guide describes it as connected to the wider central coastal promenade; it is included in the 2025 accessible beaches guide."},
+ 'melanda':{name:"Melanda Beach",locality:"Avdimou – western Limassol coast",district:"Limassol",summary:"A quiet beach near Avdimou, framed by distinctive red sandstone cliffs. It is mainly sandy with pebbly sections and limited facilities."},
+ 'avdimou':{name:"Avdimou Beach",locality:"Avdimou – western Limassol coast",district:"Limassol",summary:"A wide sandy beach near Avdimou village, with a nearby waterfront restaurant and rocky spots suitable for snorkelling."},
+ 'aoratoi':{name:"Aoratoi Beach",locality:"Pyrgos – eastern Limassol coast",district:"Limassol",summary:"A sandy beach in the Pyrgos area, with organized facilities, sunbeds, watersports and accommodation nearby."},
+ 'kalymnos':{name:"Kalymnos Beach",locality:"Pentakomo – Governor's Beach area",district:"Limassol",summary:"A beach on the Pentakomo coast near Governor's Beach, listed as a distinct location in the wider coastal area."},
  'santa-barbara':{name:"Santa Barbara Beach",locality:"Agios Tychonas – eastern Limassol coast",district:"Limassol",summary:"A peaceful sandy and rocky beach near the ancient port of Amathounta. Its artificial reef offers snorkelling opportunities; facilities include showers, toilets and changing rooms."},
  'vouppa':{name:"Vouppa Beach",locality:"Agios Tychonas – hotel beachfront",district:"Limassol",summary:"A sandy beach known for clean, calm waters sheltered from winds. It has organized facilities, water sports and seasonal lifeguard services."},
  'armonia':{name:"Armonia Beach",locality:"Agios Tychonas – Limassol coastline",district:"Limassol",summary:"A named beach on the Agios Tychonas coast, listed by the official Limassol tourism guide. It offers a relaxed seaside setting with organized options and convenient access."},
