@@ -131,7 +131,12 @@ const BEACH_PHOTO_QUERIES={
  'white-river':'White River Beach Pegeia Akamas Cyprus',
  'polys-latchi-cove':'Yialos Beach west of Latchi Harbour Cyprus',
  'xistarokampos':'Xistarokampos Beach Neo Chorio Akamas Cyprus',
- 'akrotiri-pomou':'Akrotiri Pomou Koskinas Beach Pomos Cyprus'
+ 'akrotiri-pomou':'Akrotiri Pomou Koskinas Beach Pomos Cyprus',
+ 'argaka':'Argaka Beach Kato Argaka Cyprus',
+ 'limni':'Limni Beach Polis Argaka Cyprus former copper mine',
+ 'mavralis':'Mavralis Beach Argaka Cyprus',
+ 'ttakkas-bay':'Ttakkas Bay Neo Chorio Cyprus',
+ 'pomos-village':'Pomos Village Beach harbour Cyprus'
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
@@ -208,7 +213,12 @@ const beaches = [
 ['white-river','Παραλία White River','Πέγεια – Ακάμας','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Φυσική παραλία στην περιοχή της Πέγειας. Η πρόσβαση μπορεί να είναι δύσκολη και οι υποδομές περιορισμένες.','White River Beach Pegeia Cyprus'],
 ['polys-latchi-cove','Παραλία Γιάλος (Yialos Beach)','Λατσί – δυτικά του λιμανιού, προς Νέο Χωριό','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Διακριτή ακτή δυτικά του λιμανιού του Λατσιού, προς Νέο Χωριό. Έχει άμμο και βότσαλο, λιγότερο κόσμο από την κεντρική παραλία και περιορισμένη σκιά. Δεν επιβεβαιώνονται οργανωμένες παροχές στο συγκεκριμένο τμήμα.','Yialos Beach west of Latchi Harbour Cyprus'],
 ['xistarokampos','Παραλία Ξισταρόκαμπος (Xistarokampos)','Νέο Χωριό – Ακάμας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Η επίσημη τουριστική καταγραφή προσβασιμότητας 2025 περιλαμβάνει την παραλία Ξισταρόκαμπος στο Νέο Χωριό και αναφέρει πλωτό αμαξίδιο. Η ακριβής θέση και οι εποχικές υπηρεσίες χρειάζονται επιτόπια επιβεβαίωση.','Xistarokampos beach Neo Chorio Cyprus'],
-['akrotiri-pomou','Παραλία Ακρωτήρι Πωμού – Κοσκινάς','Πωμός','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Η επίσημη τουριστική καταγραφή προσβασιμότητας 2025 αναφέρει την παραλία Akrotiri Pomou – Koskinas με πλωτό αμαξίδιο. Δεν συγχέεται με τις μικρές παραλίες/κολπίσκους του χωριού Πωμός.','Akrotiri Pomou Koskinas beach Pomos Cyprus']
+['akrotiri-pomou','Παραλία Ακρωτήρι Πωμού – Κοσκινάς','Πωμός','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Η επίσημη τουριστική καταγραφή προσβασιμότητας 2025 αναφέρει την παραλία Akrotiri Pomou – Koskinas με πλωτό αμαξίδιο. Δεν συγχέεται με τις μικρές παραλίες/κολπίσκους του χωριού Πωμός.','Akrotiri Pomou Koskinas beach Pomos Cyprus'],
+['argaka','Παραλία Αργάκας (Argaka Beach)','Κάτω Αργάκα','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Εκτεταμένη ακτή με άμμο και βότσαλο, δίπλα σε φυτείες μπανάνας και λίγες ταβέρνες. Συνήθως πιο ήσυχη από το Λατσί. Η σκιά είναι περιορισμένη· στην περιοχή υπάρχουν θέσεις ωοτοκίας θαλάσσιων χελωνών.','Argaka Beach Cyprus'],
+['limni','Παραλία Λίμνης (Limni Beach)','Μεταξύ Πόλης Χρυσοχούς και Αργάκας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μεγάλη, ανοιχτή ακτή στην περιοχή του παλιού μεταλλείου χαλκού, ανάμεσα στην Πόλη Χρυσοχούς και την Αργάκα. Συνήθως ήσυχη, με ελάχιστες παροχές και περιορισμένη σκιά.','Limni Beach Polis Argaka Cyprus'],
+['mavralis','Παραλία Μαυραλής (Mavralis Beach)','Μεταξύ Λίμνης και Αργάκας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρότερη ακτή ανάμεσα στη Λίμνη και την Αργάκα, με δέντρα πίσω από την παραλία. Βρίσκεται κοντά στον παραλιακό δρόμο.','Mavralis Beach Argaka Cyprus'],
+['ttakkas-bay','Κόλπος Ττακκά (Ttakkas Bay)','Νέο Χωριό – δρόμος προς Λουτρά Αφροδίτης','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός προστατευμένος όρμος στον δρόμο προς τα Λουτρά της Αφροδίτης, με βραχώδη και αμμώδη βυθό. Η τοπική τουριστική καταγραφή αναφέρει ταβέρνα και ξαπλώστρες στην περιοχή.','Ttakkas Bay Neo Chorio Akamas Cyprus'],
+['pomos-village','Παραλία Πωμού (Pomos Village Beach)','Πωμός – περιοχή χωριού και λιμανιού','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Η κύρια παραλία του Πωμού, η οποία έχει αναβαθμιστεί με έργα υποδομής και περιβαλλοντικής διαμόρφωσης. Διακριτή από την καταχώριση Ακρωτήρι Πωμού – Κοσκινάς και τους μικρούς κολπίσκους νοτιότερα.','Pomos Village Beach Cyprus']
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -290,7 +300,12 @@ const BEACH_ENGLISH = {
  'white-river':{name:'White River Beach',locality:'Pegeia – Akamas',district:'Paphos',summary:'A natural beach in the Pegeia area. Access may be difficult and facilities are limited.'},
  'polys-latchi-cove':{name:'Yialos Beach',locality:'Latchi – west of the harbour towards Neo Chorio',district:'Paphos',summary:'A distinct stretch immediately west of Latchi harbour towards Neo Chorio. Mixed sand and pebble, generally quieter than the harbour beach, with limited shade. Organised facilities are not confirmed for this stretch.'},
  'xistarokampos':{name:'Xistarokampos Beach',locality:'Neo Chorio – Akamas',district:'Paphos',summary:'Listed in the 2025 official accessible-beaches guide with a floating wheelchair. Exact pin and seasonal facilities should be confirmed locally.'},
- 'akrotiri-pomou':{name:'Akrotiri Pomou – Koskinas Beach',locality:'Pomos',district:'Paphos',summary:'Listed in the 2025 official accessible-beaches guide with a floating wheelchair. Distinct from the smaller coves around Pomos village.'}};
+ 'akrotiri-pomou':{name:'Akrotiri Pomou – Koskinas Beach',locality:'Pomos',district:'Paphos',summary:'Listed in the 2025 official accessible-beaches guide with a floating wheelchair. Distinct from the smaller coves around Pomos village.'},
+ 'argaka':{name:'Argaka Beach',locality:'Kato Argaka',district:'Paphos',summary:'A long mixed sand-and-pebble beach backed by banana plantations, with a few tavernas and limited shade. The coast is used by nesting turtles in summer; avoid lights on the sand and respect marked nests.'},
+ 'limni':{name:'Limni Beach',locality:'Between Polis Chrysochous and Argaka',district:'Paphos',summary:'A long, quiet stretch near the former copper mine, with mixed sand and pebble and very few facilities.'},
+ 'mavralis':{name:'Mavralis Beach',locality:'Between Limni and Argaka',district:'Paphos',summary:'A small coastal stretch backed by trees, just off the coast road.'},
+ 'ttakkas-bay':{name:'Ttakkas Bay',locality:'Neo Chorio – road to the Baths of Aphrodite',district:'Paphos',summary:'A small sheltered cove with rock and sand, on the road towards the Baths of Aphrodite. Local listings mention sunbeds and a taverna above the cove.'},
+ 'pomos-village':{name:'Pomos Village Beach',locality:'Pomos – village and harbour area',district:'Paphos',summary:'The main beach at Pomos, upgraded with beach and environmental improvements. Separate from Akrotiri Pomou – Koskinas and the smaller coves farther south.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
