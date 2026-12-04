@@ -63,10 +63,10 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
- 'kafizis':'Kafizis Beach Pegeia Cyprus',
- 'laourou':'Laourou Beach Coral Bay Pegeia Cyprus',
+ 'kafizis':'Kafizis Maniki Beach Pegeia Agios Georgios Cyprus',
+ 'laourou':'Laourou Corallia Beach Pegeia Cyprus',
  'coral-bay':'Coral Bay Pegeia Cyprus beach',
- 'kotsiatis':'Kotsias Beach Lemba Paphos Cyprus',
+ 'kotsiatis':'Kotsias Sandy Beach Chloraka Lemba Paphos Cyprus',
  'palaiokastro':'Palaiokastro Venus Beach Paphos Cyprus',
  'faros-paphos':'Faros Beach Kato Paphos Cyprus lighthouse',
  'municipal-baths':'Paphos Municipal Baths Cyprus',
@@ -133,10 +133,10 @@ const BEACH_PHOTO_QUERIES={
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
-['kafizis','Παραλία Καφίζη (Kafizis)','Πέγεια','Πάφος','Blue Flag 2026','Μερική','Παραλία στην περιοχή της Πέγειας. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Beach Pegeia Cyprus'],
-['laourou','Παραλία Λαούρου (Laourou)','Πέγεια – Κόλπος Κοραλλίων','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην περιοχή του Κόλπου Κοραλλίων. Οι εγκαταστάσεις και οι υπηρεσίες μπορεί να μεταβάλλονται ανά περίοδο.','Laourou Beach Pegeia Cyprus'],
+['kafizis','Παραλία Καφίζη (Kafizis / Maniki)','Πέγεια – Άγιος Γεώργιος','Πάφος','Blue Flag 2026','Μερική','Η παραλία είναι επίσης γνωστή ως Maniki. Βρίσκεται στην περιοχή Πέγειας–Αγίου Γεωργίου. Συντεταγμένες επίσημου Visit Cyprus: 34.894748, 32.323020. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Maniki Beach Pegeia Agios Georgios Cyprus'],
+['laourou','Παραλία Λαούρου / Κοραλλιά (Laourou / Corallia)','Πέγεια – Κόλπος Κοραλλίων','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Η Laourou είναι επίσης γνωστή ως Corallia Beach. Είναι ξεχωριστή καταχώριση από την κύρια παραλία Coral Bay, παρότι βρίσκεται δίπλα της.','Laourou Corallia Beach Pegeia Cyprus'],
 ['coral-bay','Κόλπος Κοραλλίων (Coral Bay)','Πέγεια','Πάφος','Blue Flag 2026','Πλήρης','Δημοφιλής αμμώδης κόλπος στην Πέγεια. Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Coral Bay Pegeia Cyprus'],
-['kotsiatis','Παραλία Κοτσιάς (Kotsias – Sandy Beach)','Λέμπα','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία της Λέμπας, γνωστή ως Kotsias ή Sandy Beach.','Kotsias Beach Lemba Paphos Cyprus'],
+['kotsiatis','Παραλία Κοτσιάς (Kotsias – Sandy Beach)','Χλώρακα–Λέμπα','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία στην παράκτια περιοχή Χλώρακας–Λέμπας, γνωστή ως Kotsias ή Sandy Beach.','Kotsias Beach Chloraka Lemba Paphos Cyprus'],
 ['palaiokastro','Παραλία Παλαιόκαστρο (Venus Beach)','Πάφος – παράκτια περιοχή','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Παραλία που περιλαμβάνεται στις βραβεύσεις Blue Flag 2026.','Palaiokastro Venus Beach Paphos Cyprus'],
 ['faros-paphos','Παραλία Φάρος','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραλία κοντά στον φάρο της Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Faros Beach Paphos Cyprus'],
 ['municipal-baths','Δημοτικά Μπάνια Πάφου','Πάφος – Κάτω Πάφος','Πάφος','Blue Flag 2026','Πλήρης','Παραθαλάσσιο σημείο στο κέντρο της Πάφου. Ο οδηγός προσβασιμότητας 2025 αναφέρει πλωτό αμαξίδιο.','Paphos Municipal Baths Cyprus'],
@@ -217,10 +217,10 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
- 'kafizis':{name:'Kafizis Beach',locality:'Pegeia',district:'Paphos',summary:'A beach in the Pegeia area. The 2025 accessibility guide classifies it as partially accessible.'},
- 'laourou':{name:'Laourou Beach',locality:'Pegeia – Coral Bay',district:'Paphos',summary:'A beach in the Coral Bay area. Facilities and services may vary by season.'},
+ 'kafizis':{name:'Kafizis Beach (Maniki)',locality:'Pegeia – Agios Georgios',district:'Paphos',summary:'Also known as Maniki. Official Visit Cyprus coordinates: 34.894748, 32.323020. The 2025 accessibility guide classifies it as partially accessible.'},
+ 'laourou':{name:'Laourou / Corallia Beach',locality:'Pegeia – adjacent to Coral Bay',district:'Paphos',summary:'Also known as Corallia Beach. It is a distinct beach next to, but separate from, the main Coral Bay beach.'},
  'coral-bay':{name:'Coral Bay',locality:'Pegeia',district:'Paphos',summary:'A popular sandy bay in Pegeia. The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
- 'kotsiatis':{name:'Kotsiatis Beach (Sandy Beach)',locality:'Paphos – coastal area',district:'Paphos',summary:'Listed among the 2026 award recipients. Confirm the exact location and available services with the local authority before visiting.'},
+ 'kotsiatis':{name:'Kotsias Beach (Sandy Beach)',locality:'Chloraka–Lemba coastal area',district:'Paphos',summary:'Also known as Sandy Beach, located on the Chloraka–Lemba coast. Local bathing-water information identifies this as the Kotsias bathing-water area.'},
  'palaiokastro':{name:'Palaiokastro Beach (Venus Beach)',locality:'Paphos – coastal area',district:'Paphos',summary:'A beach included in the 2026 Blue Flag awards.'},
  'faros-paphos':{name:'Faros Beach',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A beach near the Paphos lighthouse. The 2025 accessibility guide lists a floating wheelchair.'},
  'municipal-baths':{name:'Paphos Municipal Baths',locality:'Paphos – Kato Paphos',district:'Paphos',summary:'A seaside swimming area in central Paphos. The 2025 accessibility guide lists a floating wheelchair.'},
