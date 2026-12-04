@@ -34,7 +34,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the fourteen completed source checks above
+## Next checks — do not repeat the thirteen completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
