@@ -287,3 +287,11 @@ Added nine exact or site-access points to `data-registry.json`:
 - `round-tower-kyrenia`: 35.340400, 33.319360 — exact Round Tower fort point from OpenStreetMap/Mapcarta: https://mapcarta.com/W158002077
 
 All nine records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `2741ab257bd3e946e65468d7b84813deb3916d48`.
+
+
+## Final two point-level location additions — 2026-12-04
+
+- `chantara-waterfall`: 34.905070, 32.840770 — exact OpenStreetMap `waterway=waterfall` node for Hantara/Chantara/Xantara; consistent with the Forestry Department description of the falls north of Foini at 1,035m: https://mapcarta.com/N3099118795
+- `akamas-smigies`: 35.024020, 32.333115 — official Visit Cyprus GPS for the Smigies picnic-site trailhead; the source explicitly names the starting point as Smigies picnic site: https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/
+
+Both records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `f49ed6f2dd9f47fc5366eac5cdbfd6c4481bb0bd`.
