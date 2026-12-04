@@ -131,3 +131,16 @@ Vyzakia is verified and must not be listed as pending again. The latest photo so
 - Updated `beaches.js` so it now prefers the curated static beach photo, then the licensed beach image from `data-registry.json` (only when source, creator and licence are all present), and only then automatic Commons lookup. This makes audited registry photos usable by the actual beach directory instead of being bypassed by its search fallback.
 
 The other beach IDs without a static mapping remain in the audit queue; no unverified image was copied just to fill a card.
+
+
+## Follow-up verification — Loukkos tou Mandi photo — 2026-12-04
+
+The earlier open item to inspect `Loukkos_tou_Mandi_Beach.jpg` is resolved. The individual Wikimedia Commons file page was opened and checked:
+- Exact subject: **Loukkos tou Mandi Beach**, Agia Napa.
+- Creator: **Marsupium**; own work, captured 15 November 2021.
+- Licence: **CC0 1.0**, explicitly granted by the photographer.
+- Camera GPS: **34.982731, 33.997842**, consistent with the beach location and the official/environmental monitoring area.
+- File page: https://commons.wikimedia.org/wiki/File:Loukkos_tou_Mandi_Beach.jpg
+- The existing `beaches.js` static mapping for `loukkos-manti` already uses this exact file, creator and CC0 licence. No code change or duplicate mapping was needed.
+
+**Status:** image subject, creator, licence and location are confirmed; remove Loukkos tou Mandi from the pending photo-review queue. This closes the earlier “inspect the individual Commons file page” action.
