@@ -116,3 +116,13 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `cyprus-museum` (Nicosia): replaced the older 2008 `Cyprusmuseum.JPG` static image mapping with `Cyprus museum entrance, 22 February 2025.jpg` by Azniv Stepanian. Wikimedia Commons identifies the file as the Cyprus Museum entrance and licenses it CC0 1.0. Source: https://commons.wikimedia.org/wiki/File:Cyprus_museum_entrance,_22_February_2025.jpg
 - The entry already had a static photo mapping in source code; this change updates the actual selected image rather than treating it as an unmapped attraction.
 - Status: source title, place identity and licence metadata checked; live rendered card still requires browser visual confirmation. No layout or unrelated functionality changed.
+
+
+## Further attraction photo mappings — 2026-12-04
+
+Added curated static photo mappings for three Nicosia attraction cards so they no longer depend on a broad Commons search result:
+- `leventis-museum`: Leventis Municipal Museum, Nicosia — Muzei Leventis-Museum.jpg, author Молли, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Muzei_Leventis-Museum.jpg
+- `nicosia-walls`: Famagusta Gate, part of the Venetian walls of Nicosia — Famagusta Gate.jpg, author Viaggiamocela, CC BY-SA 4.0; file page also gives camera coordinates in Nicosia. https://commons.wikimedia.org/wiki/File:Famagusta_Gate.jpg
+- `nicosia-old-town`: Old Nicosia street view — Nikosia old town.jpg, author Alehladutska, CC0 1.0. https://commons.wikimedia.org/wiki/File:Nikosia_old_town.jpg
+
+The three file descriptions and licence metadata were checked on Wikimedia Commons. Live rendered-card appearance still requires browser visual confirmation. No layout or unrelated functionality was changed.
