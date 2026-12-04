@@ -1871,7 +1871,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Kotsias Beach Lemba Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.8125,
+        "lon": 32.3933
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Kotsias Beach (Sandy Beach)",
@@ -1879,7 +1882,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "Kotsias Beach, also known as Sandy Beach, is located in Lemba, Paphos."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/1333994856A2E4E7C22580AA0036ED75/$file/96-PROFILE-KOTSIAS.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile 96, representative monitoring point 34.8125 N, 32.3933 E (ETRS89); cross-checked against the mapped Kotsia Beach feature."
     },
     {
       "id": "palaiokastro",
@@ -1895,7 +1902,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Palaiokastro Venus Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.77963,
+        "lon": 32.40294
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Palaiokastro Beach (Venus Beach)",
@@ -1903,7 +1913,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach included in the 2026 Blue Flag awards."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/W1041621407",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact OpenStreetMap beach geometry for Venus blue beach (Venus Beach / Palaiokastro coastal area), corroborated by GeoView's OSM way record."
     },
     {
       "id": "faros-paphos",
@@ -2291,7 +2305,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Governors Beach Pentakomo Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.717116,
+        "lon": 33.273333
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Governor’s Beach",
@@ -2299,7 +2316,11 @@
         "district": "Limassol",
         "kind": "Beach",
         "description": "Known for its white rock formations and small coves. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/wp-content/uploads/files/sun_and_sea/BLUE%20FLAG_2019_final.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus Blue Flag beach sheet for Governor’s Beach gives GPS 34.717116, 33.273333."
     },
     {
       "id": "mackenzie",
@@ -2470,7 +2491,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Louma Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.977609,
+        "lon": 33.940804
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Louma Beach (Ayia Napa)",
@@ -2478,7 +2502,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards. Do not confuse it with Louma / Golden Coast in Protaras."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_Louma%20Beach.pdf?openelement=",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Louma, Agia Napa Marina, gives representative WGS84 monitoring point 34.977609 N, 33.940804 E; distinct from Louma Beach in Protaras."
     },
     {
       "id": "ziatzi",
@@ -2673,7 +2701,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Pernera Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98493,
+        "lon": 33.98338
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Pernera Beach (Ayia Napa)",
@@ -2681,7 +2712,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards. This is different from the Pernera beaches in Protaras."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/W434748741",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "OpenStreetMap beach geometry for Pernera Beach in Agia Napa, distinct from Pernera P in Protaras."
     },
     {
       "id": "katsarka",
