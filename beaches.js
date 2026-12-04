@@ -136,7 +136,10 @@ const BEACH_PHOTO_QUERIES={
  'limni':'Limni Beach Polis Argaka Cyprus former copper mine',
  'mavralis':'Mavralis Beach Argaka Cyprus',
  'ttakkas-bay':'Ttakkas Bay Neo Chorio Cyprus',
- 'pomos-village':'Pomos Village Beach harbour Cyprus'
+ 'pomos-village':'Pomos Village Beach harbour Cyprus',
+ 'pachyammos-tillyria':'Pachyammos Beach Tillyria east of Pomos Point Cyprus',
+ 'paradise-pomos':'Paradise Beach south of Pomos Tillyria Cyprus',
+ 'tpoulorotsos':'Tpoulorotsos Beach south of Pomos Cyprus'
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
@@ -218,7 +221,10 @@ const beaches = [
 ['limni','Παραλία Λίμνης (Limni Beach)','Μεταξύ Πόλης Χρυσοχούς και Αργάκας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μεγάλη, ανοιχτή ακτή στην περιοχή του παλιού μεταλλείου χαλκού, ανάμεσα στην Πόλη Χρυσοχούς και την Αργάκα. Συνήθως ήσυχη, με ελάχιστες παροχές και περιορισμένη σκιά.','Limni Beach Polis Argaka Cyprus'],
 ['mavralis','Παραλία Μαυραλής (Mavralis Beach)','Μεταξύ Λίμνης και Αργάκας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρότερη ακτή ανάμεσα στη Λίμνη και την Αργάκα, με δέντρα πίσω από την παραλία. Βρίσκεται κοντά στον παραλιακό δρόμο.','Mavralis Beach Argaka Cyprus'],
 ['ttakkas-bay','Κόλπος Ττακκά (Ttakkas Bay)','Νέο Χωριό – δρόμος προς Λουτρά Αφροδίτης','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός προστατευμένος όρμος στον δρόμο προς τα Λουτρά της Αφροδίτης, με βραχώδη και αμμώδη βυθό. Η τοπική τουριστική καταγραφή αναφέρει ταβέρνα και ξαπλώστρες στην περιοχή.','Ttakkas Bay Neo Chorio Akamas Cyprus'],
-['pomos-village','Παραλία Πωμού (Pomos Village Beach)','Πωμός – περιοχή χωριού και λιμανιού','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Η κύρια παραλία του Πωμού, η οποία έχει αναβαθμιστεί με έργα υποδομής και περιβαλλοντικής διαμόρφωσης. Διακριτή από την καταχώριση Ακρωτήρι Πωμού – Κοσκινάς και τους μικρούς κολπίσκους νοτιότερα.','Pomos Village Beach Cyprus']
+['pomos-village','Παραλία Πωμού (Pomos Village Beach)','Πωμός – περιοχή χωριού και λιμανιού','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Η κύρια παραλία του Πωμού, η οποία έχει αναβαθμιστεί με έργα υποδομής και περιβαλλοντικής διαμόρφωσης. Διακριτή από την καταχώριση Ακρωτήρι Πωμού – Κοσκινάς και τους μικρούς κολπίσκους νοτιότερα.','Pomos Village Beach Cyprus'],
+['pachyammos-tillyria','Παραλία Παχύαμμος Τηλλυρίας (Pachyammos)','Ανατολικά του ακρωτηρίου Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Αμμώδης όρμος ανατολικά του ακρωτηρίου Πωμού, έξω από τον κόλπο Χρυσοχούς και στην παράκτια ζώνη της Τηλλυρίας. Διαφέρει από την Παχύαμμο Α΄ της Κάτω Πάφου και την Παχύαμμο 2 της Γεροσκήπου. Διαθέτει χώρο στάθμευσης, χωρίς επιβεβαιωμένες ξαπλώστρες ή σκιά.','Pachyammos Beach Tillyria east of Pomos Point Cyprus'],
+['paradise-pomos','Παραλία Paradise (Paradise Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Ονομασμένος μικρός κολπίσκος στη στροφώδη ακτή νότια του χωριού Πωμός. Η πρόσβαση γίνεται από τον παράκτιο δρόμο· δεν αναφέρονται οργανωμένες παροχές ή σκιά.','Paradise Beach south of Pomos Tillyria Cyprus'],
+['tpoulorotsos','Παραλία Τπουλορότσος (Tpoulorotsos Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός απομονωμένος κολπίσκος νότια του χωριού Πωμός, γνωστός με την ονομασία Tpoulorotsos στους χάρτες. Δεν αναφέρονται οργανωμένες παροχές· χρειάζεται προσοχή στην πρόσβαση και κατάλληλα παπούτσια.','Tpoulorotsos Beach south of Pomos Cyprus']
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -305,7 +311,10 @@ const BEACH_ENGLISH = {
  'limni':{name:'Limni Beach',locality:'Between Polis Chrysochous and Argaka',district:'Paphos',summary:'A long, quiet stretch near the former copper mine, with mixed sand and pebble and very few facilities.'},
  'mavralis':{name:'Mavralis Beach',locality:'Between Limni and Argaka',district:'Paphos',summary:'A small coastal stretch backed by trees, just off the coast road.'},
  'ttakkas-bay':{name:'Ttakkas Bay',locality:'Neo Chorio – road to the Baths of Aphrodite',district:'Paphos',summary:'A small sheltered cove with rock and sand, on the road towards the Baths of Aphrodite. Local listings mention sunbeds and a taverna above the cove.'},
- 'pomos-village':{name:'Pomos Village Beach',locality:'Pomos – village and harbour area',district:'Paphos',summary:'The main beach at Pomos, upgraded with beach and environmental improvements. Separate from Akrotiri Pomou – Koskinas and the smaller coves farther south.'}};
+ 'pomos-village':{name:'Pomos Village Beach',locality:'Pomos – village and harbour area',district:'Paphos',summary:'The main beach at Pomos, upgraded with beach and environmental improvements. Separate from Akrotiri Pomou – Koskinas and the smaller coves farther south.'},
+ 'pachyammos-tillyria':{name:'Pachyammos Beach (Tillyria)',locality:'East of Pomos Point – Tillyria',district:'Paphos',summary:'A sandy bay east of Pomos Point, beyond Chrysochou Bay proper. Parking is available; sunbeds and shade are not confirmed. Distinct from Pachyammos in Kato Paphos and Pachyammos 2 in Geroskipou.'},
+ 'paradise-pomos':{name:'Paradise Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named small cove on the winding coastal stretch south of Pomos village. Access is from the coast road; no organised facilities or shade are listed.'},
+ 'tpoulorotsos':{name:'Tpoulorotsos Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named, quiet cove just south of Pomos village. No facilities are listed; take care on the access and wear suitable footwear.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
