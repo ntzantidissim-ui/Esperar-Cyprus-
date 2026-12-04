@@ -20,6 +20,11 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `latchi` | Latchi Beach, Polis Chrysochous | `Latchi_beach_9737_-_panoramio.jpg` | Commons description and Panoramio tags identify Latchi beach; camera coordinates are 35.039528, 32.404330. | Subject and location confirmed; CC BY 3.0 |
 | `pissouri` | Pissouri Beach | `Pissouri_Beach.jpg` | Commons description is only “View from the kebab house”; the file title names Pissouri Beach, but no camera coordinates are shown. | Pending stronger location confirmation; CC BY 2.0 |
 
+| `kourion-beach` | Kourion Beach | `Kourion_Beach_Cyprus.jpg` | Commons description explicitly identifies Kourion Beach, Cyprus. | Subject confirmed; licence CC BY 3.0 Poland; no camera coordinates surfaced in page text |
+| `finikoudes` | Finikoudes Beach, Larnaca | `Foinikoudes_beach_in_Larnaca_Republic_of_Cyprus.jpg` | Commons description explicitly identifies Finikoudes Beach in Larnaca, Republic of Cyprus. | Subject and locality confirmed; CC BY-SA 3.0 |
+| `dasoudi` | Dasoudi Beach, Germasogeia | `YermasoyiaBeach-Dasoudi_1247.jpg` | Commons caption and description identify Yermasoyia Beach with the trees of Dasoudi visible. | Subject and locality confirmed; CC BY-SA 4.0 |
+| `ladys-mile` | Lady’s Mile Beach, Limassol | `Lady_Mile_Beach_-_panoramio_(1).jpg` | Commons description identifies Lady Mile Beach; camera location is 34.629394, 33.007050, tagged Tserkezoi. | Subject confirmed; geographic proximity should be checked against the exact beach segment; CC BY 3.0 |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -29,7 +34,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the ten completed source checks above
+## Next checks — do not repeat the fourteen completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
