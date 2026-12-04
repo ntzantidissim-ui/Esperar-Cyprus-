@@ -435,3 +435,14 @@ To avoid displaying unlicensed or potentially mismatched imagery, these four rec
 A source-code review found that `loadDirectoryPhotos()` previously selected only `ATTRACTION_STATIC_PHOTOS` or an automatic Commons search; it did not consume the licensed `image_url`, source, creator and licence already stored in `data-registry.json`. This could make the displayed card photo differ from the audited registry image.
 
 Added a cached registry lookup in `attractions.js`: the attraction directory now prefers its explicit static photo mapping, then uses the matching registry image only when its source page, creator and licence metadata are all present, and only then falls back to Commons lookup. The existing `NO_AUTO_PHOTO_IDS` safeguards still prevent unlicensed or mismatched images from being substituted. This change connects the audited, permission-cleared image records to the actual directory renderer and also displays their photo-credit details. JavaScript and deployment validation are pending for the new commit.
+
+
+## Smigies Nature Trail — exact licensed photograph added — 2026-12-04
+
+- Added `Smigies-trail-a.jpg` by **Mboesch**, licensed **CC BY-SA 4.0**, to the `akamas-smigies-trail` card.
+- The Commons file description explicitly identifies the photograph as **Akamas: Smigies Trail**; the file is in the Commons category **Smigies Trail**. The image was visually inspected: it depicts a rough forest track through the Akamas pine/scrub landscape, suitable for the nature-trail card. It is not the previously rejected Pissouromoutti-specific trail image.
+- Source: https://commons.wikimedia.org/wiki/File:Smigies-trail-a.jpg
+- The static image map in `attractions.js` and the matching `data-registry.json` record now carry the same image URL, source, creator and licence metadata. The no-auto-photo safeguard remains in place for this ID but permits the new explicit static mapping.
+- Commits: `f78349296c5af778470baa01bcf9853fee6c1f30` (static mapping), `206fa9577603da52bb979555ed0b79e1eb328296` (registry).
+
+**Status:** exact, reusable trail photo added. The other three permission-pending attraction records remain unchanged.
