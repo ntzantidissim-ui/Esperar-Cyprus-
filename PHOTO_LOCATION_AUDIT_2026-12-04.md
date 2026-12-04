@@ -421,3 +421,10 @@ The image is now explicitly mapped in `ATTRACTION_STATIC_PHOTOS`; registry sourc
 Both records now include source, creator and licence metadata, and the directory uses explicit static mappings. The MUSAN source page confirms the museum subject, author and VRT permission; the Smigies Commons file page confirms its trail subject and licence.
 
 Three image records still lack explicit reuse permission in the current registry: `paralimni-museum`, `akamas-smigies`, and `akamas-pikni`. The Visit Cyprus terms prohibit reuse of its photos without prior written consent. The Akamas Communities page supplies the picnic-site photos but no explicit reuse licence was found in the reviewed page. No replacement was made with an unrelated photograph merely to fill the slot. The existing photo records remain flagged for permission review.
+
+
+## Unverified attraction photos withheld pending reuse permission — 2026-12-04
+
+Four remaining records had image URLs from sources whose pages did not provide a reuse licence or written permission for Esperar's use: `paralimni-museum`, `akamas-smigies`, `akamas-pikni`, and `akamas-smigies-trail`. Visit Cyprus expressly reserves rights in its photographs absent prior written consent; no permission was found for the reviewed Akamas picnic-site images either.
+
+To avoid displaying unlicensed or potentially mismatched imagery, these four records now have `image_url: null` and an explicit reuse-status note in `data-registry.json`. Their IDs were added to `NO_AUTO_PHOTO_IDS` so the attraction directory does not silently substitute an unrelated Commons result. The content records, source references and location data remain intact. These four cards intentionally await an exact image with clear reuse permission.
