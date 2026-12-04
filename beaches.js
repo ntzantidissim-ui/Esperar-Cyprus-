@@ -129,7 +129,9 @@ const BEACH_PHOTO_QUERIES={
  'toxeftra':'Toxeftra Beach Akamas Pegeia Cyprus',
  'paramali':'Paramali Beach Cyprus',
  'white-river':'White River Beach Pegeia Akamas Cyprus',
- 'polys-latchi-cove':'Yialos Beach west of Latchi Harbour Cyprus'
+ 'polys-latchi-cove':'Yialos Beach west of Latchi Harbour Cyprus',
+ 'xistarokampos':'Xistarokampos Beach Neo Chorio Akamas Cyprus',
+ 'akrotiri-pomou':'Akrotiri Pomou Koskinas Beach Pomos Cyprus'
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
@@ -204,7 +206,9 @@ const beaches = [
 ['toxeftra','Παραλία Τοξεύτρας','Ακάμας – Πέγεια','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Προστατευόμενη παράκτια περιοχή χελωνών. Τήρησε τις απαγορεύσεις και τη σήμανση.','Toxeftra Beach Akamas Cyprus'],
 ['paramali','Παραλία Παραμαλίου','Παραμάλι – περιοχή Ακρωτηρίου','Λεμεσός','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Παράκτια περιοχή που χρησιμοποιείται και για θαλάσσια αθλήματα όταν το επιτρέπουν οι συνθήκες. Έλεγξε τοπικούς περιορισμούς και πρόσβαση.','Paramali Beach Cyprus'],
 ['white-river','Παραλία White River','Πέγεια – Ακάμας','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Φυσική παραλία στην περιοχή της Πέγειας. Η πρόσβαση μπορεί να είναι δύσκολη και οι υποδομές περιορισμένες.','White River Beach Pegeia Cyprus'],
-['polys-latchi-cove','Παραλία Γιάλος (Yialos Beach)','Λατσί – δυτικά του λιμανιού, προς Νέο Χωριό','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Διακριτή ακτή δυτικά του λιμανιού του Λατσιού, προς Νέο Χωριό. Έχει άμμο και βότσαλο, λιγότερο κόσμο από την κεντρική παραλία και περιορισμένη σκιά. Δεν επιβεβαιώνονται οργανωμένες παροχές στο συγκεκριμένο τμήμα.','Yialos Beach west of Latchi Harbour Cyprus']
+['polys-latchi-cove','Παραλία Γιάλος (Yialos Beach)','Λατσί – δυτικά του λιμανιού, προς Νέο Χωριό','Πάφος','Δεν περιλαμβάνεται στη λίστα 2026','Δεν αναφέρεται','Διακριτή ακτή δυτικά του λιμανιού του Λατσιού, προς Νέο Χωριό. Έχει άμμο και βότσαλο, λιγότερο κόσμο από την κεντρική παραλία και περιορισμένη σκιά. Δεν επιβεβαιώνονται οργανωμένες παροχές στο συγκεκριμένο τμήμα.','Yialos Beach west of Latchi Harbour Cyprus'],
+['xistarokampos','Παραλία Ξισταρόκαμπος (Xistarokampos)','Νέο Χωριό – Ακάμας','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Η επίσημη τουριστική καταγραφή προσβασιμότητας 2025 περιλαμβάνει την παραλία Ξισταρόκαμπος στο Νέο Χωριό και αναφέρει πλωτό αμαξίδιο. Η ακριβής θέση και οι εποχικές υπηρεσίες χρειάζονται επιτόπια επιβεβαίωση.','Xistarokampos beach Neo Chorio Cyprus'],
+['akrotiri-pomou','Παραλία Ακρωτήρι Πωμού – Κοσκινάς','Πωμός','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Η επίσημη τουριστική καταγραφή προσβασιμότητας 2025 αναφέρει την παραλία Akrotiri Pomou – Koskinas με πλωτό αμαξίδιο. Δεν συγχέεται με τις μικρές παραλίες/κολπίσκους του χωριού Πωμός.','Akrotiri Pomou Koskinas beach Pomos Cyprus']
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -284,7 +288,9 @@ const BEACH_ENGLISH = {
  'toxeftra':{name:'Toxeftra Beach',locality:'Akamas – Pegeia',district:'Paphos',summary:'A protected coastal turtle area. Follow all restrictions and posted signs.'},
  'paramali':{name:'Paramali Beach',locality:'Paramali – Akrotiri area',district:'Limassol',summary:'A coastal area also used for water sports when conditions permit. Check local access rules and restrictions.'},
  'white-river':{name:'White River Beach',locality:'Pegeia – Akamas',district:'Paphos',summary:'A natural beach in the Pegeia area. Access may be difficult and facilities are limited.'},
- 'polys-latchi-cove':{name:'Yialos Beach',locality:'Latchi – west of the harbour towards Neo Chorio',district:'Paphos',summary:'A distinct stretch immediately west of Latchi harbour towards Neo Chorio. Mixed sand and pebble, generally quieter than the harbour beach, with limited shade. Organised facilities are not confirmed for this stretch.'}};
+ 'polys-latchi-cove':{name:'Yialos Beach',locality:'Latchi – west of the harbour towards Neo Chorio',district:'Paphos',summary:'A distinct stretch immediately west of Latchi harbour towards Neo Chorio. Mixed sand and pebble, generally quieter than the harbour beach, with limited shade. Organised facilities are not confirmed for this stretch.'},
+ 'xistarokampos':{name:'Xistarokampos Beach',locality:'Neo Chorio – Akamas',district:'Paphos',summary:'Listed in the 2025 official accessible-beaches guide with a floating wheelchair. Exact pin and seasonal facilities should be confirmed locally.'},
+ 'akrotiri-pomou':{name:'Akrotiri Pomou – Koskinas Beach',locality:'Pomos',district:'Paphos',summary:'Listed in the 2025 official accessible-beaches guide with a floating wheelchair. Distinct from the smaller coves around Pomos village.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
