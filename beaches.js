@@ -63,6 +63,7 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
+ 'timi-beach':'Timi Beach small bay near Paphos International Airport eucalyptus grove Cyprus',
  'kafizis':'Kafizis Maniki Beach Pegeia Agios Georgios Cyprus',
  'agios-georgios-fishermans-bay':'Agios Georgios Fishermans Bay beach fishing harbour Pegeia Cape Drepano Cyprus',
  'laourou':'Laourou Corallia Beach Pegeia Cyprus',
@@ -152,6 +153,7 @@ const BEACH_PHOTO_QUERIES={
  'karafa-kato-pyrgos':'Karafa Beach east of Kato Pyrgos fishing shelter Cyprus'
 };
 const beaches = [
+ ['timi-beach','Παραλία Τίμης (Timi Beach)','Τίμη – ανατολικά του αεροδρομίου Πάφου','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός φυσικός όρμος και παραλία κοντά στο αεροδρόμιο Πάφου, δίπλα στον ευκαλυπτώνα της Τίμης. Η επίσημη ποδηλατική διαδρομή Visit Cyprus περιγράφει ρητά το σημείο ως Timi beach. Δεν συγχέεται με τη μεγαλύτερη παράκτια ζώνη Τίμη–Μανδριών.','Timi Beach Paphos airport eucalyptus grove Cyprus'],
 // Paphos district – 14 Blue Flag beaches
 ['kafizis','Παραλία Καφίζη (Kafizis / Maniki)','Πέγεια – Άγιος Γεώργιος','Πάφος','Blue Flag 2026','Μερική','Η παραλία είναι επίσης γνωστή ως Maniki. Βρίσκεται στην περιοχή Πέγειας–Αγίου Γεωργίου. Συντεταγμένες επίσημου Visit Cyprus: 34.894748, 32.323020. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Maniki Beach Pegeia Agios Georgios Cyprus'],
 ['agios-georgios-fishermans-bay','Παραλία Αγίου Γεωργίου – Fisherman’s Bay','Πέγεια – Ακρωτήριο Δρέπανο, αλιευτικό καταφύγιο','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρή αμμώδης παραλία δίπλα στο αλιευτικό καταφύγιο Αγίου Γεωργίου, στο Ακρωτήριο Δρέπανο, βόρεια του Κόλπου Κοραλλίων. Η επίσημη τουριστική αρχή Πάφου την αναφέρει ως Fisherman’s Bay. Διακρίνεται από την παραλία Καφίζης / Maniki, η οποία βρίσκεται σε διαφορετικό σημείο της ακτής. Το καταφύγιο είναι καταγεγραμμένο από το Τμήμα Αλιείας ως αλιευτικό καταφύγιο.','Agios Georgios Fishermans Bay beach fishing harbour Pegeia Cape Drepano Cyprus'],
@@ -257,6 +259,8 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
+ 'timi-beach':{name:'Timi Beach',locality:'Timi – east of Paphos Airport',district:'Paphos',summary:'A small natural bay and beach near Paphos Airport, beside the Timi eucalyptus grove. The official Visit Cyprus cycling route explicitly identifies the spot as Timi beach. Distinct from the longer Timi–Mandria coastal stretch.'},
+
  'kafizis':{name:'Kafizis Beach (Maniki)',locality:'Pegeia – Agios Georgios',district:'Paphos',summary:'Also known as Maniki. Official Visit Cyprus coordinates: 34.894748, 32.323020. The 2025 accessibility guide classifies it as partially accessible.'},
  'agios-georgios-fishermans-bay':{name:'Agios Georgios Beach (Fisherman’s Bay)',locality:'Pegeia – Cape Drepano, fishing harbour',district:'Paphos',summary:'A small sandy beach beside the Agios Georgios fishing harbour on Cape Drepano, north of Coral Bay. The Pafos tourism authority identifies it as Fisherman’s Bay. Distinct from Kafizis / Maniki Beach, which lies at a different point along the coast. The harbour is officially listed by the Department of Fisheries as a fishing shelter.'},
  'laourou':{name:'Laourou / Corallia Beach',locality:'Pegeia – adjacent to Coral Bay',district:'Paphos',summary:'Also known as Corallia Beach. It is a distinct beach next to, but separate from, the main Coral Bay beach.'},
