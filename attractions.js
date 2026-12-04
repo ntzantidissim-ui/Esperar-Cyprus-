@@ -335,6 +335,8 @@ const ATTRACTION_STATIC_PHOTOS={
  'st-lazarus':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/St._Lazarus_Church_in_Larnaka%2C_Cyprus.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:St._Lazarus_Church_in_Larnaka,_Cyprus.jpg',title:'St. Lazarus Church in Larnaka, Cyprus.jpg',artist:'Vlish (Vitaly Lischenko)',license:'CC BY-SA 3.0'},
  'kolossi-castle':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Cyprus-Kolossi-Castle-13950.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Cyprus-Kolossi-Castle-13950.jpg',title:'Cyprus-Kolossi-Castle-13950.jpg',artist:'Bukvoed',license:'CC BY 4.0'},
  'amathus':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Amathus.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Amathus.jpg',title:'Amathus.jpg',artist:'de Oude Grieken',license:'CC0 1.0'},
+ 'hala-sultan':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Hala_Sultan_Tekke_%28Larnaca_Salt_Lake%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_%28Larnaca_Salt_Lake%29.jpg',title:'Hala Sultan Tekke (Larnaca Salt Lake).jpg',artist:'Viaggiamocela',license:'CC BY-SA 4.0'},
+ 'ayia-napa-monastery':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Monastery_of_Ayia_Napa%2C_Cyprus_%2852103577096%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Monastery_of_Ayia_Napa,_Cyprus_(52103577096).jpg',title:'Monastery of Ayia Napa, Cyprus (52103577096).jpg',artist:'Andrew Milligan sumo',license:'CC BY 2.0'},
 };
 const PLACE_PHOTO_QUERIES={
  'kourion':'Kourion Greco-Roman theatre Cyprus',
