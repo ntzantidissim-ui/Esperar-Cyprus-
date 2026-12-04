@@ -47,3 +47,20 @@ The map is useful for identity and relative placement, but does not publish beac
 2. Keep distinct bays/beaches separate only where official mapping or municipal records support distinct identities.
 3. Do not repeat checks on Konnos, Ammos tou Kambouri or Limnara unless a specific photo or data discrepancy is found.
 4. Treat a missing stored image URL as a photo-review item, not automatic proof that the rendered card is blank; inspect the runtime image fallback before changing it.
+
+
+## Official coordinate additions — 2026-12-04
+
+Three previously pending beach records now have sourced points in `data-registry.json`:
+
+- `potami`: 35.028611, 34.046660 — beach-specific GPS published by Visit Cyprus: https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/potami-beach-blue-flag/
+- `skoutarospilioi`: 35.055041, 34.016199 — beach-specific GPS published by Visit Cyprus: https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/skoutarospilioi-beach-blue-flag/
+- `vrysoudi-pro`: 35.044300, 34.031300 — Department of Environment bathing-water monitoring point for Vrysoudia, Paralimni municipality: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/036392DAF6E5C666C22580AA0029A9E2/$file/28-PROFILE_VRYSOUDIA.pdf. This is explicitly a monitoring/sample point, not a surveyed beach-boundary centroid.
+
+All three now have `coordinate_status: verified`, source URLs, verification notes and date 2026-12-04. Registry commit: `9905680353683c9f087c4a855833ed39108fa2c3`.
+
+Cross-check: the official Municipality of Paralimni–Deryneia beach directory lists Armyropigado, Lombardi, Glyky Nero, Skoutarospilioi, Mina, Vrysoudia and Potami as distinct Blue Flag beaches; the official Visit Cyprus Protaras map separately names Vyzakia and Nissia Gardens. No coordinates were inferred from map labels alone: https://pdm.org.cy/en/places-of-interest/beaches/ and https://visitcyprus.com/wp-content/uploads/files/MAPS/CITY_TOUR_MAPS/Protaras_Map.pdf.
+
+## Remaining Protaras/Paralimni coordinate queue
+
+Still pending exact sourced coordinates: `nissia-gardens`, `vyzakia`, `lombardi`, `mina`, `skoutarospilioi` (now resolved in registry), `armyropigado`, `glyki-nero-pro`, `potami` (now resolved in registry), plus the separate `vrysoudi-pro` (now resolved). Keep only the genuinely unresolved entries pending after registry reconciliation; do not infer points from broad map labels.
