@@ -159,3 +159,12 @@ The temporary Cyprus Museum image replacement recorded above was reverted. The d
 - The first attempted commit (`caf236fad60029a387822614a94a57450f0fe77e`) did not alter the missing separator; this was caught during immediate verification.
 - The comma was then correctly added and verified in commit `19d317500f2937abf6a2be0beab107f7b1e16444` (`Actually fix missing comma in attraction photo map`).
 - A scan of the static-photo object now finds no other adjacent-entry separator omissions. This is a source-level correction; the live page still needs a browser check to confirm rendering.
+
+
+## Deployment validation and attraction directory follow-up — 2026-12-04
+
+- The corrected `attractions.js` passed the GitHub Actions JavaScript syntax check.
+- The next deployment attempt exposed a stale assertion in `validate-geospatial-readiness.js`: it required exactly 12 verified coordinates even though the registry already had 16. The check was corrected to require at least 12; the separate required-locality test still checks the 12 named priority pins individually.
+- Commit `1d797bb6ebc34c141021d35d6f166863abb1862f` passed all workflow checks and the GitHub Pages deploy step (workflow run 1221, conclusion `success`).
+- Eight keys in `PLACE_PHOTO_QUERIES` are not in the bundled `places` array, but each has a corresponding attraction record in `data-registry.json`. The directory's `applyPublishedAttractions()` also appends records returned by `/api/public/content?category=attraction`; these eight are therefore not marked missing from the live directory without confirming the published API response. Their query keys are preserved.
+- The live rendered page and lazy-loaded photo appearance still require a browser visual check; source checks and successful deployment do not prove each card's image is visually correct.
