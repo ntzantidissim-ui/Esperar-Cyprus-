@@ -787,7 +787,7 @@
         "lat": 35.0389,
         "lon": 33.98225
       },
-      "notes": "",
+      "notes": "Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
       "english": {
         "name": "Paralimni Municipal Museum of National History",
         "locality": "Paralimni",
@@ -804,13 +804,14 @@
           "description": "Un musée présentant des objets historiques de Grèce et de Chypre couvrant la période 1821–1974, ainsi que des expositions médiévales. Consultez la source officielle pour les horaires et les tarifs actuels."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2025/07/20250718_090601-scaled.jpg",
+      "image_url": null,
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/paralimni-municipal-national-history-museum/",
       "image_credit": "Visit Cyprus",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/paralimni-municipal-national-history-museum/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Exact OpenStreetMap museum feature point; official Visit Cyprus confirms the museum address at 6 Makariou III, Paralimni."
+      "coordinate_verification_note": "Exact OpenStreetMap museum feature point; official Visit Cyprus confirms the museum address at 6 Makariou III, Paralimni.",
+      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
     },
     {
       "id": "paralimni-village",
@@ -1091,7 +1092,7 @@
         "lat": 35.02402,
         "lon": 32.333115
       },
-      "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
+      "notes": "Ημερήσια χρήση· όχι κατασκήνωση. Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
       "english": {
         "name": "Smigies Picnic Site",
         "locality": "Neo Chorio – Akamas",
@@ -1099,13 +1100,14 @@
         "kind": "Picnic site",
         "description": "A Department of Forests picnic site within Akamas Forest, with basic facilities for day visits and access to walking trails. It is not an overnight or camping area."
       },
-      "image_url": "https://akamas.org.cy/wp-content/uploads/2024/12/smigies-photos-3.jpg",
+      "image_url": null,
       "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
       "image_credit": "Akamas Communities – Pafos Region",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies picnic site trailhead; the source explicitly identifies the starting point as Smigies picnic site."
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies picnic site trailhead; the source explicitly identifies the starting point as Smigies picnic site.",
+      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
     },
     {
       "id": "akamas-pikni",
@@ -1122,7 +1124,7 @@
       "map_search": "Pykni picnic site Pegeia",
       "accessibility_status": "not_assessed",
       "coordinates": null,
-      "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
+      "notes": "Ημερήσια χρήση· όχι κατασκήνωση. Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
       "english": {
         "name": "Pikni Picnic Site",
         "locality": "Pegeia – Pegeia Forest",
@@ -1130,9 +1132,10 @@
         "kind": "Picnic site",
         "description": "A picnic site serving the wider Akamas and Pegeia area. It is intended for day visits, not overnight stays."
       },
-      "image_url": "https://akamas.org.cy/wp-content/uploads/2024/12/pikni-picnic.jpg",
+      "image_url": null,
       "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
-      "image_credit": "Akamas Communities – Pafos Region"
+      "image_credit": "Akamas Communities – Pafos Region",
+      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
     },
     {
       "id": "baths-aphrodite",
@@ -1278,7 +1281,7 @@
         "lat": 35.02402,
         "lon": 32.333115
       },
-      "notes": "",
+      "notes": "Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
       "english": {
         "name": "Smigies Nature Trail",
         "locality": "Neo Chorio – Akamas",
@@ -1286,14 +1289,14 @@
         "kind": "Nature trail",
         "description": "A nature trail in the Akamas Forest area, near Smigies Picnic Site. Follow the marked route and Department of Forests guidance."
       },
-      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smigies-pissouromoutti-trail.jpg?width=1100",
+      "image_url": null,
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Smigies-pissouromoutti-trail.jpg",
       "image_credit": "Mboesch",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/page/13/",
       "coordinate_verified_at": "2026-12-04",
       "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies Nature Trail starting point.",
-      "image_license": "CC BY-SA 4.0"
+      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
     },
     {
       "id": "akamas-aphrodite-trail",
