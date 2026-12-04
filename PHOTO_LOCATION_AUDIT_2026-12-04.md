@@ -247,3 +247,11 @@ All four now have `coordinate_status: verified`, source notes and verification d
 
 - Added `kourion`: 34.665644, 32.885683 using the Historic Cyprus site point. It is cross-checked against the Oxford Coin Hoards of the Roman Empire dataset coordinate 34.665589, 32.885514 within the same Kourion archaeological site: https://history.about-cyprus.com/en/place/kourion/.
 - Marked `coordinate_status: verified` with source and verification date. Commit: `6416fbcf16fa4f2dcde99c6f4ff9b0c7114bbc5b`.
+
+
+## Two Troodos waterfall coordinates — 2026-12-04
+
+- `mesa-potamos-waterfall`: 34.892780, 32.907370 — exact waterfall feature point from the OpenStreetMap-based Mapcarta entry, independently matched by a local route guide at the same coordinates: https://mapcarta.com/N3500896289
+- `millomeris-waterfall`: 34.883900, 32.866400 — waterfall point from an editor-verified local place listing, cross-checked against two independent coordinate listings within approximately 100 metres. This deliberately avoids the nearby bus-stop pin: https://procy.site/en/places/millomeris-waterfall
+
+Both records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `284091a764d623b1c97e595adc1415060d0be127`.
