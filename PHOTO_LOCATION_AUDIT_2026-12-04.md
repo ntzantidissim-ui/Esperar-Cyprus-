@@ -49,6 +49,10 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `glyki-nero` | Glyki Nero Beach, Ayia Napa | `Glyki_Nero_Beach,_Agia_Napa,_Cyprus.jpg` | Commons description and category identify Glyki Nero Beach, Ayia Napa; camera coordinates are 34.984081, 34.005634. | Subject and location confirmed; CC BY-SA 4.0 |
 | `pachyammos-1` | Pachyammos A’ Municipal Beach, Paphos | `Pachyammos_A'_Municipal_Beach,_Pafos,_Kypr_01.jpg` | Commons Czech caption and description identify Pachyammos A’ Municipal Beach, Paphos; camera coordinates are 34.745950, 32.424407. | Subject and location confirmed; CC BY-SA 4.0 |
 
+## Further source-page checks on 2026-12-04
+
+| `agia-thekla` | Ayia Thekla Beach, Sotira | `02_Cyprus_vacation,_sandy_beach_of_Ayia_Thekla,_Sotira,_Cyprus.jpg` | Commons English description explicitly identifies the sandy beach of Ayia Thekla, Sotira; the file is also in the Ayia Thekla Beach category and structured data depicts Sotira and beach. No camera coordinates are displayed. | Subject and locality confirmed by caption/category; CC BY 3.0, attribution required |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -58,7 +62,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the twenty-eight completed source checks above
+## Next checks — do not repeat the twenty-nine completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
