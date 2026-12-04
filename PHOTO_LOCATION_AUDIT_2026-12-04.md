@@ -308,3 +308,15 @@ Latest registry reconciliation: **41 of 57 attraction records have verified coor
 Photo reconciliation: 55/57 attraction records have a stored `image_url`; the two without one are `aphrodite-eco-camping` and `amathus-public-baths`. The campsite operator gallery's reuse permission was not established, so no image was copied. For the baths, no exact reusable image was verified and `amathus-public-baths` is protected by `NO_AUTO_PHOTO_IDS` to prevent a misleading generic Amathus image. The runtime Commons lookup means missing stored URLs alone do not prove the rendered cards are blank.
 
 The code-level fix and all current registry changes have passed the custom GitHub Pages workflow on commit `7294b9eab296d454acafc7c644de9440b6fe4621` (run 47303294874). This is source/data validation and deployment confirmation, not live-browser visual approval; lazy-loaded image appearance still requires visual inspection.
+
+
+## Five additional official Ayia Napa beach GPS points — 2026-12-04
+
+Added exact GPS coordinates from the individual official Visit Cyprus beach pages to the existing records in `data-registry.json` (no duplicate beach records created):
+- `konnos`: 34.983780, 34.069160 — https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/
+- `limnara`: 34.973080, 34.040130 — https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/limnara-kermia-beach-blue-flag/
+- `ammos-kambouri`: 34.978621, 34.023437 — https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/ammos-tou-kambouri-beach-blue-flag/
+- `glyki-nero`: 34.984050, 34.011700 — https://www.visitcyprus.com/discover-cyprus/page/394/
+- `pantachou`: 34.984260, 34.008020 — https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pantachou-beach-blue-flag/
+
+All five existing records now carry `coordinate_status: verified`, the official source URL, and verification date 2026-12-04. No nearby parking, harbour, trailhead, or town-centre coordinate was substituted. Existing beach image mappings were not altered in this location-only change. Commit: `afc663cf0599c2c54537dd57078c9c62ef0634a2`.
