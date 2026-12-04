@@ -139,7 +139,10 @@ const BEACH_PHOTO_QUERIES={
  'pomos-village':'Pomos Village Beach harbour Cyprus',
  'pachyammos-tillyria':'Pachyammos Beach Tillyria Nicosia District Cyprus',
  'paradise-pomos':'Paradise Beach south of Pomos Tillyria Cyprus',
- 'tpoulorotsos':'Tpoulorotsos Beach south of Pomos Cyprus'
+ 'tpoulorotsos':'Tpoulorotsos Beach south of Pomos Cyprus',
+ 'omega-kato-pyrgos':'Omega Beach Pigenia Kato Pyrgos Cyprus',
+ 'apothikes-kato-pyrgos':'Apothikes Beach Kato Pyrgos Cyprus',
+ 'kryoneri-kato-pyrgos':'Kryoneri Beach Kato Pyrgos Cyprus'
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
@@ -224,7 +227,10 @@ const beaches = [
 ['pomos-village','Παραλία Πωμού (Pomos Village Beach)','Πωμός – περιοχή χωριού και λιμανιού','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Η κύρια παραλία του Πωμού, η οποία έχει αναβαθμιστεί με έργα υποδομής και περιβαλλοντικής διαμόρφωσης. Διακριτή από την καταχώριση Ακρωτήρι Πωμού – Κοσκινάς και τους μικρούς κολπίσκους νοτιότερα.','Pomos Village Beach Cyprus'],
 ['pachyammos-tillyria','Παραλία Παχύαμμος Τηλλυρίας (Pachyammos)','Παχύαμμος – Τηλλυρία','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Αμμώδης όρμος ανατολικά του ακρωτηρίου Πωμού, έξω από τον κόλπο Χρυσοχούς και στην Τηλλυρία. Διοικητικά ανήκει στην επαρχία Λευκωσίας, παρότι η οδική πρόσβαση γίνεται από την περιοχή Πάφου. Διαφέρει από τις παραλίες Παχύαμμος της Κάτω Πάφου και Παχύαμμος 2 της Γεροσκήπου. Διαθέτει χώρο στάθμευσης, χωρίς επιβεβαιωμένες ξαπλώστρες ή σκιά.','Pachyammos Beach Tillyria Nicosia District Cyprus'],
 ['paradise-pomos','Παραλία Paradise (Paradise Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Ονομασμένος μικρός κολπίσκος στη στροφώδη ακτή νότια του χωριού Πωμός. Η πρόσβαση γίνεται από τον παράκτιο δρόμο· δεν αναφέρονται οργανωμένες παροχές ή σκιά.','Paradise Beach south of Pomos Tillyria Cyprus'],
-['tpoulorotsos','Παραλία Τπουλορότσος (Tpoulorotsos Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός απομονωμένος κολπίσκος νότια του χωριού Πωμός, γνωστός με την ονομασία Tpoulorotsos στους χάρτες. Δεν αναφέρονται οργανωμένες παροχές· χρειάζεται προσοχή στην πρόσβαση και κατάλληλα παπούτσια.','Tpoulorotsos Beach south of Pomos Cyprus']
+['tpoulorotsos','Παραλία Τπουλορότσος (Tpoulorotsos Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός απομονωμένος κολπίσκος νότια του χωριού Πωμός, γνωστός με την ονομασία Tpoulorotsos στους χάρτες. Δεν αναφέρονται οργανωμένες παροχές· χρειάζεται προσοχή στην πρόσβαση και κατάλληλα παπούτσια.','Tpoulorotsos Beach south of Pomos Cyprus'],
+['omega-kato-pyrgos','Παραλία Ωμέγα (Omega Beach)','Πηγένια – Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μία από τις τρεις γνωστές παραλίες της περιοχής Κάτω Πύργου. Το σχήμα της ακτής θυμίζει το ελληνικό γράμμα Ω. Το επίσημο σημείο παρακολούθησης νερών κολύμβησης βρίσκεται στις συντεταγμένες 35.1923, 32.6653.','Omega Beach Pigenia Kato Pyrgos Cyprus'],
+['apothikes-kato-pyrgos','Παραλία Αποθήκες (Apothikes Beach)','Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μία από τις τρεις γνωστές παραλίες του Κάτω Πύργου. Πήρε το όνομά της από κτίριο αποθήκης αγροτικών προϊόντων της δεκαετίας του 1920. Τοπικές τουριστικές πληροφορίες αναφέρουν αμμουδιά, ομπρέλες και ξαπλώστρες· έλεγξε τη λειτουργία τους ανά εποχή.','Apothikes Beach Kato Pyrgos Cyprus'],
+['kryoneri-kato-pyrgos','Παραλία Κρυονέρι (Kryoneri Beach)','Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Εκτεταμένη παραλία με βότσαλο, περίπου 560 μέτρα, περίπου 2 χλμ. δυτικά του λιμανιού Κάτω Πύργου. Το όνομα συνδέεται με τα κρύα νερά από πηγή που καταλήγει στη θάλασσα. Το επίσημο σημείο παρακολούθησης νερών βρίσκεται στις συντεταγμένες 35.1844, 32.6911.','Kryoneri Beach Kato Pyrgos Cyprus']
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -314,7 +320,10 @@ const BEACH_ENGLISH = {
  'pomos-village':{name:'Pomos Village Beach',locality:'Pomos – village and harbour area',district:'Paphos',summary:'The main beach at Pomos, upgraded with beach and environmental improvements. Separate from Akrotiri Pomou – Koskinas and the smaller coves farther south.'},
  'pachyammos-tillyria':{name:'Pachyammos Beach (Tillyria)',locality:'Pachyammos – Tillyria',district:'Nicosia',summary:'A sandy bay east of Pomos Point, beyond Chrysochou Bay proper. Administratively in Nicosia district, although road access is via Paphos. Parking is available; sunbeds and shade are not confirmed. Distinct from Pachyammos in Kato Paphos and Pachyammos 2 in Geroskipou.'},
  'paradise-pomos':{name:'Paradise Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named small cove on the winding coastal stretch south of Pomos village. Access is from the coast road; no organised facilities or shade are listed.'},
- 'tpoulorotsos':{name:'Tpoulorotsos Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named, quiet cove just south of Pomos village. No facilities are listed; take care on the access and wear suitable footwear.'}};
+ 'tpoulorotsos':{name:'Tpoulorotsos Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named, quiet cove just south of Pomos village. No facilities are listed; take care on the access and wear suitable footwear.'},
+ 'omega-kato-pyrgos':{name:'Omega Beach',locality:'Pigenia – Kato Pyrgos',district:'Nicosia',summary:'One of the three best-known Kato Pyrgos beaches. Its shoreline forms a shape resembling the Greek letter omega. Official bathing-water monitoring point: 35.1923, 32.6653.'},
+ 'apothikes-kato-pyrgos':{name:'Apothikes Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'One of the three best-known Kato Pyrgos beaches, named after a 1920s agricultural warehouse. Local tourism information describes a sandy shore with seasonal sunbeds and umbrellas.'},
+ 'kryoneri-kato-pyrgos':{name:'Kryoneri Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'A pebble beach about 560 metres long, around 2 km west of Kato Pyrgos harbour. Its name refers to cold spring water flowing into the sea. Official bathing-water monitoring point: 35.1844, 32.6911.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
@@ -368,7 +377,7 @@ function applyBeachesLanguage(){
  const toolbar=document.querySelector('.toolbar');if(toolbar)toolbar.setAttribute('aria-label',en?'Beach filters':'Φίλτρα παραλιών');
  const search=document.getElementById('search');if(search)search.placeholder=en?'e.g. Nissi, Protaras, Latchi':'π.χ. Νήσι, Πρωταράς, Λατσί';
  const translateOptions=(select,names)=>{if(!select)return;[...select.options].forEach(o=>{if(!o.dataset.originalLabel){o.dataset.originalLabel=o.textContent;o.dataset.originalValue=o.value;}o.value=o.dataset.originalValue;o.textContent=en?(names[o.dataset.originalLabel]||o.dataset.originalLabel):o.dataset.originalLabel;});};
- translateOptions(document.getElementById('district'),{'Αμμόχωστος':'Famagusta','Λάρνακα':'Larnaca','Λεμεσός':'Limassol','Πάφος':'Paphos'});
+ translateOptions(document.getElementById('district'),{'Αμμόχωστος':'Famagusta','Λάρνακα':'Larnaca','Λεμεσός':'Limassol','Πάφος':'Paphos','Λευκωσία':'Nicosia'});
  const localityEnglish={};for(const b of rows){const translated=BEACH_ENGLISH[b.id]?.locality;if(translated)localityEnglish[b.locality]=translated;}translateOptions(document.getElementById('locality'),localityEnglish);
  translateOptions(document.getElementById('award'),{'Όλες οι παραλίες':'All beaches','Αρχική απονομή 2026':'Initial 2026 award','Δεν περιλαμβάνεται στη λίστα 2026':'Not included in the 2026 list'});
  translateOptions(document.getElementById('access'),{'Όλες':'All','Πλήρης':'Full','Μερική':'Partial','Δεν αναφέρεται':'Not listed'});
