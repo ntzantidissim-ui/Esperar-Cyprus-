@@ -1073,7 +1073,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Smigies picnic site Akamas",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.02402,
+        "lon": 32.333115
+      },
       "notes": "Ημερήσια χρήση· όχι κατασκήνωση.",
       "english": {
         "name": "Smigies Picnic Site",
@@ -1084,7 +1087,11 @@
       },
       "image_url": "https://akamas.org.cy/wp-content/uploads/2024/12/smigies-photos-3.jpg",
       "image_source_url": "https://akamas.org.cy/relax-revive-adventure/picnic-sites/",
-      "image_credit": "Akamas Communities – Pafos Region"
+      "image_credit": "Akamas Communities – Pafos Region",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies picnic site trailhead; the source explicitly identifies the starting point as Smigies picnic site."
     },
     {
       "id": "akamas-pikni",
@@ -1701,7 +1708,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Chantara Waterfall Foini",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.90507,
+        "lon": 32.84077
+      },
       "notes": "Προσοχή σε ολισθηρές πέτρες και μεταβαλλόμενη στάθμη νερού.",
       "english": {
         "name": "Chantara Waterfall",
@@ -1713,7 +1723,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Platres_Chantara-Wasserfall_13.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Platres_Chantara-Wasserfall_13.jpg",
       "image_credit": "Zairon / Wikimedia Commons",
-      "image_license": "CC BY-SA 4.0"
+      "image_license": "CC BY-SA 4.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/N3099118795",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact OpenStreetMap waterway=waterfall node for Hantara/Chantara/Xantara; independently consistent with the official Forestry Department description of the falls north of Foini at 1,035m."
     },
     {
       "id": "mesa-potamos-waterfall",
