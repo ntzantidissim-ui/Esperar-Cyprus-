@@ -2238,7 +2238,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Mackenzie Beach Larnaca Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.889136,
+        "lon": 33.637372
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Mackenzie Beach",
@@ -2246,7 +2249,11 @@
         "district": "Larnaca",
         "kind": "Beach",
         "description": "A beach near the airport and Larnaca’s seafront. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "kastella",
@@ -2262,7 +2269,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Kastella Beach Larnaca Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.89834,
+        "lon": 33.63887
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Kastella Beach",
@@ -2270,7 +2280,11 @@
         "district": "Larnaca",
         "kind": "Beach",
         "description": "A beach along the Larnaca coast. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "finikoudes",
@@ -2286,7 +2300,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Finikoudes Beach Larnaca Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.913895,
+        "lon": 33.638418
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Finikoudes Beach",
@@ -2294,7 +2311,11 @@
         "district": "Larnaca",
         "kind": "Beach",
         "description": "Larnaca’s central organised beach. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "yiannades",
@@ -2310,7 +2331,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Yiannades Beach Oroklini Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.972938,
+        "lon": 33.680325
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Yiannades Beach",
@@ -2318,7 +2342,11 @@
         "district": "Larnaca",
         "kind": "Beach",
         "description": "A beach in the Oroklini resort area. The 2025 guide lists a floating wheelchair at a municipal beach in the area; confirm the exact location with the municipality."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "agia-thekla",
@@ -2912,7 +2940,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Fig Tree Bay Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.012567,
+        "lon": 34.058549
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Fig Tree Bay Beach",
@@ -2920,7 +2951,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A well-known sandy beach with shallow water. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "vrysi-a",
@@ -3029,7 +3064,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Pernera Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.03177,
+        "lon": 34.04159
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Pernera Beach (Protaras)",
@@ -3037,7 +3075,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/392/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 392); point represents the named beach."
     },
     {
       "id": "louma-pro",
