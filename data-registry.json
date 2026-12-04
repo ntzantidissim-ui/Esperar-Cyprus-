@@ -2605,7 +2605,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Pantachou Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98426,
+        "lon": 34.00802
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Pantachou Beach",
@@ -2613,7 +2616,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A long beach east of the harbour. The 2025 accessibility guide classifies it as partially accessible."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pantachou-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact beach GPS coordinates published by the official Visit Cyprus beach listing; this pin represents the named beach, not a town-centre or nearby trailhead point."
     },
     {
       "id": "glyki-nero",
@@ -2629,7 +2636,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Glyki Nero Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98405,
+        "lon": 34.0117
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Glyki Nero Beach",
@@ -2637,7 +2647,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A coastal stretch east of Ayia Napa harbour."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact beach GPS coordinates published by the official Visit Cyprus beach listing; this pin represents the named beach, not a town-centre or nearby trailhead point."
     },
     {
       "id": "ammos-kambouri",
@@ -2653,7 +2667,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Ammos tou Kambouri Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.978621,
+        "lon": 34.023437
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Ammos tou Kambouri Beach",
@@ -2661,7 +2678,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A small cove near sea caves, east of Ayia Napa town centre."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/ammos-tou-kambouri-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact beach GPS coordinates published by the official Visit Cyprus beach listing; this pin represents the named beach, not a town-centre or nearby trailhead point."
     },
     {
       "id": "limnara",
@@ -2677,7 +2698,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Limnara Kermia Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.97308,
+        "lon": 34.04013
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Limnara Beach (Kermia)",
@@ -2685,7 +2709,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach in the Kermia area, east of Ayia Napa."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/limnara-kermia-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact beach GPS coordinates published by the official Visit Cyprus beach listing; this pin represents the named beach, not a town-centre or nearby trailhead point."
     },
     {
       "id": "konnos",
@@ -2701,7 +2729,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Konnos Bay Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98378,
+        "lon": 34.06916
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Konnos Bay",
@@ -2709,7 +2740,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A sheltered bay near Cape Greco. The Paralimni-Deryneia Municipality and the tourism guide identify it as a notable beach in the area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/konnos-bay-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact beach GPS coordinates published by the official Visit Cyprus beach listing; this pin represents the named beach, not a town-centre or nearby trailhead point."
     },
     {
       "id": "nissia-gardens",
