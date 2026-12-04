@@ -76,6 +76,7 @@ const BEACH_PHOTO_QUERIES={
  'pachyammos-1':'Pachyammos 1 Beach Paphos Cyprus',
  'pachyammos-2':'Pachyammos 2 Beach Paphos Cyprus',
  'polis-municipal':'Polis Chrysochous Municipal Beach Cyprus',
+ 'dasoudi-polis':'Camping Site Dasoudi Beach Polis Chrysochous Paphos Cyprus',
  'geroskipou-public':'Geroskipou Public Beach Cyprus',
  'pissouri':'Pissouri Beach Cyprus bay',
  'kourion-beach':'Kourion Beach Episkopi Cyprus',
@@ -162,6 +163,7 @@ const beaches = [
 ['pachyammos-1','Παραλία Παχύαμμος 1','Πάφος – παραλιακή περιοχή','Πάφος','Blue Flag 2026','Μερική','Ο οδηγός προσβασιμότητας 2025 καταγράφει την Παχύαμμο ως μερικώς προσβάσιμη, χωρίς πρόσβαση μέχρι τη θάλασσα. Δεν διευκρινίζει αν αφορά το τμήμα 1 ή 2.','Pachyammos 1 Beach Paphos Cyprus'],
 ['pachyammos-2','Παραλία Παχύαμμος 2','Γεροσκήπου','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Πρόκειται για την ξεχωριστή καταχώριση Pachyammos 2 της Γεροσκήπου, όχι για την Παχύαμμο της Κάτω Πάφου. Η επίσημη ιστορική λίστα Blue Flag τη διαχωρίζει από την Παχύαμμο της Πάφου.','Pachyammos 2 Geroskipou Cyprus'],
 ['polis-municipal','Δημοτική Παραλία Πόλης Χρυσοχούς','Πόλη Χρυσοχούς','Πάφος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Polis Chrysochous Municipal Beach Cyprus'],
+['dasoudi-polis','Παραλία Δασούδι (Camping Site) – Πόλη Χρυσοχούς','Πόλη Χρυσοχούς – δημοτικός κατασκηνωτικός χώρος','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Πλήρης','Ξεχωριστή καταχώριση από τη Δημοτική Παραλία Πόλης Χρυσοχούς, σύμφωνα με τον επίσημο κατάλογο παραλιών Visit Cyprus. Βρίσκεται στον δημοτικό κατασκηνωτικό χώρο, με άμμο και βότσαλο, φυσικό πράσινο και ρηχά νερά. Επίσημες συντεταγμένες: 35.043168, 32.417484. Δεν πρέπει να συγχέεται με την παραλία Δασούδι της Γερμασόγειας στη Λεμεσό.','Camping Site Dasoudi Beach Polis Chrysochous Paphos Cyprus'],
 ['geroskipou-public','Δημόσια Παραλία Γεροσκήπου','Γεροσκήπου','Πάφος','Blue Flag 2026','Πλήρης','Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Geroskipou Public Beach Cyprus'],
 // Limassol district – 4 beaches; marina is listed separately
 ['pissouri','Παραλία Πισσουρίου','Πισσούρι','Λεμεσός','Blue Flag 2026','Μερική','Μεγάλη παραλία στον κόλπο Πισσουρίου. Ο οδηγός προσβασιμότητας 2025 αναφέρει μερική προσβασιμότητα στη δημοτική παραλία.','Pissouri Beach Cyprus'],
@@ -262,6 +264,7 @@ const BEACH_ENGLISH = {
  'pachyammos-1':{name:'Pachyammos 1 Beach',locality:'Paphos – coastal area',district:'Paphos',summary:'The 2025 accessibility guide classifies Pachyammos as partially accessible, without access all the way to the sea. It does not specify whether this refers to section 1 or 2.'},
  'pachyammos-2':{name:'Pachyammos 2 Beach',locality:'Geroskipou',district:'Paphos',summary:'A distinct Geroskipou beach entry, separate from Pachyammos Beach in Kato Paphos. The official historical Blue Flag list places Pachyammos 2 under Geroskipou.'},
  'polis-municipal':{name:'Polis Chrysochous Municipal Beach',locality:'Polis Chrysochous',district:'Paphos',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
+ 'dasoudi-polis':{name:'Dasoudi Beach (Camping Site), Polis',locality:'Polis Chrysochous – municipal camping site',district:'Paphos',summary:'A distinct entry in the official Visit Cyprus beach directory, at the municipal campsite. Sandy and pebbly shore, greenery and shallow water. Official coordinates: 35.043168, 32.417484. Not to be confused with Dasoudi Beach in Germasogeia, Limassol.'},
  'geroskipou-public':{name:'Geroskipou Public Beach',locality:'Geroskipou',district:'Paphos',summary:'The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
  'pissouri':{name:'Pissouri Beach',locality:'Pissouri',district:'Limassol',summary:'A long beach in Pissouri Bay. The 2025 accessibility guide lists partial accessibility at the municipal beach.'},
  'kourion-beach':{name:'Kourion Beach',locality:'Episkopi',district:'Limassol',summary:'A beach below the Kourion archaeological site. The 2025 accessibility guide lists a floating wheelchair.'},
