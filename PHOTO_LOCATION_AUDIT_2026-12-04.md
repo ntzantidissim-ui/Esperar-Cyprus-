@@ -136,3 +136,12 @@ Added curated static mappings for three exact landmarks:
 - `amathus`: ruins of the ancient city of Amathus — de Oude Grieken, CC0 1.0. https://commons.wikimedia.org/wiki/File:Amathus.jpg
 
 Commons descriptions and licence metadata checked. Rendered-page visual confirmation remains pending. No layout or unrelated functionality changed.
+
+
+## Further attraction photo mappings — 2026-12-04 (batch 3)
+
+Added curated static mappings for two Agia Napa landmarks:
+- `hala-sultan`: Hala Sultan Tekke — Viaggiamocela, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_%28Larnaca_Salt_Lake%29.jpg
+- `ayia-napa-monastery`: Monastery of Ayia Napa — Andrew Milligan sumo, CC BY 2.0. https://commons.wikimedia.org/wiki/File:Monastery_of_Ayia_Napa,_Cyprus_(52103577096).jpg
+
+Commons descriptions and licence metadata checked. Thalassa Museum was not changed in this batch because the candidate photo's individual file licence was not confirmed. Rendered-page visual confirmation remains pending. No layout or unrelated functionality changed.
