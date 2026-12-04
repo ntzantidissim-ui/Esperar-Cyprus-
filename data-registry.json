@@ -1254,9 +1254,10 @@
         "kind": "Nature & hiking",
         "description": "A dramatic narrow gorge in western Paphos district. Visit Cyprus currently lists the trail as temporarily closed; do not plan a visit until its reopening is officially confirmed."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/e4695529e9bbf8b60b6165d76397876b.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/avakas-gorge-linear-pafos-paphos-district-akamas-forest-nature-trail-2/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Avakas_Gorge_%28Cyprus%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Avakas_Gorge_(Cyprus).jpg",
+      "image_credit": "Scoundrelgeo",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "akamas-smigies-trail",
@@ -1357,9 +1358,10 @@
         "kind": "Beach",
         "description": "One of Cyprus’s best-known beaches, about 3.3 km west of Ayia Napa centre. The official tourism source describes an approximately 600 m stretch of golden sand, shallow relatively calm water, organised facilities and water sports. A small islet offshore is connected to the beach by a sandbar when conditions allow."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/42a35505dabe860dcdeb51f92d5be768.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/nissi-beach-blue-flag/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Nissi_beach_Cyprus_%2843722549671%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Nissi_beach_Cyprus_(43722549671).jpg",
+      "image_credit": "dronepicr",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "makronissos-beach",
@@ -1424,13 +1426,14 @@
           "description": "Une nécropole des périodes hellénistique et romaine près de la plage de Makronissos, comprenant 19 tombes souterraines creusées dans la roche. Il s’agit d’un site archéologique distinct de la plage."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/bc4c6771b68b0ed330f1918b8b62d9c4.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/2022_03_Aiya_Napa_Makronisos_Tombs_1.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:2022_03_Aiya_Napa_Makronisos_Tombs_1.jpg",
+      "image_credit": "Qasinka",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://history.about-cyprus.com/en/place/makronissos-tombs/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Named tomb-site coordinate cross-checked against the Mapcarta OpenStreetMap archaeological-site node and Wikimedia Commons category location."
+      "coordinate_verification_note": "Named tomb-site coordinate cross-checked against the Mapcarta OpenStreetMap archaeological-site node and Wikimedia Commons category location.",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "hamam-omeriye",
@@ -4370,13 +4373,14 @@
         "kind": "Nature",
         "description": "Coastal caves and rock formations along the Cape Greco shoreline. Access and sea conditions vary; do not jump or enter the water where signs or conditions make it unsafe."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/463052dad9377fe2445d3b1bfb5f62a3.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/cape-gkreko-national-forest-park/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Sea_caves_Cape_Greco_3.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Sea_caves_Cape_Greco_3.jpg",
+      "image_credit": "kallerna",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail-2/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus identifies this as the Sea Caves trail starting point (option a); the coordinate is for the named Sea Caves access point, not the whole Cape Greco park."
+      "coordinate_verification_note": "Official Visit Cyprus identifies this as the Sea Caves trail starting point (option a); the coordinate is for the named Sea Caves access point, not the whole Cape Greco park.",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "akrotiri-salt-lake",
