@@ -22,3 +22,28 @@
 1. Inspect the individual Wikimedia Commons file page for `Loukkos_tou_Mandi_Beach.jpg` and verify the actual image, creator, and licence before approval.
 2. Seek an official GPS coordinate for Kotzias/Kotsias Beach from Visit Cyprus, the Department of Environment, or Lemba Community Council. Until then retain pending coordinate status.
 3. Continue only with beach records that still lack verified coordinates; do not repeat photo checks already marked confirmed.
+
+
+## Reconciliation and next checks — 2026-12-04
+
+- `konnos` is already present in `data-registry.json` with `coordinate_status: verified`, GPS 34.983780, 34.069160 and the official Visit Cyprus beach page as its coordinate source. No duplicate record or coordinate change was made.
+- `ammos-kambouri` and `limnara` are also already present with verified official Visit Cyprus coordinates. The earlier conversational check did not require a new site edit.
+
+### Ziatzi (Dome Beach), Ayia Napa — still pending
+- The 2026 Blue Flag listing includes Ziatzi under Ayia Napa: https://en.sigmalive.com/56-beaches-and-two-marinas-in-cyprus-receive-blue-flags-for-2026/
+- Visit Famagusta identifies Dome/Ziatzi Beach on the western tip of Ayia Napa: https://visitfamagusta.com.cy/ayia-napa-beaches/
+- A current local guide describes Ziatzi/Dome as the long beach immediately beside Makronissos: https://ayianapa.net/beaches/ziatzi-beach/
+- Coordinate candidates found online are inconsistent: 34.9823, 33.9529 (Zeach) versus 34.98237, 33.94969 (older Russian-language travel listing). Neither is an official published beach GPS coordinate, and the difference is material enough not to select one by guess.
+- The name also appears in older descriptions for a smaller rocky beach, so the exact extent and identity of the registry entry need to be matched to the municipal beach boundary before adding a pin.
+- **Decision:** leave `ziatzi` coordinates pending. Do not copy a third-party coordinate into the production registry without an authoritative or independently corroborated beach-specific point.
+
+### Protaras map cross-check
+The official Deputy Ministry of Tourism Protaras map names Nissia Gardens Beach, Vyzakia Beach, Loumbardi Bay, Minas Bay, Skoutarospilioi Bay, Armyropigano Bay and Potami Bay, confirming these are distinct mapped coastal features in the Protaras/Paralimni area: https://visitcyprus.com/wp-content/uploads/files/MAPS/CITY_TOUR_MAPS/Protaras_Map.pdf
+
+The map is useful for identity and relative placement, but does not publish beach-specific GPS coordinates in its searchable text. It is not sufficient by itself to mark those records' coordinates verified.
+
+## Next safe actions
+1. Continue with the remaining Protaras/Paralimni beach records whose coordinate status is pending, using official beach pages or Department of Environment bathing-water profiles.
+2. Keep distinct bays/beaches separate only where official mapping or municipal records support distinct identities.
+3. Do not repeat checks on Konnos, Ammos tou Kambouri or Limnara unless a specific photo or data discrepancy is found.
+4. Treat a missing stored image URL as a photo-review item, not automatic proof that the rendered card is blank; inspect the runtime image fallback before changing it.
