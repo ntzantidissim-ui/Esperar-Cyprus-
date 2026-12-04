@@ -224,3 +224,9 @@ Added four named points from official Visit Cyprus trail GPS listings:
 - `akamas-smigies-trail`: 35.024020, 32.333115 — official Smigies Nature Trail starting point. https://www.visitcyprus.com/discover-cyprus/nature/page/13/
 
 All four entries now have `coordinate_status: verified` and source notes dated 2026-12-04. These represent trail starts or named landmarks, not arbitrary centroids. Commit: `5f1c5ed798c687251863e53ca500346fa1d5676d`.
+
+
+## Cape Greco Sea Caves access-point coordinate — 2026-12-04
+
+- Added `cape-greco-sea-caves`: 34.975349, 34.075822, using the official Visit Cyprus Sea Caves – Agioi Anargyroi trail listing. The source explicitly gives this as the starting point when choosing option (a) Sea Caves, rather than option (b) Agioi Anargyroi Church: https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail-2/.
+- The record now has `coordinate_status: verified` and a dated source note. Commit: `ae40cadc22dcbce7e7eebc94d41df058ff105aa5`.
