@@ -776,11 +776,11 @@
       "locality": "Παραλίμνι",
       "district": "Αμμόχωστος",
       "kind": "Μουσείο",
-      "description": "Μουσείο με ιστορικά εκθέματα από την Ελλάδα και την Κύπρο, που καλύπτουν την περίοδο 1821–1974, καθώς και εκθέματα από τον Μεσαίωνα. Έλεγξε την επίσημη πηγή για ωράριο και εισιτήριο.",
+      "description": "Μουσείο με ιστορικά εκθέματα από την Ελλάδα και την Κύπρο, από το 1821 έως το 1974, καθώς και εκθέματα του Μεσαίωνα. Το Visit Cyprus αναφέρει ωράριο Δευτέρα–Παρασκευή 08:00–14:00 και Σάββατο 09:00–14:00, με είσοδο €3 για ηλικίες 12 ετών και άνω. Κλειστό τις Κυριακές και τις επίσημες ή τοπικές αργίες· επιβεβαίωσε πριν από την επίσκεψη τυχόν αλλαγές.",
       "source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/paralimni-municipal-national-history-museum/",
       "source_type": "listed_source",
       "verification_status": "source_linked_not_operationally_verified",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Paralimni Municipal National History Museum",
       "accessibility_status": "not_assessed",
       "coordinates": {
@@ -793,7 +793,7 @@
         "locality": "Paralimni",
         "district": "Famagusta",
         "kind": "Museum",
-        "description": "A museum with historical exhibits from Greece and Cyprus covering 1821–1974, alongside medieval exhibits. Check the official source for current opening hours and admission."
+        "description": "A museum with historical exhibits from Greece and Cyprus, covering 1821–1974, alongside medieval exhibits. Visit Cyprus lists opening hours as Monday–Friday 08:00–14:00 and Saturday 09:00–14:00, with admission at €3 for visitors aged 12 and over. Closed on Sundays and official or local public holidays; confirm possible changes before visiting."
       },
       "translations": {
         "fr": {
