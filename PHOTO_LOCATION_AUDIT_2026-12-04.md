@@ -295,3 +295,16 @@ All nine records now carry `coordinate_status: verified`, source notes and verif
 - `akamas-smigies`: 35.024020, 32.333115 — official Visit Cyprus GPS for the Smigies picnic-site trailhead; the source explicitly names the starting point as Smigies picnic site: https://www.visitcyprus.com/discover-cyprus/nature/nature-trails-2/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/
 
 Both records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `f49ed6f2dd9f47fc5366eac5cdbfd6c4481bb0bd`.
+
+
+## Consolidated attraction audit status — 2026-12-04
+
+Latest registry reconciliation: **41 of 57 attraction records have verified coordinates**. The remaining 16 are intentionally not assigned arbitrary city-centre or park-centroid pins:
+
+- Broad areas, settlements, natural features or regional collections without one defensible point (12): `nicosia-old-town`, `amathus`, `larnaca-salt-lake`, `lefkara`, `cape-greco`, `paralimni-village`, `troodos-painted-churches`, `omodos`, `kakopetria`, `platres`, `akamas-park`, `akrotiri-salt-lake`.
+- Beach/coastal entries already covered by the separate beach audit and not re-audited here (3): `akamas-blue-lagoon`, `lara-toxeftra`, `makronissos-beach`.
+- One specific picnic-site point still needs a reliable exact pin (1): `akamas-pikni`. The available official material gives its access road and distances, but no exact GPS point was confirmed in this pass.
+
+Photo reconciliation: 55/57 attraction records have a stored `image_url`; the two without one are `aphrodite-eco-camping` and `amathus-public-baths`. The campsite operator gallery's reuse permission was not established, so no image was copied. For the baths, no exact reusable image was verified and `amathus-public-baths` is protected by `NO_AUTO_PHOTO_IDS` to prevent a misleading generic Amathus image. The runtime Commons lookup means missing stored URLs alone do not prove the rendered cards are blank.
+
+The code-level fix and all current registry changes have passed the custom GitHub Pages workflow on commit `7294b9eab296d454acafc7c644de9440b6fe4621` (run 47303294874). This is source/data validation and deployment confirmation, not live-browser visual approval; lazy-loaded image appearance still requires visual inspection.
