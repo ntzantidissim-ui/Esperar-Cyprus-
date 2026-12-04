@@ -43,9 +43,10 @@
           "description": "Un vaste site archéologique présentant des monuments de la période hellénistique au Moyen Âge, notamment de célèbres mosaïques romaines. Il fait partie de l’inscription de Paphos au patrimoine mondial de l’UNESCO."
         }
       },
-      "image_url": "https://www.visitpafos.org.cy/wp-content/uploads/2018/02/archaeological-park.jpg",
-      "image_source_url": "https://www.visitpafos.org.cy/a-proud-heritage/archaeological-sites/",
-      "image_credit": "Visit Pafos Region"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Paphos_Archeological_Park_-_view.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Paphos_Archeological_Park_-_view.jpg",
+      "image_credit": "Tomasz Przechlewski",
+      "image_license": "CC BY 4.0"
     },
     {
       "id": "tombs-kings",
@@ -86,9 +87,10 @@
           "description": "Monumentales tombes souterraines creusées dans la roche naturelle et datant des périodes hellénistique et romaine. Malgré leur nom, elles accueillaient des hauts fonctionnaires et des aristocrates, et non des rois."
         }
       },
-      "image_url": "https://www.visitpafos.org.cy/wp-content/uploads/2023/01/tombs1.jpg",
-      "image_source_url": "https://www.visitpafos.org.cy/a-proud-heritage/archaeological-sites/",
-      "image_credit": "Visit Pafos Region"
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Tombs_of_the_Kings,_Paphos,_Cyprus.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Tombs_of_the_Kings,_Paphos,_Cyprus.jpg",
+      "image_credit": "Seainme",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "petra-tou-romiou",
@@ -213,13 +215,14 @@
           "description": "Découvrez l’histoire de Nicosie, de la préhistoire à nos jours, à travers des collections, des cartes, des documents, des œuvres d’art et des costumes."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/ee842e3019fee30e4ca87cc93974d54b.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Muzei_Leventis-Museum.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Muzei_Leventis-Museum.jpg",
+      "image_credit": "Молли",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction."
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction.",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "nicosia-walls",
@@ -256,13 +259,14 @@
           "description": "Les fortifications historiques et l’une des principales portes de la vieille ville sont des lieux incontournables pour découvrir la Nicosie historique."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/bd3346ba561b5b55180dd1441a09d1ee.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Famagusta_Gate.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Famagusta_Gate.jpg",
+      "image_credit": "Viaggiamocela",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction."
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction.",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "nicosia-old-town",
@@ -336,13 +340,14 @@
           "description": "Une ancienne cité avec un théâtre gréco-romain, des maisons, des mosaïques et des bâtiments publics, dans un cadre côtier spectaculaire près d’Episkopi."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/fc50ce82f09f85f3c2e508b03860412c.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/kourion-archaeological-site-2/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Theatre_Kourion_Cyprus.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Theatre_Kourion_Cyprus.jpg",
+      "image_credit": "Shonagon",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://history.about-cyprus.com/en/place/kourion/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Kourion site coordinate cross-checked against the Oxford Coin Hoards of the Roman Empire dataset point at 34.665589, 32.885514 within the same archaeological site."
+      "coordinate_verification_note": "Kourion site coordinate cross-checked against the Oxford Coin Hoards of the Roman Empire dataset point at 34.665589, 32.885514 within the same archaeological site.",
+      "image_license": "Public domain"
     },
     {
       "id": "kolossi-castle",
@@ -379,13 +384,14 @@
           "description": "Un monument fortifié construit au XIIIe siècle puis reconstruit sous sa forme actuelle au XVe siècle. Il est lié aux Hospitaliers et à l’histoire du vin de Commandaria."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/7539a1b30386b8951ffea14c91e802dc.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kolossi-medieval-castle/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cyprus-Kolossi-Castle-13950.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprus-Kolossi-Castle-13950.jpg",
+      "image_credit": "Bukvoed",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://history.about-cyprus.com/en/place/kolossi-castle/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Castle point cross-checked against the OpenStreetMap-based Mapcarta feature entry and the Historic Cyprus coordinates."
+      "coordinate_verification_note": "Castle point cross-checked against the OpenStreetMap-based Mapcarta feature entry and the Historic Cyprus coordinates.",
+      "image_license": "CC BY 4.0"
     },
     {
       "id": "amathus",
@@ -419,9 +425,10 @@
           "description": "L’un des anciens royaumes-cités de Chypre, situé sur la côte est de Limassol, près d’Agios Tychonas."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/e9ad9fee9d0bc73e0b2c055eb0b268ce.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/amathous-archaeological-site/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Amathus.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Amathus.jpg",
+      "image_credit": "de Oude Grieken",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "st-lazarus",
@@ -458,13 +465,14 @@
           "description": "Une importante église historique au centre de Larnaca, dédiée à saint Lazare et étroitement liée à l’histoire religieuse de la ville."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/56dab2b3675237b0ba79395c67ee9ae4.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/agios-lazaros-church/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/St._Lazarus_Church_in_Larnaka%2C_Cyprus.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:St._Lazarus_Church_in_Larnaka,_Cyprus.jpg",
+      "image_credit": "Vlish (Vitaly Lischenko)",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://mapcarta.com/W244379359",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Church building point cross-checked against an independent church reference listing at 34.91150, 33.63479."
+      "coordinate_verification_note": "Church building point cross-checked against an independent church reference listing at 34.91150, 33.63479.",
+      "image_license": "CC BY-SA 3.0"
     },
     {
       "id": "hala-sultan",
@@ -505,9 +513,10 @@
           "description": "Un monument islamique situé sur la rive ouest du lac salé de Larnaca et associé à Umm Haram. Il demeure un lieu actif d’importance religieuse."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/2722f6bcd13027c06fe9d3b0e6f955cf.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Hala_Sultan_Tekke_%28Larnaca_Salt_Lake%29.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Hala_Sultan_Tekke_%28Larnaca_Salt_Lake%29.jpg",
+      "image_credit": "Viaggiamocela",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "larnaca-salt-lake",
@@ -575,9 +584,10 @@
           "description": "L’un des établissements préhistoriques les mieux préservés de la Méditerranée orientale et un site inscrit au patrimoine mondial de l’UNESCO."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/b1d237aad44a95e3871fc116e6241517.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/choirokoitia-archaeological-site-neolithic-settlement/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Choirokoitia.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Choirokoitia.jpg",
+      "image_credit": "Klaus D. Peter",
+      "image_license": "CC BY 3.0 DE"
     },
     {
       "id": "lefkara",
@@ -670,13 +680,14 @@
           "description": "Un ensemble monastique historique situé sur la place centrale d’Ayia Napa et l’un des monuments les plus connus de la ville."
         }
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/461011bcaf5b5e723e897c33f049f169.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/religion/religious-sites/agia-napa-monastery/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Monastery_of_Ayia_Napa%2C_Cyprus_%2852103577096%29.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Monastery_of_Ayia_Napa,_Cyprus_(52103577096).jpg",
+      "image_credit": "Andrew Milligan sumo",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/415/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Agia Napa Monastery."
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Agia Napa Monastery.",
+      "image_license": "CC BY 2.0"
     },
     {
       "id": "thalassa-museum",
