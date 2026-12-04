@@ -372,3 +372,14 @@ Other exact file-page checks used for the alignment include:
 - Kolossi Castle — Bukvoed, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Cyprus-Kolossi-Castle-13950.jpg
 
 The remaining attraction images without explicit licence metadata are still flagged for source/permission review; this update does **not** claim all 57 attraction images are rights-cleared. No layout or unrelated content was changed.
+
+
+## Three additional licensed attraction images — 2026-12-04
+
+Replaced three records' prior image URLs and added exact static mappings in `attractions.js` so the attraction directory uses the verified photographs rather than an automatic lookup:
+
+- `larnaca-salt-lake`: Larnaca Salt Lake landscape with Hala Sultan Tekke in the distance — Gerda Arendt, **CC0 1.0**. https://commons.wikimedia.org/wiki/File:Larnaca_Salt_Lake,_Cyprus,_approach_to_Hala_Sultan_Tekke_from_north.jpg
+- `fig-tree-bay`: exact Fig Tree Bay beach view — Catauggie, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Fig_Tree_Bay.jpg
+- `baths-aphrodite`: exact Baths of Aphrodite location photograph — Michal Klajban, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Baths_of_Aphrodite,_Akamas_Paninsula,_Cyprus.jpg
+
+The image credits, source pages and licence identifiers are recorded in `data-registry.json`. These updates reduce the attraction records without explicit licence metadata from 13 to 10. The remaining records still require review; no unsupported rights claims are made.
