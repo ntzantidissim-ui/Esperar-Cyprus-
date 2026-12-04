@@ -701,7 +701,7 @@ function matchesSearchCategory(record,type){
    record.classification,record.property_type,record.kind,
    ...localized
   ].filter(Boolean).join(' '));
-  return /\\bhotel\\b|\\bhotels\\b|\\bresort\\b|ξενοδοχ/.test(hotelFields);
+  return /\bhotel\b|\bhotels\b|\bresort\b|ξενοδοχ/.test(hotelFields);
  }
  const taxonomyMatch=type==='accommodation'
   ? /accommodation|hotel|lodging|stay|διαμον|καταλυμ|ξενοδοχ/.test(rawCategory)
