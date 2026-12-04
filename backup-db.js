@@ -54,7 +54,7 @@ try {
       ? countFiles(path.join(backupDir, 'uploads')) : 0,
     note: 'Store an encrypted copy outside this server. This backup may contain personal data.'
   };
-  fs.writeFileSync(path.join(backupDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\\n`, { flag: 'wx' });
+  fs.writeFileSync(path.join(backupDir, 'manifest.json'), JSON.stringify(manifest, null, 2) + String.fromCharCode(10), { flag: 'wx' });
 
   const cutoff = Date.now() - retentionDays * 86400000;
   for (const name of fs.readdirSync(backupRoot)) {
