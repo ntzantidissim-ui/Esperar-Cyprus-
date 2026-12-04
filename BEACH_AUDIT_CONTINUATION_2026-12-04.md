@@ -78,27 +78,24 @@ All five records have been saved to `data-registry.json` with source URLs, verif
 - `883edb3c064db89ca2dc39bca9fb50b8bdf205b4` — Mina and Lombardi
 - `c8c94ed0b15f3c7f1b5e13a238761cdf1d4ef622` — Ziatzi
 
+### Latest coordinate additions after the previous reconciliation
+
+Five further beach records were updated in `data-registry.json`:
+
+- `latchi`: 35.039528, 32.404330 — geotagged Commons photo explicitly titled “Latchi beach”; representative photo/beach point, not surveyed boundary. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Latchi_beach_9737_-_panoramio.jpg
+- `lara`: 34.919468, 32.326632 — geotagged Commons photo explicitly titled “Lara Beach, Akamas Peninsula, Cyprus”; representative shore point, not surveyed boundary. CC BY 3.0. https://commons.wikimedia.org/wiki/File:Lara_Beach,_Akamas_Peninsula,_Cyprus_-_panoramio_(1).jpg
+- `toxeftra`: 34.920327, 32.326803 — geotagged Commons photo explicitly described as Toxeftra Beach north of Agios Georgios Pegeias; representative shore point, not surveyed boundary. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Toxeftra_Beach_kz01.jpg
+- `white-river`: 34.911442, 32.326955 — geotagged Commons photo captioned White River Beach, Peyia; independently consistent with the Commons category location. CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:White_River_Beach,_Peyia,_Cyprus_01.jpg
+- `glyki-nero-pro`: 35.063833, 34.005156 — published WGS84 point for the distinct artificial Glyki Nero bathing beach in Protaras. Identity and municipality are corroborated by the Department of Environment's 2026 list, code `CY0003101000000009B`. Source: https://www.eurobeachhub.com/beach/glyki-nero/799 and official identity list: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/0/9e7057f0fb6b8067c2257f6200327e0d?ExpandSection=-2&OpenDocument=&print=
+
+These five records have source URLs, coordinate notes and date 2026-12-04 in the registry. The Protaras Glyki Nero point is deliberately separate from the already-verified Ayia Napa Glyki Nero point.
+
 ### Actual remaining coordinate queue
 
-A fresh filter of `data-registry.json` (`category === "beach"` and `coordinate_status !== "verified"`) returns exactly eight records:
+A fresh filter of `data-registry.json` (`category === "beach"` and `coordinate_status !== "verified"`) now returns exactly three records:
 
-1. `vyzakia`
-2. `glyki-nero-pro`
-3. `latchi`
-4. `lara`
-5. `toxeftra`
-6. `paramali`
-7. `white-river`
-8. `polys-latchi-cove`
+1. `vyzakia` — official Visit Cyprus accessibility documentation identifies Vyzakia/Cavo Maris, but the reviewed source does not publish an exact GPS point. Do not infer one from a general map label.
+2. `paramali` — a third-party coordinate candidate exists, but it has not been independently corroborated against an authoritative beach-specific source. Keep pending.
+3. `polys-latchi-cove` — this record represents a broad coastline rather than one discrete beach; do not assign a single arbitrary pin. The separate Polis Chrysochous Municipal Beach record is already verified.
 
-Do not repeat checks on the five newly verified records, or on previously verified records. Do not copy the Ayia Napa `glyki-nero` point to the separate Protaras `glyki-nero-pro` record.
-
-### Existing static beach-photo mappings
-
-The current `beaches.js` `BEACH_STATIC_PHOTOS` map already contains exact static Commons mappings for:
-- `latchi`
-- `lara`
-- `toxeftra`
-- `white-river`
-
-These four do not need another static-photo addition unless a visual mismatch is found. Other beach cards use the existing Wikimedia Commons runtime lookup and attribution flow; a missing `image_url` in the registry alone is not proof that the rendered card has no photo. Any remaining photo issue must be checked against the actual rendered result and the exact Commons file/licence before changing it.
+Do not repeat checks on any of the newly verified records or on previously verified records. The remaining queue is intentionally limited to the three unresolved cases above.
