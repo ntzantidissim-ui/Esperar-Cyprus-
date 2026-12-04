@@ -1596,7 +1596,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Kafizis Beach Pegeia Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.894748,
+        "lon": 32.32302
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Kafizis Beach",
@@ -1604,7 +1607,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach in the Pegeia area. The 2025 accessibility guide classifies it as partially accessible."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/kafizis-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates; beach also known as Maniki, Pegeia–Agios Georgios."
     },
     {
       "id": "laourou",
@@ -1651,7 +1658,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Coral Bay Pegeia Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.854982,
+        "lon": 32.368063
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Coral Bay",
@@ -1659,7 +1669,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A popular sandy bay in Pegeia. The 2025 accessibility guide lists Seatrac and a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/coral-bay-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Coral Bay Beach, Pegeia."
     },
     {
       "id": "kotsiatis",
