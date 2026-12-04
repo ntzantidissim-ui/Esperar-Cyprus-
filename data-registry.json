@@ -1620,7 +1620,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Laourou Beach Pegeia Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.947941,
+        "lon": 32.313164
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Laourou Beach",
@@ -1628,7 +1631,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach in the Coral Bay area. Facilities and services may vary by season."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/laourou-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "GPS coordinates published by Visit Cyprus for Laourou Beach: 34.947941, 32.313164."
     },
     {
       "id": "coral-bay",
