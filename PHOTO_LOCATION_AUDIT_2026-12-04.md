@@ -395,3 +395,11 @@ Updated both `data-registry.json` and the attraction directory's static photo ma
 - `cape-greco-sea-caves`: Cape Greco sea caves — kallerna, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Sea_caves_Cape_Greco_3.jpg
 
 The chosen images were checked against their Commons file descriptions and licence statements; the Makronissos, Avakas and sea-cave files were also visually inspected. This reduces attraction image records without explicit licence metadata from 10 to 6. Six remaining records are still awaiting a permission-cleared exact image; no unrelated layout or data was changed.
+
+
+## Akamas landscape image rights correction — 2026-12-04
+
+Replaced the Akamas National Forest Park record's prior Visit Cyprus image URL with a Wikimedia Commons photograph of the Akamas Peninsula by Dm Bsg, licensed **CC BY 3.0**. The Commons record includes the photographer attribution and confirms the licence; the image is now explicitly mapped in `ATTRACTION_STATIC_PHOTOS`:
+https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(15).jpg
+
+The record's source, creator and licence metadata have been updated. This is a peninsula landscape representing the wider Akamas protected area, not a photograph claimed to depict a particular picnic site or trail.
