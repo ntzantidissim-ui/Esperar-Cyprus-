@@ -122,3 +122,12 @@ Vyzakia is verified and must not be listed as pending again. The latest photo so
 - The latest `data-registry.json` contains 64 beach records: **63 with verified coordinates, 1 regional entry marked `not_applicable`, and 0 unresolved coordinate records**.
 - `polys-latchi-cove` remains intentionally unpinned because it represents a broad coastal region, not one discrete beach. The separate Polis Chrysochous Municipal Beach record remains the verified navigable beach point.
 - `amathus-public-baths` now has one static photograph of the Amathus Roman bathhouse, attributed to Jona Lendering under CC0 1.0, and the explicit static mapping is allowed through the photo loader. Do not duplicate or replace it without a specific visual mismatch.
+
+
+## Kotsias Beach photo verification and runtime registry connection — 2026-12-04
+
+- `kotsiatis`: added a photo titled **“Sunset over the cliffs of Kotsias beach on Mediterranean Sea near Paphos, Cyprus, November 2018”** by Sergei Gussev. The Flickr page identifies Kotsias Beach in the title and the page's licence link resolves to **CC BY 2.0**, which permits commercial reuse with attribution. Source: https://www.flickr.com/photos/sergeigussev/48186046711
+- The original photo was opened and visually inspected; it depicts the rocky Kotsias shoreline at sunset. The image is now in `BEACH_STATIC_PHOTOS` and the beach record has matching image URL, source, creator and licence metadata in `data-registry.json`.
+- Updated `beaches.js` so it now prefers the curated static beach photo, then the licensed beach image from `data-registry.json` (only when source, creator and licence are all present), and only then automatic Commons lookup. This makes audited registry photos usable by the actual beach directory instead of being bypassed by its search fallback.
+
+The other beach IDs without a static mapping remain in the audit queue; no unverified image was copied just to fill a card.
