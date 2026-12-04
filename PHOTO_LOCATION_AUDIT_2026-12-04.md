@@ -150,3 +150,11 @@ Commons descriptions and licence metadata checked. Thalassa Museum was not chang
 ## Correction to the continuation log — 2026-12-04
 
 The temporary Cyprus Museum image replacement recorded above was reverted. The directory now retains the previously committed `Cyprusmuseum.JPG` mapping from the earlier checked update (`Use verified Cyprus Museum photo in Attractions directory`, 2026-12-03). Do not count the temporary replacement as a new correction or revisit this already checked item unless a concrete rendering problem is reported.
+
+
+## Critical source-code fix — 2026-12-04
+
+- During the next attraction-photo audit, a JavaScript syntax error was found in `ATTRACTION_STATIC_PHOTOS`: the `kykkos-monastery` entry was missing a comma before `st-lazarus`.
+- This made the attraction directory script invalid and could prevent the entire Attractions directory (including its photo-loading logic) from running.
+- Added the missing comma in commit `caf236fad60029a387822614a94a57450f0fe77e` (`Fix missing comma in attraction photo map`).
+- A scan of the static-photo object found no other adjacent-entry separator omissions. This is a source-level correction; the live page still needs a browser check to confirm rendering.
