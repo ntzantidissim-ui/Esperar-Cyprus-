@@ -3016,9 +3016,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Vyzakia Cavo Maris Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.001172,
+        "lon": 34.065281
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vyzakia Beach",
@@ -3026,7 +3029,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair in the Vyzakia / Cavo Maris area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://keep.eu/api/project-attachment/9908/get_file/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Paralimni Municipality Accessibility Guide (Obstacle-free Tourism / ERMIS II), Vyzakia Beach entry. Published beach-specific GPS coordinates; guide describes the beach as the small bay between central Protaras and Cape Greco."
     },
     {
       "id": "lombardi",
