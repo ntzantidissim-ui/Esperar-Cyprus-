@@ -142,7 +142,8 @@ const BEACH_PHOTO_QUERIES={
  'tpoulorotsos':'Tpoulorotsos Beach south of Pomos Cyprus',
  'omega-kato-pyrgos':'Omega Beach Pigenia Kato Pyrgos Cyprus',
  'apothikes-kato-pyrgos':'Apothikes Beach Kato Pyrgos Cyprus',
- 'kryoneri-kato-pyrgos':'Kryoneri Beach Kato Pyrgos Cyprus'
+ 'kryoneri-kato-pyrgos':'Kryoneri Beach Kato Pyrgos Cyprus',
+ 'karafa-kato-pyrgos':'Karafa Beach east of Kato Pyrgos fishing shelter Cyprus'
 };
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
@@ -230,7 +231,8 @@ const beaches = [
 ['tpoulorotsos','Παραλία Τπουλορότσος (Tpoulorotsos Beach)','Νότια του Πωμού – Τηλλυρία','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός απομονωμένος κολπίσκος νότια του χωριού Πωμός, γνωστός με την ονομασία Tpoulorotsos στους χάρτες. Δεν αναφέρονται οργανωμένες παροχές· χρειάζεται προσοχή στην πρόσβαση και κατάλληλα παπούτσια.','Tpoulorotsos Beach south of Pomos Cyprus'],
 ['omega-kato-pyrgos','Παραλία Ωμέγα (Omega Beach)','Πηγένια – Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μία από τις τρεις γνωστές παραλίες της περιοχής Κάτω Πύργου. Το σχήμα της ακτής θυμίζει το ελληνικό γράμμα Ω. Το επίσημο σημείο παρακολούθησης νερών κολύμβησης βρίσκεται στις συντεταγμένες 35.1923, 32.6653.','Omega Beach Pigenia Kato Pyrgos Cyprus'],
 ['apothikes-kato-pyrgos','Παραλία Αποθήκες (Apothikes Beach)','Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μία από τις τρεις γνωστές παραλίες του Κάτω Πύργου. Πήρε το όνομά της από κτίριο αποθήκης αγροτικών προϊόντων της δεκαετίας του 1920. Τοπικές τουριστικές πληροφορίες αναφέρουν αμμουδιά, ομπρέλες και ξαπλώστρες· έλεγξε τη λειτουργία τους ανά εποχή.','Apothikes Beach Kato Pyrgos Cyprus'],
-['kryoneri-kato-pyrgos','Παραλία Κρυονέρι (Kryoneri Beach)','Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Εκτεταμένη παραλία με βότσαλο, περίπου 560 μέτρα, περίπου 2 χλμ. δυτικά του λιμανιού Κάτω Πύργου. Το όνομα συνδέεται με τα κρύα νερά από πηγή που καταλήγει στη θάλασσα. Το επίσημο σημείο παρακολούθησης νερών βρίσκεται στις συντεταγμένες 35.1844, 32.6911.','Kryoneri Beach Kato Pyrgos Cyprus']
+['kryoneri-kato-pyrgos','Παραλία Κρυονέρι (Kryoneri Beach)','Κάτω Πύργος','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Εκτεταμένη παραλία με βότσαλο, περίπου 560 μέτρα, περίπου 2 χλμ. δυτικά του λιμανιού Κάτω Πύργου. Το όνομα συνδέεται με τα κρύα νερά από πηγή που καταλήγει στη θάλασσα. Το επίσημο σημείο παρακολούθησης νερών βρίσκεται στις συντεταγμένες 35.1844, 32.6911.','Kryoneri Beach Kato Pyrgos Cyprus'],
+['karafa-kato-pyrgos','Παραλία Καράφα (Karafa Beach)','Κάτω Πύργος – ανατολικά του αλιευτικού καταφυγίου','Λευκωσία','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρή παραλία με βότσαλα, μήκους περίπου 470 μέτρων, ανατολικά του αλιευτικού καταφυγίου του Κάτω Πύργου. Η πρόσβαση γίνεται από τον παραλιακό δρόμο μέσω μικρού παρακαμπτηρίου. Το επίσημο προφίλ νερών κολύμβησης αναφέρει ότι παρέμεινε κλειστή κατά την τελευταία κολυμβητική περίοδο λόγω λιμενικών έργων· η τρέχουσα κατάσταση λειτουργίας χρειάζεται επιβεβαίωση πριν από επίσκεψη.','Karafa Beach east of Kato Pyrgos fishing shelter Cyprus']
 ];
 const marinas = [
  {name:'Μαρίνα Αγίας Νάπας',locality:'Αγία Νάπα',district:'Αμμόχωστος'},
@@ -323,9 +325,10 @@ const BEACH_ENGLISH = {
  'tpoulorotsos':{name:'Tpoulorotsos Beach',locality:'South of Pomos – Tillyria',district:'Paphos',summary:'A named, quiet cove just south of Pomos village. No facilities are listed; take care on the access and wear suitable footwear.'},
  'omega-kato-pyrgos':{name:'Omega Beach',locality:'Pigenia – Kato Pyrgos',district:'Nicosia',summary:'One of the three best-known Kato Pyrgos beaches. Its shoreline forms a shape resembling the Greek letter omega. Official bathing-water monitoring point: 35.1923, 32.6653.'},
  'apothikes-kato-pyrgos':{name:'Apothikes Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'One of the three best-known Kato Pyrgos beaches, named after a 1920s agricultural warehouse. Local tourism information describes a sandy shore with seasonal sunbeds and umbrellas.'},
- 'kryoneri-kato-pyrgos':{name:'Kryoneri Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'A pebble beach about 560 metres long, around 2 km west of Kato Pyrgos harbour. Its name refers to cold spring water flowing into the sea. Official bathing-water monitoring point: 35.1844, 32.6911.'}};
+ 'kryoneri-kato-pyrgos':{name:'Kryoneri Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'A pebble beach about 560 metres long, around 2 km west of Kato Pyrgos harbour. Its name refers to cold spring water flowing into the sea. Official bathing-water monitoring point: 35.1844, 32.6911.'},
+ 'karafa-kato-pyrgos':{name:'Karafa Beach',locality:'Kato Pyrgos – east of the fishing shelter',district:'Nicosia',summary:'A small pebble beach about 470 metres long, east of Kato Pyrgos fishing shelter. Access is via a short turn-off from the coastal road. The official bathing-water profile reported a closure during the last bathing season due to harbour works; current access status should be confirmed before visiting.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
-const isTylliriaNicosiaCoast = b => ['pachyammos-tillyria','omega-kato-pyrgos','apothikes-kato-pyrgos','kryoneri-kato-pyrgos'].includes(b.id);
+const isTylliriaNicosiaCoast = b => ['pachyammos-tillyria','omega-kato-pyrgos','apothikes-kato-pyrgos','kryoneri-kato-pyrgos','karafa-kato-pyrgos'].includes(b.id);
 const districtContextNote = b => {
  if(!isTylliriaNicosiaCoast(b))return '';
  return document.documentElement.lang==='el'
