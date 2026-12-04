@@ -1121,14 +1121,14 @@
       "map_search": "Baths of Aphrodite Akamas",
       "accessibility_status": "not_assessed",
       "coordinates": {
-        "lat": 35.056063,
-        "lon": 32.345565
+        "lat": 35.056078,
+        "lon": 32.346242
       },
       "notes": "",
       "coordinate_status": "verified",
-      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/423/",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/375/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS identifies Loutra tis Afroditis (Baths of Aphrodite) as the Aphrodite Trail starting point.",
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Baths of Aphrodite grotto; this replaces the slightly offset Aphrodite Trail start-point coordinate.",
       "english": {
         "name": "Baths of Aphrodite",
         "locality": "Neo Chorio – Akamas",
@@ -1603,7 +1603,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Caledonia Waterfall Pano Platres",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.90306,
+        "lon": 32.86992
+      },
       "notes": "Τα βράχια και το μονοπάτι μπορεί να είναι ολισθηρά. Έλεγξε τις καιρικές συνθήκες.",
       "english": {
         "name": "Caledonia Waterfall",
@@ -1615,7 +1618,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Kalidonia_Waterfall.JPG",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Kalidonia_Waterfall.JPG",
       "image_credit": "AlekosCY / Wikimedia Commons",
-      "image_license": "CC BY-SA 3.0"
+      "image_license": "CC BY-SA 3.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/13174820",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact OpenStreetMap waterfall feature node, cross-checked against the nearby Commons camera-location image and independent trail descriptions."
     },
     {
       "id": "millomeris-waterfall",
@@ -1632,8 +1639,8 @@
       "map_search": "Millomeris Waterfall Pano Platres",
       "accessibility_status": "not_assessed",
       "coordinates": {
-        "lat": 34.8839,
-        "lon": 32.8664
+        "lat": 34.88384,
+        "lon": 32.86499
       },
       "notes": "Έλεγξε τη ροή του νερού και την κατάσταση του μονοπατιού ανά εποχή.",
       "english": {
@@ -1648,9 +1655,9 @@
       "image_credit": "AlekosCY / Wikimedia Commons",
       "image_license": "CC BY-SA 3.0",
       "coordinate_status": "verified",
-      "coordinate_source_url": "https://procy.site/en/places/millomeris-waterfall",
+      "coordinate_source_url": "https://mapcarta.com/N1309548988",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Waterfall point cross-checked against independent waterfall coordinate listings within approximately 100 metres; not the nearby bus-stop pin."
+      "coordinate_verification_note": "Exact OpenStreetMap waterway=waterfall node; replaces the previous nearby access/parking coordinate so the pin marks the waterfall itself."
     },
     {
       "id": "chantara-waterfall",
