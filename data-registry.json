@@ -1286,13 +1286,14 @@
         "kind": "Nature trail",
         "description": "A nature trail in the Akamas Forest area, near Smigies Picnic Site. Follow the marked route and Department of Forests guidance."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/4695cb3b19cbf906e45dac0da0913068.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/smigies-circular-pafos-paphos-district-akamas-forest-nature-trail/",
-      "image_credit": "Visit Cyprus",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smigies-pissouromoutti-trail.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Smigies-pissouromoutti-trail.jpg",
+      "image_credit": "Mboesch",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/page/13/",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies Nature Trail starting point."
+      "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies Nature Trail starting point.",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "akamas-aphrodite-trail",
@@ -4340,7 +4341,7 @@
         "kind": "Museum & underwater art",
         "description": "An underwater sculpture museum off the coast of Ayia Napa, designed as an artificial reef and accessible to divers and snorkellers subject to sea conditions and suitable experience."
       },
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Musan_Underwater_Sculpture_Museum%3B_Cyprus%3B_Aiya_Napa.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Musan_Underwater_Sculpture_Museum%3B_Cyprus%3B_Aiya_Napa.jpg?width=1100",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Musan_Underwater_Sculpture_Museum;_Cyprus;_Aiya_Napa.jpg",
       "image_credit": "Costas Constantinou",
       "coordinate_status": "verified",
