@@ -10,6 +10,10 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 |---|---|---|---|---|
 | `faros-paphos` | Faros Beach, Kato Paphos | `Paphos, Cyprus - panoramio (108).jpg` | Commons source page places the photograph in the Lighthouse Beach in Paphos category; its camera coordinates are in Kato Paphos. | Source and location match confirmed |
 | `palaiokastro` | Venus Beach, Paphos | `Venus Beach and Coastal Broadway from Tombs of the Kings, Cyprus.jpg` | Commons caption, description and category identify Venus Beach and the Lighthouse coastal broadwalk in Paphos. The file is high resolution and lists CC BY-SA 4.0 with creator Fry72 / Karel Frydrýšek. | Subject, location and licence metadata confirmed |
+| `fig-tree` | Fig Tree Bay, Protaras | `Fig_Tree_Bay.jpg` | Commons description identifies Fig Tree Bay as a beach in Protaras; camera coordinates are 35.012500, 34.058611. | Subject and location confirmed; CC BY-SA 4.0 |
+| `konnos` | Konnos Beach, Cape Greco | `Konnos_Beach_1.jpg` | Commons description explicitly identifies Konnos Beach, Cape Greco, Cyprus; camera coordinates are 34.982855, 34.068572. | Subject and location confirmed; CC BY-SA 4.0 |
+| `coral-bay` | Coral Bay, Pegeia | `Coral_Bay_Pegeia.jpg` | Commons caption and description identify Coral Bay, Pegeia, Cyprus; camera coordinates are 34.853604, 32.370205. The original is portrait-oriented (3000 × 4000), so its crop/presentation still needs visual review. | Subject and location confirmed; CC0 1.0; presentation pending |
+| `mackenzie` | Mackenzie Beach, Larnaca | `Mackenzie, Larnaca, Cyprus - panoramio.jpg` | Commons description identifies Mackenzie, Larnaca, Cyprus; camera coordinates are 34.893974, 33.638887. | Subject and location confirmed; CC BY 3.0 |
 
 ## Code-level inventory snapshot
 
@@ -20,7 +24,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the two completed source checks above
+## Next checks — do not repeat the six completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
