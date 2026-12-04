@@ -144,3 +144,18 @@ The earlier open item to inspect `Loukkos_tou_Mandi_Beach.jpg` is resolved. The 
 - The existing `beaches.js` static mapping for `loukkos-manti` already uses this exact file, creator and CC0 licence. No code change or duplicate mapping was needed.
 
 **Status:** image subject, creator, licence and location are confirmed; remove Loukkos tou Mandi from the pending photo-review queue. This closes the earlier “inspect the individual Commons file page” action.
+
+
+## Additional beach-photo candidate screening — 2026-12-04
+
+### Laourou Beach — candidate rejected
+- A third-party directory page labels its image as Laourou Beach and credits Wojciech Biegun under CC BY-SA 3.0: https://guidecyprus.com/es/laourou-beach
+- Following the page's Wikimedia Commons credit leads to **“Coral Bay near Paphos (winter) - panoramio (1).jpg”**, not a Laourou-specific photograph. The Commons file description says Coral Bay near Paphos; its camera location is **34.854821, 32.363673**, materially different from the official Laourou Beach GPS **34.947941, 32.313164** published by Visit Cyprus: https://commons.wikimedia.org/wiki/File:Coral_Bay_near_Paphos_(winter)_-_panoramio_(1).jpg and https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/laourou-beach-blue-flag/.
+- **Decision:** do not map this image to Laourou. Although the licence is reusable with attribution, its documented subject/location do not match the Laourou record. The current beach photo queue remains open for a correctly matched image.
+
+### Vyzakia Beach — candidate not reusable yet
+- Search found a Commons file titled **“Chypre Vysakia Eglise 16062014 - panoramio.jpg”**, CC BY-SA 3.0, but its camera point and file description identify the **Vyzakia village/church**, not Vyzakia Beach. It must not be used for the beach card: https://commons.wikimedia.org/wiki/File:Chypre_Vysakia_Eglise_16062014_-_panoramio.jpg.
+- The 2025 municipal accessibility guide includes an actual Vyzakia Beach photograph and identifies the cove, but the reviewed guide does not establish a separate open image-reuse licence. Treat it as a subject reference only, not a reusable asset: https://keep.eu/api/project-attachment/9908/get_file/.
+- **Decision:** no new photo mapping. Keep Vyzakia pending a correctly matched image with explicit reuse permission.
+
+These are screening decisions only; no image URLs or photo mappings were changed.
