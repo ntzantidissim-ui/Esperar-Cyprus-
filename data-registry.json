@@ -3260,9 +3260,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Vrysoudia Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.0443,
+        "lon": 34.0313
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysoudia Beach",
@@ -3270,7 +3273,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists a Vrysoudia beach in Paralimni as partially accessible. Confirm that this applies to this specific section of Pernera."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/036392DAF6E5C666C22580AA0029A9E2/$file/28-PROFILE_VRYSOUDIA.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water monitoring point for Vrysoudia, Paralimni municipality. This is the official monitoring/sample point, not a surveyed beach-boundary centroid."
     },
     {
       "id": "agia-triada",
@@ -3315,9 +3322,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Skoutarospilioi Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.055041,
+        "lon": 34.016199
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Skoutarospilioi Beach",
@@ -3325,7 +3335,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Included in the original 2026 Blue Flag list. No separate accessibility entry was identified in the 2025 guide."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/skoutarospilioi-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus beach-specific GPS coordinates; pin represents Skoutarospilioi Beach."
     },
     {
       "id": "kapparis",
@@ -3418,9 +3432,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Potami Beach Paralimni Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.028611,
+        "lon": 34.04666
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Potami Beach",
@@ -3428,7 +3445,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/potami-beach-blue-flag/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus beach-specific GPS coordinates; pin represents Potami Beach."
     },
     {
       "id": "ladys-mile",
