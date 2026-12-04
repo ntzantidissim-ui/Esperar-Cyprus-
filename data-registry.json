@@ -141,7 +141,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Cyprus Museum Nicosia",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.17198,
+        "lon": 33.355569
+      },
       "notes": "",
       "english": {
         "name": "Cyprus Museum",
@@ -162,7 +165,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cyprusmuseum.JPG",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Cyprusmuseum.JPG",
       "image_credit": "ChristosV / Wikimedia Commons",
-      "image_license": "Public domain (released by copyright holder)"
+      "image_license": "Public domain (released by copyright holder)",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/cyprus-museum/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction."
     },
     {
       "id": "leventis-museum",
@@ -178,7 +185,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Leventis Municipal Museum Nicosia",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.1706,
+        "lon": 33.36147
+      },
       "notes": "",
       "english": {
         "name": "Leventis Municipal Museum of Nicosia",
@@ -198,7 +208,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/ee842e3019fee30e4ca87cc93974d54b.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/leventis-municipal-museum-of-lefkosia-nicosia/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction."
     },
     {
       "id": "nicosia-walls",
@@ -214,7 +228,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Famagusta Gate Nicosia",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.174328,
+        "lon": 33.37106
+      },
       "notes": "",
       "english": {
         "name": "Venetian Walls & Famagusta Gate",
@@ -234,7 +251,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/bd3346ba561b5b55180dd1441a09d1ee.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the named attraction."
     },
     {
       "id": "nicosia-old-town",
