@@ -354,3 +354,21 @@ The Aphrodite Family Eco Camping record was corrected in `data-registry.json` an
 - Updated the registry last-checked date to 2026-12-04. The exact coordinate and image safeguard remain unchanged.
 
 This is a factual content correction, not a claim that the site's live visual rendering has been inspected.
+
+
+## Reusable attraction-image alignment — 2026-12-04
+
+A licensing review identified that Visit Cyprus states its photographs and other site content may not be copied, reproduced, republished, downloaded, transmitted or distributed without prior written consent (https://www.visitcyprus.com/uncategorised/terms-of-use/). Accordingly, an official tourism page being a reliable subject reference does not itself grant image-reuse permission.
+
+To avoid leaving the registry pointed at those unlicensed source images where a verified reusable alternative was already available, aligned 10 existing attraction records with the exact Creative Commons / public-domain photos already selected in `ATTRACTION_STATIC_PHOTOS`: `tombs-kings`, `leventis-museum`, `nicosia-walls`, `kourion`, `kolossi-castle`, `amathus`, `st-lazarus`, `hala-sultan`, `choirokoitia`, and `ayia-napa-monastery`. The registry now carries the matching Commons file page, creator and licence metadata.
+
+Also replaced the Kato Paphos Archaeological Park registry image with the exact Commons photo **Paphos Archeological Park - view.jpg** by Tomasz Przechlewski (CC BY 4.0), and added it to `ATTRACTION_STATIC_PHOTOS` so the attraction directory uses that verified image rather than an unverified runtime result:
+https://commons.wikimedia.org/wiki/File:Paphos_Archeological_Park_-_view.jpg
+
+Other exact file-page checks used for the alignment include:
+- Tombs of the Kings — Seainme, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Tombs_of_the_Kings,_Paphos,_Cyprus.jpg
+- Leventis Municipal Museum — Молли, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Muzei_Leventis-Museum.jpg
+- Kourion theatre — Shonagon, public domain: https://commons.wikimedia.org/wiki/File:Theatre_Kourion_Cyprus.jpg
+- Kolossi Castle — Bukvoed, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Cyprus-Kolossi-Castle-13950.jpg
+
+The remaining attraction images without explicit licence metadata are still flagged for source/permission review; this update does **not** claim all 57 attraction images are rights-cleared. No layout or unrelated content was changed.
