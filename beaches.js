@@ -64,6 +64,7 @@ const BEACH_STATIC_PHOTOS={
 };
 const BEACH_PHOTO_QUERIES={
  'kafizis':'Kafizis Maniki Beach Pegeia Agios Georgios Cyprus',
+ 'agios-georgios-fishermans-bay':'Agios Georgios Fishermans Bay beach fishing harbour Pegeia Cape Drepano Cyprus',
  'laourou':'Laourou Corallia Beach Pegeia Cyprus',
  'coral-bay':'Coral Bay Pegeia Cyprus beach',
  'kotsiatis':'Kotzias Beach Lemba Paphos Cyprus',
@@ -153,6 +154,7 @@ const BEACH_PHOTO_QUERIES={
 const beaches = [
 // Paphos district – 14 Blue Flag beaches
 ['kafizis','Παραλία Καφίζη (Kafizis / Maniki)','Πέγεια – Άγιος Γεώργιος','Πάφος','Blue Flag 2026','Μερική','Η παραλία είναι επίσης γνωστή ως Maniki. Βρίσκεται στην περιοχή Πέγειας–Αγίου Γεωργίου. Συντεταγμένες επίσημου Visit Cyprus: 34.894748, 32.323020. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Maniki Beach Pegeia Agios Georgios Cyprus'],
+['agios-georgios-fishermans-bay','Παραλία Αγίου Γεωργίου – Fisherman’s Bay','Πέγεια – Ακρωτήριο Δρέπανο, αλιευτικό καταφύγιο','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρή αμμώδης παραλία δίπλα στο αλιευτικό καταφύγιο Αγίου Γεωργίου, στο Ακρωτήριο Δρέπανο, βόρεια του Κόλπου Κοραλλίων. Η επίσημη τουριστική αρχή Πάφου την αναφέρει ως Fisherman’s Bay. Διακρίνεται από την παραλία Καφίζης / Maniki, η οποία βρίσκεται σε διαφορετικό σημείο της ακτής. Το καταφύγιο είναι καταγεγραμμένο από το Τμήμα Αλιείας ως αλιευτικό καταφύγιο.','Agios Georgios Fishermans Bay beach fishing harbour Pegeia Cape Drepano Cyprus'],
 ['laourou','Παραλία Λαούρου / Κοραλλιά (Laourou / Corallia)','Πέγεια – Κόλπος Κοραλλίων','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Η Laourou είναι επίσης γνωστή ως Corallia Beach. Είναι ξεχωριστή καταχώριση από την κύρια παραλία Coral Bay, παρότι βρίσκεται δίπλα της.','Laourou Corallia Beach Pegeia Cyprus'],
 ['coral-bay','Κόλπος Κοραλλίων (Coral Bay)','Πέγεια','Πάφος','Blue Flag 2026','Πλήρης','Δημοφιλής αμμώδης κόλπος στην Πέγεια. Ο οδηγός προσβασιμότητας 2025 αναφέρει Seatrac και πλωτό αμαξίδιο.','Coral Bay Pegeia Cyprus'],
 ['kotsiatis','Παραλία Κοτζιά (Kotzias – Sandy Beach)','Λέμπα','Πάφος','Blue Flag 2026','Δεν αναφέρεται','Η επίσημη ονομασία Blue Flag είναι Kotzias. Η παραλία καταγράφεται στην περιοχή της Λέμπας.','Kotzias Beach Lemba Paphos Cyprus'],
@@ -256,6 +258,7 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
  'kafizis':{name:'Kafizis Beach (Maniki)',locality:'Pegeia – Agios Georgios',district:'Paphos',summary:'Also known as Maniki. Official Visit Cyprus coordinates: 34.894748, 32.323020. The 2025 accessibility guide classifies it as partially accessible.'},
+ 'agios-georgios-fishermans-bay':{name:'Agios Georgios Beach (Fisherman’s Bay)',locality:'Pegeia – Cape Drepano, fishing harbour',district:'Paphos',summary:'A small sandy beach beside the Agios Georgios fishing harbour on Cape Drepano, north of Coral Bay. The Pafos tourism authority identifies it as Fisherman’s Bay. Distinct from Kafizis / Maniki Beach, which lies at a different point along the coast. The harbour is officially listed by the Department of Fisheries as a fishing shelter.'},
  'laourou':{name:'Laourou / Corallia Beach',locality:'Pegeia – adjacent to Coral Bay',district:'Paphos',summary:'Also known as Corallia Beach. It is a distinct beach next to, but separate from, the main Coral Bay beach.'},
  'coral-bay':{name:'Coral Bay',locality:'Pegeia',district:'Paphos',summary:'A popular sandy bay in Pegeia. The 2025 accessibility guide lists Seatrac and a floating wheelchair.'},
  'kotsiatis':{name:'Kotzias Beach (Sandy Beach)',locality:'Lemba',district:'Paphos',summary:'The official Blue Flag spelling is Kotzias. The beach is listed in the Lemba area.'},
