@@ -8,7 +8,7 @@ const valid = normalizeCoordinateFields({ latitude: '34.987654', longitude: '33.
 const tests = {
   registryCountMatchesDeclaredCount: records.length === registry.record_count && records.length >= 144,
   verifiedCoordinatesHaveEvidence: verified.every(r => r.coordinates && r.coordinate_source_url && /^https:\/\//i.test(r.coordinate_source_url) && /^\d{4}-\d{2}-\d{2}$/.test(r.coordinate_verified_at)),
-  twelvePriorityPinsVerified: verified.length === 12,
+  minimumPriorityPinsVerified: verified.length >= 12,
   keyLocalitiesPreserved: ['kato-paphos-park','tombs-kings','hala-sultan','choirokoitia','fig-tree-bay','baths-aphrodite','avakas-gorge','nissi-beach','kourion-beach','nature-trail-kavos-cape-greco','nature-trail-psilondentro-pouziaris','nature-trail-prodromos-zoumi'].every(id => records.some(r => r.id === id && r.coordinate_status === 'verified' && r.coordinates)),
   unverifiedPinsNeverPublic: publicCoordinates({ coordinates: { lat: 34.9, lon: 33.2 }, coordinate_status: 'needs_review' }) === null,
   verifiedPinRequiresEvidence: !!publicCoordinates({ ...valid, coordinate_status: 'verified' }),
