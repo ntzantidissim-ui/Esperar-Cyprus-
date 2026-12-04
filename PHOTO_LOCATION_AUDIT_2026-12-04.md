@@ -126,3 +126,13 @@ Added curated static photo mappings for three Nicosia attraction cards so they n
 - `nicosia-old-town`: Old Nicosia street view — Nikosia old town.jpg, author Alehladutska, CC0 1.0. https://commons.wikimedia.org/wiki/File:Nikosia_old_town.jpg
 
 The three file descriptions and licence metadata were checked on Wikimedia Commons. Live rendered-card appearance still requires browser visual confirmation. No layout or unrelated functionality was changed.
+
+
+## Further attraction photo mappings — 2026-12-04 (batch 2)
+
+Added curated static mappings for three exact landmarks:
+- `st-lazarus`: Church of Saint Lazarus, Larnaca — Vlish (Vitaly Lischenko), CC BY-SA 3.0. https://commons.wikimedia.org/wiki/File:St._Lazarus_Church_in_Larnaka,_Cyprus.jpg
+- `kolossi-castle`: Kolossi Castle — Bukvoed, CC BY 4.0; Commons metadata gives camera coordinates at the castle. https://commons.wikimedia.org/wiki/File:Cyprus-Kolossi-Castle-13950.jpg
+- `amathus`: ruins of the ancient city of Amathus — de Oude Grieken, CC0 1.0. https://commons.wikimedia.org/wiki/File:Amathus.jpg
+
+Commons descriptions and licence metadata checked. Rendered-page visual confirmation remains pending. No layout or unrelated functionality changed.
