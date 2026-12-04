@@ -1565,7 +1565,7 @@
         "lat": 34.7119,
         "lon": 33.14379
       },
-      "notes": "",
+      "notes": "Η φωτογραφία απεικονίζει τα ρωμαϊκά λουτρά της Αμαθούντας· τα λουτρά είναι αρχαιολογικά κατάλοιπα και όχι εγκατάσταση για κολύμβηση.",
       "english": {
         "name": "Amathus Ancient Public Baths",
         "locality": "Agios Tychonas – Amathus",
@@ -1576,7 +1576,12 @@
       "coordinate_status": "verified",
       "coordinate_source_url": "https://mapcarta.com/31934214",
       "coordinate_verified_at": "2026-12-04",
-      "coordinate_verification_note": "OpenStreetMap-based map feature specifically named Amathous, Greek Bath; distinct from the broader Amathus archaeological-site centroid."
+      "coordinate_verification_note": "OpenStreetMap-based map feature specifically named Amathous, Greek Bath; distinct from the broader Amathus archaeological-site centroid.",
+      "image_url": "https://www.livius.org/site/assets/files/56609/amathous_agora_roman_baths_6.jpg",
+      "image_source_url": "https://www.livius.org/pictures/cyprus/limassol-amathus/amathus-roman-bathhouse-1/",
+      "image_title": "Amathus, Roman bathhouse (1)",
+      "image_credit": "Jona Lendering",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "kourion-baths",
