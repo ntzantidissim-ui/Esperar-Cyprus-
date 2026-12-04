@@ -262,3 +262,12 @@ Both records now carry `coordinate_status: verified`, source notes and verificat
 - Added `aphrodite-eco-camping`: 35.0563021, 32.3441523. The campsite GPS is listed by camping.info and independently repeated by an accommodation listing; the official Visit Cyprus listing and the 2026 government establishment register confirm the campsite's Baths of Aphrodite / Neo Chorio address. https://www.camping.info/en/campsite/aphrodite-family-eco-camping
 - Record marked `coordinate_status: verified` with source and date. Commit: `8e9ac77e694ceac2ee6283f01fc137c85bdd90d0`.
 - The campsite's gallery image reuse permission remains unconfirmed; no photo was copied from the operator's site.
+
+
+## Precision corrections to three attraction points — 2026-12-04
+
+- `baths-aphrodite` corrected to 35.056078, 32.346242 using the official Visit Cyprus GPS for the grotto. The prior point was the nearby Aphrodite Trail start, not the grotto itself: https://www.visitcyprus.com/discover-cyprus/page/375/
+- `caledonia-waterfall` added at 34.903060, 32.869920 from the exact OpenStreetMap waterfall feature, corroborated by an independent trail description and a Commons camera-location image: https://mapcarta.com/13174820
+- `millomeris-waterfall` refined to 34.883840, 32.864990, the exact OpenStreetMap `waterway=waterfall` node, replacing the previous nearby access/parking coordinate: https://mapcarta.com/N1309548988
+
+All three remain marked verified; the pins now target the named feature rather than a nearby trailhead or parking point. Commit: `4566030e06e8140b4b69ebc36f08adf303adae20`.
