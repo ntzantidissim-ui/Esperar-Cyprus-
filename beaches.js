@@ -63,6 +63,7 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
+ 'acheleia-dog':'Acheleia dog beach Ezousa river mouth northwest Paphos airport Cyprus shoreline',
  'timi-beach':'Timi Beach small bay near Paphos International Airport eucalyptus grove Cyprus',
  'kafizis':'Kafizis Maniki Beach Pegeia Agios Georgios Cyprus',
  'agios-georgios-fishermans-bay':'Agios Georgios Fishermans Bay beach fishing harbour Pegeia Cape Drepano Cyprus',
@@ -153,6 +154,7 @@ const BEACH_PHOTO_QUERIES={
  'karafa-kato-pyrgos':'Karafa Beach east of Kato Pyrgos fishing shelter Cyprus'
 };
 const beaches = [
+ ['acheleia-dog','Παραλία Αχέλειας (Acheleia Dog Beach)','Αχέλεια – εκβολές ποταμού Έζουσα, βορειοδυτικά του αεροδρομίου Πάφου','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Καθορισμένη παραλία για σκύλους από την Κεντρική Επιτροπή Παραλιών. Βρίσκεται βορειοδυτικά του αεροδρομίου Πάφου, κοντά στις εκβολές του ποταμού Έζουσα, εντός των ορίων της κοινότητας Αχέλειας. Να μη συγχέεται με την παραλία Τίμης, που βρίσκεται ανατολικότερα. Οι επισκέπτες πρέπει να τηρούν τους κανόνες για λουρί, βιβλιάριο υγείας και καθαριότητα.','Acheleia designated dog beach Ezousa river mouth northwest Paphos airport Cyprus'],
  ['timi-beach','Παραλία Τίμης (Timi Beach)','Τίμη – ανατολικά του αεροδρομίου Πάφου','Πάφος','Δεν επιβεβαιώνεται βράβευση Blue Flag 2026','Δεν αναφέρεται','Μικρός φυσικός όρμος και παραλία κοντά στο αεροδρόμιο Πάφου, δίπλα στον ευκαλυπτώνα της Τίμης. Η επίσημη ποδηλατική διαδρομή Visit Cyprus περιγράφει ρητά το σημείο ως Timi beach. Δεν συγχέεται με τη μεγαλύτερη παράκτια ζώνη Τίμη–Μανδριών.','Timi Beach Paphos airport eucalyptus grove Cyprus'],
 // Paphos district – 14 Blue Flag beaches
 ['kafizis','Παραλία Καφίζη (Kafizis / Maniki)','Πέγεια – Άγιος Γεώργιος','Πάφος','Blue Flag 2026','Μερική','Η παραλία είναι επίσης γνωστή ως Maniki. Βρίσκεται στην περιοχή Πέγειας–Αγίου Γεωργίου. Συντεταγμένες επίσημου Visit Cyprus: 34.894748, 32.323020. Ο οδηγός προσβασιμότητας 2025 την καταγράφει ως μερικώς προσβάσιμη.','Kafizis Maniki Beach Pegeia Agios Georgios Cyprus'],
@@ -259,6 +261,8 @@ function ui(key,vars={}){return window.BelovedCyprusI18n?.t(key,vars)||({loading
 // Reviewed English display data for the first beach batch.
 // Original Greek records and filter values remain unchanged.
 const BEACH_ENGLISH = {
+ 'acheleia-dog':{name:'Acheleia Dog Beach',locality:'Acheleia – Ezousa river mouth, northwest of Paphos Airport',district:'Paphos',summary:'A designated dog beach appointed by the Central Beaches Committee. It lies northwest of Paphos Airport near the mouth of the Ezousa River, within the Acheleia community. Distinct from Timi Beach to the east. Visitors must follow leash, health-book and cleanliness rules.'},
+
  'timi-beach':{name:'Timi Beach',locality:'Timi – east of Paphos Airport',district:'Paphos',summary:'A small natural bay and beach near Paphos Airport, beside the Timi eucalyptus grove. The official Visit Cyprus cycling route explicitly identifies the spot as Timi beach. Distinct from the longer Timi–Mandria coastal stretch.'},
 
  'kafizis':{name:'Kafizis Beach (Maniki)',locality:'Pegeia – Agios Georgios',district:'Paphos',summary:'Also known as Maniki. Official Visit Cyprus coordinates: 34.894748, 32.323020. The 2025 accessibility guide classifies it as partially accessible.'},
