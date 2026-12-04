@@ -241,3 +241,9 @@ Added four exact feature points in `data-registry.json`:
 - `makronissos-tombs`: 34.981140, 33.954010 — Historic Cyprus tomb-site point cross-checked against the Mapcarta OpenStreetMap node and Wikimedia Commons category location: https://history.about-cyprus.com/en/place/makronissos-tombs/
 
 All four now have `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `84833bb0e9eaa3744529cb12b588f841baf8f291`.
+
+
+## Kourion archaeological-site coordinate — 2026-12-04
+
+- Added `kourion`: 34.665644, 32.885683 using the Historic Cyprus site point. It is cross-checked against the Oxford Coin Hoards of the Roman Empire dataset coordinate 34.665589, 32.885514 within the same Kourion archaeological site: https://history.about-cyprus.com/en/place/kourion/.
+- Marked `coordinate_status: verified` with source and verification date. Commit: `6416fbcf16fa4f2dcde99c6f4ff9b0c7114bbc5b`.
