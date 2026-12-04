@@ -3443,9 +3443,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Glyki Nero Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.063833,
+        "lon": 34.005156
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Glyki Nero Beach (Protaras)",
@@ -3453,7 +3456,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A separate entry in the 2026 Blue Flag awards list."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.eurobeachhub.com/beach/glyki-nero/799",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Published WGS84 location for the distinct artificial Glyki Nero bathing beach in Protaras (35.063833 N, 34.005156 E). Identity and municipality are independently corroborated by the Department of Environment's 2026 bathing-water list as CY0003101000000009B, Glyki Nero, Paralimni. This is a representative beach point, not a surveyed beach-boundary centroid. Do not confuse it with the separate Glyki Nero Beach in Ayia Napa."
     },
     {
       "id": "potami",
