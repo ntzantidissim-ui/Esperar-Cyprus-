@@ -428,3 +428,10 @@ Three image records still lack explicit reuse permission in the current registry
 Four remaining records had image URLs from sources whose pages did not provide a reuse licence or written permission for Esperar's use: `paralimni-museum`, `akamas-smigies`, `akamas-pikni`, and `akamas-smigies-trail`. Visit Cyprus expressly reserves rights in its photographs absent prior written consent; no permission was found for the reviewed Akamas picnic-site images either.
 
 To avoid displaying unlicensed or potentially mismatched imagery, these four records now have `image_url: null` and an explicit reuse-status note in `data-registry.json`. Their IDs were added to `NO_AUTO_PHOTO_IDS` so the attraction directory does not silently substitute an unrelated Commons result. The content records, source references and location data remain intact. These four cards intentionally await an exact image with clear reuse permission.
+
+
+## Runtime use of the licensed attraction registry images — 2026-12-04
+
+A source-code review found that `loadDirectoryPhotos()` previously selected only `ATTRACTION_STATIC_PHOTOS` or an automatic Commons search; it did not consume the licensed `image_url`, source, creator and licence already stored in `data-registry.json`. This could make the displayed card photo differ from the audited registry image.
+
+Added a cached registry lookup in `attractions.js`: the attraction directory now prefers its explicit static photo mapping, then uses the matching registry image only when its source page, creator and licence metadata are all present, and only then falls back to Commons lookup. The existing `NO_AUTO_PHOTO_IDS` safeguards still prevent unlicensed or mismatched images from being substituted. This change connects the audited, permission-cleared image records to the actual directory renderer and also displays their photo-credit details. JavaScript and deployment validation are pending for the new commit.
