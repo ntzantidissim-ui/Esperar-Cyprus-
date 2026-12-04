@@ -2334,7 +2334,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Agia Thekla Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.979,
+        "lon": 33.93452
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Agia Thekla Beach",
@@ -2342,7 +2345,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach west of Ayia Napa. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 394); point represents the named beach."
     },
     {
       "id": "louma-ayia",
@@ -2406,7 +2413,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Makronissos Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.982847,
+        "lon": 33.955065
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Makronissos Beach",
@@ -2414,7 +2424,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A group of sandy coves. The 2025 accessibility guide lists a floating wheelchair. The Makronissos Tombs are nearby."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 394); point represents the named beach."
     },
     {
       "id": "landa",
@@ -2478,7 +2492,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Nissi Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98829,
+        "lon": 33.9712
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Nissi Beach",
@@ -2486,7 +2503,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "One of Cyprus’s best-known beaches. The 2025 accessibility guide classifies it as partially accessible, without access all the way to the sea."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 394); point represents the named beach."
     },
     {
       "id": "vathia-gonia",
@@ -2502,7 +2523,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vathia Gonia Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98697,
+        "lon": 33.97961
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vathia Gonia Beach",
@@ -2510,7 +2534,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists a Seatrac system."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 394); point represents the named beach."
     },
     {
       "id": "pernera-ayia",
@@ -2550,7 +2578,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Katsarka Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98495,
+        "lon": 33.98999
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Katsarka Beach",
@@ -2558,7 +2589,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A coastal spot in the Ayia Napa area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/394/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 394); point represents the named beach."
     },
     {
       "id": "loukkos-manti",
