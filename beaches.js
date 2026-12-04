@@ -63,8 +63,8 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
- 'mounti':undefined,
- 'naftikos-omilos':undefined,
+ 'mounti':"Mounti Beach Pissouri Limassol Cyprus",
+ 'naftikos-omilos':"Naftikos Omilos sailing club beach Germasogeia Limassol Cyprus",
  'softades':"Softades Kiti Larnaca Cyprus kitesurfing beach",
  'alaminos-municipal':"Alaminos Municipal Beach Larnaca Cyprus",
  'ormideia-municipal':"Ormideia Municipal Beach Larnaca Cyprus",
