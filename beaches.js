@@ -325,6 +325,13 @@ const BEACH_ENGLISH = {
  'apothikes-kato-pyrgos':{name:'Apothikes Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'One of the three best-known Kato Pyrgos beaches, named after a 1920s agricultural warehouse. Local tourism information describes a sandy shore with seasonal sunbeds and umbrellas.'},
  'kryoneri-kato-pyrgos':{name:'Kryoneri Beach',locality:'Kato Pyrgos',district:'Nicosia',summary:'A pebble beach about 560 metres long, around 2 km west of Kato Pyrgos harbour. Its name refers to cold spring water flowing into the sea. Official bathing-water monitoring point: 35.1844, 32.6911.'}};
 const hasGreekBeachText = value => /[\u0370-\u03FF\u1F00-\u1FFF]/.test(String(value||''));
+const isTylliriaNicosiaCoast = b => ['pachyammos-tillyria','omega-kato-pyrgos','apothikes-kato-pyrgos','kryoneri-kato-pyrgos'].includes(b.id);
+const districtContextNote = b => {
+ if(!isTylliriaNicosiaCoast(b))return '';
+ return document.documentElement.lang==='el'
+  ? '<div class="district-context" role="note">Σημείωση: Η επαρχία Λευκωσίας έχει ακτογραμμή στην Τηλλυρία. Αυτή η παραλία βρίσκεται στον Κάτω Πύργο / στην περιοχή Τηλλυρίας — όχι στην πόλη της Λευκωσίας.</div>'
+  : '<div class="district-context" role="note">Geographical note: Nicosia District has a coastline in Tylliria. This beach is in Kato Pyrgos / the Tylliria area, not in Nicosia city.</div>';
+};
 const displayBeach = b => {
  if(document.documentElement.lang==='el')return b;
  const t=BEACH_ENGLISH[b.id]||{},out={...b};
@@ -336,7 +343,7 @@ function render(){
  const found=rows.filter(b=>(!district||b.district===district)&&(!locality||b.locality===locality)&&(!award||b.award===award)&&(!access||b.accessibility===access)&&(!q||norm([b.name,b.locality,b.district,b.summary,BEACH_ENGLISH[b.id]?.name,BEACH_ENGLISH[b.id]?.locality,BEACH_ENGLISH[b.id]?.summary].filter(Boolean).join(' ')).includes(q)));
  const shown=found.map(displayBeach);
  $('count').textContent=ui('beachCount',{n:found.length,total:rows.length});
- $('cards').innerHTML=shown.length?shown.map(b=>{const original=rows.find(x=>x.id===b.id)||b;return `<article class="beach-card"><div class="beach-art photo-pending" data-photo-id="${b.id}"><img alt="${b.name}" loading="lazy" decoding="async"><small>${b.district}</small></div><div class="beach-body"><div class="badges"><span class="badge ${b.award===BLUE_FLAG_2026?'blue':'neutral'}">${b.award===BLUE_FLAG_2026?ui('award'):ui('notAwarded')}</span><span class="badge neutral">${ui('access')}: ${b.accessibility==='Δεν αναφέρεται'?ui('notListed'):ui(b.accessibility==='Πλήρης'?'full':'partial')+' · 2025'}</span></div><h2>${b.name}</h2><div class="locality">⌖ ${b.locality}</div><p>${b.summary}</p><div class="card-actions"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(original.map+' Cyprus')}" target="_blank" rel="noopener">Google Maps ↗</a></div><div class="save-action">${window.ESPERAR_Favorites?.button(b.id,'beach',b.name,b.locality+', '+b.district,b.summary,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(original.map+' Cyprus'))||''}</div></div></article>`}).join(''):`<p class="empty">${ui('noBeaches')}</p>`;
+ $('cards').innerHTML=shown.length?shown.map(b=>{const original=rows.find(x=>x.id===b.id)||b;return `<article class="beach-card"><div class="beach-art photo-pending" data-photo-id="${b.id}"><img alt="${b.name}" loading="lazy" decoding="async"><small>${b.district}</small></div><div class="beach-body"><div class="badges"><span class="badge ${b.award===BLUE_FLAG_2026?'blue':'neutral'}">${b.award===BLUE_FLAG_2026?ui('award'):ui('notAwarded')}</span><span class="badge neutral">${ui('access')}: ${b.accessibility==='Δεν αναφέρεται'?ui('notListed'):ui(b.accessibility==='Πλήρης'?'full':'partial')+' · 2025'}</span></div><h2>${b.name}</h2><div class="locality">⌖ ${b.locality}</div>${districtContextNote(b)}<p>${b.summary}</p><div class="card-actions"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(original.map+' Cyprus')}" target="_blank" rel="noopener">Google Maps ↗</a></div><div class="save-action">${window.ESPERAR_Favorites?.button(b.id,'beach',b.name,b.locality+', '+b.district,b.summary,'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(original.map+' Cyprus'))||''}</div></div></article>`}).join(''):`<p class="empty">${ui('noBeaches')}</p>`;
  loadDirectoryPhotos(found.map(b=>({...b,photoQuery:BEACH_PHOTO_QUERIES[b.id]||b.map})), 'beach');
 }
 $('totalCount').textContent=rows.length;
