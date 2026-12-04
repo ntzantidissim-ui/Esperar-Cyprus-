@@ -3722,7 +3722,7 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Polis Chrysochous coast Cyprus",
       "coordinates": null,
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
@@ -3732,7 +3732,10 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "The wider coastal area of Polis Chrysochous. Confirm the exact location before setting out."
-      }
+      },
+      "coordinate_status": "not_applicable",
+      "coordinate_verification_note": "No single coordinate is applicable: this record describes the broad Polis Chrysochous coastline rather than one discrete beach. The separate Polis Chrysochous Municipal Beach record carries the verified beach point. Keep this regional entry unpinned to avoid a misleading map location.",
+      "coordinate_verified_at": "2026-12-04"
     },
     {
       "id": "experience-01",
