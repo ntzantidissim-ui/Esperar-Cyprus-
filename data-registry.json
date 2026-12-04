@@ -315,7 +315,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Kourion Archaeological Site Episkopi",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.665644,
+        "lon": 32.885683
+      },
       "notes": "",
       "english": {
         "name": "Kourion Archaeological Site",
@@ -335,7 +338,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/fc50ce82f09f85f3c2e508b03860412c.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/kourion-archaeological-site-2/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://history.about-cyprus.com/en/place/kourion/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Kourion site coordinate cross-checked against the Oxford Coin Hoards of the Roman Empire dataset point at 34.665589, 32.885514 within the same archaeological site."
     },
     {
       "id": "kolossi-castle",
