@@ -4,9 +4,8 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
-const here = path.dirname(fileURLToPath(import.meta.url));
-const serverRoot = path.resolve(here, '..');
-const dataDir = path.resolve(serverRoot, 'data');
+const serverRoot = path.dirname(fileURLToPath(import.meta.url));
+const dataDir = path.join(serverRoot, 'data');
 const dbPath = process.env.DATABASE_PATH ? path.resolve(serverRoot, process.env.DATABASE_PATH) : path.join(dataDir, 'beloved.sqlite');
 const backupRoot = process.env.BACKUP_DIR ? path.resolve(serverRoot, process.env.BACKUP_DIR) : path.join(serverRoot, 'backups');
 const retentionDays = Math.max(1, Math.min(365, Number(process.env.BACKUP_RETENTION_DAYS || 30)));
@@ -55,7 +54,7 @@ try {
       ? countFiles(path.join(backupDir, 'uploads')) : 0,
     note: 'Store an encrypted copy outside this server. This backup may contain personal data.'
   };
-  fs.writeFileSync(path.join(backupDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\n`, { flag: 'wx' });
+  fs.writeFileSync(path.join(backupDir, 'manifest.json'), `${JSON.stringify(manifest, null, 2)}\\n`, { flag: 'wx' });
 
   const cutoff = Date.now() - retentionDays * 86400000;
   for (const name of fs.readdirSync(backupRoot)) {
@@ -74,11 +73,11 @@ try {
 }
 
 function countFiles(dir) {
-  let count = 0;
+  let total = 0;
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
     const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) count += countFiles(full);
-    else if (entry.isFile()) count++;
+    if (entry.isDirectory()) total += countFiles(full);
+    else if (entry.isFile()) total++;
   }
-  return count;
+  return total;
 }
