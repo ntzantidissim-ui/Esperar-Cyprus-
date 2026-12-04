@@ -2105,7 +2105,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Pachyammos 2 Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.7425,
+        "lon": 32.4291
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Pachyammos 2 Beach",
@@ -2113,7 +2116,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists Pachyammos as partially accessible but does not distinguish sections 1 and 2. Confirm the exact location locally."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/1333994856A2E4E7C22580AA0036ED75/$file/95_PROFILE_PACHYAMMOS%202.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile 95, Pachyammos 2: representative bathing-water sampling point at 34.7425 N, 32.4291 E (ETRS89). The Visit Cyprus directory's printed GPS value 35.173993, 32.585357 is geographically inconsistent with Kato Paphos and was not used."
     },
     {
       "id": "polis-municipal",
