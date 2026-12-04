@@ -1281,7 +1281,7 @@
         "lat": 35.02402,
         "lon": 32.333115
       },
-      "notes": "Δεν προβάλλεται φωτογραφία μέχρι να επιβεβαιωθεί δικαίωμα επαναχρησιμοποίησης ακριβούς εικόνας.",
+      "notes": "",
       "english": {
         "name": "Smigies Nature Trail",
         "locality": "Neo Chorio – Akamas",
@@ -1289,14 +1289,15 @@
         "kind": "Nature trail",
         "description": "A nature trail in the Akamas Forest area, near Smigies Picnic Site. Follow the marked route and Department of Forests guidance."
       },
-      "image_url": null,
-      "image_source_url": "https://commons.wikimedia.org/wiki/File:Smigies-pissouromoutti-trail.jpg",
+      "image_url": "https://commons.wikimedia.org/wiki/Special:FilePath/Smigies-trail-a.jpg?width=1100",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Smigies-trail-a.jpg",
       "image_credit": "Mboesch",
       "coordinate_status": "verified",
       "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/page/13/",
       "coordinate_verified_at": "2026-12-04",
       "coordinate_verification_note": "Official Visit Cyprus GPS for the Smigies Nature Trail starting point.",
-      "image_license": "Reuse permission not confirmed; photo intentionally withheld"
+      "image_license": "CC BY-SA 4.0",
+      "image_title": "Smigies-trail-a.jpg"
     },
     {
       "id": "akamas-aphrodite-trail",
