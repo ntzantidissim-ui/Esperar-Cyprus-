@@ -73,6 +73,17 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 |---|---|---|---|---|
 | `laourou` | Laourou Beach, Pegeia | 34.947941, 32.313164 | Visit Cyprus official beach page | Coordinates added to `data-registry.json`; image was not rechecked because its source match is already in the completed list |
 
+## Additional coordinate verification — 2026-12-04
+
+| Listing ID | Beach | Official GPS | Source | Status |
+|---|---|---|---|---|
+| `kafizis` | Kafizis / Maniki Beach, Pegeia–Agios Georgios | 34.894748, 32.323020 | Visit Cyprus official beach page | Coordinates added to `data-registry.json`; this is the Maniki/Kafizis beach, not a generic Pegeia pin |
+| `coral-bay` | Coral Bay (Maa), Pegeia | 34.854982, 32.368063 | Visit Cyprus official beach page | Coordinates added to `data-registry.json` |
+
+### Location still awaiting an authoritative coordinate
+
+- `kotsiatis` / Kotsias Beach, Lemba: official directory sources confirm the beach name and locality, but this pass did not locate a current official GPS coordinate. Do not assign a coordinate from a generic Lemba or Coral Bay map result.
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -85,7 +96,8 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 ## Next checks — do not repeat the thirty-five completed source checks above
 
 1. Complete visual and licence inspection of the Loukkos tou Mandi static image; the official beach location and GPS have now been verified.
-2. Continue coordinate verification only for beach records still lacking coordinates; do not revisit photo checks already marked confirmed.
+2. Obtain authoritative GPS for Kotsias Beach, Lemba; do not infer from a nearby locality.
+3. Continue coordinate verification only for beach records still lacking coordinates; do not revisit photo checks already marked confirmed.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
 3. Review all beach locality/district assignments and coordinate records; do not infer coordinates from a photo or a Google Maps search label.
 4. Trigger and inspect lazy-loaded images in the live page. Record each as `approved`, `replace`, `missing`, or `pending_visual_check`.
