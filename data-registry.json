@@ -1035,7 +1035,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Aphrodite Family Eco Camping Neo Chorio",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.0563021,
+        "lon": 32.3441523
+      },
       "notes": "Η διανυκτέρευση αφορά τον οργανωμένο χώρο, όχι ελεύθερη κατασκήνωση μέσα στο δάσος.",
       "english": {
         "name": "Aphrodite Family Eco Camping",
@@ -1043,7 +1046,11 @@
         "district": "Paphos",
         "kind": "Campsite",
         "description": "An organised, licensed campsite beside Akamas National Forest Park and within the Natura 2000 area. It offers tent and caravan pitches as well as wooden accommodation. Reservations and confirmation of current operation and availability are required."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.camping.info/en/campsite/aphrodite-family-eco-camping",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Campsite GPS point cross-checked against an independent accommodation listing at the same coordinates; official Visit Cyprus and the 2026 government establishment register confirm the campsite's Baths of Aphrodite / Neo Chorio address."
     },
     {
       "id": "akamas-smigies",
