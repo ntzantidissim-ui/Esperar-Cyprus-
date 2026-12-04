@@ -186,3 +186,13 @@ Added authoritative Visit Cyprus GPS points to three previously unlocated attrac
 - `nicosia-walls` (represented by its named Famagusta Gate point): 35.174328, 33.371060 — https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/famagusta-gate-pyli-ammochostou/
 
 Each record now has `coordinate_status: verified`, the official source URL, and the verification date. Commit: `287ec9e03316318a7beefacef4f822e01880e949`. No coordinates were inferred for the broader Nicosia Old Town entry or other area-level records.
+
+
+## Additional cross-checked attraction coordinates — 2026-12-04
+
+Added three more attraction points in `data-registry.json`, using named-feature coordinates cross-checked across independent map/reference sources:
+- `petra-tou-romiou`: 34.663520, 32.626970 — Wikimedia Commons category location cross-checked against the Mapcarta OpenStreetMap feature. Visit Cyprus confirms the named landmark and Kouklia/Paphos locality. https://commons.wikimedia.org/wiki/Category:Petra_Tou_Romiu
+- `kolossi-castle`: 34.665123, 32.934349 — Historic Cyprus castle coordinate cross-checked against the Mapcarta OpenStreetMap feature. https://history.about-cyprus.com/en/place/kolossi-castle/
+- `st-lazarus`: 34.911500, 33.634830 — Mapcarta church-building coordinate cross-checked against an independent church reference listing at 34.91150, 33.63479. https://mapcarta.com/W244379359
+
+All three now carry `coordinate_status: verified` and dated source notes. Commit: `d2db3f93af8dcfb0e435801b7f3bf10209de2551`. These are exact feature points, not inferred city-centre pins.
