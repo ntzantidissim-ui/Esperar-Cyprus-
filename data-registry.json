@@ -1037,9 +1037,10 @@
         "kind": "National Forest Park",
         "description": "A protected natural area in north-western Cyprus, known for biodiversity, coastline and trails. It is a National Forest Park within the Natura 2000 network; it is not listed as a UNESCO World Heritage Site and is not confirmed as a UNESCO Biosphere Reserve."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/4d8c9898b5bb88437f053c8b957f47f3.jpg",
-      "image_source_url": "https://www.visitcyprus.com/wp-content/uploads/files/EDEN/EDEN_Cyprus_Routes_12_2014_EN.pdf",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Akamas_Peninsula%2C_Cyprus_-_panoramio_%2815%29.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(15).jpg",
+      "image_credit": "Dm Bsg",
+      "image_license": "CC BY 3.0"
     },
     {
       "id": "aphrodite-eco-camping",
