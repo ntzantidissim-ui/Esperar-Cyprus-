@@ -457,3 +457,8 @@ Added a cached registry lookup in `attractions.js`: the attraction directory now
 - Commits: `e9afd3ed971a46171641c2f2222b4626b607db3c` (static mapping), `9dd657376c2b6579a9afb91299da71f04af06387` (registry).
 
 **Status:** exact, reusable Smigies Picnic Site photo added. The remaining photo-rights queue for these attraction records is now `paralimni-museum`, `akamas-pikni`, and `aphrodite-eco-camping`; `akamas-smigies-trail` is also now resolved with its separate exact trail photograph.
+
+
+## Amathus public baths — registry photo metadata reconciled — 2026-12-04
+
+The `attractions.js` curated static mapping already used the exact photograph **“Amathus, Roman bathhouse (1)”** by **Jona Lendering**, explicitly licensed **CC0 1.0 Universal** on its Livius source page: https://www.livius.org/pictures/cyprus/limassol-amathus/amathus-roman-bathhouse-1/ . A registry reconciliation found that the matching `data-registry.json` record had no `image_url` or image-credit metadata despite the working static mapping. Updated the registry to match the curated mapping (image URL, source page, title, creator and licence) and retained the factual note that these are archaeological remains, not bathing facilities. No new or substitute image was introduced.
