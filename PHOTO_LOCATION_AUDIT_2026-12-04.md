@@ -383,3 +383,15 @@ Replaced three records' prior image URLs and added exact static mappings in `att
 - `baths-aphrodite`: exact Baths of Aphrodite location photograph — Michal Klajban, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Baths_of_Aphrodite,_Akamas_Paninsula,_Cyprus.jpg
 
 The image credits, source pages and licence identifiers are recorded in `data-registry.json`. These updates reduce the attraction records without explicit licence metadata from 13 to 10. The remaining records still require review; no unsupported rights claims are made.
+
+
+## Four additional exact licensed attraction images — 2026-12-04
+
+Updated both `data-registry.json` and the attraction directory's static photo map for four records:
+
+- `nissi-beach`: Nissi Beach, Cyprus — dronepicr, **CC BY 2.0**. https://commons.wikimedia.org/wiki/File:Nissi_beach_Cyprus_(43722549671).jpg
+- `makronissos-tombs`: Makronissos Tombs — Qasinka, **CC0 1.0**. https://commons.wikimedia.org/wiki/File:2022_03_Aiya_Napa_Makronisos_Tombs_1.jpg
+- `avakas-gorge`: Avakas Gorge — Scoundrelgeo, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Avakas_Gorge_(Cyprus).jpg
+- `cape-greco-sea-caves`: Cape Greco sea caves — kallerna, **CC BY-SA 4.0**. https://commons.wikimedia.org/wiki/File:Sea_caves_Cape_Greco_3.jpg
+
+The chosen images were checked against their Commons file descriptions and licence statements; the Makronissos, Avakas and sea-cave files were also visually inspected. This reduces attraction image records without explicit licence metadata from 10 to 6. Six remaining records are still awaiting a permission-cleared exact image; no unrelated layout or data was changed.
