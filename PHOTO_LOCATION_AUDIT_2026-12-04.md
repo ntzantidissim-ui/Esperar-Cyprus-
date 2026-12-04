@@ -271,3 +271,19 @@ Both records now carry `coordinate_status: verified`, source notes and verificat
 - `millomeris-waterfall` refined to 34.883840, 32.864990, the exact OpenStreetMap `waterway=waterfall` node, replacing the previous nearby access/parking coordinate: https://mapcarta.com/N1309548988
 
 All three remain marked verified; the pins now target the named feature rather than a nearby trailhead or parking point. Commit: `4566030e06e8140b4b69ebc36f08adf303adae20`.
+
+
+## Nine additional museum and heritage coordinates — 2026-12-04
+
+Added nine exact or site-access points to `data-registry.json`:
+- `paralimni-museum`: 35.038900, 33.982250 — OpenStreetMap museum feature; official Visit Cyprus confirms 6 Makariou III, Paralimni: https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/paralimni-municipal-national-history-museum/
+- `adonis-baths`: 34.871710, 32.436210 — exact waterfall node cross-checked against the separate attraction node and independent GPS listings: https://mapcarta.com/27638024
+- `kourion-baths`: 34.665120, 32.886691 — House of Eustolios location from Cyprus Tourism Organisation image coverage; the official visitor guide confirms the House contains the bath suite: https://apsida.cut.ac.cy/items/show/19555
+- `apollon-hylates-baths`: 34.673575, 32.863696 — sanctuary access/site point; official Visit Cyprus confirms the sanctuary contains a bath complex: https://history.about-cyprus.com/en/place/apollo-hylates/
+- `kyrenia-castle-shipwreck-museum`: 35.341720, 33.322680 — Shipwreck Museum OSM node, cross-checked by Outdooractive and GeoView: https://mapcarta.com/N2151133560
+- `bellapais-abbey-kyrenia`: 35.307345, 33.355499 — Department of Antiquities of Northern Cyprus site coordinate, cross-checked against Mapcarta: https://history.about-cyprus.com/en/place/bellapais-abbey/
+- `st-hilarion-castle-kyrenia`: 35.312183, 33.280583 — Department of Antiquities of Northern Cyprus site coordinate, cross-checked against published castle coordinates: https://history.about-cyprus.com/en/place/saint-hilarion-castle/
+- `bandabulya-kyrenia-market`: 35.340754, 33.317058 — official Visit North Cyprus page's embedded Google Maps pin: https://www.visitncy.com/discover/bandabulya-kyrenia/
+- `round-tower-kyrenia`: 35.340400, 33.319360 — exact Round Tower fort point from OpenStreetMap/Mapcarta: https://mapcarta.com/W158002077
+
+All nine records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `2741ab257bd3e946e65468d7b84813deb3916d48`.
