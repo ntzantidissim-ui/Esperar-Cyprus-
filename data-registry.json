@@ -3830,7 +3830,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Cape Greco Sea Caves Ayia Napa Cyprus",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.975349,
+        "lon": 34.075822
+      },
       "notes": "Η δημοτική τουριστική πηγή περιγράφει σπηλιές στους παράκτιους γκρεμούς. Δεν προωθείται cliff jumping.",
       "english": {
         "name": "Cape Greco Sea Caves",
@@ -3841,7 +3844,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/463052dad9377fe2445d3b1bfb5f62a3.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/cape-gkreko-national-forest-park/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/nature-trails/sea-caves-agioi-anargyroi-linear-ammochostos-famagusta-district-cape-gkreko-national-forest-park-nature-trail-2/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus identifies this as the Sea Caves trail starting point (option a); the coordinate is for the named Sea Caves access point, not the whole Cape Greco park."
     },
     {
       "id": "akrotiri-salt-lake",
