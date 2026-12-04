@@ -61,6 +61,12 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `vrysoudi-pro` | Vrysoudia, Paralimni | `Vrysoudion,_Paralimni,_Cyprus_-_panoramio_(2).jpg` | Commons description names Vrysoudion, Paralimni; camera location is 35.038737, 34.037292. | Subject and locality confirmed; exact shoreline segment still needs comparison to the directory pin; CC BY 3.0 |
 | `kastella` | Kastella Beach, Larnaca | `Kastella_Beach_-_panoramio.jpg` | Commons description explicitly names Kastella Beach; camera location is 34.899229, 33.638937 in Larnaca. | Subject and location confirmed; CC BY 3.0 |
 
+## Latest continuation — Loukkos tou Mandi
+
+| Listing ID | Listing | Current static image | Findings | Status |
+|---|---|---|---|---|
+| `loukkos-manti` | Loukkos tou Mandi Beach, Ayia Napa | `Loukkos_tou_Mandi_Beach.jpg` | The file is listed in Wikimedia Commons' Agia Napa Beach category. Visit Cyprus confirms this is the small rocky beach west of Ayia Napa harbour and publishes GPS 34.982501, 33.998285; Mapcarta/OSM independently places the beach at 34.98245, 33.9984. The direct Commons file page could not be opened for a reliable visual and licence inspection in this pass. | Beach locality and official coordinates confirmed; image visual/licence inspection pending |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -72,7 +78,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 
 ## Next checks — do not repeat the thirty-five completed source checks above
 
-1. Resolve the Loukkos tou Mandi static image source page/visual match; its filename and Commons category point to Agia Napa, but a full file-page verification is still pending.
+1. Complete visual and licence inspection of the Loukkos tou Mandi static image; the official beach location and GPS have now been verified.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
 3. Review all beach locality/district assignments and coordinate records; do not infer coordinates from a photo or a Google Maps search label.
 4. Trigger and inspect lazy-loaded images in the live page. Record each as `approved`, `replace`, `missing`, or `pending_visual_check`.
