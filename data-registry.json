@@ -3033,9 +3033,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Lombardi Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.00336,
+        "lon": 34.063032
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Lombardi Beach",
@@ -3043,7 +3046,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach in the Protaras resort area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_LOMPARDI_PARALIMNI.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Lombardi, Protaras. Published WGS84 GPS coordinate is the official representative bathing-water monitoring point, not a surveyed beach-boundary centroid."
     },
     {
       "id": "fig-tree",
@@ -3243,9 +3250,12 @@
       "source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/",
       "source_type": "official_directory_reference",
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
-      "last_checked": "2026-11-29",
+      "last_checked": "2026-12-04",
       "map_search": "Mina Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.040512,
+        "lon": 34.033748
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Mina Beach",
@@ -3253,7 +3263,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "Listed among the 2026 Blue Flag awards."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_MINAS_PARALIMNI.pdf",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Department of Environment bathing-water profile for Minas, Protaras. Published WGS84 GPS coordinate is the official representative bathing-water monitoring point, not a surveyed beach-boundary centroid."
     },
     {
       "id": "vrysoudi-pro",
