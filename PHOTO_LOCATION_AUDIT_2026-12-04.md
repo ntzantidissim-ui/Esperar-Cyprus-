@@ -403,3 +403,11 @@ Replaced the Akamas National Forest Park record's prior Visit Cyprus image URL w
 https://commons.wikimedia.org/wiki/File:Akamas_Peninsula,_Cyprus_-_panoramio_(15).jpg
 
 The record's source, creator and licence metadata have been updated. This is a peninsula landscape representing the wider Akamas protected area, not a photograph claimed to depict a particular picnic site or trail.
+
+
+## MUSAN permission-cleared underwater image — 2026-12-04
+
+Replaced the MUSAN record's previous official-site image URL with the exact underwater sculpture museum photograph by Costas Constantinou, supplied by MUSAN and released under **CC BY-SA 4.0**. Wikimedia Commons records a confirmed permission email in its Volunteer Response Team archive (ticket 2023101610008552), so this is not an unverified scrape of the operator's gallery:
+https://commons.wikimedia.org/wiki/File:Musan_Underwater_Sculpture_Museum;_Cyprus;_Aiya_Napa.jpg
+
+The image is now explicitly mapped in `ATTRACTION_STATIC_PHOTOS`; registry source, creator and licence metadata are aligned.
