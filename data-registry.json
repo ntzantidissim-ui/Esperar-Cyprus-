@@ -1919,7 +1919,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Faros Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.76449,
+        "lon": 32.40674
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Faros Beach",
@@ -1927,7 +1930,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach near the Paphos lighthouse. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "municipal-baths",
@@ -1943,7 +1950,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Paphos Municipal Baths Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.75562,
+        "lon": 32.416036
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Paphos Municipal Baths",
@@ -1951,7 +1961,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A seaside swimming area in central Paphos. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "alykes-paphos",
@@ -1967,7 +1981,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Alykes Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.75443,
+        "lon": 32.41775
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Alykes Beach",
@@ -1975,7 +1992,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach in the Kato Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "vrysoudi-b",
@@ -1991,7 +2012,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vrysoudia B Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.751496,
+        "lon": 32.420236
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysoudia B Beach",
@@ -1999,7 +2023,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "Part of the Vrysoudia coastal area."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "vrysoudi-a",
@@ -2015,7 +2043,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vrysoudia A Sodap Beach Paphos Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.75016,
+        "lon": 32.42156
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysoudia A Beach (Sodap)",
@@ -2023,7 +2054,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "A beach near the small harbour and Paphos tourist area. The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "pachyammos-1",
@@ -2111,7 +2146,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Geroskipou Public Beach Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.736185,
+        "lon": 32.441893
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Geroskipou Public Beach",
@@ -2119,7 +2157,11 @@
         "district": "Paphos",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "pissouri",
@@ -3346,7 +3388,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Ladies Mile Beach Limassol Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.620416,
+        "lon": 33.004265
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Lady’s Mile Beach",
@@ -3354,7 +3399,11 @@
         "district": "Limassol",
         "kind": "Beach",
         "description": "A long coastal stretch south of Limassol, with sandy and shallow sections. It is not listed as a 2026 Blue Flag beach in the referenced awards list."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/390/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 390); point represents the named beach."
     },
     {
       "id": "dasoudi",
