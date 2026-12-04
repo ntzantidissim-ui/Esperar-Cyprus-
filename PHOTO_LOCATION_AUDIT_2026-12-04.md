@@ -25,6 +25,16 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 | `dasoudi` | Dasoudi Beach, Germasogeia | `YermasoyiaBeach-Dasoudi_1247.jpg` | Commons caption and description identify Yermasoyia Beach with the trees of Dasoudi visible. | Subject and locality confirmed; CC BY-SA 4.0 |
 | `ladys-mile` | Lady’s Mile Beach, Limassol | `Lady_Mile_Beach_-_panoramio_(1).jpg` | Commons description identifies Lady Mile Beach; camera location is 34.629394, 33.007050, tagged Tserkezoi. | Subject confirmed; geographic proximity should be checked against the exact beach segment; CC BY 3.0 |
 
+## Additional verified source-page matches on 2026-12-04
+
+| `governors` | Governor’s Beach, Pentakomo | `Governor's Beach, Cyprus - panoramio (41).jpg` | Commons description explicitly names Governor’s Beach, tags Pentakomo, and gives camera coordinates 34.706772, 33.263713. | Subject and locality confirmed; CC BY 3.0 |
+| `limnara` | Limnara Beach, Ayia Napa | `Agia-napa-limnara-beach.jpg` | Commons German caption explicitly identifies “Ayia Napa: Limnara Beach”; no camera coordinates are displayed in the page metadata. | Subject confirmed by caption; locality corroborated by category; CC BY-SA 4.0 |
+| `kapparis` | Kapparis Beach, Paralimni | `Kapparis Beach Cyprus (43722873931).jpg` | Commons description names Kapparis Beach and camera coordinates are 35.060194, 34.009063; keywords include Protaras. | Subject and location confirmed; CC BY 2.0 |
+| `pernera-pro` | Pernera Beach, Protaras | `Pernera beach Cyprus (43675191702).jpg` | Commons description names Pernera beach and camera coordinates are 35.028461, 34.044944. | Subject and location confirmed; CC BY 2.0 |
+| `toxeftra` | Toxeftra Beach, Pegeia | `Toxeftra_Beach_kz01.jpg` | Commons description explicitly says Toxeftra Beach north from Agios Georgios Pegeias; camera coordinates are 34.920327, 32.326803. | Subject and location confirmed; CC BY-SA 4.0 |
+| `white-river` | White River Beach, Pegeia | `White_River_Beach,_Peyia,_Cyprus_01.jpg` | Commons caption and description identify White River Beach, Pegeia; camera coordinates are 34.911442, 32.326955. | Subject and location confirmed; CC BY-SA 4.0 |
+| `polis-municipal` | Polis Chrysochous Municipal Beach | `PolisChrysochousBeach.JPG` | Commons description identifies the beach at the Polis Chrysochous camping site; camera coordinates are 35.044200, 32.419900. | Subject and location confirmed; CC BY-SA 4.0 |
+
 ## Code-level inventory snapshot
 
 - `attractions.js` contains 124 attraction entries.
@@ -34,7 +44,7 @@ This is a source-level audit and a continuation ledger. It is not a full live-br
 - `data-registry.json` contains 64 beach records. Beach images are resolved by `beaches.js` using curated static mappings and Commons photo queries; the absence of `image_url` in the registry alone does not mean the rendered card has no image.
 - The registry still lacks verified coordinate status for most beach records. Location accuracy must be checked separately from photo matching.
 
-## Next checks — do not repeat the thirteen completed source checks above
+## Next checks — do not repeat the twenty completed source checks above
 
 1. Inspect remaining curated beach image mappings against their Commons file pages and actual depicted subject; prioritize any generic or ambiguous file titles.
 2. Check the remaining attraction photo mappings, including whether the rendered image shows the named site rather than only the wider district.
