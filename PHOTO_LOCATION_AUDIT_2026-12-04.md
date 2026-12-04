@@ -320,3 +320,15 @@ Added exact GPS coordinates from the individual official Visit Cyprus beach page
 - `pantachou`: 34.984260, 34.008020 — https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/pantachou-beach-blue-flag/
 
 All five existing records now carry `coordinate_status: verified`, the official source URL, and verification date 2026-12-04. No nearby parking, harbour, trailhead, or town-centre coordinate was substituted. Existing beach image mappings were not altered in this location-only change. Commit: `afc663cf0599c2c54537dd57078c9c62ef0634a2`.
+
+
+## Five further official Agia Napa beach GPS points — 2026-12-04
+
+Added official Visit Cyprus beach-directory GPS values to five existing records in `data-registry.json` (no duplicate records):
+- `nissi`: 34.988290, 33.971200 — Nissi Beach.
+- `makronissos`: 34.982847, 33.955065 — Makronisos Beach.
+- `katsarka`: 34.984950, 33.989990 — Katsarka Beach.
+- `vathia-gonia`: 34.986970, 33.979610 — Vathia Gonia Beach.
+- `agia-thekla`: 34.979000, 33.934520 — Agia Thekla Beach.
+
+Source for all five: https://www.visitcyprus.com/discover-cyprus/page/394/ (official beach descriptions and GPS values). Each record now carries verified coordinate status and the source/date metadata. Commit: `5ae4e95f5adf2ced7a358ac81bb64dc231ed1455`.
