@@ -332,3 +332,14 @@ Added official Visit Cyprus beach-directory GPS values to five existing records 
 - `agia-thekla`: 34.979000, 33.934520 — Agia Thekla Beach.
 
 Source for all five: https://www.visitcyprus.com/discover-cyprus/page/394/ (official beach descriptions and GPS values). Each record now carries verified coordinate status and the source/date metadata. Commit: `5ae4e95f5adf2ced7a358ac81bb64dc231ed1455`.
+
+
+## Reconciliation after source-code review — 2026-12-04
+
+A fresh inspection of the current `attractions.js` resolves one stale item in the earlier photo summary:
+
+- `amathus-public-baths` already has an exact static image mapping to Livius' **Amathus, Roman bathhouse (1)** photograph by Jona Lendering, licensed **CC0 1.0**. The individual source page identifies the subject as the Amathus Roman bathhouse and lists the creator and licence: https://www.livius.org/pictures/cyprus/limassol-amathus/amathus-roman-bathhouse-1/. It is not a missing-photo item. The absence of `image_url` in the registry is not evidence that the card has no photo.
+- `aphrodite-eco-camping` remains without a reusable, permission-cleared exact image. The operator gallery confirms that its photos depict the actual campsite, but the reviewed page does not grant a reuse licence: https://www.aphroditecamping.com/gallery.php. Search results also surface booking-platform and stock/licensed images, which must not be copied without permission.
+- Added `aphrodite-eco-camping` to `NO_AUTO_PHOTO_IDS` in `attractions.js` (commit `9519f44ff896c7f78c147c78d306057d4038aa40`). This prevents the runtime Commons fallback from attaching an unrelated or misleading image while rights remain unresolved. No layout or unrelated data was changed.
+
+Current photo conclusion for these two records: Amathus Public Baths has a curated exact CC0 photo mapping; Aphrodite Family Eco Camping is intentionally left without a photo until a reusable image or explicit permission is obtained. The live rendered page still needs browser visual confirmation.
