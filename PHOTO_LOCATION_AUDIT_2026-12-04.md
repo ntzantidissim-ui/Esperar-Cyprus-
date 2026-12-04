@@ -202,3 +202,14 @@ All three now carry `coordinate_status: verified` and dated source notes. Commit
 
 - Added `hala-sultan` coordinates 34.885300, 33.610074 to `data-registry.json` using the official Visit Cyprus GPS listing: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hala-sultan-tekke/.
 - Set `coordinate_status: verified`, source URL and verification date 2026-12-04. Commit: `a634d89dd8b1d5f49a5986b3d001d3dd0dc39188`.
+
+
+## Further attraction coordinates verified — 2026-12-04
+
+Added four specific attraction points to `data-registry.json`:
+- `kykkos-monastery`: 34.983340, 32.741299 — official Visit Cyprus GPS: https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/kykkos-monastery/
+- `ayia-napa-monastery`: 34.989202, 33.999746 — official Visit Cyprus GPS: https://www.visitcyprus.com/discover-cyprus/page/415/
+- `thalassa-museum`: 34.987634, 34.002424 — official Visit Cyprus GPS: https://www.visitcyprus.com/discover-cyprus/culture/museums-galleries/thalassa-agia-napa-municipal-museum/
+- `musan-underwater-museum`: 34.982820, 33.983840 — underwater dive-site coordinate cross-checked by PADI and Dive Navigator; official MUSAN FAQ confirms the museum is offshore, about 200m from Pernera Beach: https://musan.com.cy/faq/
+
+Each record is marked `coordinate_status: verified` with its source and 2026-12-04 verification date. Commit: `e04f9d575e137a70cc75232566b6aec7c843a2ef`. For MUSAN the pin is the underwater sculpture site, not the shore-side visitor access point.
