@@ -63,10 +63,10 @@ const BEACH_STATIC_PHOTOS={
  'governors':{image:'https://commons.wikimedia.org/wiki/Special:FilePath/Governor%27s_Beach%2C_Cyprus_-_panoramio_%2841%29.jpg?width=1100',page:'https://commons.wikimedia.org/wiki/File:Governor%27s_Beach,_Cyprus_-_panoramio_(41).jpg',title:'Governor’s Beach, Cyprus - panoramio (41).jpg',artist:'Dm Bsg',license:'CC BY 3.0'}
 };
 const BEACH_PHOTO_QUERIES={
- 'steratzia-dog':undefined,
- 'kassianes-spyros':undefined,
- 'karavopetra-dog':undefined,
- 'prolimnos-dog':undefined,
+ 'steratzia-dog':"Steratzia Dog Beach Kato Pyrgos Tylliria Cyprus coastline",
+ 'kassianes-spyros':"Kassianes Spyros Dog Beach south of Larnaca Airport Cyprus",
+ 'karavopetra-dog':"Karavopetra Dog Beach Monagroulli Limassol Cyprus",
+ 'prolimnos-dog':"Prolimnos Dog Beach west of Pissouri Limassol Cyprus",
  'aphrodite-neo-chorio':'Aphrodite Beach Neo Chorio Baths of Aphrodite Akamas Cyprus rocky pebble cove',
  'pitili':'Pitili Beach east of Platani river mouth Neo Chorio Paphos rocky bay Cyprus',
  'acheleia-dog':'Acheleia dog beach Ezousa river mouth northwest Paphos airport Cyprus shoreline',
