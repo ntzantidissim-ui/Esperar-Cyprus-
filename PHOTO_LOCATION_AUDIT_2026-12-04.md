@@ -446,3 +446,14 @@ Added a cached registry lookup in `attractions.js`: the attraction directory now
 - Commits: `f78349296c5af778470baa01bcf9853fee6c1f30` (static mapping), `206fa9577603da52bb979555ed0b79e1eb328296` (registry).
 
 **Status:** exact, reusable trail photo added. The other three permission-pending attraction records remain unchanged.
+
+
+## Smigies Picnic Site — exact licensed photograph added — 2026-12-04
+
+- Added `Cyprus-smigies-picknick-site.jpg` by **Mboesch**, licensed **CC BY-SA 4.0**, to the `akamas-smigies` picnic-site card.
+- The Commons file description and German caption explicitly identify it as the Smigies picnic site. The image was visually inspected and shows the actual wooded picnic area with its shelter/covered barbecue facility, matching the listing.
+- Source: https://commons.wikimedia.org/wiki/File:Cyprus-smigies-picknick-site.jpg
+- The static image map in `attractions.js` and matching `data-registry.json` record now carry the same image URL, source, creator and licence metadata. The no-auto-photo safeguard remains in place for this ID but permits the new explicit static mapping.
+- Commits: `e9afd3ed971a46171641c2f2222b4626b607db3c` (static mapping), `9dd657376c2b6579a9afb91299da71f04af06387` (registry).
+
+**Status:** exact, reusable Smigies Picnic Site photo added. The remaining photo-rights queue for these attraction records is now `paralimni-museum`, `akamas-pikni`, and `aphrodite-eco-camping`; `akamas-smigies-trail` is also now resolved with its separate exact trail photograph.
