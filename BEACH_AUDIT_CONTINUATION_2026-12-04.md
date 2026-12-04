@@ -61,6 +61,44 @@ All three now have `coordinate_status: verified`, source URLs, verification note
 
 Cross-check: the official Municipality of Paralimni–Deryneia beach directory lists Armyropigado, Lombardi, Glyky Nero, Skoutarospilioi, Mina, Vrysoudia and Potami as distinct Blue Flag beaches; the official Visit Cyprus Protaras map separately names Vyzakia and Nissia Gardens. No coordinates were inferred from map labels alone: https://pdm.org.cy/en/places-of-interest/beaches/ and https://visitcyprus.com/wp-content/uploads/files/MAPS/CITY_TOUR_MAPS/Protaras_Map.pdf.
 
-## Remaining Protaras/Paralimni coordinate queue
+## Current reconciliation — 2026-12-04 (latest registry state)
 
-Still pending exact sourced coordinates: `nissia-gardens`, `vyzakia`, `lombardi`, `mina`, `skoutarospilioi` (now resolved in registry), `armyropigado`, `glyki-nero-pro`, `potami` (now resolved in registry), plus the separate `vrysoudi-pro` (now resolved). Keep only the genuinely unresolved entries pending after registry reconciliation; do not infer points from broad map labels.
+The previous queue below this heading was stale because it still listed three beaches that had already been updated. It has been replaced with this current, registry-derived state.
+
+### Newly verified official beach monitoring points
+
+- `nissia-gardens`: 34.996541, 34.068918 — Department of Environment bathing-water profile for Nissia Gardens, Paralimni. The published coordinate is the representative bathing-water monitoring point, not a surveyed beach-boundary centroid. Profile: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_NISIA%20GARDENS_PARALIMNI.pdf?openelement
+- `armyropigado`: 35.061342, 34.007364 — Department of Environment bathing-water profile for Armyropigado, Paralimni. The published coordinate is the representative bathing-water monitoring point, not a surveyed beach-boundary centroid. Profile: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_Armyropigado.pdf?openelement
+- `mina`: 35.040512, 34.033748 — Department of Environment bathing-water profile for Minas, Paralimni. The published coordinate is the representative bathing-water monitoring point, not a surveyed beach-boundary centroid. Profile: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_MINAS_PARALIMNI.pdf
+- `lombardi`: 35.003360, 34.063032 — Department of Environment bathing-water profile for Lombardi, Paralimni. The published coordinate is the representative bathing-water monitoring point, not a surveyed beach-boundary centroid. Profile: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/PROFILE_LOMPARDI_PARALIMNI.pdf
+- `ziatzi`: 34.982300, 33.952900 — Department of Environment bathing-water profile for Ziatzi, Ayia Napa. The profile explicitly identifies the point as the centre of the beach where most bathers gather (ETRS89). Profile: https://www.moa.gov.cy/moa/environment/environmentnew.nsf/all/AECE37833F9E1776C22580DC002B237E/$file/17_PROFILE_ZIATZH.pdf?openelement
+
+All five records have been saved to `data-registry.json` with source URLs, verification notes and date 2026-12-04. Relevant registry commits:
+- `179ce3b8f0ed1ef478fd2e480e2a4b51ee77eff7` — Nissia Gardens and Armyropigado
+- `883edb3c064db89ca2dc39bca9fb50b8bdf205b4` — Mina and Lombardi
+- `c8c94ed0b15f3c7f1b5e13a238761cdf1d4ef622` — Ziatzi
+
+### Actual remaining coordinate queue
+
+A fresh filter of `data-registry.json` (`category === "beach"` and `coordinate_status !== "verified"`) returns exactly eight records:
+
+1. `vyzakia`
+2. `glyki-nero-pro`
+3. `latchi`
+4. `lara`
+5. `toxeftra`
+6. `paramali`
+7. `white-river`
+8. `polys-latchi-cove`
+
+Do not repeat checks on the five newly verified records, or on previously verified records. Do not copy the Ayia Napa `glyki-nero` point to the separate Protaras `glyki-nero-pro` record.
+
+### Existing static beach-photo mappings
+
+The current `beaches.js` `BEACH_STATIC_PHOTOS` map already contains exact static Commons mappings for:
+- `latchi`
+- `lara`
+- `toxeftra`
+- `white-river`
+
+These four do not need another static-photo addition unless a visual mismatch is found. Other beach cards use the existing Wikimedia Commons runtime lookup and attribution flow; a missing `image_url` in the registry alone is not proof that the rendered card has no photo. Any remaining photo issue must be checked against the actual rendered result and the exact Commons file/licence before changing it.
