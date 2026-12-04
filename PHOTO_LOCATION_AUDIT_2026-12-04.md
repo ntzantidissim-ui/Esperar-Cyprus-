@@ -255,3 +255,10 @@ All four now have `coordinate_status: verified`, source notes and verification d
 - `millomeris-waterfall`: 34.883900, 32.866400 — waterfall point from an editor-verified local place listing, cross-checked against two independent coordinate listings within approximately 100 metres. This deliberately avoids the nearby bus-stop pin: https://procy.site/en/places/millomeris-waterfall
 
 Both records now carry `coordinate_status: verified`, source notes and verification date 2026-12-04. Commit: `284091a764d623b1c97e595adc1415060d0be127`.
+
+
+## Aphrodite Family Eco Camping location — 2026-12-04
+
+- Added `aphrodite-eco-camping`: 35.0563021, 32.3441523. The campsite GPS is listed by camping.info and independently repeated by an accommodation listing; the official Visit Cyprus listing and the 2026 government establishment register confirm the campsite's Baths of Aphrodite / Neo Chorio address. https://www.camping.info/en/campsite/aphrodite-family-eco-camping
+- Record marked `coordinate_status: verified` with source and date. Commit: `8e9ac77e694ceac2ee6283f01fc137c85bdd90d0`.
+- The campsite's gallery image reuse permission remains unconfirmed; no photo was copied from the operator's site.
