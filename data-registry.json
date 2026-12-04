@@ -2444,7 +2444,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Landa Beach Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98743,
+        "lon": 33.95833
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Landa Beach",
@@ -2452,7 +2455,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A sandy beach west of Ayia Napa town centre. The 2025 guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "nissi-bay",
@@ -2468,7 +2475,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Nissi Bay Ayia Napa Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98787,
+        "lon": 33.96803
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Nissi Bay Beach",
@@ -2476,7 +2486,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A separate entry in the 2026 awards list from Nissi Beach. Check the on-site signage to confirm the exact section."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "nissi",
@@ -2819,7 +2833,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Nisia Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.001331,
+        "lon": 34.0651
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Nisia Beach",
@@ -2827,7 +2844,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach along the Protaras coastline."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "vyzakia",
@@ -2915,7 +2936,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vrysi A Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.01641,
+        "lon": 34.05369
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysi A Beach",
@@ -2923,7 +2947,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "vrysi-b",
@@ -2939,7 +2967,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vrysi B Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.01815,
+        "lon": 34.05226
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysi B Beach",
@@ -2947,7 +2978,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "vrysi-c",
@@ -2963,7 +2998,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Vrysi C Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.02039,
+        "lon": 34.05073
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Vrysi C Beach",
@@ -2971,7 +3009,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "pernera-pro",
@@ -3011,7 +3053,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Louma Golden Coast Beach Protaras Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.04428,
+        "lon": 34.031419
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Louma Beach / Golden Coast",
@@ -3019,7 +3064,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "The 2025 accessibility guide lists Seatrac and a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "mina",
@@ -3083,7 +3132,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Agia Triada Beach Paralimni Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.050654,
+        "lon": 34.022981
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Agia Triada Beach",
@@ -3091,7 +3143,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach near the small church of Agia Triada. The 2025 guide lists Seatrac and a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "skoutarospilioi",
@@ -3131,7 +3187,10 @@
       "verification_status": "award_and_accessibility_claims_require_current_source_check",
       "last_checked": "2026-11-29",
       "map_search": "Kapparis Beach Paralimni Cyprus",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.061089,
+        "lon": 34.007147
+      },
       "notes": "Blue Flag status and accessibility are time-bound claims; re-check against current official lists before publication.",
       "english": {
         "name": "Kapparis Beach",
@@ -3139,7 +3198,11 @@
         "district": "Famagusta",
         "kind": "Beach",
         "description": "A beach in the Kapparis area. The 2025 guide lists a floating wheelchair."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/page/393/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Exact GPS coordinates published beside the named beach in the official Visit Cyprus beach directory (page 393); point represents the named beach."
     },
     {
       "id": "armyropigado",
