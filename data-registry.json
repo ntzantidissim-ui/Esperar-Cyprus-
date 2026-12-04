@@ -1361,7 +1361,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Makronissos Tombs Ayia Napa",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.98114,
+        "lon": 33.95401
+      },
       "notes": "",
       "english": {
         "name": "Makronissos Tombs Archaeological Site",
@@ -1381,7 +1384,11 @@
       },
       "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/bc4c6771b68b0ed330f1918b8b62d9c4.jpg",
       "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/makronissos-tombs-2/",
-      "image_credit": "Visit Cyprus"
+      "image_credit": "Visit Cyprus",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://history.about-cyprus.com/en/place/makronissos-tombs/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Named tomb-site coordinate cross-checked against the Mapcarta OpenStreetMap archaeological-site node and Wikimedia Commons category location."
     },
     {
       "id": "hamam-omeriye",
@@ -1397,7 +1404,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Hamam Omeriye Nicosia",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 35.172466,
+        "lon": 33.365443
+      },
       "notes": "Λειτουργικό χαμάμ. Επιβεβαίωσε απευθείας ωράριο, διαθέσιμες συνεδρίες και κράτηση.",
       "english": {
         "name": "Hamam Omerye",
@@ -1409,7 +1419,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Nicosia_01-2017_img11_Omeriye_Hammam.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Nicosia_01-2017_img11_Omeriye_Hammam.jpg",
       "image_credit": "A.Savin / Wikimedia Commons",
-      "image_license": "Free Art License (FAL)"
+      "image_license": "Free Art License (FAL)",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/hamam-omeriye/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for Hamam Omeriye, Plateia Tyllirias 8, Nicosia."
     },
     {
       "id": "paphos-ottoman-hamam",
@@ -1425,7 +1439,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Loutra Ottoman Hamam Paphos",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.777416,
+        "lon": 32.41955
+      },
       "notes": "Ιστορικό μνημείο· μην το συγχέεις με λειτουργικό spa ή χαμάμ. Έλεγξε αν είναι ανοικτό για επίσκεψη.",
       "english": {
         "name": "Paphos Ottoman Baths (Hamam)",
@@ -1437,7 +1454,11 @@
       "image_url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Ottoman_Baths.jpg",
       "image_source_url": "https://commons.wikimedia.org/wiki/File:Ottoman_Baths.jpg",
       "image_credit": "Viaggiamocela / Wikimedia Commons",
-      "image_license": "CC BY-SA 4.0"
+      "image_license": "CC BY-SA 4.0",
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/loutra-ottoman-hamam/",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "Official Visit Cyprus GPS coordinates for the Ottoman Hamam at Minoos Street, Paphos."
     },
     {
       "id": "adonis-baths",
@@ -1481,7 +1502,10 @@
       "last_checked": "2026-11-29",
       "map_search": "Amathus Public Baths Agios Tychonas",
       "accessibility_status": "not_assessed",
-      "coordinates": null,
+      "coordinates": {
+        "lat": 34.7119,
+        "lon": 33.14379
+      },
       "notes": "",
       "english": {
         "name": "Amathus Ancient Public Baths",
@@ -1489,7 +1513,11 @@
         "district": "Limassol",
         "kind": "Ancient baths",
         "description": "Archaeological remains of a public bath complex in the lower city of ancient Amathus, south of the Agora. The complex includes a circular enclosed room and ancillary spaces and dates to the Hellenistic period. These are archaeological remains, not bathing facilities."
-      }
+      },
+      "coordinate_status": "verified",
+      "coordinate_source_url": "https://mapcarta.com/31934214",
+      "coordinate_verified_at": "2026-12-04",
+      "coordinate_verification_note": "OpenStreetMap-based map feature specifically named Amathous, Greek Bath; distinct from the broader Amathus archaeological-site centroid."
     },
     {
       "id": "kourion-baths",
