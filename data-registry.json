@@ -541,9 +541,10 @@
         "kind": "Nature",
         "description": "A complex of salt lakes and an important natural landscape. Flamingos and other waterbirds may be seen during the winter months."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/f8a458e18503c86603dc02339a944feb.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Larnaca_Salt_Lake%2C_Cyprus%2C_approach_to_Hala_Sultan_Tekke_from_north.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Larnaca_Salt_Lake,_Cyprus,_approach_to_Hala_Sultan_Tekke_from_north.jpg",
+      "image_credit": "Gerda Arendt",
+      "image_license": "CC0 1.0"
     },
     {
       "id": "choirokoitia",
@@ -763,9 +764,10 @@
         "kind": "Beach",
         "description": "A popular beach with golden sand and clear water in the Protaras resort area. The official source also lists services and accessibility provisions."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/11/ca9456ad89fef6c66a71b99b32dfe05e.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/sun-sea/beaches/protaras-beach-fig-tree-bay-blue-flag/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Fig_Tree_Bay.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Fig_Tree_Bay.jpg",
+      "image_credit": "Catauggie",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "paralimni-museum",
@@ -1161,9 +1163,10 @@
         "kind": "Nature & mythology",
         "description": "A natural grotto and spring in a shaded setting, associated with the myth of Aphrodite and Adonis. It is a starting point for the Aphrodite and Adonis nature trails. It is not presented as a spa or an authorised swimming area; follow posted signs and Department of Forests guidance."
       },
-      "image_url": "https://www.visitcyprus.com/wp-content/uploads/2015/12/1c02df27d352caf7b0780fd631512bf4.jpg",
-      "image_source_url": "https://www.visitcyprus.com/discover-cyprus/rural/sites-monuments/baths-of-aphrodite-2/",
-      "image_credit": "Visit Cyprus"
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Baths_of_Aphrodite%2C_Akamas_Paninsula%2C_Cyprus.jpg",
+      "image_source_url": "https://commons.wikimedia.org/wiki/File:Baths_of_Aphrodite,_Akamas_Paninsula,_Cyprus.jpg",
+      "image_credit": "Michal Klajban",
+      "image_license": "CC BY-SA 4.0"
     },
     {
       "id": "akamas-blue-lagoon",
